@@ -1,4 +1,18 @@
 {
+"basliklar": [
+[
+[
+"aract",
+"hafif",
+"halin",
+"istan",
+"park",
+"patla",
+"ticar"
+],
+1797889834.223738
+]
+],
 "gorulen": {
 "https://dogruhaber.com.tr/12-gunluk-bir-bebek-daha-soguktan-hayatini-kaybetti": 1797859660.1964889,
 "https://dogruhaber.com.tr/2-kisi-enkazdan-sag-cikarildi": 1797868896.246684,
@@ -51,6 +65,7 @@
 "https://dogruhaber.com.tr/futbolda-bahis-sorusturmasi-tahir-ediz-kiray-adliyede": 1797855254.6407743,
 "https://dogruhaber.com.tr/gozu-donmus-gvirin-timsahli-hendek-plani-iptal-edildi": 1797855254.6407743,
 "https://dogruhaber.com.tr/guney-sudanin-3-bolgesinde-kitlik-uyarisi": 1797868896.246684,
+"https://dogruhaber.com.tr/hakkinda-47-yil-kesinlesmis-hapis-cezasi-bulunan-hukumlu-yakalandi": 1797889834.223738,
 "https://dogruhaber.com.tr/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi": 1797880832.1801152,
 "https://dogruhaber.com.tr/iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi": 1797859660.1964889,
 "https://dogruhaber.com.tr/imamoglu-ve-yavas-aday-olamazsa-ne-olacak-ozgur-ozelden-aciklama": 1797866203.8803167,
@@ -200,6 +215,7 @@
 "https://www.aa.com.tr/tr/gundem/hakemler-dosyasi-sorusturmasinda-2-zanli-tutuklandi-/4166502": 1797882657.1961024,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-mutalaa-hazirlandi/4166511": 1797885553.869869,
 "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu-/4166588": 1797888022.2058766,
+"https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588": 1797889834.223738,
 "https://www.aa.com.tr/tr/gundem/mebin-veli-randevu-sisteminden-400-binden-fazla-veli-randevu-olusturdu/4165653": 1797849256.0348988,
 "https://www.aa.com.tr/tr/gundem/rizede-heyelanin-meydana-geldigi-bolgede-riskli-kayalar-temizleniyor/4165890": 1797855254.6407743,
 "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816": 1797849256.0348988,
@@ -248,6 +264,7 @@
 "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know": 1797849256.0348988,
 "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions": 1797849256.0348988,
 "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida": 1797863037.5988955,
+"https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes": 1797889834.223738,
 "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim": 1797849256.0348988,
 "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions": 1797863037.5988955,
 "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast": 1797849256.0348988,
@@ -274,6 +291,7 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback": 1797880248.8637545,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever": 1797849256.0348988,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72": 1797888022.2058766,
+"https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger": 1797889834.223738,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch": 1797863037.5988955,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway": 1797888022.2058766,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza": 1797873633.5414019,
@@ -283,6 +301,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years": 1797849256.0348988,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits": 1797849256.0348988,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low": 1797859660.1964889,
+"https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league": 1797889834.223738,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the": 1797870647.559329,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp": 1797859660.1964889,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts": 1797873633.5414019,
@@ -290,6 +309,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike": 1797849256.0348988,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf": 1797868896.246684,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back": 1797849256.0348988,
+"https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations": 1797889834.223738,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side": 1797873633.5414019,
 "https://www.haksozhaber.net/19-yasindaki-musluman-maryam-nasim-avustralya-nin-en-genc-milletvekili-oldu-1252258h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/2027-yili-butcesi-tbmm-genel-kurulu-nda-kabul-edildi-1252343h.htm": 1797849256.0348988,
@@ -612,6 +632,7 @@
 "https://www.trthaber.com/haber/turkiye/gurbulak-gumruk-kapisinda-214-kilo-uyusturucu-ele-gecirildi-967350.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/turkiye/hakemler-dosyasi-sorusturmasi-6-zanli-adliyede-967304.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/igdirda-yolcu-otobusu-devrildi-7-yarali-967294.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/turkiye/istanbulda-park-halindeki-hafif-ticari-aracta-patlama-967384.html": 1797889834.223738,
 "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-genel-mudurlugu-12-daimi-isci-alacak-967287.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/konyada-5-katli-bina-coktu-967381.html": 1797887432.996279,
 "https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-arama-kurtarma-calismalari-suruyor-967381.html": 1797888648.200635,
@@ -634,7 +655,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 5,
+"sayi": 8,
 "tarih": "2026-12-22"
 },
 "hatalar": {

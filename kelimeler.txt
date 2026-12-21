@@ -1,0 +1,57 @@
+# Anahtar kelimeler — her satıra bir tane
+# Büyük-küçük harf ve Türkçe karakter fark etmez (Gazze = gazze = GAZZE).
+# Ekleri de yakalar: "Gazze" yazınca "Gazze'de", "Gazze'ye" de gelir.
+# 3 harf ve daha kısa kelimeler tam kelime olarak aranır ("zam", "zaman"ı yakalamaz).
+# Başına = koyarsan sadece tam kelime aranır (=Gaza, "gaza bastı"yı yakalamaz).
+# Kapatmak için satırın başına # koy.
+
+# Gazze / Ortadoğu
+Gazze
+Kudüs
+Mescid-i Aksa
+Batı Şeria
+Hamas
+ateşkes
+Suriye
+Lübnan
+
+# Türkiye / Din-Devlet
+Resmi Gazete
+Diyanet
+Erdoğan
+Meclis
+kanun teklifi
+başörtüsü
+imam hatip
+Kur'an kursu
+
+# Ekonomi
+faiz
+enflasyon
+TÜİK
+asgari ücret
+Merkez Bankası
+zam
+
+# İslam dünyası
+Sudan
+Yemen
+Doğu Türkistan
+Uygur
+Arakan
+Afganistan
+İran
+
+# İngilizce kaynaklar için (Al Jazeera, Middle East Eye)
+=Gaza
+Al-Aqsa
+Jerusalem
+West Bank
+Rafah
+ceasefire
+Syria
+Lebanon
+Uyghur
+Rohingya
+Afghanistan
+Turkey

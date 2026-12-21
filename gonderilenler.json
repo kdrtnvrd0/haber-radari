@@ -78,6 +78,19 @@
 "tanke"
 ],
 1797892247.1388147
+],
+[
+[
+"calis",
+"duyur",
+"fuze",
+"iha",
+"kuvey",
+"onlem",
+"ordus",
+"saldi"
+],
+1797892834.9056337
 ]
 ],
 "gorulen": {
@@ -236,6 +249,7 @@
 "https://www.aa.com.tr/tr/dunya/katz-irana-yeni-saldiri-baslatilmamasinin-abd-ile-iran-arasinda-kotu-bir-anlasmaya-yol-acacagini-savundu/4165697": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/ketaib-hizbullah-irak-basbakani-zeydi-ile-arabuluculuk-surecine-gerek-kalmadi/4166450": 1797878433.9343202,
 "https://www.aa.com.tr/tr/dunya/kktcde-basbakan-ustel-hukumetin-istifasini-cumhurbaskani-erhurman-a-sundu/4165879": 1797855254.6407743,
+"https://www.aa.com.tr/tr/dunya/kuveyt-ordusu-fuze-ve-iha-saldirilarini-onlemeye-calistigini-duyurdu/4166634": 1797892834.9056337,
 "https://www.aa.com.tr/tr/dunya/nyt-nepal-hukumeti-sel-felaketinin-ardindan-dis-yardim-alma-konusunda-gecikti/4165790": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/papa-kabinesini-cinsel-istismar-hadiselerine-karsi-kararli-adimlar-atmaya-cagirdi/4166013": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/rapor-guney-korede-buyuk-firmalara-yonelik-siber-saldirilar-yaklasik-10-katina-cikti-/4165657": 1797849256.0348988,
@@ -732,7 +746,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 14,
+"sayi": 15,
 "tarih": "2026-12-22"
 },
 "hatalar": {

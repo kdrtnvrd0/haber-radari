@@ -237,6 +237,7 @@
 "https://www.aa.com.tr/tr/dunya/irakta-yerinden-edilen-ailelerin-curf-es-sahara-donusleri-basladi/4165783": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-abdnin-deniz-ablukasini-yakinda-kiracagiz/4166035": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-ordusu-hurmuz-bogaziinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4166485": 1797892247.1388147,
+"https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4166485": 1797893430.4874372,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi/4166485": 1797885052.7340677,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abd-ye-ait-mq-1-tipi-iha-dusuruldu/4166485": 1797881446.6856976,
 "https://www.aa.com.tr/tr/dunya/ispanyol-aktor-javier-bardem-netanyahunun-insanliga-karsi-suclardan-yargilanmasi-cagrisinda-bulundu/4166576": 1797886860.4432766,
@@ -508,6 +509,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-consul-three-iranians-dead-car-explosion-iraq": 1797882031.5717735,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-military-chief-warns-greater-risk-us-troops-if-war-resumes": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister": 1797849256.0348988,
+"https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members": 1797893430.4874372,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-denies-gaza-blockade-breached-after-french-foreign-minister": 1797855254.6407743,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-eisenkot-spoke-egypts-sisi-dismantling-hamas-capacities": 1797852121.7623222,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-including-child-gaza": 1797870647.559329,
@@ -522,6 +524,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/monday-afternoon-recap": 1797852121.7623222,
 "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues": 1797849256.0348988,
+"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh": 1797893430.4874372,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-democrats-gave-iran-hope-certificate": 1797872461.8430467,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says": 1797892247.1388147,
 "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-struck-projectile-north-omans-sohar": 1797859660.1964889,
@@ -746,7 +749,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 15,
+"sayi": 16,
 "tarih": "2026-12-22"
 },
 "hatalar": {

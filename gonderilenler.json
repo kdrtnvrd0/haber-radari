@@ -176,6 +176,7 @@
 "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816": 1797849256.0348988,
 "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-tbmmnin-yeni-bir-anayasa-yapma-konusunda-muktedir-oldugu-kanaatindeyim/4165914": 1797855254.6407743,
 "https://www.aa.com.tr/tr/gundem/tgtv-mutevelli-heyeti-baskani-erdogandan-galata-koprusundeki-gazze-yuruyusune-davet/4165869": 1797855254.6407743,
+"https://www.aa.com.tr/tr/gundem/turkiyede-yilin-en-uzun-gecesi-sinopta-yasaniyor/4166408": 1797876900.663473,
 "https://www.aa.com.tr/tr/gundem/turkiyeden-afganistana-yardim-malzemesi-tasiyacak-26-iyilik-treni-yarin-yola-cikiyor/4166396": 1797873034.150364,
 "https://www.aa.com.tr/tr/gundem/vanda-5-4-buyuklugunde-deprem/4166037": 1797859660.1964889,
 "https://www.aa.com.tr/tr/gundem/vanda-deprem-bolgesine-konteyner-sevkiyati-basladi/4166109": 1797863037.5988955,
@@ -270,6 +271,7 @@
 "https://www.haksozhaber.net/beyrut-limani-patlamasi-sorusturmasinda-eski-ordu-komutani-hakkinda-tutuklama-karari-1252357h.htm": 1797855254.6407743,
 "https://www.haksozhaber.net/beyrut-ta-hukumet-karsiti-gosteri-sonrasi-kola-bolgesinde-acilan-ateste-1-kisi-hayatini-kaybetti-1252304h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/bm-den-guney-sudan-in-3-bolgesinde-mart-2027-ye-kadar-kitlik-beklendigi-uyarisi-1252372h.htm": 1797872023.6614423,
+"https://www.haksozhaber.net/bm-sudan-da-ocak-ekim-doneminde-2-bin-230-dan-fazla-sivil-olduruldu-1252374h.htm": 1797876900.663473,
 "https://www.haksozhaber.net/cin-den-abd-ye-cip-ihracati-kisitlamalarina-sert-tepki-1252355h.htm": 1797852121.7623222,
 "https://www.haksozhaber.net/cok-insancil-olan-trump-in-yuregine-olum-korkusu-dusmus-1252305yy.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/davet-platformu-sokaklarda-islam-in-mesajini-genclere-ulastiriyor-1252261h.htm": 1797849256.0348988,
@@ -291,6 +293,7 @@
 "https://www.haksozhaber.net/icisleri-bakani-ciftci-yeni-nesil-suc-cetelerinin-finans-kaynaklarini-kurutacagiz-1252310h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/inancini-yitirenlerin-muminlerle-bitmeyen-mesaisi-1252354h.htm": 1797852121.7623222,
 "https://www.haksozhaber.net/independent-trump-evanjeliklerden-bir-donem-aldigi-buyuk-destegi-kaybediyor-1252363h.htm": 1797859660.1964889,
+"https://www.haksozhaber.net/irak-basini-basra-da-bir-araca-duzenlenen-saldirida-4-kisi-oldu-1252375h.htm": 1797876900.663473,
 "https://www.haksozhaber.net/irak-kara-sularinda-petrol-tankerine-iha-saldirisi-1252308h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/iran-hava-durumu-nedeniyle-hurmuz-bogazi-ni-gemi-trafigine-kapatti-1252252h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-1252311h.htm": 1797849256.0348988,
@@ -551,7 +554,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 121,
+"sayi": 123,
 "tarih": "2026-12-21"
 },
 "hatalar": {

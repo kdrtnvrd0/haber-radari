@@ -21,7 +21,7 @@ KELIME_DOSYASI = os.path.join(KLASOR, "kelimeler.txt")
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 NTFY_URL = "https://ntfy.sh/"
 
-TEK_TEK_GONDERIM = 8        # bir çalışmada tek tek gönderilecek en fazla haber
+TEK_TEK_GONDERIM = 20       # bir çalışmada tek tek gönderilecek en fazla haber
 GUNLUK_SINIR = 200          # ntfy.sh ücretsiz sınırı 250; altında kalıyoruz
 EN_ESKI_SAAT = 12           # bundan eski haberler gönderilmez
 HATIRLAMA_GUN = 4           # gönderilenler listesi kaç gün tutulur
@@ -70,10 +70,11 @@ def kaynaklari_oku():
             if not satir or satir.startswith("#"):
                 continue
             parca = [p.strip() for p in satir.split("|")]
-            if len(parca) != 3:
+            if len(parca) not in (3, 4):
                 print("Anlaşılmayan satır atlandı:", satir)
                 continue
-            kaynaklar.append({"ad": parca[0], "tur": parca[1].lower(), "url": parca[2]})
+            dil = parca[3].lower() if len(parca) == 4 else "tr"
+            kaynaklar.append({"ad": parca[0], "tur": parca[1].lower(), "url": parca[2], "dil": dil})
     return kaynaklar
 
 
@@ -171,6 +172,38 @@ def anahtar(link):
     return re.sub(r"[?#].*$", "", link).rstrip("/").lower()
 
 
+def cevir(metin, dil):
+    """Yabancı başlığı ücretsiz MyMemory servisiyle Türkçeye çevirir. Olmazsa None döner."""
+    try:
+        r = requests.get(
+            "https://api.mymemory.translated.net/get",
+            params={"q": metin[:450], "langpair": f"{dil}|tr"},
+            timeout=15,
+        )
+        veri = r.json()
+        ceviri = (veri.get("responseData") or {}).get("translatedText") or ""
+        if veri.get("quotaFinished") or veri.get("responseStatus") != 200 or not ceviri:
+            print("Çeviri yapılamadı:", veri.get("responseDetails"))
+            return None
+        if ceviri.upper().startswith("MYMEMORY WARNING"):
+            print("Çeviri kotası doldu.")
+            return None
+        return html.unescape(ceviri).strip()
+    except Exception as hata:
+        print("Çeviri hatası:", hata)
+        return None
+
+
+def hazirla(h):
+    """Bildirim başlığını ve altındaki satırı hazırlar; yabancı haberleri çevirir."""
+    if h.get("dil", "tr") != "tr":
+        ceviri = cevir(h["baslik"], h["dil"])
+        if ceviri:
+            return "🔴 " + buyuk_harf(ceviri), f'Kaynak: {h["kaynak"]} (otomatik çeviri)\nAslı: {h["baslik"]}'
+        return "🔴 " + h["baslik"].upper(), f'Kaynak: {h["kaynak"]}'
+    return "🔴 " + buyuk_harf(h["baslik"]), f'Kaynak: {h["kaynak"]}'
+
+
 def gonder(baslik, mesaj, link=None, oncelik=3):
     if not NTFY_TOPIC:
         print("[NTFY_TOPIC yok, gönderilmedi]", baslik, "|", mesaj)
@@ -237,7 +270,7 @@ def main():
             metin = sadelestir(h["baslik"])
             eslesen = [ad for ad, desen in kelimeler if desen.search(metin)]
             if eslesen:
-                yeniler.append({**h, "kaynak": k["ad"], "kelime": eslesen[0]})
+                yeniler.append({**h, "kaynak": k["ad"], "dil": k["dil"], "kelime": eslesen[0]})
 
     if ilk_calisma:
         durum["kuruldu"] = True
@@ -249,10 +282,11 @@ def main():
         tek_tek = yeniler[:min(TEK_TEK_GONDERIM, max(kalan_hak, 0))]
         fazlasi = yeniler[len(tek_tek):]
         for h in tek_tek:
-            if gonder("🔴 " + buyuk_harf(h["baslik"]), f'Kaynak: {h["kaynak"]}', link=h["link"], oncelik=4):
+            bas, alt = hazirla(h)
+            if gonder(bas, alt, link=h["link"], oncelik=4):
                 gunluk["sayi"] += 1
         if fazlasi and gunluk["sayi"] < GUNLUK_SINIR:
-            satirlar = [f'🔴 {buyuk_harf(h["baslik"])} ({h["kaynak"]})\n{h["link"]}' for h in fazlasi[:25]]
+            satirlar = [f'{hazirla(h)[0]} ({h["kaynak"]})' for h in fazlasi[:25]]
             ek = f"\n(+{len(fazlasi) - 25} başlık daha)" if len(fazlasi) > 25 else ""
             if gonder(f"🔴 {len(fazlasi)} başlık daha", "\n".join(satirlar) + ek, oncelik=3):
                 gunluk["sayi"] += 1

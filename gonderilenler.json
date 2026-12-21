@@ -72,6 +72,7 @@
 "https://dogruhaber.com.tr/schengen-vizesinde-yeni-donem-1": 1797880832.1801152,
 "https://dogruhaber.com.tr/sirbistandaki-fabrika-patlamalarina-avrupadan-uluslararasi-sorusturma": 1797852121.7623222,
 "https://dogruhaber.com.tr/sogan-dogradiginizda-gozlerinizin-yasarmasinin-sebebi-nedir": 1797855254.6407743,
+"https://dogruhaber.com.tr/sudanda-altin-madeninde-cokme": 1797881446.6856976,
 "https://dogruhaber.com.tr/trump-ile-eisenkot-gorusecek-masada-hangi-konular-var": 1797877849.591765,
 "https://dogruhaber.com.tr/trumpin-keyfi-isim-degisikligi-yargi-onunde-dava-acildi": 1797859660.1964889,
 "https://dogruhaber.com.tr/turkiyeden-afganistana-yardim-malzemesi-tasiyacak-tren-yola-cikiyor": 1797874249.8951633,
@@ -128,6 +129,7 @@
 "https://www.aa.com.tr/tr/dunya/irak-basini-basrada-bir-araca-duzenlenen-saldirida-4-kisi-oldu/4166398": 1797873034.150364,
 "https://www.aa.com.tr/tr/dunya/irakta-yerinden-edilen-ailelerin-curf-es-sahara-donusleri-basladi/4165783": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-abdnin-deniz-ablukasini-yakinda-kiracagiz/4166035": 1797859660.1964889,
+"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abd-ye-ait-mq-1-tipi-iha-dusuruldu/4166485": 1797881446.6856976,
 "https://www.aa.com.tr/tr/dunya/israil-basini-fransa-ve-israil-irana-karsi-ortak-gorev-gucu-kurulmasi-konusunda-mutabik-kaldi/4165811": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/israil-fasa-ilk-buyukelcisini-atadi/4165921": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/israil-ile-fransa-arasinda-gazze-ablukasi-tartismasi/4166068": 1797863037.5988955,
@@ -491,6 +493,7 @@
 "https://www.trthaber.com/haber/dunya/israil-hapishanelerinde-68-yasindaki-filistinli-esir-rizik-er-rucuba-iskence-edildi-967369.html": 1797874541.9681919,
 "https://www.trthaber.com/haber/dunya/katil-israil-gazzede-bir-cocugu-daha-oldurdu-967326.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/katil-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-3-filistinli-hayatini-kaybetti-967335.html": 1797852121.7623222,
+"https://www.trthaber.com/haber/dunya/katil-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi-967376.html": 1797881446.6856976,
 "https://www.trthaber.com/haber/dunya/kirgizistanda-salgin-tedbiri-kapsaminda-egitime-ara-verildi-ve-mesai-saatleri-kisaltildi-967341.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/kirim-koprusu-200den-fazla-iha-ve-fuzeyle-ikinci-kez-vuruldu-967278.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti-967347.html": 1797859660.1964889,
@@ -579,7 +582,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 130,
+"sayi": 133,
 "tarih": "2026-12-21"
 },
 "hatalar": {

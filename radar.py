@@ -40,6 +40,11 @@ def sadelestir(metin):
     return metin
 
 
+def buyuk_harf(metin):
+    """Türkçeye uygun büyük harf: 'İsrail Gazze'de' -> 'İSRAİL GAZZE'DE'."""
+    return metin.replace("i", "İ").replace("ı", "I").upper()
+
+
 def kelimeleri_oku():
     desenler = []
     with open(KELIME_DOSYASI, encoding="utf-8") as f:
@@ -244,10 +249,10 @@ def main():
         tek_tek = yeniler[:min(TEK_TEK_GONDERIM, max(kalan_hak, 0))]
         fazlasi = yeniler[len(tek_tek):]
         for h in tek_tek:
-            if gonder(f'🔴 {h["kaynak"]}', h["baslik"], link=h["link"], oncelik=4):
+            if gonder("🔴 " + buyuk_harf(h["baslik"]), f'Kaynak: {h["kaynak"]}', link=h["link"], oncelik=4):
                 gunluk["sayi"] += 1
         if fazlasi and gunluk["sayi"] < GUNLUK_SINIR:
-            satirlar = [f'• {h["kaynak"]}: {h["baslik"]}\n  {h["link"]}' for h in fazlasi[:25]]
+            satirlar = [f'🔴 {buyuk_harf(h["baslik"])} ({h["kaynak"]})\n{h["link"]}' for h in fazlasi[:25]]
             ek = f"\n(+{len(fazlasi) - 25} başlık daha)" if len(fazlasi) > 25 else ""
             if gonder(f"🔴 {len(fazlasi)} başlık daha", "\n".join(satirlar) + ek, oncelik=3):
                 gunluk["sayi"] += 1

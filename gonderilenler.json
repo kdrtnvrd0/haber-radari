@@ -111,6 +111,7 @@
 "https://www.aa.com.tr/tr/dunya/independent-trump-evanjeliklerden-bir-donem-aldigi-buyuk-destegi-kaybediyor/4166010": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/ingilterede-700-yillik-gecmise-sahip-lordlar-kamarasinin-gelecegi-tartisiliyor/4165635": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/irak-basbakani-kalkinma-yolu-projesi-nin-yakin-zamanda-uygulanmaya-baslanmasi-hedefleniyor/4166108": 1797863037.5988955,
+"https://www.aa.com.tr/tr/dunya/irak-basini-basrada-bir-araca-duzenlenen-saldirida-4-kisi-oldu/4166398": 1797873034.150364,
 "https://www.aa.com.tr/tr/dunya/irakta-yerinden-edilen-ailelerin-curf-es-sahara-donusleri-basladi/4165783": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-abdnin-deniz-ablukasini-yakinda-kiracagiz/4166035": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/israil-basini-fransa-ve-israil-irana-karsi-ortak-gorev-gucu-kurulmasi-konusunda-mutabik-kaldi/4165811": 1797855254.6407743,
@@ -166,6 +167,7 @@
 "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816": 1797849256.0348988,
 "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-tbmmnin-yeni-bir-anayasa-yapma-konusunda-muktedir-oldugu-kanaatindeyim/4165914": 1797855254.6407743,
 "https://www.aa.com.tr/tr/gundem/tgtv-mutevelli-heyeti-baskani-erdogandan-galata-koprusundeki-gazze-yuruyusune-davet/4165869": 1797855254.6407743,
+"https://www.aa.com.tr/tr/gundem/turkiyeden-afganistana-yardim-malzemesi-tasiyacak-26-iyilik-treni-yarin-yola-cikiyor/4166396": 1797873034.150364,
 "https://www.aa.com.tr/tr/gundem/vanda-5-4-buyuklugunde-deprem/4166037": 1797859660.1964889,
 "https://www.aa.com.tr/tr/gundem/vanda-deprem-bolgesine-konteyner-sevkiyati-basladi/4166109": 1797863037.5988955,
 "https://www.aa.com.tr/tr/kultur/bakan-uraloglu-demir-yollarimiz-nesilleri-birbirine-bagliyor/4165992": 1797863037.5988955,
@@ -376,6 +378,7 @@
 "https://www.milatgazetesi.com/dort-buyukler-gazze-icin-tek-yurek": 1797855254.6407743,
 "https://www.milatgazetesi.com/eisenkot-gazze-baris-kurulunun-uyeleriyle-gorustu": 1797863037.5988955,
 "https://www.milatgazetesi.com/elbistandaki-deprem-konutlarin-yuzde-95i-teslim-edildi": 1797852121.7623222,
+"https://www.milatgazetesi.com/erciste-deprem-nedeniyle-egitime-bir-gun-ara": 1797873034.150364,
 "https://www.milatgazetesi.com/erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz": 1797872461.8430467,
 "https://www.milatgazetesi.com/foto-galeri/efes-2026-tatbikatindan-nefes-kesen-goruntuler": 1797849256.0348988,
 "https://www.milatgazetesi.com/foto-galeri/gazzede-ramazan-enkazda-kuran": 1797849256.0348988,
@@ -524,7 +527,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 105,
+"sayi": 108,
 "tarih": "2026-12-21"
 },
 "hatalar": {

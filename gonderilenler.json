@@ -128,12 +128,14 @@
 "https://www.aa.com.tr/tr/dunya/filistin-israilin-vergi-gelirlerini-alikoydugu-filistin-yonetiminin-kamu-borcu-17-milyar-dolara-ulasti/4166251": 1797868896.246684,
 "https://www.aa.com.tr/tr/dunya/gronland-basbakani-nielsen-abd-ile-olasi-gerginlikte-kacirilma-ihtimaline-karsi-onlemler-alindigini-soyledi/4166248": 1797868896.246684,
 "https://www.aa.com.tr/tr/dunya/guney-korede-bankalar-yapay-zekanin-etkisiyle-gonullu-emeklilik-programlarini-hizlandirdi/4165658": 1797855254.6407743,
+"https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-28-sivil-hayatini-kaybetti/4166546": 1797885052.7340677,
 "https://www.aa.com.tr/tr/dunya/independent-trump-evanjeliklerden-bir-donem-aldigi-buyuk-destegi-kaybediyor/4166010": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/ingilterede-700-yillik-gecmise-sahip-lordlar-kamarasinin-gelecegi-tartisiliyor/4165635": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/irak-basbakani-kalkinma-yolu-projesi-nin-yakin-zamanda-uygulanmaya-baslanmasi-hedefleniyor/4166108": 1797863037.5988955,
 "https://www.aa.com.tr/tr/dunya/irak-basini-basrada-bir-araca-duzenlenen-saldirida-4-kisi-oldu/4166398": 1797873034.150364,
 "https://www.aa.com.tr/tr/dunya/irakta-yerinden-edilen-ailelerin-curf-es-sahara-donusleri-basladi/4165783": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-abdnin-deniz-ablukasini-yakinda-kiracagiz/4166035": 1797859660.1964889,
+"https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi/4166485": 1797885052.7340677,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abd-ye-ait-mq-1-tipi-iha-dusuruldu/4166485": 1797881446.6856976,
 "https://www.aa.com.tr/tr/dunya/israil-basini-fransa-ve-israil-irana-karsi-ortak-gorev-gucu-kurulmasi-konusunda-mutabik-kaldi/4165811": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/israil-fasa-ilk-buyukelcisini-atadi/4165921": 1797855254.6407743,
@@ -459,6 +461,7 @@
 "https://www.milatgazetesi.com/guatemala-cezaevinde-isyan-cok-sayida-olu-var": 1797882657.1961024,
 "https://www.milatgazetesi.com/gurbulak-gumruk-kapisinda-214-kilo-uyusturucu-ele-gecirildi": 1797863037.5988955,
 "https://www.milatgazetesi.com/hakemler-dosyasi-sorusturmasi-6-zanli-adliyede": 1797849256.0348988,
+"https://www.milatgazetesi.com/imamoglu-hakkinda-istenilen-ceza-belli-oldu": 1797885052.7340677,
 "https://www.milatgazetesi.com/iran-abdnin-deniz-ablukasini-yakinda-kiracagiz": 1797859660.1964889,
 "https://www.milatgazetesi.com/israil-fasa-ilk-buyukelcisini-atadi": 1797855254.6407743,
 "https://www.milatgazetesi.com/katil-israil-gazzede-bir-cocugu-daha-oldurdu": 1797849256.0348988,
@@ -605,7 +608,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 146,
+"sayi": 148,
 "tarih": "2026-12-21"
 },
 "hatalar": {

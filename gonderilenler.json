@@ -15,6 +15,7 @@
 "https://dogruhaber.com.tr/altin-madeninde-cokme-30-olu-var": 1797869184.341579,
 "https://dogruhaber.com.tr/arac-sahipleri-dikkat-motorine-bu-gece-yarisindan-gecerli-olmak-uzere-zam-geliyor": 1797866203.8803167,
 "https://dogruhaber.com.tr/asgari-ucrette-beklenti-yuksek-halkin-onceligi-fiyat-artislarinin-onlenmesi": 1797849256.0348988,
+"https://dogruhaber.com.tr/aymde-gorev-degisimi": 1797869451.4949608,
 "https://dogruhaber.com.tr/bakan-isikhandan-sendikalara-asgari-ucret-ziyareti": 1797849256.0348988,
 "https://dogruhaber.com.tr/bakan-kurumdan-vandaki-depremler-sonrasi-hasar-tespit-aciklamasi": 1797863037.5988955,
 "https://dogruhaber.com.tr/balik-tezgahlarinda-fiyatlar-ne-durumda": 1797852121.7623222,
@@ -170,6 +171,7 @@
 "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter": 1797849256.0348988,
 "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars": 1797849256.0348988,
 "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm": 1797859660.1964889,
+"https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza": 1797869451.4949608,
 "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty": 1797859660.1964889,
 "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who": 1797849256.0348988,
 "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river": 1797849256.0348988,
@@ -202,6 +204,7 @@
 "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win": 1797849256.0348988,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever": 1797849256.0348988,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch": 1797863037.5988955,
+"https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness": 1797869451.4949608,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination": 1797849256.0348988,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years": 1797849256.0348988,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits": 1797849256.0348988,
@@ -448,6 +451,7 @@
 "https://www.trthaber.com/haber/gundem/1-ocakta-galata-koprusunde-tarihi-bulusma-967316.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/7-faili-mechul-cinayet-dosyasi-yeniden-acildi-6-tutuklama-12-gozalti-967358.html": 1797866203.8803167,
 "https://www.trthaber.com/haber/gundem/abdnin-savas-gemisi-ihtiyaci-turk-tersaneleri-bu-isi-basarabilir-967290.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/gundem/anayasa-mahkemesi-baskanliginda-gorev-degisimi-967363.html": 1797869451.4949608,
 "https://www.trthaber.com/haber/gundem/bestepede-yilin-son-kabine-toplantisi-967269.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/butce-maratonunun-ardindan-tbmmde-yogun-gundem-967272.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-15-temmuz-sehidi-omer-halisdemirin-kizi-ile-damadini-kabul-etti-967354.html": 1797863037.5988955,
@@ -491,7 +495,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 84,
+"sayi": 85,
 "tarih": "2026-12-21"
 },
 "hatalar": {

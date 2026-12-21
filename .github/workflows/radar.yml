@@ -2,7 +2,7 @@ name: Haber Radari
 
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "35 * * * *"   # yedek: asıl tetikleme cron-job.org'dan 10 dakikada bir
   workflow_dispatch:
 
 permissions:
@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:

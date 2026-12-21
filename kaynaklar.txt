@@ -1,5 +1,5 @@
 # Takip edilen kaynaklar
-# Her satır: Ad | tür | adres
+# Her satır: Ad | tür | adres  (yabancı dildeki kaynaklara sona "| en" eklenir, başlık Türkçeye çevrilir)
 # Bir kaynağı kapatmak için satırın başına # koy.
 # Türler: rss (normal RSS), sitemap (haber site haritası), ilkha (İLKHA ana sayfası)
 
@@ -17,5 +17,5 @@ Doğru Haber | rss | https://dogruhaber.com.tr/rss
 Milat | rss | https://www.milatgazetesi.com/rss
 
 # Dünya
-Al Jazeera | rss | https://www.aljazeera.com/xml/rss/all.xml
-Middle East Eye | rss | https://www.middleeasteye.net/rss
+Al Jazeera | rss | https://www.aljazeera.com/xml/rss/all.xml | en
+Middle East Eye | rss | https://www.middleeasteye.net/rss | en

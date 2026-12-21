@@ -71,6 +71,11 @@ sel
 tahliye
 tutuklandı
 görevden alındı
+çöktü
+çöken
+çökme
+enkaz
+göçük
 
 # İngilizce kaynaklar için (Al Jazeera, Middle East Eye)
 =Gaza

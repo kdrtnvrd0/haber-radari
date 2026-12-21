@@ -14,6 +14,12 @@ Hamas
 ateşkes
 Suriye
 Lübnan
+Filistin
+İsrail
+yerleşimci
+Mısır
+Irak
+Libya
 
 # Türkiye / Din-Devlet
 Resmi Gazete
@@ -24,6 +30,7 @@ kanun teklifi
 başörtüsü
 imam hatip
 Kur'an kursu
+Vakıflar Genel
 
 # Ekonomi
 faiz
@@ -41,6 +48,18 @@ Uygur
 Arakan
 Afganistan
 İran
+Pakistan
+Keşmir
+
+# Büyük olaylar (konu ne olursa olsun)
+deprem
+patlama
+saldırı
+şehit
+istifa
+gözaltı
+operasyon
+yangın
 
 # İngilizce kaynaklar için (Al Jazeera, Middle East Eye)
 =Gaza
@@ -51,6 +70,14 @@ Rafah
 ceasefire
 Syria
 Lebanon
+Israel
+Palestin
+settler
+Egypt
+Iraq
+Libya
+Pakistan
+Kashmir
 Uyghur
 Rohingya
 Afghanistan

@@ -32,6 +32,16 @@
 "siber"
 ],
 1797890452.868014
+],
+[
+[
+"bina",
+"coktu",
+"hayat",
+"kaybe",
+"konya"
+],
+1797891049.2046056
 ]
 ],
 "gorulen": {
@@ -312,6 +322,7 @@
 "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket": 1797852121.7623222,
 "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win": 1797849256.0348988,
 "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback": 1797880248.8637545,
+"https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach": 1797891049.2046056,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever": 1797849256.0348988,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72": 1797888022.2058766,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger": 1797889834.223738,
@@ -661,6 +672,7 @@
 "https://www.trthaber.com/haber/turkiye/istanbulda-park-halindeki-hafif-ticari-aracta-patlama-967384.html": 1797889834.223738,
 "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-genel-mudurlugu-12-daimi-isci-alacak-967287.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/konyada-5-katli-bina-coktu-967381.html": 1797887432.996279,
+"https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-1-kisi-hayatini-kaybetti-967381.html": 1797891049.2046056,
 "https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-arama-kurtarma-calismalari-suruyor-967381.html": 1797888648.200635,
 "https://www.trthaber.com/haber/turkiye/kuzey-marmara-otoyolunda-zincirleme-trafik-kazasi-11-yarali-967342.html": 1797863037.5988955,
 "https://www.trthaber.com/haber/turkiye/nigdede-nadir-gorulen-vasak-karli-arazide-goruntulendi-967291.html": 1797849256.0348988,
@@ -681,7 +693,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 10,
+"sayi": 11,
 "tarih": "2026-12-22"
 },
 "hatalar": {

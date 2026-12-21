@@ -65,6 +65,7 @@
 "https://dogruhaber.com.tr/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri": 1797849256.0348988,
 "https://dogruhaber.com.tr/pekin-japonyayi-uyardi": 1797849256.0348988,
 "https://dogruhaber.com.tr/rekabet-kurumu-bu-yil-ihlallere-23-milyar-lira-ceza-kesti": 1797849256.0348988,
+"https://dogruhaber.com.tr/sanliurfada-operasyon-uzun-namlulu-silahlar-ele-gecirildi": 1797878433.9343202,
 "https://dogruhaber.com.tr/sirbistandaki-fabrika-patlamalarina-avrupadan-uluslararasi-sorusturma": 1797852121.7623222,
 "https://dogruhaber.com.tr/sogan-dogradiginizda-gozlerinizin-yasarmasinin-sebebi-nedir": 1797855254.6407743,
 "https://dogruhaber.com.tr/trump-ile-eisenkot-gorusecek-masada-hangi-konular-var": 1797877849.591765,
@@ -129,6 +130,7 @@
 "https://www.aa.com.tr/tr/dunya/israilin-yardim-girisini-kisitladigi-gazzede-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti/4165973": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/israillilerin-saldirisinda-esinin-kafatasi-kirilan-filistinli-kadin-dehset-gecesini-anlatti/4166115": 1797863037.5988955,
 "https://www.aa.com.tr/tr/dunya/katz-irana-yeni-saldiri-baslatilmamasinin-abd-ile-iran-arasinda-kotu-bir-anlasmaya-yol-acacagini-savundu/4165697": 1797849256.0348988,
+"https://www.aa.com.tr/tr/dunya/ketaib-hizbullah-irak-basbakani-zeydi-ile-arabuluculuk-surecine-gerek-kalmadi/4166450": 1797878433.9343202,
 "https://www.aa.com.tr/tr/dunya/kktcde-basbakan-ustel-hukumetin-istifasini-cumhurbaskani-erhurman-a-sundu/4165879": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/nyt-nepal-hukumeti-sel-felaketinin-ardindan-dis-yardim-alma-konusunda-gecikti/4165790": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/papa-kabinesini-cinsel-istismar-hadiselerine-karsi-kararli-adimlar-atmaya-cagirdi/4166013": 1797859660.1964889,
@@ -224,6 +226,7 @@
 "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption": 1797870647.559329,
 "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people": 1797876056.691861,
 "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network": 1797852121.7623222,
+"https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails": 1797878433.9343202,
 "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant": 1797849256.0348988,
 "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain": 1797868896.246684,
 "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency": 1797849256.0348988,
@@ -558,7 +561,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 125,
+"sayi": 128,
 "tarih": "2026-12-21"
 },
 "hatalar": {

@@ -16,11 +16,13 @@
 "https://dogruhaber.com.tr/altin-madeninde-cokme-30-olu-var": 1797869184.341579,
 "https://dogruhaber.com.tr/arac-sahipleri-dikkat-motorine-bu-gece-yarisindan-gecerli-olmak-uzere-zam-geliyor": 1797866203.8803167,
 "https://dogruhaber.com.tr/asgari-ucrette-beklenti-yuksek-halkin-onceligi-fiyat-artislarinin-onlenmesi": 1797849256.0348988,
+"https://dogruhaber.com.tr/asgari-ucrette-kritik-hafta-1": 1797876632.6021574,
 "https://dogruhaber.com.tr/aymde-gorev-degisimi": 1797869451.4949608,
 "https://dogruhaber.com.tr/bakan-ciftciden-vandaki-depreme-iliskin-son-durum-aciklamasi": 1797870647.559329,
 "https://dogruhaber.com.tr/bakan-isikhandan-sendikalara-asgari-ucret-ziyareti": 1797849256.0348988,
 "https://dogruhaber.com.tr/bakan-kurumdan-vandaki-depremler-sonrasi-hasar-tespit-aciklamasi": 1797863037.5988955,
 "https://dogruhaber.com.tr/balik-tezgahlarinda-fiyatlar-ne-durumda": 1797852121.7623222,
+"https://dogruhaber.com.tr/belcikada-erken-secim-icin-anayasal-surec-basladi": 1797876632.6021574,
 "https://dogruhaber.com.tr/bilal-erdogandan-1-ocak-cagrisi-galata-koprusunde-gazze-icin-bulusalim": 1797849256.0348988,
 "https://dogruhaber.com.tr/cay-nedeniyle-cikan-tartismada-bir-kisiyi-olduren-zanli-tutuklandi": 1797849256.0348988,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-darbe-anayasasindan-kurtulmak-rustunu-ispat-sinavidir": 1797863037.5988955,
@@ -179,6 +181,7 @@
 "https://www.aa.com.tr/tr/gundem/vanda-deprem-bolgesine-konteyner-sevkiyati-basladi/4166109": 1797863037.5988955,
 "https://www.aa.com.tr/tr/kultur/bakan-uraloglu-demir-yollarimiz-nesilleri-birbirine-bagliyor/4165992": 1797863037.5988955,
 "https://www.aa.com.tr/tr/kultur/dunyada-bu-hafta-bir-dizi-etkinlik-sanatseverlerle-bulusacak/4166399": 1797873633.5414019,
+"https://www.aa.com.tr/tr/kultur/filozof-byung-chul-han-toplumsal-baglarin-zayiflamasinin-insani-bagimliliga-surukledigini-vurguladi/4166439": 1797876632.6021574,
 "https://www.aa.com.tr/tr/kultur/harry-potter-dizisinin-dunya-galasi-londrada-yapildi/4166126": 1797863037.5988955,
 "https://www.aa.com.tr/tr/kultur/misirin-kadim-karnak-tapinagi-ile-karun-sarayina-kis-gunesi-vurdu/4165853": 1797855254.6407743,
 "https://www.aa.com.tr/tr/kurumsal-haberler/aa-ekonomi-finans-haberleri-direktorlugu-2027-hedeflerini-belirledi/4165848": 1797855254.6407743,
@@ -442,6 +445,7 @@
 "https://www.milatgazetesi.com/video/trumptan-modiye-efsane-asagilama": 1797849256.0348988,
 "https://www.milatgazetesi.com/video/turk-savas-ucaklari-kibris-adasinin-guneyine-indi": 1797849256.0348988,
 "https://www.milatgazetesi.com/video/vatandastan-sirri-sakika-veto": 1797849256.0348988,
+"https://www.milatgazetesi.com/yemende-biri-cocuk-3-kisi-katledildi": 1797876632.6021574,
 "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/ab-made-in-eu-icin-yine-uzlasamadi-967330.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/abd-senatosu-trumpin-farkli-gorevlere-aday-gosterdigi-103-kisiyi-onayladi-967298.html": 1797849256.0348988,
@@ -547,7 +551,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 119,
+"sayi": 121,
 "tarih": "2026-12-21"
 },
 "hatalar": {

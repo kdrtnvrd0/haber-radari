@@ -25,6 +25,8 @@ TEK_TEK_GONDERIM = 20       # bir çalışmada tek tek gönderilecek en fazla ha
 GUNLUK_SINIR = 200          # ntfy.sh ücretsiz sınırı 250; altında kalıyoruz
 EN_ESKI_SAAT = 12           # bundan eski haberler gönderilmez
 HATIRLAMA_GUN = 4           # gönderilenler listesi kaç gün tutulur
+BENZER_SAAT = 24            # aynı olay bu kadar saat içinde başka kaynaktan gelirse tekrar gönderilmez
+BENZERLIK_ESIGI = 0.6       # başlıkların ne kadar benzer olunca "aynı haber" sayılacağı
 HATA_UYARI_SAYISI = 18      # bir kaynak art arda bu kadar çalışmada (~3 saat) bozuksa uyar
 
 TR = timezone(timedelta(hours=3))
@@ -43,6 +45,24 @@ def sadelestir(metin):
 def buyuk_harf(metin):
     """Türkçeye uygun büyük harf: 'İsrail Gazze'de' -> 'İSRAİL GAZZE'DE'."""
     return metin.replace("i", "İ").replace("ı", "I").upper()
+
+
+DOLGU = set("""bir ile icin ve veya da de ki mi bu su o son dakika cok sayida kisi etti
+etmek oldu olan olarak gibi daha kadar ise ancak ama yeni tarafindan uzerine sonrasi
+the and of in to for on at by with from after over says said as is are was a an""".split())
+
+
+def kokler(baslik):
+    """Başlığı karşılaştırmak için kelime köklerine ayırır (kabaca: her kelimenin ilk 5 harfi)."""
+    kelimeler = re.findall(r"[a-z0-9]+", sadelestir(baslik))
+    return {k[:5] for k in kelimeler if len(k) >= 3 and k not in DOLGU}
+
+
+def benzer_mi(a, b):
+    ortak = len(a & b)
+    if ortak < 3:  # en az 3 ortak kelime yoksa farklı haber say
+        return False
+    return ortak / min(len(a), len(b)) >= BENZERLIK_ESIGI
 
 
 def kelimeleri_oku():
@@ -257,6 +277,7 @@ def main():
     ilk_calisma = not durum.get("kuruldu")
     gorulen = durum.setdefault("gorulen", {})
     hatalar = durum.setdefault("hatalar", {})
+    basliklar = durum.setdefault("basliklar", [])
     bugun = datetime.now(TR).strftime("%Y-%m-%d")
     gunluk = durum.setdefault("gunluk", {"tarih": bugun, "sayi": 0})
     if gunluk.get("tarih") != bugun:
@@ -298,8 +319,15 @@ def main():
                 continue
             metin = sadelestir(h["baslik"])
             eslesen = [ad for ad, desen in kelimeler if desen.search(metin)]
-            if eslesen:
-                yeniler.append({**h, "kaynak": k["ad"], "dil": k["dil"], "kelime": eslesen[0]})
+            if not eslesen:
+                continue
+            kok = kokler(h["baslik"]) if k["dil"] == "tr" else set()
+            if kok and any(benzer_mi(kok, set(onceki)) for onceki, _ in basliklar):
+                print("Benzer haber zaten gönderildi, atlandı:", h["baslik"])
+                continue
+            if kok:
+                basliklar.append([sorted(kok), simdi])
+            yeniler.append({**h, "kaynak": k["ad"], "dil": k["dil"], "kelime": eslesen[0]})
 
     if ilk_calisma:
         durum["kuruldu"] = True
@@ -324,6 +352,7 @@ def main():
     # eski kayıtları temizle
     esik = simdi - HATIRLAMA_GUN * 86400
     durum["gorulen"] = {k: v for k, v in gorulen.items() if v >= esik}
+    durum["basliklar"] = [b for b in basliklar if b[1] >= simdi - BENZER_SAAT * 3600]
     durum_yaz(durum)
 
 

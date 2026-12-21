@@ -95,6 +95,7 @@
 "https://www.aa.com.tr/tr/dunya/almanyada-deutsche-telekomdan-yapay-zeka-gigafabrikasi-kurma-plani/4166192": 1797866203.8803167,
 "https://www.aa.com.tr/tr/dunya/almanyada-yaz-aylarindaki-kuraklik-ve-asiri-sicaklar-nedeniyle-elma-rekoltesi-dustu/4165696": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/alphabet-irlanda-disindaki-ab-ulkelerinde-2025te-362-milyon-dolar-kurumlar-vergisi-odedi/4166095": 1797863037.5988955,
+"https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312": 1797871836.290514,
 "https://www.aa.com.tr/tr/dunya/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi/4165906": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu/4165781": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/beyrut-limani-patlamasi-iddianamesi-hazirlandi-eski-cumhurbaskani-avnin-dosyasi-meclise-sevk-edilecek/4166240": 1797868896.246684,
@@ -155,6 +156,7 @@
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4166067": 1797870647.559329,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-15-temmuz-sehidi-omer-halisdemirin-kizi-ile-damadini-kabul-etti/4166157": 1797870647.559329,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-eski-aym-baskani-ozkayayi-kabul-etti/4166146": 1797863037.5988955,
+"https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiye-kuresel-siyasetteki-agirligini-artiriyor/4166067": 1797871836.290514,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-bir-metin-olmalidir/4165774": 1797855254.6407743,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-dengeli-ve-kesintisiz-iletisim-vazgecilmez-bir-ilke-haline-gelmistir/4166231": 1797868896.246684,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-kabinesi-toplandi/4166119": 1797863037.5988955,
@@ -357,6 +359,7 @@
 "https://www.milatgazetesi.com/ab-made-in-eu-icin-yine-uzlasamadi": 1797849256.0348988,
 "https://www.milatgazetesi.com/abd-senatosu-trumpin-farkli-gorevlere-aday-gosterdigi-103-kisiyi-onayladi": 1797849256.0348988,
 "https://www.milatgazetesi.com/akifin-izinde-uluslararasi-kultur-projesi-istanbulda-basladi": 1797870032.6833937,
+"https://www.milatgazetesi.com/altin-madeninde-gocuk-35-kisi-oldu": 1797871836.290514,
 "https://www.milatgazetesi.com/arda-gulerden-ronaldoyu-geride-birakan-rekor": 1797849256.0348988,
 "https://www.milatgazetesi.com/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi": 1797855254.6407743,
 "https://www.milatgazetesi.com/aymde-gorev-degisimi": 1797870647.559329,
@@ -474,6 +477,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-eski-aym-baskani-ozkayayi-kabul-etti-967353.html": 1797863037.5988955,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967336.html": 1797855254.6407743,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967360.html": 1797870647.559329,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html": 1797871836.290514,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-parametrelerini-milletin-belirledigi-bir-metin-olmalidir-967336.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-kabinesi-toplandi-967355.html": 1797863037.5988955,
 "https://www.trthaber.com/haber/gundem/deprem-bolgesine-10-milyon-liralik-kaynak-967338.html": 1797855254.6407743,
@@ -513,7 +517,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 97,
+"sayi": 100,
 "tarih": "2026-12-21"
 },
 "hatalar": {

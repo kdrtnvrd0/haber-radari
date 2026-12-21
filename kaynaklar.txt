@@ -1,0 +1,19 @@
+# Takip edilen kaynaklar
+# Her satır: Ad | tür | adres
+# Bir kaynağı kapatmak için satırın başına # koy.
+# Türler: rss (normal RSS), sitemap (haber site haritası), ilkha (İLKHA ana sayfası)
+
+# Resmî / ajans
+AA | rss | https://www.aa.com.tr/tr/rss/default?cat=guncel
+TRT Haber | rss | https://www.trthaber.com/sondakika_articles.rss
+
+# İslami çizgi
+İLKHA | ilkha | https://ilkha.com/
+Haksöz | sitemap | https://www.haksozhaber.net/sitemap/haberler.xml
+Milli Gazete | rss | https://www.milligazete.com.tr/rss
+Doğru Haber | rss | https://dogruhaber.com.tr/rss
+Milat | rss | https://www.milatgazetesi.com/rss
+
+# Dünya
+Al Jazeera | rss | https://www.aljazeera.com/xml/rss/all.xml
+Middle East Eye | rss | https://www.middleeasteye.net/rss

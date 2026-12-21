@@ -147,6 +147,7 @@
 "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4166237": 1797868896.246684,
 "https://www.aa.com.tr/tr/ekonomi/bundesbank-cin-rekabeti-alman-ihracatini-onemli-olcude-yavaslatiyor/4166075": 1797859660.1964889,
 "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-kuresel-enerji-sektorunde-siber-guvenligin-one-cikacagini-belirtti/4166024": 1797859660.1964889,
+"https://www.aa.com.tr/tr/ekonomi/imf-dijital-finansin-dusuk-gelirli-ulkelerde-finansal-hizmetlere-erisimi-artirdigina-isaret-etti/4166427": 1797875435.1980116,
 "https://www.aa.com.tr/tr/ekonomi/rosatom-ukrayna-zaporijya-ngs-ve-cevresine-binden-fazla-saldiri-duzenledi/4166098": 1797863037.5988955,
 "https://www.aa.com.tr/tr/ekonomi/sakaryada-12-5-milyon-liralik-sahte-oto-yedek-parcalari-ele-gecirildi/4166076": 1797859660.1964889,
 "https://www.aa.com.tr/tr/ekonomi/toplam-sanayi-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-7-yillik-yuzde-29-03-artti/4166196": 1797866203.8803167,
@@ -492,6 +493,7 @@
 "https://www.trthaber.com/haber/gundem/1-ocakta-galata-koprusunde-tarihi-bulusma-967316.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/7-faili-mechul-cinayet-dosyasi-yeniden-acildi-6-tutuklama-12-gozalti-967358.html": 1797866203.8803167,
 "https://www.trthaber.com/haber/gundem/abdnin-savas-gemisi-ihtiyaci-turk-tersaneleri-bu-isi-basarabilir-967290.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/gundem/afganistana-26-iyilik-treni-ile-801-ton-yardim-gonderilecek-967370.html": 1797875435.1980116,
 "https://www.trthaber.com/haber/gundem/anayasa-mahkemesi-baskanliginda-gorev-degisimi-967363.html": 1797869451.4949608,
 "https://www.trthaber.com/haber/gundem/bestepede-yilin-son-kabine-toplantisi-967269.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/butce-maratonunun-ardindan-tbmmde-yogun-gundem-967272.html": 1797849256.0348988,
@@ -542,7 +544,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 115,
+"sayi": 116,
 "tarih": "2026-12-21"
 },
 "hatalar": {

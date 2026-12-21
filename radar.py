@@ -99,6 +99,25 @@ def getir(url):
     return r.content
 
 
+def ozet_cikar(metin, baslik, sinir=170):
+    """RSS açıklamasından kısa bir özet çıkarır: HTML temizlenir, ilk bir iki cümle alınır."""
+    if not metin:
+        return ""
+    metin = re.sub(r"<[^>]+>", " ", metin)
+    metin = html.unescape(re.sub(r"\s+", " ", metin)).strip()
+    if not metin or sadelestir(metin)[:60] == sadelestir(baslik)[:60]:
+        return ""
+    cumleler = re.split(r"(?<=[.!?])\s+", metin)
+    ozet = ""
+    for c in cumleler:
+        if len(ozet) + len(c) > sinir and ozet:
+            break
+        ozet = (ozet + " " + c).strip()
+    if len(ozet) > sinir:
+        ozet = ozet[:sinir].rsplit(" ", 1)[0] + "…"
+    return ozet
+
+
 def rss_oku(kaynak):
     veri = feedparser.parse(getir(kaynak["url"]))
     if not veri.entries:
@@ -110,7 +129,8 @@ def rss_oku(kaynak):
         if not baslik or not link:
             continue
         tarih = tarih_coz(e.get("published") or e.get("updated"))
-        haberler.append({"baslik": baslik, "link": link, "tarih": tarih})
+        ozet = ozet_cikar(e.get("summary") or e.get("description") or "", baslik)
+        haberler.append({"baslik": baslik, "link": link, "tarih": tarih, "ozet": ozet})
     return haberler
 
 
@@ -194,14 +214,23 @@ def cevir(metin, dil):
         return None
 
 
-def hazirla(h):
-    """Bildirim başlığını ve altındaki satırı hazırlar; yabancı haberleri çevirir."""
+def hazirla(h, ozetsiz=False):
+    """Bildirim başlığını ve altındaki metni hazırlar; yabancı haberleri çevirir."""
+    baslik, ozet, not_ = h["baslik"], ("" if ozetsiz else h.get("ozet", "")), ""
     if h.get("dil", "tr") != "tr":
-        ceviri = cevir(h["baslik"], h["dil"])
+        ceviri = cevir(baslik, h["dil"])
         if ceviri:
-            return "🔴 " + buyuk_harf(ceviri), f'Kaynak: {h["kaynak"]} (otomatik çeviri)\nAslı: {h["baslik"]}'
-        return "🔴 " + h["baslik"].upper(), f'Kaynak: {h["kaynak"]}'
-    return "🔴 " + buyuk_harf(h["baslik"]), f'Kaynak: {h["kaynak"]}'
+            baslik = ceviri
+            not_ = " (otomatik çeviri)"
+            if ozet:
+                ozet = cevir(ozet, h["dil"]) or ozet
+            bas = "🔴 " + buyuk_harf(baslik)
+        else:
+            bas = "🔴 " + baslik.upper()
+    else:
+        bas = "🔴 " + buyuk_harf(baslik)
+    govde = (ozet + "\n" if ozet else "") + f'Kaynak: {h["kaynak"]}{not_}'
+    return bas, govde
 
 
 def gonder(baslik, mesaj, link=None, oncelik=3):
@@ -286,7 +315,7 @@ def main():
             if gonder(bas, alt, link=h["link"], oncelik=4):
                 gunluk["sayi"] += 1
         if fazlasi and gunluk["sayi"] < GUNLUK_SINIR:
-            satirlar = [f'{hazirla(h)[0]} ({h["kaynak"]})' for h in fazlasi[:25]]
+            satirlar = [f'{hazirla(h, ozetsiz=True)[0]} ({h["kaynak"]})' for h in fazlasi[:25]]
             ek = f"\n(+{len(fazlasi) - 25} başlık daha)" if len(fazlasi) > 25 else ""
             if gonder(f"🔴 {len(fazlasi)} başlık daha", "\n".join(satirlar) + ek, oncelik=3):
                 gunluk["sayi"] += 1

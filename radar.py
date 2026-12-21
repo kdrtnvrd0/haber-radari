@@ -1,0 +1,263 @@
+# Bağlam Masası — Haber Radarı
+# Kaynakları kontrol eder, anahtar kelimeye uyan yeni başlıkları ntfy ile telefona yollar.
+# Yapay zekâ kullanmaz, token harcamaz.
+
+import json
+import os
+import re
+import time
+import html
+from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
+
+import feedparser
+import requests
+
+KLASOR = os.path.dirname(os.path.abspath(__file__))
+DURUM_DOSYASI = os.path.join(KLASOR, "gonderilenler.json")
+KAYNAK_DOSYASI = os.path.join(KLASOR, "kaynaklar.txt")
+KELIME_DOSYASI = os.path.join(KLASOR, "kelimeler.txt")
+
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
+NTFY_URL = "https://ntfy.sh/"
+
+TEK_TEK_GONDERIM = 8        # bir çalışmada tek tek gönderilecek en fazla haber
+GUNLUK_SINIR = 200          # ntfy.sh ücretsiz sınırı 250; altında kalıyoruz
+EN_ESKI_SAAT = 12           # bundan eski haberler gönderilmez
+HATIRLAMA_GUN = 4           # gönderilenler listesi kaç gün tutulur
+HATA_UYARI_SAYISI = 18      # bir kaynak art arda bu kadar çalışmada (~3 saat) bozuksa uyar
+
+TR = timezone(timedelta(hours=3))
+UA = {"User-Agent": "Mozilla/5.0 (BaglamMasasi HaberRadari)"}
+
+HARF = str.maketrans("çğıöşüâîûÇĞÖŞÜÂÎÛ", "cgiosuaiuCGOSUAIU")
+
+
+def sadelestir(metin):
+    """Büyük-küçük harf ve Türkçe karakter farkını yok eder: 'Gazze'DE' -> 'gazze'de'."""
+    metin = metin.replace("İ", "i").replace("I", "ı")
+    metin = metin.lower().translate(HARF)
+    return metin
+
+
+def kelimeleri_oku():
+    desenler = []
+    with open(KELIME_DOSYASI, encoding="utf-8") as f:
+        for satir in f:
+            satir = satir.strip()
+            if not satir or satir.startswith("#"):
+                continue
+            tam = satir.startswith("=")
+            k = sadelestir(satir.lstrip("=").strip())
+            bas = r"(?<![a-z0-9])" + re.escape(k)
+            # "=" ile başlayanlar ve 3 harf altı kelimeler ("zam" gibi) tam kelime aranır
+            if tam or len(k) <= 3:
+                bas += r"(?![a-z0-9])"
+            desenler.append((satir.lstrip("="), re.compile(bas)))
+    return desenler
+
+
+def kaynaklari_oku():
+    kaynaklar = []
+    with open(KAYNAK_DOSYASI, encoding="utf-8") as f:
+        for satir in f:
+            satir = satir.strip()
+            if not satir or satir.startswith("#"):
+                continue
+            parca = [p.strip() for p in satir.split("|")]
+            if len(parca) != 3:
+                print("Anlaşılmayan satır atlandı:", satir)
+                continue
+            kaynaklar.append({"ad": parca[0], "tur": parca[1].lower(), "url": parca[2]})
+    return kaynaklar
+
+
+def tarih_coz(deger):
+    if not deger:
+        return None
+    try:
+        t = parsedate_to_datetime(deger)
+    except Exception:
+        try:
+            t = datetime.fromisoformat(deger.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=TR)
+    return t
+
+
+def getir(url):
+    r = requests.get(url, headers=UA, timeout=20)
+    r.raise_for_status()
+    return r.content
+
+
+def rss_oku(kaynak):
+    veri = feedparser.parse(getir(kaynak["url"]))
+    if not veri.entries:
+        raise ValueError("RSS boş geldi")
+    haberler = []
+    for e in veri.entries:
+        baslik = html.unescape(e.get("title", "")).strip()
+        link = e.get("link", "").strip()
+        if not baslik or not link:
+            continue
+        tarih = tarih_coz(e.get("published") or e.get("updated"))
+        haberler.append({"baslik": baslik, "link": link, "tarih": tarih})
+    return haberler
+
+
+def sitemap_oku(kaynak):
+    """Google haber site haritası (news:title alanı olan) okur. Haksöz bu yolla takip ediliyor."""
+    metin = getir(kaynak["url"]).decode("utf-8", "replace")
+    haberler = []
+    for blok in re.findall(r"<url>(.*?)</url>", metin, re.S):
+        loc = re.search(r"<loc>\s*(.*?)\s*</loc>", blok, re.S)
+        baslik = re.search(r"<news:title>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</news:title>", blok, re.S)
+        tarih = re.search(r"<news:publication_date>\s*(.*?)\s*</news:publication_date>", blok, re.S)
+        if loc and baslik:
+            haberler.append({
+                "baslik": html.unescape(baslik.group(1)).strip(),
+                "link": html.unescape(loc.group(1)).strip(),
+                "tarih": tarih_coz(tarih.group(1)) if tarih else None,
+            })
+    if not haberler:
+        raise ValueError("Site haritasında haber bulunamadı")
+    return haberler
+
+
+def ilkha_oku(kaynak):
+    """İLKHA'nın RSS'i yok; ana sayfadaki haber linkleri okunur. Site tasarımı değişirse bozulabilir."""
+    metin = getir(kaynak["url"]).decode("utf-8", "replace")
+    desen = re.compile(
+        r'<a[^>]+href="((?:https://ilkha\.com)?/[a-z-]+/[a-z0-9-]+-(\d{5,}))"[^>]*>(.*?)</a>', re.S
+    )
+    gorulen = {}
+    for href, no, ic in desen.findall(metin):
+        link = href if href.startswith("http") else "https://ilkha.com" + href
+        baslik = re.sub(r"<[^>]+>", " ", ic)
+        baslik = html.unescape(re.sub(r"\s+", " ", baslik)).strip()
+        if len(baslik) < 15:  # resim linki vb. ise linkteki yazıdan başlık türet
+            baslik = gorulen.get(no, {}).get("baslik") or link.rsplit("/", 1)[-1].rsplit("-", 1)[0].replace("-", " ").capitalize()
+        if no not in gorulen or len(baslik) > len(gorulen[no]["baslik"]):
+            gorulen[no] = {"baslik": baslik, "link": link, "tarih": None}
+    if not gorulen:
+        raise ValueError("Ana sayfada haber linki bulunamadı")
+    return list(gorulen.values())
+
+
+OKUYUCULAR = {"rss": rss_oku, "sitemap": sitemap_oku, "ilkha": ilkha_oku}
+
+
+def durum_oku():
+    if os.path.exists(DURUM_DOSYASI):
+        with open(DURUM_DOSYASI, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+def durum_yaz(durum):
+    with open(DURUM_DOSYASI, "w", encoding="utf-8") as f:
+        json.dump(durum, f, ensure_ascii=False, indent=0, sort_keys=True)
+
+
+def anahtar(link):
+    return re.sub(r"[?#].*$", "", link).rstrip("/").lower()
+
+
+def gonder(baslik, mesaj, link=None, oncelik=3):
+    if not NTFY_TOPIC:
+        print("[NTFY_TOPIC yok, gönderilmedi]", baslik, "|", mesaj)
+        return True
+    veri = {"topic": NTFY_TOPIC, "title": baslik[:250], "message": mesaj[:3800], "priority": oncelik}
+    if link:
+        veri["click"] = link
+    try:
+        r = requests.post(NTFY_URL, json=veri, timeout=20)
+        if r.status_code == 429:
+            print("ntfy sınırına takıldı (429).")
+            return False
+        r.raise_for_status()
+        return True
+    except Exception as hata:
+        print("Gönderim hatası:", hata)
+        return False
+
+
+def main():
+    durum = durum_oku()
+    ilk_calisma = not durum.get("kuruldu")
+    gorulen = durum.setdefault("gorulen", {})
+    hatalar = durum.setdefault("hatalar", {})
+    bugun = datetime.now(TR).strftime("%Y-%m-%d")
+    gunluk = durum.setdefault("gunluk", {"tarih": bugun, "sayi": 0})
+    if gunluk.get("tarih") != bugun:
+        gunluk.update({"tarih": bugun, "sayi": 0})
+
+    kelimeler = kelimeleri_oku()
+    kaynaklar = kaynaklari_oku()
+    simdi = time.time()
+    sinir_tarih = datetime.now(timezone.utc) - timedelta(hours=EN_ESKI_SAAT)
+
+    yeniler = []
+    calisan = 0
+    for k in kaynaklar:
+        okuyucu = OKUYUCULAR.get(k["tur"])
+        if not okuyucu:
+            print("Bilinmeyen tür:", k)
+            continue
+        try:
+            haberler = okuyucu(k)
+            calisan += 1
+            if hatalar.get(k["ad"], 0) >= HATA_UYARI_SAYISI and not ilk_calisma:
+                gonder("✅ Kaynak düzeldi", f'{k["ad"]} yeniden okunabiliyor.', oncelik=2)
+            hatalar.pop(k["ad"], None)
+        except Exception as hata:
+            hatalar[k["ad"]] = hatalar.get(k["ad"], 0) + 1
+            print(f'{k["ad"]} okunamadı ({hatalar[k["ad"]]}. kez):', hata)
+            if hatalar[k["ad"]] == HATA_UYARI_SAYISI:
+                gonder("⚠️ Kaynak okunamıyor", f'{k["ad"]} yaklaşık 3 saattir okunamıyor. Adresi değişmiş olabilir.', oncelik=2)
+            continue
+
+        for h in haberler:
+            key = anahtar(h["link"])
+            if key in gorulen:
+                continue
+            gorulen[key] = simdi
+            if ilk_calisma:
+                continue
+            if h["tarih"] and h["tarih"] < sinir_tarih:
+                continue
+            metin = sadelestir(h["baslik"])
+            eslesen = [ad for ad, desen in kelimeler if desen.search(metin)]
+            if eslesen:
+                yeniler.append({**h, "kaynak": k["ad"], "kelime": eslesen[0]})
+
+    if ilk_calisma:
+        durum["kuruldu"] = True
+        gonder("📡 Haber Radarı kuruldu",
+               f"{calisan}/{len(kaynaklar)} kaynak okunabiliyor. Bundan sonra anahtar kelimene uyan yeni başlıklar buraya düşecek.",
+               oncelik=3)
+    else:
+        kalan_hak = GUNLUK_SINIR - gunluk["sayi"]
+        tek_tek = yeniler[:min(TEK_TEK_GONDERIM, max(kalan_hak, 0))]
+        fazlasi = yeniler[len(tek_tek):]
+        for h in tek_tek:
+            if gonder(f'🔴 {h["kaynak"]}', h["baslik"], link=h["link"], oncelik=4):
+                gunluk["sayi"] += 1
+        if fazlasi and gunluk["sayi"] < GUNLUK_SINIR:
+            satirlar = [f'• {h["kaynak"]}: {h["baslik"]}\n  {h["link"]}' for h in fazlasi[:25]]
+            ek = f"\n(+{len(fazlasi) - 25} başlık daha)" if len(fazlasi) > 25 else ""
+            if gonder(f"🔴 {len(fazlasi)} başlık daha", "\n".join(satirlar) + ek, oncelik=3):
+                gunluk["sayi"] += 1
+        print(f"{calisan}/{len(kaynaklar)} kaynak okundu, {len(yeniler)} yeni eşleşme gönderildi.")
+
+    # eski kayıtları temizle
+    esik = simdi - HATIRLAMA_GUN * 86400
+    durum["gorulen"] = {k: v for k, v in gorulen.items() if v >= esik}
+    durum_yaz(durum)
+
+
+if __name__ == "__main__":
+    main()

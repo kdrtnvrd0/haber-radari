@@ -60,6 +60,17 @@ istifa
 gözaltı
 operasyon
 yangın
+=ölü
+hayatını kaybetti
+yaralı
+yaralandı
+=kaza
+kazası
+kazada
+sel
+tahliye
+tutuklandı
+görevden alındı
 
 # İngilizce kaynaklar için (Al Jazeera, Middle East Eye)
 =Gaza

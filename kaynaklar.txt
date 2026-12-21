@@ -8,9 +8,11 @@ AA | rss | https://www.aa.com.tr/tr/rss/default?cat=guncel
 TRT Haber | rss | https://www.trthaber.com/sondakika_articles.rss
 
 # İslami çizgi
-İLKHA | ilkha | https://ilkha.com/
+# Kapalı: site otomatik okumaya izin vermiyor (403)
+# İLKHA | ilkha | https://ilkha.com/
 Haksöz | sitemap | https://www.haksozhaber.net/sitemap/haberler.xml
-Milli Gazete | rss | https://www.milligazete.com.tr/rss
+# Kapalı: site otomatik okumaya izin vermiyor (403)
+# Milli Gazete | rss | https://www.milligazete.com.tr/rss
 Doğru Haber | rss | https://dogruhaber.com.tr/rss
 Milat | rss | https://www.milatgazetesi.com/rss
 

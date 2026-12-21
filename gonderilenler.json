@@ -92,6 +92,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-engel-karariyla-gundem-olan-buyuk-dil-modelleri-insan-dilini-taklit-icin-egitiliyor/4165740": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/hidrojenli-yerli-kamyonda-hedef-tek-dolumla-800-kilometre/4165630": 1797866203.8803167,
 "https://www.aa.com.tr/tr/bilim-teknoloji/mebin-yapay-zeka-uygulamalari-etik-beyan-sistemi-oecd-platformunda-ornek-gosterildi/4165748": 1797849256.0348988,
+"https://www.aa.com.tr/tr/bilim-teknoloji/openai-gelismis-yapay-zeka-yeteneklerini-secili-sirketlere-sunmak-icin-voyager-programini-baslatti/4166409": 1797874541.9681919,
 "https://www.aa.com.tr/tr/bilim-teknoloji/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti/4166028": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/abd-rusya-ve-cinin-etkili-oldugu-orta-asyada-ekonomik-varligini-guclendirmeyi-hedefliyor/4165628": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/abdnin-bm-daimi-temsilcisi-waltz-irani-bolgeyi-onlarca-yildir-etkisi-altina-alan-kansere-benzetti/4166105": 1797863037.5988955,
@@ -256,6 +257,7 @@
 "https://www.haksozhaber.net/arap-koalisyonu-hudeyde-deki-ras-isa-limani-nda-husilere-ait-hayati-kaynaklari-hedef-aldik-1252293h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/arjantin-de-ilk-ulusal-kur-an-ve-sunnet-yarismasi-sona-erdi-1252351h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/bae-somaliland-a-temsilci-atadi-siyonist-rejim-vize-kapisini-acti-1252292h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/bakan-gurlek-faili-mechul-7-sorusturma-dosyasinin-yeniden-acildigini-duyurdu-1252373h.htm": 1797874541.9681919,
 "https://www.haksozhaber.net/banglades-teki-arakanli-musluman-cocuklar-egitim-hakkindan-mahrum-kaliyor-1252358h.htm": 1797855254.6407743,
 "https://www.haksozhaber.net/bati-seria-da-bir-haftada-230-dan-fazla-filistinli-alikonuldu-1252266h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/berlin-de-filistin-e-destek-gosterisi-duzenlendi-1252263h.htm": 1797849256.0348988,
@@ -454,6 +456,7 @@
 "https://www.trthaber.com/haber/dunya/gazzede-bu-yil-4-bebek-asiri-soguk-nedeniyle-hayatini-kaybetti-967270.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/googlei-sarsan-ikinci-istifa-yapay-zeka-cok-hizli-ilerliyor-967279.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdnin-deniz-ablukasini-yakinda-kiracagiz-967349.html": 1797859660.1964889,
+"https://www.trthaber.com/haber/dunya/israil-hapishanelerinde-68-yasindaki-filistinli-esir-rizik-er-rucuba-iskence-edildi-967369.html": 1797874541.9681919,
 "https://www.trthaber.com/haber/dunya/katil-israil-gazzede-bir-cocugu-daha-oldurdu-967326.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/katil-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-3-filistinli-hayatini-kaybetti-967335.html": 1797852121.7623222,
 "https://www.trthaber.com/haber/dunya/kirgizistanda-salgin-tedbiri-kapsaminda-egitime-ara-verildi-ve-mesai-saatleri-kisaltildi-967341.html": 1797859660.1964889,
@@ -539,7 +542,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 114,
+"sayi": 115,
 "tarih": "2026-12-21"
 },
 "hatalar": {

@@ -91,6 +91,16 @@
 "saldi"
 ],
 1797892834.9056337
+],
+[
+[
+"bina",
+"edild",
+"istan",
+"katli",
+"tahli"
+],
+1797897035.4211862
 ]
 ],
 "gorulen": {
@@ -679,6 +689,7 @@
 "https://www.trthaber.com/haber/ekonomi/kozmetik-urunlerde-her-derde-deva-tanitimina-izin-yok-967308.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri-967317.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti-967310.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/ekonomi/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-967386.html": 1797897035.4211862,
 "https://www.trthaber.com/haber/ekonomi/serbest-bolgelerden-yilin-11-ayinda-12-milyar-dolarlik-ihracat-967288.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/tcdd-isletmesi-genel-mudurlugu-77-isci-alacak-967329.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/tmsf-bir-sirketi-satisa-cikardi-967292.html": 1797849256.0348988,
@@ -712,6 +723,7 @@
 "https://www.trthaber.com/haber/saglik/turkiyenin-ilk-proton-tedavi-cihazi-2027de-hizmet-verecek-967315.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/savunma/slovakya-turkiyeden-40-hava-savunma-sistemi-almayi-planliyor-967380.html": 1797886860.4432766,
 "https://www.trthaber.com/haber/savunma/ssb-adina-12-alanda-yurt-disi-yuksek-lisans-bursu-verilecek-967320.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/spor/trabzonsporda-puan-kayiplari-surdu-967385.html": 1797897035.4211862,
 "https://www.trthaber.com/haber/turk-dunyasi/kibrista-yasanan-acilar-turk-askerinin-ses-kayitlariyla-gunumuze-ulasti-967301.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/14-yasindaki-mahmutun-olumunde-8-supheliye-hapis-talebi-967344.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/turkiye/22-ilde-uyusturucu-operasyonu-137-tutuklama-967300.html": 1797849256.0348988,
@@ -725,6 +737,7 @@
 "https://www.trthaber.com/haber/turkiye/gurbulak-gumruk-kapisinda-214-kilo-uyusturucu-ele-gecirildi-967350.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/turkiye/hakemler-dosyasi-sorusturmasi-6-zanli-adliyede-967304.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/igdirda-yolcu-otobusu-devrildi-7-yarali-967294.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-bina-tahliye-edildi-967383.html": 1797897035.4211862,
 "https://www.trthaber.com/haber/turkiye/istanbulda-park-halindeki-hafif-ticari-aracta-patlama-967384.html": 1797889834.223738,
 "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-genel-mudurlugu-12-daimi-isci-alacak-967287.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/konyada-5-katli-bina-coktu-967381.html": 1797887432.996279,
@@ -749,7 +762,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 16,
+"sayi": 17,
 "tarih": "2026-12-22"
 },
 "hatalar": {

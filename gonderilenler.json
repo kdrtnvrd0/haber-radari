@@ -206,6 +206,16 @@
 "zeka"
 ],
 1797913847.1730719
+],
+[
+[
+"altin",
+"atesk",
+"gazze",
+"hangi",
+"saldi"
+],
+1797914431.9485917
 ]
 ],
 "gorulen": {
@@ -263,6 +273,8 @@
 "https://dogruhaber.com.tr/gozu-donmus-gvirin-timsahli-hendek-plani-iptal-edildi": 1797855254.6407743,
 "https://dogruhaber.com.tr/guney-sudanin-3-bolgesinde-kitlik-uyarisi": 1797868896.246684,
 "https://dogruhaber.com.tr/hakkinda-47-yil-kesinlesmis-hapis-cezasi-bulunan-hukumlu-yakalandi": 1797889834.223738,
+"https://dogruhaber.com.tr/hangi-ateskes-gazze-saldiri-altinda": 1797914431.9485917,
+"https://dogruhaber.com.tr/haydut-abd-basbakan-kacirilma-ihtimaline-karsi-hazirlik-yapmis": 1797914431.9485917,
 "https://dogruhaber.com.tr/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi": 1797880832.1801152,
 "https://dogruhaber.com.tr/iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi": 1797859660.1964889,
 "https://dogruhaber.com.tr/imamoglu-icin-377-yil-9-aya-kadar-hapis-cezasi-talep-edildi": 1797913231.6777344,
@@ -811,6 +823,7 @@
 "https://www.trthaber.com/haber/dunya/katil-israil-gazzede-bir-cocugu-daha-oldurdu-967326.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/katil-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-3-filistinli-hayatini-kaybetti-967335.html": 1797852121.7623222,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi-967376.html": 1797881446.6856976,
+"https://www.trthaber.com/haber/dunya/kenyanin-yerli-halkindan-bilim-insanlarina-hirsizlik-suclamasi-967401.html": 1797914431.9485917,
 "https://www.trthaber.com/haber/dunya/kirgizistanda-salgin-tedbiri-kapsaminda-egitime-ara-verildi-ve-mesai-saatleri-kisaltildi-967341.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/kirim-koprusu-200den-fazla-iha-ve-fuzeyle-ikinci-kez-vuruldu-967278.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti-967393.html": 1797911444.6098137,
@@ -914,7 +927,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 30,
+"sayi": 31,
 "tarih": "2026-12-22"
 },
 "hatalar": {

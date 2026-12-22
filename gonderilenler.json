@@ -280,6 +280,14 @@
 "suphe"
 ],
 1797917443.3017192
+],
+[
+[
+"geldi",
+"motor",
+"zam"
+],
+1797918634.3278403
 ]
 ],
 "gorulen": {
@@ -299,6 +307,7 @@
 "https://dogruhaber.com.tr/altin-fiyatlarinda-son-durum-66": 1797863037.5988955,
 "https://dogruhaber.com.tr/altin-fiyatlarinda-yeni-dususler-kapida-2027-icin-yatirimci-uyarisi-tuna-kaya-ocaka-dikkat-cekti": 1797849256.0348988,
 "https://dogruhaber.com.tr/altin-madeninde-cokme-30-olu-var": 1797869184.341579,
+"https://dogruhaber.com.tr/ankarada-ilac-kacakciligi-operasyonu": 1797918634.3278403,
 "https://dogruhaber.com.tr/arac-sahipleri-dikkat-motorine-bu-gece-yarisindan-gecerli-olmak-uzere-zam-geliyor": 1797866203.8803167,
 "https://dogruhaber.com.tr/asgari-ucrette-beklenti-yuksek-halkin-onceligi-fiyat-artislarinin-onlenmesi": 1797849256.0348988,
 "https://dogruhaber.com.tr/asgari-ucrette-kritik-hafta-1": 1797876632.6021574,
@@ -323,6 +332,7 @@
 "https://dogruhaber.com.tr/deprem-bolgesine-konteyner-sevkiyati-basladi": 1797866203.8803167,
 "https://dogruhaber.com.tr/epilepsi-nobetinde-bilincsiz-mudahaleler-tehlike-olusturuyor": 1797879050.3105593,
 "https://dogruhaber.com.tr/eski-sirbistan-basbakani-gozaltina-alindi": 1797852121.7623222,
+"https://dogruhaber.com.tr/ezme-videolari-icin-hamsterlari-olduren-adama-hapis-cezasi": 1797918634.3278403,
 "https://dogruhaber.com.tr/faizsiz-evlilik-kredisi-artirildi-cumhurbaskani-erdogan-yeni-tutarlari-acikladi": 1797873633.5414019,
 "https://dogruhaber.com.tr/farkli-zam-oranlarina-gore-asgari-ucret-hesaplamalari": 1797866203.8803167,
 "https://dogruhaber.com.tr/filistin-yonetiminin-kamu-borcu-17-milyar-dolara-ulasti": 1797870032.6833937,
@@ -845,6 +855,7 @@
 "https://www.milatgazetesi.com/konyada-5-katli-bina-coktu": 1797887432.996279,
 "https://www.milatgazetesi.com/kozmetik-urunlerde-her-derde-deva-tanitimina-izin-yok": 1797849256.0348988,
 "https://www.milatgazetesi.com/mebin-yapay-zeka-uygulamalari-oecd-platformunda-ornek-gosterildi": 1797849256.0348988,
+"https://www.milatgazetesi.com/motorine-zam-geldi-2": 1797918634.3278403,
 "https://www.milatgazetesi.com/motorine-zam-geliyor-bu-gece-yarisi-tabelalar-degisecek": 1797863037.5988955,
 "https://www.milatgazetesi.com/msb-rum-teror-orgutu-eokanin-katlettigi-kibris-turklerini-andi": 1797849256.0348988,
 "https://www.milatgazetesi.com/muradiyede-okullar-1-hafta-tatil-edildi": 1797866203.8803167,
@@ -918,6 +929,7 @@
 "https://www.trthaber.com/haber/dunya/kenyanin-yerli-halkindan-bilim-insanlarina-hirsizlik-suclamasi-967401.html": 1797914431.9485917,
 "https://www.trthaber.com/haber/dunya/kirgizistanda-salgin-tedbiri-kapsaminda-egitime-ara-verildi-ve-mesai-saatleri-kisaltildi-967341.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/kirim-koprusu-200den-fazla-iha-ve-fuzeyle-ikinci-kez-vuruldu-967278.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/microsoft-ceosu-yapay-zekanin-her-yerde-acik-buldugu-uyarisinda-bulundu-967412.html": 1797918634.3278403,
 "https://www.trthaber.com/haber/dunya/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti-967393.html": 1797911444.6098137,
 "https://www.trthaber.com/haber/dunya/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti-967347.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/rapor-guney-korede-buyuk-firmalara-yonelik-siber-saldirilar-yaklasik-10-katina-cikti-967303.html": 1797849256.0348988,
@@ -1022,7 +1034,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 38,
+"sayi": 39,
 "tarih": "2026-12-22"
 },
 "hatalar": {

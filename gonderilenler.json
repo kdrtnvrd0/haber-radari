@@ -127,6 +127,21 @@
 "turiz"
 ],
 1797902435.1841745
+],
+[
+[
+"bazi",
+"beyru",
+"deste",
+"goste",
+"hizbu",
+"kapat",
+"lubna",
+"surdu",
+"trafi",
+"yolla"
+],
+1797903048.2107317
 ]
 ],
 "gorulen": {
@@ -291,6 +306,7 @@
 "https://www.aa.com.tr/tr/dunya/ketaib-hizbullah-irak-basbakani-zeydi-ile-arabuluculuk-surecine-gerek-kalmadi/4166450": 1797878433.9343202,
 "https://www.aa.com.tr/tr/dunya/kktcde-basbakan-ustel-hukumetin-istifasini-cumhurbaskani-erhurman-a-sundu/4165879": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/kuveyt-ordusu-fuze-ve-iha-saldirilarini-onlemeye-calistigini-duyurdu/4166634": 1797892834.9056337,
+"https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatarak-gosterilerini-surdurdu/4166672": 1797903048.2107317,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-gosterileri-turizm-sektorunu-olumsuz-etkiledi/4166671": 1797902435.1841745,
 "https://www.aa.com.tr/tr/dunya/nyt-nepal-hukumeti-sel-felaketinin-ardindan-dis-yardim-alma-konusunda-gecikti/4165790": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/papa-kabinesini-cinsel-istismar-hadiselerine-karsi-kararli-adimlar-atmaya-cagirdi/4166013": 1797859660.1964889,
@@ -804,7 +820,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 24,
+"sayi": 25,
 "tarih": "2026-12-22"
 },
 "hatalar": {

@@ -216,6 +216,19 @@
 "saldi"
 ],
 1797914431.9485917
+],
+[
+[
+"alarm",
+"cin",
+"hayat",
+"kaybe",
+"mers",
+"sonra",
+"virus",
+"yil"
+],
+1797915033.8489242
 ]
 ],
 "gorulen": {
@@ -297,6 +310,7 @@
 "https://dogruhaber.com.tr/kushnerden-kustah-aciklama-gazze-kurulu-ile-ortak-hedefimiz-hamasi-silahsizlandirmak": 1797849256.0348988,
 "https://dogruhaber.com.tr/lubnanda-eski-genelkurmay-baskani-ve-istihbarat-muduru-gozaltina-alindi": 1797849256.0348988,
 "https://dogruhaber.com.tr/muslumanlar-geride-biraktiklari-yili-muhasebe-etmeli-bu-kutlama-bizim-degil": 1797883095.3096087,
+"https://dogruhaber.com.tr/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti": 1797915033.8489242,
 "https://dogruhaber.com.tr/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri": 1797849256.0348988,
 "https://dogruhaber.com.tr/pakistanda-bir-binanin-catisi-coktu": 1797879050.3105593,
 "https://dogruhaber.com.tr/pekin-japonyayi-uyardi": 1797849256.0348988,
@@ -807,6 +821,8 @@
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8790-dolardan-islem-goruyor-967295.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/cin-2015ten-bu-yana-ilk-mers-vakalarini-dogruladi-bir-kisi-hayatini-kaybetti-967280.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/cin-guovang-takim-uydu-aginin-parcasini-olusturacak-internet-uydularini-firlatti-967273.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/cinde-11-yil-sonra-mers-virusu-alarmi-1-kisi-hayatini-kaybetti-967402.html": 1797915033.8489242,
+"https://www.trthaber.com/haber/dunya/cinde-dune-3e-dalay-lama-engeli-967403.html": 1797915033.8489242,
 "https://www.trthaber.com/haber/dunya/eski-cia-analisti-senator-abdde-12-18-ay-icinde-yapay-zeka-kaynakli-11-eylul-yasanabilecegini-soyledi-967285.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/gazzede-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti-967343.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/gazzede-bu-yil-4-bebek-asiri-soguk-nedeniyle-hayatini-kaybetti-967270.html": 1797849256.0348988,
@@ -923,11 +939,12 @@
 "https://www.trthaber.com/haber/turkiye/yargitaydan-esini-hamilelik-doneminde-yalniz-birakan-erkege-tazminat-karari-967324.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/yasa-disi-bahis-sorusturmasinda-tff-yonetim-kurulu-uyesi-tutuklandi-967372.html": 1797882657.1961024,
 "https://www.trthaber.com/haber/turkiye/yasa-disi-bahis-sorusturmasinda-tff-yonetim-kurulu-uyesine-tutuklama-talebi-967372.html": 1797879050.3105593,
+"https://www.trthaber.com/haber/turkiye/yurdun-batisinda-yagis-etkili-olacak-967399.html": 1797915033.8489242,
 "https://www.trthaber.com/haber/turkiye/yurt-genelinde-sicakliklar-mevsim-normallerinin-uzerinde-seyredecek-967274.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 31,
+"sayi": 32,
 "tarih": "2026-12-22"
 },
 "hatalar": {

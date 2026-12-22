@@ -180,6 +180,18 @@
 "ussun"
 ],
 1797910253.151523
+],
+[
+[
+"binan",
+"cikar",
+"coken",
+"enkaz",
+"kisme",
+"konya",
+"sag"
+],
+1797911444.6098137
 ]
 ],
 "gorulen": {
@@ -399,6 +411,7 @@
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-mutalaa-hazirlandi/4166511": 1797885553.869869,
 "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu-/4166588": 1797888022.2058766,
 "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588": 1797889834.223738,
+"https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binanin-enkazindan-1-kisi-daha-sag-cikarildi/4166588": 1797911444.6098137,
 "https://www.aa.com.tr/tr/gundem/mebin-veli-randevu-sisteminden-400-binden-fazla-veli-randevu-olusturdu/4165653": 1797849256.0348988,
 "https://www.aa.com.tr/tr/gundem/rizede-heyelanin-meydana-geldigi-bolgede-riskli-kayalar-temizleniyor/4165890": 1797855254.6407743,
 "https://www.aa.com.tr/tr/gundem/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak/4166664": 1797900033.5704305,
@@ -472,6 +485,7 @@
 "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya": 1797897662.434178,
 "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe": 1797904859.1949568,
 "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira": 1797907235.3573947,
+"https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty": 1797911444.6098137,
 "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots": 1797902435.1841745,
 "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief": 1797909869.338752,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
@@ -753,6 +767,7 @@
 "https://www.trthaber.com/haber/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi-967379.html": 1797886256.0392919,
 "https://www.trthaber.com/haber/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu-967325.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/beyrut-limani-patlamasi-sorusturmasinda-eski-ordu-komutani-dahil-10-kisi-hakkinda-tutuklama-karari-967339.html": 1797855254.6407743,
+"https://www.trthaber.com/haber/dunya/bmde-genel-sekreter-krizi-gecici-aday-catherine-pollard-967394.html": 1797911444.6098137,
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8790-dolardan-islem-goruyor-967295.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/cin-2015ten-bu-yana-ilk-mers-vakalarini-dogruladi-bir-kisi-hayatini-kaybetti-967280.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/cin-guovang-takim-uydu-aginin-parcasini-olusturacak-internet-uydularini-firlatti-967273.html": 1797849256.0348988,
@@ -772,6 +787,7 @@
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi-967376.html": 1797881446.6856976,
 "https://www.trthaber.com/haber/dunya/kirgizistanda-salgin-tedbiri-kapsaminda-egitime-ara-verildi-ve-mesai-saatleri-kisaltildi-967341.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/kirim-koprusu-200den-fazla-iha-ve-fuzeyle-ikinci-kez-vuruldu-967278.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti-967393.html": 1797911444.6098137,
 "https://www.trthaber.com/haber/dunya/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti-967347.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/rapor-guney-korede-buyuk-firmalara-yonelik-siber-saldirilar-yaklasik-10-katina-cikti-967303.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/singapur-nvidia-ciplerinin-cine-aktarildigi-iddialari-nedeniyle-megaspeed-sorusturmasini-genisletiyo-967299.html": 1797849256.0348988,
@@ -871,7 +887,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 27,
+"sayi": 28,
 "tarih": "2026-12-22"
 },
 "hatalar": {

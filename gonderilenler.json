@@ -819,6 +819,28 @@
 "ugray"
 ],
 1797931249.7324204
+],
+[
+[
+"antal",
+"carpi",
+"kamyo",
+"minib",
+"servi",
+"yaral"
+],
+1797931409.8725407
+],
+[
+[
+"cem",
+"edild",
+"kucuk",
+"sarik",
+"tahir",
+"tahli"
+],
+1797931409.8725407
 ]
 ],
 "gorulen": {
@@ -857,6 +879,7 @@
 "https://dogruhaber.com.tr/belcikada-erken-secim-icin-anayasal-surec-basladi": 1797876632.6021574,
 "https://dogruhaber.com.tr/bilal-erdogandan-1-ocak-cagrisi-galata-koprusunde-gazze-icin-bulusalim": 1797849256.0348988,
 "https://dogruhaber.com.tr/cay-nedeniyle-cikan-tartismada-bir-kisiyi-olduren-zanli-tutuklandi": 1797849256.0348988,
+"https://dogruhaber.com.tr/cem-kucuk-ve-tahir-sarikaya-tahliye-edildi": 1797931409.8725407,
 "https://dogruhaber.com.tr/cin-yeni-bir-internet-uydu-grubunu-uzaya-gonderdi-1": 1797885553.869869,
 "https://dogruhaber.com.tr/cukurova-belediyesine-yolsuzluk-sorusturmasinda-sicak-gelisme": 1797883844.8223848,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-darbe-anayasasindan-kurtulmak-rustunu-ispat-sinavidir": 1797863037.5988955,
@@ -1026,6 +1049,7 @@
 "https://www.aa.com.tr/tr/dunya/elon-musktan-abddeki-cocuklara-yonelik-9-milyondan-fazla-trump-hesaplarina-hisse-bagisi/4166662": 1797900033.5704305,
 "https://www.aa.com.tr/tr/dunya/eski-israil-savunma-bakani-yaalondan-netanyahunun-kiskirticilik-suclamasiyla-tutuklanmasi-cagrisi/4165830": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/filistin-israilin-vergi-gelirlerini-alikoydugu-filistin-yonetiminin-kamu-borcu-17-milyar-dolara-ulasti/4166251": 1797868896.246684,
+"https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi/4166999": 1797931409.8725407,
 "https://www.aa.com.tr/tr/dunya/gronland-basbakani-nielsen-abd-ile-olasi-gerginlikte-kacirilma-ihtimaline-karsi-onlemler-alindigini-soyledi/4166248": 1797868896.246684,
 "https://www.aa.com.tr/tr/dunya/guney-kore-devlet-baskani-lee-yabanci-bir-ulkeden-haksiz-talepler-elestirilerine-tepki-gosterdi/4166823": 1797926470.778462,
 "https://www.aa.com.tr/tr/dunya/guney-korede-bankalar-yapay-zekanin-etkisiyle-gonullu-emeklilik-programlarini-hizlandirdi/4165658": 1797855254.6407743,
@@ -1309,6 +1333,7 @@
 "https://www.haksozhaber.net/abd-5-bine-yakin-somalili-multeciyi-sinir-disi-edecek-1252262h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/abd-de-12-18-ay-icinde-yapay-zeka-kaynakli-11-eylul-yasanabilir-1252347h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/abd-de-camilere-yonelik-tehditler-artiyor-1252257h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi-1252406h.htm": 1797931409.8725407,
 "https://www.haksozhaber.net/abd-kongre-uyesi-massie-israil-lobisinin-kendisine-karsi-30-milyon-dolar-harcadigini-soyledi-1252294h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/abd-nin-israil-e-yaklasik-7-milyar-dolarlik-saldiri-silahlari-satis-teklifini-kongre-ye-bildirdigi-belirtildi-1252265h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/allah-bizimle-2-1252251yy.htm": 1797849256.0348988,
@@ -1725,6 +1750,7 @@
 "https://www.trthaber.com/haber/turkiye/ankarada-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi-967442.html": 1797927055.594863,
 "https://www.trthaber.com/haber/turkiye/ankarada-faturasiz-ve-yetkisiz-ilac-sevkiyatina-3-gozalti-967447.html": 1797928247.3214903,
 "https://www.trthaber.com/haber/turkiye/ankarada-ilac-kacakciligi-operasyonu-3-supheli-hakkinda-adli-islem-baslatildi-967411.html": 1797917443.3017192,
+"https://www.trthaber.com/haber/turkiye/antalyada-kamyonla-servis-minibusu-carpisti-3-yarali-967461.html": 1797931409.8725407,
 "https://www.trthaber.com/haber/turkiye/ardahan-buz-kesti-sicaklik-eksi-30-dereceye-dustu-967305.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/basortulu-hakimleri-hedef-alan-avukatin-beraatine-itiraz-967312.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/besiktasta-ust-gecidin-merdiveni-coktu-967441.html": 1797927055.594863,
@@ -1768,7 +1794,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 83,
+"sayi": 85,
 "tarih": "2026-12-22"
 },
 "hatalar": {

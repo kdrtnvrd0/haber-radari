@@ -945,6 +945,86 @@
 "yilda"
 ],
 1797933034.638701
+],
+[
+[
+"altin",
+"deki",
+"dis",
+"dunya",
+"husil",
+"ileti",
+"kesiy",
+"kusat",
+"taiz",
+"tuttu",
+"yemen"
+],
+1797933674.4303546
+],
+[
+[
+"balis",
+"basar",
+"belir",
+"duzen",
+"fuzey",
+"ilk",
+"kendi",
+"nin",
+"rusya",
+"saldi",
+"ukray",
+"urett",
+"zelen"
+],
+1797933674.4303546
+],
+[
+[
+"baska",
+"eisen",
+"emrin",
+"iddia",
+"iptal",
+"iran",
+"israi",
+"komit",
+"mecli",
+"netan",
+"nun",
+"saldi",
+"yalan"
+],
+1797933674.4303546
+],
+[
+[
+"calis",
+"deki",
+"gazze",
+"israi",
+"katli",
+"mesru",
+"siste",
+"yapay",
+"zeka"
+],
+1797933674.4303546
+],
+[
+[
+"acikl",
+"altin",
+"dan",
+"depre",
+"giyot",
+"istan",
+"kafam",
+"koyar",
+"usume"
+],
+1797933674.4303546
 ]
 ],
 "gorulen": {
@@ -1089,6 +1169,7 @@
 "https://dogruhaber.com.tr/uc-haftayi-asan-ses-kisikligi-girtlak-kanserinin-habercisi-olabilir": 1797855254.6407743,
 "https://dogruhaber.com.tr/umraniyede-bir-bina-daha-tahliye-edildi": 1797916233.6754105,
 "https://dogruhaber.com.tr/usumezsoy-cok-daha-ciddi-bir-fay-kusagi": 1797879657.5404887,
+"https://dogruhaber.com.tr/usumezsoydan-istanbul-depremi-aciklamasi-giyotin-altina-kafami-koyarim": 1797933674.4303546,
 "https://dogruhaber.com.tr/van-erciste-egitime-ara": 1797874249.8951633,
 "https://dogruhaber.com.tr/van-korkutan-deprem": 1797859660.1964889,
 "https://dogruhaber.com.tr/video/besiktas-sheva-macinda-filistin-krizi": 1797849256.0348988,
@@ -1143,6 +1224,7 @@
 "https://www.aa.com.tr/tr/dunya/almanyada-yaz-aylarindaki-kuraklik-ve-asiri-sicaklar-nedeniyle-elma-rekoltesi-dustu/4165696": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/almanyanin-kamu-borcu-ucuncu-ceyrekte-2-trilyon-807-1-milyar-avroya-cikti/4166979": 1797932436.7154896,
 "https://www.aa.com.tr/tr/dunya/alphabet-irlanda-disindaki-ab-ulkelerinde-2025te-362-milyon-dolar-kurumlar-vergisi-odedi/4166095": 1797863037.5988955,
+"https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistanin-batisina-gonderdigi-iha-imha-edildi/4167024": 1797933674.4303546,
 "https://www.aa.com.tr/tr/dunya/asiri-sicaklik-kuraklik-ve-sel-riskleri-bolgelere-gore-buyuk-farklar-gosteriyor-/4166898": 1797927632.9457364,
 "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312": 1797871836.290514,
 "https://www.aa.com.tr/tr/dunya/avustralya-siber-saldirilar-konusunda-yabanci-devletlerden-degil-suc-sebekelerinden-supheleniyor/4167000": 1797932436.7154896,
@@ -1166,6 +1248,7 @@
 "https://www.aa.com.tr/tr/dunya/gronland-basbakani-nielsen-abd-ile-olasi-gerginlikte-kacirilma-ihtimaline-karsi-onlemler-alindigini-soyledi/4166248": 1797868896.246684,
 "https://www.aa.com.tr/tr/dunya/guney-kore-devlet-baskani-lee-yabanci-bir-ulkeden-haksiz-talepler-elestirilerine-tepki-gosterdi/4166823": 1797926470.778462,
 "https://www.aa.com.tr/tr/dunya/guney-korede-bankalar-yapay-zekanin-etkisiyle-gonullu-emeklilik-programlarini-hizlandirdi/4165658": 1797855254.6407743,
+"https://www.aa.com.tr/tr/dunya/hamas-yemende-catisan-taraflara-diyalog-ve-ulusal-cikarlarin-oncelenmesi-cagrisinda-bulundu/4167045": 1797933674.4303546,
 "https://www.aa.com.tr/tr/dunya/hollanda-abdnin-match-yasasinin-uygulanmasina-ab-ortaklariyla-karsi-cikacak/4166728": 1797921063.1377728,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-28-sivil-hayatini-kaybetti/4166546": 1797885052.7340677,
 "https://www.aa.com.tr/tr/dunya/husilerin-kusatmasi-altindaki-taizde-yemenliler-su-ve-gidaya-erismekte-buyuk-gucluk-yasiyor-/4166909": 1797931249.7324204,
@@ -1190,7 +1273,9 @@
 "https://www.aa.com.tr/tr/dunya/israil-basini-genelkurmay-baskani-netanyahunun-irana-saldiri-hazirligi-talimatina-karsi-cikti-/4166777": 1797924032.8867896,
 "https://www.aa.com.tr/tr/dunya/israil-fasa-ilk-buyukelcisini-atadi/4165921": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/israil-ile-fransa-arasinda-gazze-ablukasi-tartismasi/4166068": 1797863037.5988955,
+"https://www.aa.com.tr/tr/dunya/israil-meclis-komitesi-baskani-netanyahunun-eisenkot-irana-saldiri-emrini-iptal-etti-iddiasini-yalanladi/4167017": 1797933674.4303546,
 "https://www.aa.com.tr/tr/dunya/israil-savunma-bakani-liberman-gazzenin-yeniden-insasi-icin-hamasin-silahsizlandirilmasini-sart-kostu/4165765": 1797849256.0348988,
+"https://www.aa.com.tr/tr/dunya/israil-yapay-zeka-sistemleriyle-gazzedeki-katliamlarini-mesrulastirmaya-calisiyor/4167006": 1797933674.4303546,
 "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-saldirilarinda-1-filistinli-hayatini-kaybetti/4166741": 1797921651.944782,
 "https://www.aa.com.tr/tr/dunya/israilin-yardim-girisini-kisitladigi-gazzede-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti/4165973": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/israillilerin-saldirisinda-esinin-kafatasi-kirilan-filistinli-kadin-dehset-gecesini-anlatti/4166115": 1797863037.5988955,
@@ -1219,9 +1304,11 @@
 "https://www.aa.com.tr/tr/dunya/wsj-abd-saglik-bakani-kennedy-jr-2028-baskanlik-secimlerinde-vancei-desteklemeyi-dusunuyor/4166034": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/yemende-husilerin-kusatmasi-altindaki-taize-duzenledigi-saldirilarda-biri-cocuk-3-kisi-oldu/4166430": 1797876056.691861,
 "https://www.aa.com.tr/tr/dunya/yemende-ic-savas-ve-kurakligin-golgesinde-tarim-sektoru-ayakta-kalmakta-zorlaniyor/4167005": 1797933034.638701,
+"https://www.aa.com.tr/tr/dunya/yemendeki-husiler-kusatma-altinda-tuttuklari-taizin-dis-dunyayla-iletisimini-kesiyor/4167002": 1797933674.4303546,
 "https://www.aa.com.tr/tr/dunya/yunan-sagci-eski-milletvekilinin-apye-borcunun-oldugu-yillar-sonra-ortaya-cikti/4165638": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-ana-muhalefet-dinleme-skandali-nedeniyle-hukumet-hakkinda-gensoru-onergesi-verecek/4167066": 1797932436.7154896,
 "https://www.aa.com.tr/tr/dunya/yunanistandaki-israil-baglantili-dinleme-skandalinda-mahkemeye-yeni-belgeler-sunuldu/4166235": 1797868896.246684,
+"https://www.aa.com.tr/tr/dunya/zelenskiy-ukraynanin-kendi-urettigi-balistik-fuzeyle-rusyaya-ilk-basarili-saldiriyi-duzenledigini-belirtti/4167093": 1797933674.4303546,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-21-aralik-2026/4166159": 1797863037.5988955,
 "https://www.aa.com.tr/tr/ekonomi/ab-rus-lngsine-alternatif-ararken-moskova-yeni-pazarlara-yoneliyor/4166934": 1797928247.3214903,
 "https://www.aa.com.tr/tr/ekonomi/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661": 1797913231.6777344,
@@ -1317,6 +1404,7 @@
 "https://www.aa.com.tr/tr/gundem/vanda-deprem-bolgesine-konteyner-sevkiyati-basladi/4166109": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/vanda-depremlerden-etkilenenler-kamu-misafirhanelerinde-agirlaniyor/4166846": 1797928832.9539974,
 "https://www.aa.com.tr/tr/kultur/1-uluslararasi-filistin-filmleri-festivali-basladi/4165804": 1797922234.8024251,
+"https://www.aa.com.tr/tr/kultur/anadolunun-kadim-sehirlerinden-konyada-tarihten-kulture-uzanan-gezi-rotalari-ziyaretcilerini-bekliyor/4167095": 1797933674.4303546,
 "https://www.aa.com.tr/tr/kultur/bakan-uraloglu-demir-yollarimiz-nesilleri-birbirine-bagliyor/4165992": 1797863037.5988955,
 "https://www.aa.com.tr/tr/kultur/devlet-korumasindaki-kizlar-dunyalarini-fotograf-karelerine-sigdirdi/4167072": 1797933034.638701,
 "https://www.aa.com.tr/tr/kultur/dunyada-bu-hafta-bir-dizi-etkinlik-sanatseverlerle-bulusacak/4166399": 1797873633.5414019,
@@ -1915,6 +2003,7 @@
 "https://www.trthaber.com/haber/turkiye/tekirdagin-16nci-tescilli-urunu-kinali-bamya-oldu-967366.html": 1797872461.8430467,
 "https://www.trthaber.com/haber/turkiye/trafik-sigortasinda-surus-aliskanliklari-donemi-967319.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi-967327.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/turkiye/usak-hashasi-tescillendi-967466.html": 1797933674.4303546,
 "https://www.trthaber.com/haber/turkiye/vanda-54-buyuklugunde-deprem-967348.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/turkiye/vanda-deprem-bolgesine-konteyner-sevkiyati-basladi-967356.html": 1797863037.5988955,
 "https://www.trthaber.com/haber/turkiye/vandaki-depremler-deprem-firtinasi-olarak-degerlendirildi-967357.html": 1797863037.5988955,
@@ -1929,7 +2018,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 93,
+"sayi": 98,
 "tarih": "2026-12-22"
 },
 "hatalar": {

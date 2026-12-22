@@ -288,6 +288,17 @@
 "zam"
 ],
 1797918634.3278403
+],
+[
+[
+"gozal",
+"ilde",
+"nesil",
+"opera",
+"orgut",
+"suc"
+],
+1797919255.9412968
 ]
 ],
 "gorulen": {
@@ -330,6 +341,7 @@
 "https://dogruhaber.com.tr/cumhurbaskanligi-kabinesi-toplandi-masada-hangi-basliklar-var-2": 1797863037.5988955,
 "https://dogruhaber.com.tr/deprem-bolgesine-10-milyon-liralik-kaynak": 1797855254.6407743,
 "https://dogruhaber.com.tr/deprem-bolgesine-konteyner-sevkiyati-basladi": 1797866203.8803167,
+"https://dogruhaber.com.tr/dolar-ve-euro-bugun-ne-kadar-5": 1797919255.9412968,
 "https://dogruhaber.com.tr/epilepsi-nobetinde-bilincsiz-mudahaleler-tehlike-olusturuyor": 1797879050.3105593,
 "https://dogruhaber.com.tr/eski-sirbistan-basbakani-gozaltina-alindi": 1797852121.7623222,
 "https://dogruhaber.com.tr/ezme-videolari-icin-hamsterlari-olduren-adama-hapis-cezasi": 1797918634.3278403,
@@ -376,6 +388,8 @@
 "https://dogruhaber.com.tr/kucuk-yureginden-gazzeye-buyuk-destek": 1797855254.6407743,
 "https://dogruhaber.com.tr/kushnerden-kustah-aciklama-gazze-kurulu-ile-ortak-hedefimiz-hamasi-silahsizlandirmak": 1797849256.0348988,
 "https://dogruhaber.com.tr/lubnanda-eski-genelkurmay-baskani-ve-istihbarat-muduru-gozaltina-alindi": 1797849256.0348988,
+"https://dogruhaber.com.tr/meteorolojiden-bircok-il-icin-uyari": 1797919255.9412968,
+"https://dogruhaber.com.tr/motorin-bazi-illerde-92-liraya-ulasti": 1797919255.9412968,
 "https://dogruhaber.com.tr/muslumanlar-geride-biraktiklari-yili-muhasebe-etmeli-bu-kutlama-bizim-degil": 1797883095.3096087,
 "https://dogruhaber.com.tr/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti": 1797915033.8489242,
 "https://dogruhaber.com.tr/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri": 1797849256.0348988,
@@ -420,6 +434,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-okullarda-degerlendirme-yonteminin-degistirilmesini-onerdi/4165787": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-buyuk-dil-modellerine-iliskin-tedbiri-teknoloji-devlerinin-tepkisine-neden-oldu/4165819": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-engel-karariyla-gundem-olan-buyuk-dil-modelleri-insan-dilini-taklit-icin-egitiliyor/4165740": 1797849256.0348988,
+"https://www.aa.com.tr/tr/bilim-teknoloji/goksur-gece-dikey-atis-testini-basariyla-tamamladi/4166706": 1797919255.9412968,
 "https://www.aa.com.tr/tr/bilim-teknoloji/hidrojenli-yerli-kamyonda-hedef-tek-dolumla-800-kilometre/4165630": 1797866203.8803167,
 "https://www.aa.com.tr/tr/bilim-teknoloji/mebin-yapay-zeka-uygulamalari-etik-beyan-sistemi-oecd-platformunda-ornek-gosterildi/4165748": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/milli-fuze-sungura-avrupa-yolu-gorundu-/4166570": 1797886860.4432766,
@@ -672,6 +687,7 @@
 "https://www.haksozhaber.net/berlin-de-filistin-e-destek-gosterisi-duzenlendi-1252263h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/beyrut-limani-patlamasi-sorusturmasinda-eski-ordu-komutani-hakkinda-tutuklama-karari-1252357h.htm": 1797855254.6407743,
 "https://www.haksozhaber.net/beyrut-ta-hukumet-karsiti-gosteri-sonrasi-kola-bolgesinde-acilan-ateste-1-kisi-hayatini-kaybetti-1252304h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/biz-hic-kimseye-gucunun-yettiginden-fazlasini-yuklemeyiz-1252393h.htm": 1797919255.9412968,
 "https://www.haksozhaber.net/bm-den-guney-sudan-in-3-bolgesinde-mart-2027-ye-kadar-kitlik-beklendigi-uyarisi-1252372h.htm": 1797872023.6614423,
 "https://www.haksozhaber.net/bm-sudan-da-ocak-ekim-doneminde-2-bin-230-dan-fazla-sivil-olduruldu-1252374h.htm": 1797876900.663473,
 "https://www.haksozhaber.net/cin-den-abd-ye-cip-ihracati-kisitlamalarina-sert-tepki-1252355h.htm": 1797852121.7623222,
@@ -855,6 +871,7 @@
 "https://www.milatgazetesi.com/konyada-5-katli-bina-coktu": 1797887432.996279,
 "https://www.milatgazetesi.com/kozmetik-urunlerde-her-derde-deva-tanitimina-izin-yok": 1797849256.0348988,
 "https://www.milatgazetesi.com/mebin-yapay-zeka-uygulamalari-oecd-platformunda-ornek-gosterildi": 1797849256.0348988,
+"https://www.milatgazetesi.com/microsoft-ceosundan-yapay-zeka-uyarisi-her-yerde-acik-buluyor": 1797919255.9412968,
 "https://www.milatgazetesi.com/motorine-zam-geldi-2": 1797918634.3278403,
 "https://www.milatgazetesi.com/motorine-zam-geliyor-bu-gece-yarisi-tabelalar-degisecek": 1797863037.5988955,
 "https://www.milatgazetesi.com/msb-rum-teror-orgutu-eokanin-katlettigi-kibris-turklerini-andi": 1797849256.0348988,
@@ -995,6 +1012,7 @@
 "https://www.trthaber.com/haber/savunma/ssb-adina-12-alanda-yurt-disi-yuksek-lisans-bursu-verilecek-967320.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/spor/trabzonsporda-puan-kayiplari-surdu-967385.html": 1797897035.4211862,
 "https://www.trthaber.com/haber/turk-dunyasi/kibrista-yasanan-acilar-turk-askerinin-ses-kayitlariyla-gunumuze-ulasti-967301.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/turkiye/10-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-gozalti-967413.html": 1797919255.9412968,
 "https://www.trthaber.com/haber/turkiye/14-yasindaki-mahmutun-olumunde-8-supheliye-hapis-talebi-967344.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/turkiye/22-ilde-uyusturucu-operasyonu-137-tutuklama-967300.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/afad-deprem-daire-baskani-akgun-vandaki-depremlerin-artcilari-bir-sure-daha-devam-eder-967365.html": 1797870032.6833937,
@@ -1034,7 +1052,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 39,
+"sayi": 40,
 "tarih": "2026-12-22"
 },
 "hatalar": {

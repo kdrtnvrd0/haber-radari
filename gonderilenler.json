@@ -299,6 +299,20 @@
 "suc"
 ],
 1797919255.9412968
+],
+[
+[
+"alind",
+"amacl",
+"cikar",
+"gozal",
+"imamo",
+"orgut",
+"sorus",
+"suc",
+"suphe"
+],
+1797919834.4029703
 ]
 ],
 "gorulen": {
@@ -384,6 +398,7 @@
 "https://dogruhaber.com.tr/konyada-5-katli-bina-coktu-arama-kurtarma-calismasi-basladi": 1797888022.2058766,
 "https://dogruhaber.com.tr/konyada-bina-coktu-aci-haber-geldi-6-kisi-gozaltina-alindi": 1797913231.6777344,
 "https://dogruhaber.com.tr/konyada-coken-binada-bir-kisi-daha-kurtarildi": 1797915655.7855008,
+"https://dogruhaber.com.tr/konyada-coken-binada-kurtarilanlarin-sayisi-11e-yukseldi": 1797919834.4029703,
 "https://dogruhaber.com.tr/korkutan-depremlerin-ardindan-okullar-4-gun-tatil-edildi": 1797866203.8803167,
 "https://dogruhaber.com.tr/kucuk-yureginden-gazzeye-buyuk-destek": 1797855254.6407743,
 "https://dogruhaber.com.tr/kushnerden-kustah-aciklama-gazze-kurulu-ile-ortak-hedefimiz-hamasi-silahsizlandirmak": 1797849256.0348988,
@@ -516,6 +531,7 @@
 "https://www.aa.com.tr/tr/ekonomi/fed-buyuk-bankalara-yonelik-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak/4166665": 1797900651.8486092,
 "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-kuresel-enerji-sektorunde-siber-guvenligin-one-cikacagini-belirtti/4166024": 1797859660.1964889,
 "https://www.aa.com.tr/tr/ekonomi/imf-dijital-finansin-dusuk-gelirli-ulkelerde-finansal-hizmetlere-erisimi-artirdigina-isaret-etti/4166427": 1797875435.1980116,
+"https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor/4166717": 1797919834.4029703,
 "https://www.aa.com.tr/tr/ekonomi/rosatom-ukrayna-zaporijya-ngs-ve-cevresine-binden-fazla-saldiri-duzenledi/4166098": 1797863037.5988955,
 "https://www.aa.com.tr/tr/ekonomi/sakaryada-12-5-milyon-liralik-sahte-oto-yedek-parcalari-ele-gecirildi/4166076": 1797859660.1964889,
 "https://www.aa.com.tr/tr/ekonomi/toplam-sanayi-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-7-yillik-yuzde-29-03-artti/4166196": 1797866203.8803167,
@@ -541,6 +557,7 @@
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-kabinesi-toplandi/4166119": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/hakemler-dosyasi-sorusturmasinda-2-zanli-tutuklandi-/4166502": 1797882657.1961024,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-mutalaa-hazirlandi/4166511": 1797885553.869869,
+"https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-supheli-gozaltina-alindi/4166721": 1797919834.4029703,
 "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu-/4166588": 1797888022.2058766,
 "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588": 1797889834.223738,
 "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binanin-enkazindan-1-kisi-daha-sag-cikarildi/4166588": 1797911444.6098137,
@@ -737,6 +754,7 @@
 "https://www.haksozhaber.net/londra-polisi-okul-gezisi-sirasinda-kaybolan-8-tunuslu-ogrenciyi-ariyor-1252256h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/lubnan-cumhurbaskanligi-hizbullah-lideri-kasim-in-dis-baskiyla-hareket-edildigi-iddiasini-yalanladi-1252309h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/lubnan-ile-suriye-arasindaki-son-kara-sinir-kapisi-da-acildi-1252312h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/milwaukee-camisine-saldiran-kisi-ingiltere-de-nasil-yetistirildi-1252394h.htm": 1797919834.4029703,
 "https://www.haksozhaber.net/milyarlara-nezaket-330-liraya-safak-operasyonu-fatf-raporu-ne-soyluyor-1252307h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/modern-dunyada-muslumanca-yasamak-6-1252247h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/nato-dan-teknoloji-ve-siber-guvenlik-sirketlerine-cagri-savasa-hazirlikli-olun-1252352h.htm": 1797849256.0348988,
@@ -1052,7 +1070,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 40,
+"sayi": 41,
 "tarih": "2026-12-22"
 },
 "hatalar": {

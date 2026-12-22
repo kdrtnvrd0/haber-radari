@@ -2046,6 +2046,34 @@
 "yok"
 ],
 1797975649.6022286
+],
+[
+[
+"aldi",
+"bint",
+"bomba",
+"cubey",
+"evi",
+"guney",
+"hedef",
+"iha",
+"israi",
+"larla",
+"lubna",
+"nebat"
+],
+1797976233.4189014
+],
+[
+[
+"isgal",
+"israi",
+"istah",
+"kabar",
+"kayna",
+"suriy"
+],
+1797976233.4189014
 ]
 ],
 "gorulen": {
@@ -2056,6 +2084,7 @@
 "https://dogruhaber.com.tr/2026da-dunya-besik-gibi-sallandi": 1797940859.5589273,
 "https://dogruhaber.com.tr/2027-asgari-ucret-aciklandi": 1797961835.047836,
 "https://dogruhaber.com.tr/2027-asgari-ucret-icin-ilk-kez-net-rakam-verildi-sinan-burhan-kulis-bilgisini-paylasti": 1797960047.088666,
+"https://dogruhaber.com.tr/2027-yili-noterlik-ucret-tarifesi-belirlendi": 1797976233.4189014,
 "https://dogruhaber.com.tr/22-ilde-uyusturucu-operasyonu": 1797849256.0348988,
 "https://dogruhaber.com.tr/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi": 1797852121.7623222,
 "https://dogruhaber.com.tr/26-yildir-vatandasligi-bulunmayan-mehmet-ozgezer-her-seyden-mahrum-kaldim": 1797948635.5036683,
@@ -2110,6 +2139,7 @@
 "https://dogruhaber.com.tr/bakanlik-8-bin-939-surekli-isci-alacak-basvurular-basladi": 1797913607.9556866,
 "https://dogruhaber.com.tr/balik-tezgahlarinda-fiyatlar-ne-durumda": 1797852121.7623222,
 "https://dogruhaber.com.tr/bangladeste-siber-saldiri-alarmi-cok-sayida-banka-dijital-hizmetlerini-kisitladi": 1797883095.3096087,
+"https://dogruhaber.com.tr/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak": 1797976233.4189014,
 "https://dogruhaber.com.tr/belcikada-erken-secim-icin-anayasal-surec-basladi": 1797876632.6021574,
 "https://dogruhaber.com.tr/beyrut-limani-patlamasinda-9-eski-guvenlik-ve-askeri-yetkili-tutuklandi": 1797939046.9772284,
 "https://dogruhaber.com.tr/bilal-erdogandan-1-ocak-cagrisi-galata-koprusunde-gazze-icin-bulusalim": 1797849256.0348988,
@@ -2405,6 +2435,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-fasa-ilk-buyukelcisini-atadi/4165921": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/israil-genelkurmay-baskani-zamir-savas-henuz-sona-ermedi/4167186": 1797937260.6811373,
 "https://www.aa.com.tr/tr/dunya/israil-ile-fransa-arasinda-gazze-ablukasi-tartismasi/4166068": 1797863037.5988955,
+"https://www.aa.com.tr/tr/dunya/israil-lubnanin-guneyinde-bint-cubeyli-bombaladi-nebatiyede-2-evi-ihalarla-hedef-aldi/4167882": 1797976233.4189014,
 "https://www.aa.com.tr/tr/dunya/israil-meclis-komitesi-baskani-netanyahunun-eisenkot-irana-saldiri-emrini-iptal-etti-iddiasini-yalanladi/4167017": 1797933674.4303546,
 "https://www.aa.com.tr/tr/dunya/israil-savunma-bakani-liberman-gazzenin-yeniden-insasi-icin-hamasin-silahsizlandirilmasini-sart-kostu/4165765": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/israil-suriyenin-dera-ili-kirsalinda-askeri-tahkimat-yapiyor/4167746": 1797964245.7855742,
@@ -2808,6 +2839,8 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf": 1797868896.246684,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back": 1797849256.0348988,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations": 1797889834.223738,
+"https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight": 1797976233.4189014,
+"https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba": 1797976233.4189014,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran": 1797942649.503498,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters": 1797951034.4840982,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues": 1797917171.5093467,
@@ -2815,12 +2848,14 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news": 1797972634.8333337,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump": 1797907235.3573947,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects": 1797975048.2049596,
+"https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son": 1797976233.4189014,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza": 1797955838.7308626,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast": 1797952834.2365382,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza": 1797960647.7866104,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate": 1797968452.8104532,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian": 1797948056.1278672,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing": 1797969654.346316,
+"https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death": 1797976233.4189014,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island": 1797942649.503498,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition": 1797913231.6777344,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages": 1797954656.8764737,
@@ -2842,6 +2877,7 @@
 "https://www.haksozhaber.net/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi-1252406h.htm": 1797931409.8725407,
 "https://www.haksozhaber.net/abd-kongre-uyesi-massie-israil-lobisinin-kendisine-karsi-30-milyon-dolar-harcadigini-soyledi-1252294h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/abd-nin-israil-e-yaklasik-7-milyar-dolarlik-saldiri-silahlari-satis-teklifini-kongre-ye-bildirdigi-belirtildi-1252265h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/abd-nin-kuba-ya-yonelik-olasi-operasyon-planlarini-hizlandirdigi-iddia-edildi-1252441h.htm": 1797976233.4189014,
 "https://www.haksozhaber.net/allah-bizimle-2-1252251yy.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/almanya-basbakani-merz-afd-nin-geri-goc-planlarini-etnik-temizlik-olarak-nitelendirdi-1252415h.htm": 1797943843.2980654,
 "https://www.haksozhaber.net/almanya-dan-siyonist-rejimin-silah-sirketine-5-milyar-dolarlik-anlasma-1252287h.htm": 1797849256.0348988,
@@ -2955,6 +2991,7 @@
 "https://www.haksozhaber.net/soykirimci-israil-ateskesin-golgesinde-tek-gunde-11-gazzeliyi-katletti-1252386h.htm": 1797883095.3096087,
 "https://www.haksozhaber.net/soykirimci-israil-de-ic-savas-manzaralari-1252306h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/soykirimci-israil-gazze-de-saglik-calisanlarina-saldirdi-1252432h.htm": 1797970235.574746,
+"https://www.haksozhaber.net/su-kaynaklari-isgalci-israil-in-suriye-istahini-kabartiyor-1252449v.htm": 1797976233.4189014,
 "https://www.haksozhaber.net/suriye-de-toplu-mezar-suphesi-bulunan-mezze-havalimani-nda-deliller-korunacak-1252370h.htm": 1797869184.341579,
 "https://www.haksozhaber.net/suriye-ve-polonya-diplomatik-iliskileri-buyukelcilik-duzeyine-yukseltti-1252295h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/tbmm-ye-yeni-dokunulmazlik-dosyalari-sevk-edildi-1252428h.htm": 1797963033.7760234,
@@ -3498,7 +3535,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 7,
+"sayi": 10,
 "tarih": "2026-12-23"
 },
 "hatalar": {

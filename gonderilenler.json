@@ -1306,6 +1306,44 @@
 "sefer"
 ],
 1797939046.9772284
+],
+[
+[
+"degis",
+"gazze",
+"getir",
+"giris",
+"hukum",
+"insan",
+"israi",
+"somut",
+"yardi"
+],
+1797939633.9931114
+],
+[
+[
+"aliye",
+"bulun",
+"gazet",
+"hedef",
+"olu",
+"yonet"
+],
+1797939633.9931114
+],
+[
+[
+"degis",
+"den",
+"gazze",
+"hicbi",
+"israi",
+"sey",
+"tepki",
+"yok"
+],
+1797939633.9931114
 ]
 ],
 "gorulen": {
@@ -1324,6 +1362,7 @@
 "https://dogruhaber.com.tr/afad-duyurdu-vanda-depremler-devam-ediyor": 1797870032.6833937,
 "https://dogruhaber.com.tr/afganistanin-onemli-ulasim-koridorunu-kapandi": 1797849256.0348988,
 "https://dogruhaber.com.tr/aile-ve-genclik-fonu-ile-bu-ay-ne-kadar-odeme-yapildi": 1797849256.0348988,
+"https://dogruhaber.com.tr/aliyev-yonetiminin-hedefindeki-gazeteci-olu-bulundu": 1797939633.9931114,
 "https://dogruhaber.com.tr/almanyada-bir-havalimani-iflas-etti": 1797916233.6754105,
 "https://dogruhaber.com.tr/altin-6-bin-liranin-altina-geriledi": 1797922234.8024251,
 "https://dogruhaber.com.tr/altin-fiyatlarinda-son-durum-66": 1797863037.5988955,
@@ -1709,6 +1748,7 @@
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-yoneticilerine-iliskin-degerlendirmeler-yer-aldi/4166727": 1797920432.790096,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-mutalaa-hazirlandi/4166511": 1797885553.869869,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-orgutun-ibb-doneminde-genisletildigi-degerlendirmesi/4166884": 1797927055.594863,
+"https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-uygulamalara-secmenin-profillendigi-belirtildi/4167232": 1797939633.9931114,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-supheli-gozaltina-alindi/4166721": 1797919834.4029703,
 "https://www.aa.com.tr/tr/gundem/istanbulda-kasim-ayinda-yagislar-onceki-yila-gore-yuzde-136-artti/4166896": 1797927632.9457364,
 "https://www.aa.com.tr/tr/gundem/ituden-uluslararasi-enerji-ajansi-baskani-fatih-birola-fahri-doktor-unvani/4165892": 1797926470.778462,
@@ -1972,6 +2012,7 @@
 "https://www.haksozhaber.net/kanada-da-filistin-yanlisi-hareketlere-yonelik-baskilar-ve-gozaltilar-protesto-edildi-1252359h.htm": 1797855254.6407743,
 "https://www.haksozhaber.net/karsi-devrim-bolgeyi-nasil-altust-etti-1252350h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/keder-inatci-bir-sevgiden-baska-ne-olabilir-ki-1252397h.htm": 1797922234.8024251,
+"https://www.haksozhaber.net/kenan-alpay-a-ideolojik-tasfiye-girisimi-mahkemeden-dondu-1252413h.htm": 1797939633.9931114,
 "https://www.haksozhaber.net/kitapyurdu-nda-ekin-temmuz-alaz-ve-balik-kitap-ta-kampanya-1252341h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/kotulugu-cesaretlendiren-tepkisizlik-musibeti-1252285h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/londra-da-israil-boykotu-oxford-street-te-magazalar-kapandi-1252353h.htm": 1797849256.0348988,
@@ -2091,6 +2132,7 @@
 "https://www.milatgazetesi.com/baskan-erdogan-son-iki-anayasa-darbelerin-urunu": 1797855254.6407743,
 "https://www.milatgazetesi.com/basortulu-hakimleri-hedef-alan-avukatin-beraatine-itiraz": 1797849256.0348988,
 "https://www.milatgazetesi.com/besiktasta-ust-gecidin-merdiveni-coktu": 1797927055.594863,
+"https://www.milatgazetesi.com/bmden-israile-gazze-tepkisi-degisen-hicbir-sey-yok": 1797939633.9931114,
 "https://www.milatgazetesi.com/brent-petrolun-varili-9027-dolar": 1797922861.111707,
 "https://www.milatgazetesi.com/cezadan-gazzeye-destek-cagrisi": 1797849256.0348988,
 "https://www.milatgazetesi.com/cukurova-belediyesine-yolsuzluk-sorusturmasi-2-tutuklama": 1797883844.8223848,
@@ -2205,6 +2247,7 @@
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-demansi-durdurabilecek-igneyi-buyuk-bir-ilerleme-olarak-nitelendirdi-967410.html": 1797917443.3017192,
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-havadaki-karbondioksitten-geri-donusturulebilir-plastik-uretmeyi-basardi-967440.html": 1797926470.778462,
 "https://www.trthaber.com/haber/dunya/blair-ve-netanyahunun-israil-yanlisi-ellison-ailesini-cbs-ve-cnni-satin-almaya-tesvik-ettigi-iddiasi-967428.html": 1797924032.8867896,
+"https://www.trthaber.com/haber/dunya/bm-yeni-israil-hukumeti-gazzeye-insani-yardim-girislerinde-somut-bir-degisim-getirmedi-967481.html": 1797939633.9931114,
 "https://www.trthaber.com/haber/dunya/bmde-genel-sekreter-krizi-gecici-aday-catherine-pollard-967394.html": 1797911444.6098137,
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8790-dolardan-islem-goruyor-967295.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9027-dolardan-islem-goruyor-967422.html": 1797922861.111707,
@@ -2397,7 +2440,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 125,
+"sayi": 128,
 "tarih": "2026-12-22"
 },
 "hatalar": {

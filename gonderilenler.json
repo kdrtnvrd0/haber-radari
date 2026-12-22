@@ -536,6 +536,22 @@
 "suika"
 ],
 1797924667.3254128
+],
+[
+[
+"abd",
+"ait",
+"bogaz",
+"dusur",
+"hurmu",
+"iha",
+"iran",
+"mq1",
+"nda",
+"ordus",
+"tipi"
+],
+1797925232.9645345
 ]
 ],
 "gorulen": {
@@ -729,6 +745,7 @@
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4166485": 1797893430.4874372,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi/4166485": 1797885052.7340677,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abd-ye-ait-mq-1-tipi-iha-dusuruldu/4166485": 1797881446.6856976,
+"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi/4166806": 1797925232.9645345,
 "https://www.aa.com.tr/tr/dunya/ispanyol-aktor-javier-bardem-netanyahunun-insanliga-karsi-suclardan-yargilanmasi-cagrisinda-bulundu/4166576": 1797886860.4432766,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-abd-baskani-trump-ile-gorusmek-uzere-floridaya-gitti/4166761": 1797922861.111707,
 "https://www.aa.com.tr/tr/dunya/israil-basini-fransa-ve-israil-irana-karsi-ortak-gorev-gucu-kurulmasi-konusunda-mutabik-kaldi/4165811": 1797855254.6407743,
@@ -775,12 +792,14 @@
 "https://www.aa.com.tr/tr/ekonomi/bundesbank-cin-rekabeti-alman-ihracatini-onemli-olcude-yavaslatiyor/4166075": 1797859660.1964889,
 "https://www.aa.com.tr/tr/ekonomi/fed-buyuk-bankalara-yonelik-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak/4166665": 1797900651.8486092,
 "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-kuresel-enerji-sektorunde-siber-guvenligin-one-cikacagini-belirtti/4166024": 1797859660.1964889,
+"https://www.aa.com.tr/tr/ekonomi/ikv-ve-ksodan-turkiyenin-made-in-europe-kapsamina-alinmasi-cagrisi/4166832": 1797925232.9645345,
 "https://www.aa.com.tr/tr/ekonomi/imf-dijital-finansin-dusuk-gelirli-ulkelerde-finansal-hizmetlere-erisimi-artirdigina-isaret-etti/4166427": 1797875435.1980116,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor/4166717": 1797919834.4029703,
 "https://www.aa.com.tr/tr/ekonomi/rosatom-ukrayna-zaporijya-ngs-ve-cevresine-binden-fazla-saldiri-duzenledi/4166098": 1797863037.5988955,
 "https://www.aa.com.tr/tr/ekonomi/sakaryada-12-5-milyon-liralik-sahte-oto-yedek-parcalari-ele-gecirildi/4166076": 1797859660.1964889,
 "https://www.aa.com.tr/tr/ekonomi/tarimsal-girdi-fiyat-endeksi-ekimde-yillik-bazda-yuzde-34-43-aylik-yuzde-3-64-artti/4166785": 1797924032.8867896,
 "https://www.aa.com.tr/tr/ekonomi/toplam-sanayi-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-7-yillik-yuzde-29-03-artti/4166196": 1797866203.8803167,
+"https://www.aa.com.tr/tr/ekonomi/turkiyede-gelir-dagilimi-rakamlari-aciklandi/4166808": 1797925232.9645345,
 "https://www.aa.com.tr/tr/ekonomi/turkiyenin-11-aylik-makine-ihracati-26-milyar-dolara-yukseldi/4165762": 1797849256.0348988,
 "https://www.aa.com.tr/tr/ekonomi/vodafonedan-20-yilda-turkiye-ekonomisine-3-5-trilyon-liralik-katki/4165862": 1797855254.6407743,
 "https://www.aa.com.tr/tr/ekonomi/volkswagende-ocak-ayinda-grev-yolu-acildi/4166215": 1797866203.8803167,
@@ -890,6 +909,8 @@
 "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action": 1797884433.8643003,
 "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain": 1797868896.246684,
 "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya": 1797897662.434178,
+"https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack": 1797925232.9645345,
+"https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist": 1797925232.9645345,
 "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks": 1797913607.9556866,
 "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe": 1797904859.1949568,
 "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira": 1797907235.3573947,
@@ -983,12 +1004,14 @@
 "https://www.haksozhaber.net/gidenler-kalanlar-ve-turkiye-nin-goc-politikasi-1252250h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/google-in-yapay-zeka-arastirmacisi-yapay-zeka-cernobili-uyarisiyla-istifa-etti-1252248h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/guclu-kadin-soyleminin-golgesinde-degersizlestirilen-annelik-1252291h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/hamas-fransa-disisleri-bakani-nin-gazze-ablukasina-iliskin-sozlerine-aciklik-getirmesini-istedi-1252400h.htm": 1797925232.9645345,
 "https://www.haksozhaber.net/haydut-israil-bir-haftada-230-dan-fazla-filistinliyi-gozaltina-aldi-1252345h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/hedefli-bir-yasam-besmele-nin-anlami-1252342h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/hint-zulmune-karsi-asiye-andrabi-ile-dayanisma-cagrisi-1252254h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/icisleri-bakani-ciftci-yeni-nesil-suc-cetelerinin-finans-kaynaklarini-kurutacagiz-1252310h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/inancini-yitirenlerin-muminlerle-bitmeyen-mesaisi-1252354h.htm": 1797852121.7623222,
 "https://www.haksozhaber.net/independent-trump-evanjeliklerden-bir-donem-aldigi-buyuk-destegi-kaybediyor-1252363h.htm": 1797859660.1964889,
+"https://www.haksozhaber.net/ingiltere-de-gida-kitligi-ve-karne-uygulamasi-endisesi-1252399h.htm": 1797925232.9645345,
 "https://www.haksozhaber.net/irak-basini-basra-da-bir-araca-duzenlenen-saldirida-4-kisi-oldu-1252375h.htm": 1797876900.663473,
 "https://www.haksozhaber.net/irak-kara-sularinda-petrol-tankerine-iha-saldirisi-1252308h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/iran-hava-durumu-nedeniyle-hurmuz-bogazi-ni-gemi-trafigine-kapatti-1252252h.htm": 1797849256.0348988,
@@ -1197,6 +1220,7 @@
 "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/ab-made-in-eu-icin-yine-uzlasamadi-967330.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/abd-9-kisinin-vizesini-cin-ile-isbirligi-yaptigi-gerekcesiyle-iptal-etti-967387.html": 1797900033.5704305,
+"https://www.trthaber.com/haber/dunya/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi-967431.html": 1797925232.9645345,
 "https://www.trthaber.com/haber/dunya/abd-kongresi-yapay-zeka-ciplerine-yonelik-ihracat-kisitlamalarini-onayladi-967395.html": 1797912068.3544185,
 "https://www.trthaber.com/haber/dunya/abd-senatosu-trumpin-farkli-gorevlere-aday-gosterdigi-103-kisiyi-onayladi-967298.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/abdde-kongre-uyeleri-katil-israile-7-milyar-dolarlik-saldiri-silahlari-satis-planina-karsi-cikiyor-967296.html": 1797849256.0348988,
@@ -1219,6 +1243,7 @@
 "https://www.trthaber.com/haber/dunya/cin-guovang-takim-uydu-aginin-parcasini-olusturacak-internet-uydularini-firlatti-967273.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/cinde-11-yil-sonra-mers-virusu-alarmi-1-kisi-hayatini-kaybetti-967402.html": 1797915033.8489242,
 "https://www.trthaber.com/haber/dunya/cinde-dune-3e-dalay-lama-engeli-967403.html": 1797915033.8489242,
+"https://www.trthaber.com/haber/dunya/cope-giden-meyve-kabugu-beyaz-ekmegi-saglikli-hale-getiriyor-967433.html": 1797925232.9645345,
 "https://www.trthaber.com/haber/dunya/eisenkot-abd-baskani-trump-ile-gorusmek-uzere-floridaya-gitti-967426.html": 1797924032.8867896,
 "https://www.trthaber.com/haber/dunya/eisenkot-gorev-tesliminde-netanyahunun-kendisini-irana-saldiri-planina-iliskin-bilgilendirmedigini-soyledi-967423.html": 1797923455.923148,
 "https://www.trthaber.com/haber/dunya/eski-cia-analisti-senator-abdde-12-18-ay-icinde-yapay-zeka-kaynakli-11-eylul-yasanabilecegini-soyledi-967285.html": 1797849256.0348988,
@@ -1234,6 +1259,8 @@
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-kuveytteki-hava-ussunde-bulunan-abdye-ait-patriot-sistemini-hedef-aldik-967391.html": 1797910253.151523,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-oldu-967390.html": 1797907235.3573947,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi-967378.html": 1797885553.869869,
+"https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-abdye-ait-mq-1-tipi-iha-dusuruldu-967437.html": 1797925232.9645345,
+"https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi-967436.html": 1797925232.9645345,
 "https://www.trthaber.com/haber/dunya/irandan-suikastlarin-intikami-alinacak-mesaji-967430.html": 1797924667.3254128,
 "https://www.trthaber.com/haber/dunya/israil-hapishanelerinde-68-yasindaki-filistinli-esir-rizik-er-rucuba-iskence-edildi-967369.html": 1797874541.9681919,
 "https://www.trthaber.com/haber/dunya/israil-savunma-bakani-liberman-katil-netanyahunun-irana-saldiri-icin-yasa-disi-emir-verdigini-soyledi-967392.html": 1797910253.151523,
@@ -1282,6 +1309,7 @@
 "https://www.trthaber.com/haber/ekonomi/tcdd-isletmesi-genel-mudurlugu-77-isci-alacak-967329.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/tmsf-bir-sirketi-satisa-cikardi-967292.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yeni-sezonun-ilk-seferine-cikiyor-967277.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/ekonomi/turkiyede-nufusun-225i-genclerden-olusuyor-967434.html": 1797925232.9645345,
 "https://www.trthaber.com/haber/gundem/1-ocakta-galata-koprusunde-tarihi-bulusma-967316.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/7-faili-mechul-cinayet-dosyasi-yeniden-acildi-6-tutuklama-12-gozalti-967358.html": 1797866203.8803167,
 "https://www.trthaber.com/haber/gundem/abdnin-savas-gemisi-ihtiyaci-turk-tersaneleri-bu-isi-basarabilir-967290.html": 1797849256.0348988,
@@ -1362,7 +1390,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 58,
+"sayi": 60,
 "tarih": "2026-12-22"
 },
 "hatalar": {

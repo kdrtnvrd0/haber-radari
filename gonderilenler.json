@@ -1903,6 +1903,20 @@
 "unrwa"
 ],
 1797964847.6966224
+],
+[
+[
+"duzen",
+"gecti",
+"icere",
+"ilisk",
+"kanun",
+"komis",
+"sinem",
+"tekli",
+"turiz"
+],
+1797965434.8627446
 ]
 ],
 "gorulen": {
@@ -2166,6 +2180,7 @@
 "https://www.aa.com.tr/tr/dunya/abdde-firtina-yaklasik-275-bin-haneyi-elektriksiz-birakti/4166941": 1797928247.3214903,
 "https://www.aa.com.tr/tr/dunya/abdde-kuba-icin-casusluk-yapan-eski-buyukelci-vatandasliktan-cikarilmayi-kabul-etti/4166975": 1797932436.7154896,
 "https://www.aa.com.tr/tr/dunya/abdde-veri-merkezi-insaat-harcamalari-son-5-yilda-yaklasik-11-katina-cikti/4166945": 1797931845.8670046,
+"https://www.aa.com.tr/tr/dunya/abdden-orta-dogudaki-vatandaslarina-guvenlik-ve-seyahat-uyarisi-/4167756": 1797965434.8627446,
 "https://www.aa.com.tr/tr/dunya/abdden-suudi-arabistana-yaklasik-12-milyar-dolarlik-uydu-sistemi-satisina-onay/4166725": 1797921063.1377728,
 "https://www.aa.com.tr/tr/dunya/abdden-ukraynaya-guvenlik-garantisi-icin-avrupa-ile-rusyanin-anlasmasi-sarti/4167043": 1797931249.7324204,
 "https://www.aa.com.tr/tr/dunya/abdli-senatorden-ulkesinin-kubaya-olasi-operasyonunun-uzun-soluklu-isgale-donusebilecegi-uyarisi/4167087": 1797933034.638701,
@@ -3141,6 +3156,7 @@
 "https://www.trthaber.com/haber/gundem/ak-partinin-81-il-ve-973-ilce-teskilati-cevrim-ici-toplantida-bulusacak-967374.html": 1797880248.8637545,
 "https://www.trthaber.com/haber/gundem/alihan-kuris-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari-967408.html": 1797916835.9430797,
 "https://www.trthaber.com/haber/gundem/anayasa-mahkemesi-baskanliginda-gorev-degisimi-967363.html": 1797869451.4949608,
+"https://www.trthaber.com/haber/gundem/bakan-ciftci-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek-967525.html": 1797965434.8627446,
 "https://www.trthaber.com/haber/gundem/bakan-goktas-psikososyal-destek-ekiplerimizle-sahada-vatandaslarimizin-ve-ailelerimizin-yanindayiz-967421.html": 1797922861.111707,
 "https://www.trthaber.com/haber/gundem/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-967478.html": 1797938244.1065006,
 "https://www.trthaber.com/haber/gundem/bestepede-yilin-son-kabine-toplantisi-967269.html": 1797849256.0348988,
@@ -3181,6 +3197,7 @@
 "https://www.trthaber.com/haber/gundem/tffde-19-haziranda-genel-kurul-yapilacak-967487.html": 1797942649.503498,
 "https://www.trthaber.com/haber/gundem/tugva-genel-baskani-ibrahim-besinciden-gazze-yuruyusune-davet-967346.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/gundem/turistik-dogu-ekspresine-bahar-mujdesi-967340.html": 1797855254.6407743,
+"https://www.trthaber.com/haber/gundem/turizm-ve-sinemaya-iliskin-duzenlemeleri-de-iceren-kanun-teklifi-komisyondan-gecti-967526.html": 1797965434.8627446,
 "https://www.trthaber.com/haber/gundem/turkiyeden-husilerin-saldirilarina-tepki-967467.html": 1797934835.1377354,
 "https://www.trthaber.com/haber/kultur-sanat/cumhurbaskanligi-millet-kutuphanesi-dunya-siralamasinda-ucuncu-oldu-967318.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/kultur-sanat/trt-dinle-2-milyon-indirmeyi-asti-967511.html": 1797950432.6950903,
@@ -3260,7 +3277,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 199,
+"sayi": 200,
 "tarih": "2026-12-22"
 },
 "hatalar": {

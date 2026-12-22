@@ -1651,6 +1651,20 @@
 "verme"
 ],
 1797952834.2365382
+],
+[
+[
+"afgan",
+"harek",
+"iyili",
+"malze",
+"ncisi",
+"nin",
+"tasiy",
+"treni",
+"yardi"
+],
+1797953460.455079
 ]
 ],
 "gorulen": {
@@ -2105,6 +2119,7 @@
 "https://www.aa.com.tr/tr/gundem/dijital-cagda-demokrasinin-guvenligi-panelinde-dijitallesmenin-siyasal-davranislara-etkisi-ele-alindi/4167264": 1797943232.615264,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-husilerin-suudi-arabistan-ve-yemendeki-saldirilarini-en-guclu-sekilde-kinadi/4167102": 1797934250.5227268,
 "https://www.aa.com.tr/tr/gundem/dogu-anadoluda-soguk-hava-buzlanma-ve-kiragiya-neden-oldu/4166780": 1797924032.8867896,
+"https://www.aa.com.tr/tr/gundem/fetonun-kumpas-davalarinda-gorev-yapan-47-eski-hakim-ve-savcinin-yargilanmasina-baslandi/4167572": 1797953460.455079,
 "https://www.aa.com.tr/tr/gundem/gaziantepte-ofiste-cikan-yanginda-3-kisi-hayatini-kaybetti/4167303": 1797942034.0778875,
 "https://www.aa.com.tr/tr/gundem/hakemler-dosyasi-sorusturmasinda-2-zanli-tutuklandi-/4166502": 1797882657.1961024,
 "https://www.aa.com.tr/tr/gundem/hastanede-beklerken-kalbi-duran-hasta-koridordan-gecen-doktorun-mudahalesiyle-hayata-tutundu/4167423": 1797946703.2497122,
@@ -2153,6 +2168,7 @@
 "https://www.aa.com.tr/tr/gundem/vanda-5-4-buyuklugunde-deprem/4166037": 1797859660.1964889,
 "https://www.aa.com.tr/tr/gundem/vanda-deprem-bolgesine-konteyner-sevkiyati-basladi/4166109": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/vanda-depremlerden-etkilenenler-kamu-misafirhanelerinde-agirlaniyor/4166846": 1797928832.9539974,
+"https://www.aa.com.tr/tr/gundem/yardim-malzemeleri-tasiyan-iyilik-treninin-26ncisi-afganistana-hareket-etti/4167531": 1797953460.455079,
 "https://www.aa.com.tr/tr/gundem/yeni-sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzuruma-ulasti/4167474": 1797949234.6385026,
 "https://www.aa.com.tr/tr/kultur/1-uluslararasi-filistin-filmleri-festivali-basladi/4165804": 1797922234.8024251,
 "https://www.aa.com.tr/tr/kultur/anadolunun-kadim-sehirlerinden-konyada-tarihten-kulture-uzanan-gezi-rotalari-ziyaretcilerini-bekliyor/4167095": 1797933674.4303546,
@@ -2270,6 +2286,7 @@
 "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine": 1797931249.7324204,
 "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect": 1797916233.6754105,
 "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief": 1797909869.338752,
+"https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia": 1797953460.455079,
 "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next": 1797933034.638701,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
 "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency": 1797849256.0348988,
@@ -2906,7 +2923,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 171,
+"sayi": 172,
 "tarih": "2026-12-22"
 },
 "hatalar": {

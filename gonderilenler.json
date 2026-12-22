@@ -1673,6 +1673,16 @@
 "teror"
 ],
 1797954656.8764737
+],
+[
+[
+"ameli",
+"bebek",
+"edild",
+"emel",
+"gazze"
+],
+1797955838.7308626
 ]
 ],
 "gorulen": {
@@ -2290,6 +2300,7 @@
 "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn": 1797927055.594863,
 "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us": 1797933034.638701,
 "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests": 1797942649.503498,
+"https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays": 1797955838.7308626,
 "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi": 1797937830.8939507,
 "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes": 1797936653.9767356,
 "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak": 1797948635.5036683,
@@ -2351,6 +2362,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters": 1797951034.4840982,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues": 1797917171.5093467,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump": 1797907235.3573947,
+"https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza": 1797955838.7308626,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast": 1797952834.2365382,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian": 1797948056.1278672,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island": 1797942649.503498,
@@ -2624,6 +2636,7 @@
 "https://www.milatgazetesi.com/gazzede-11-kisi-daha-katledildi": 1797882031.5717735,
 "https://www.milatgazetesi.com/gazzede-12-gunluk-bir-kiz-bebek-donarak-oldu": 1797855254.6407743,
 "https://www.milatgazetesi.com/gazzede-son-24-saatte-9-filistinli-katledildi": 1797932436.7154896,
+"https://www.milatgazetesi.com/gazzeli-emel-bebek-ameliyat-edildi": 1797955838.7308626,
 "https://www.milatgazetesi.com/guatemala-cezaevinde-isyan-cok-sayida-olu-var": 1797882657.1961024,
 "https://www.milatgazetesi.com/gunesli-gunlerin-yeni-bolum-tanitimi-yayinlandi": 1797935017.3534849,
 "https://www.milatgazetesi.com/gurbulak-gumruk-kapisinda-214-kilo-uyusturucu-ele-gecirildi": 1797863037.5988955,
@@ -2812,6 +2825,7 @@
 "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-kritik-hafta-967271.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek-967482.html": 1797940235.0637443,
 "https://www.trthaber.com/haber/ekonomi/borsa-gunu-1109800-puandan-kapatti-967362.html": 1797868896.246684,
+"https://www.trthaber.com/haber/ekonomi/borsa-gunu-dususle-tamamladi-967516.html": 1797955838.7308626,
 "https://www.trthaber.com/haber/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi-967491.html": 1797943843.2980654,
 "https://www.trthaber.com/haber/ekonomi/fed-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak-967388.html": 1797900033.5704305,
 "https://www.trthaber.com/haber/ekonomi/ihtiyac-sahibi-cocuklar-icin-241-milyar-liralik-sosyal-ve-ekonomik-destek-odemesi-967309.html": 1797849256.0348988,
@@ -2949,7 +2963,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 174,
+"sayi": 176,
 "tarih": "2026-12-22"
 },
 "hatalar": {

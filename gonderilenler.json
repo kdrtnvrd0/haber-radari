@@ -1836,6 +1836,17 @@
 "tasid"
 ],
 1797961235.683535
+],
+[
+[
+"521",
+"asgar",
+"belir",
+"bin",
+"lira",
+"ucret"
+],
+1797961835.047836
 ]
 ],
 "gorulen": {
@@ -1844,6 +1855,7 @@
 "https://dogruhaber.com.tr/15-yasini-doldurmamis-cocuklar-sosyal-medyada-hesap-acamayacak": 1797954656.8764737,
 "https://dogruhaber.com.tr/2-kisi-enkazdan-sag-cikarildi": 1797868896.246684,
 "https://dogruhaber.com.tr/2026da-dunya-besik-gibi-sallandi": 1797940859.5589273,
+"https://dogruhaber.com.tr/2027-asgari-ucret-aciklandi": 1797961835.047836,
 "https://dogruhaber.com.tr/2027-asgari-ucret-icin-ilk-kez-net-rakam-verildi-sinan-burhan-kulis-bilgisini-paylasti": 1797960047.088666,
 "https://dogruhaber.com.tr/22-ilde-uyusturucu-operasyonu": 1797849256.0348988,
 "https://dogruhaber.com.tr/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi": 1797852121.7623222,
@@ -2294,6 +2306,7 @@
 "https://www.aa.com.tr/tr/gundem/ankarada-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi/4166881": 1797926470.778462,
 "https://www.aa.com.tr/tr/gundem/ankarada-yeni-nesil-suc-orgutu-sorusturmasinda-24-gozalti/4166722": 1797920432.790096,
 "https://www.aa.com.tr/tr/gundem/antalyada-9-esenlik-merkezi-faaliyete-gecti/4167540": 1797952834.2365382,
+"https://www.aa.com.tr/tr/gundem/asgari-ucret-36-bin-521-lira-olarak-belirlendi/4167454": 1797961835.047836,
 "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ucuncu-toplantisini-yapti/4167454": 1797961235.683535,
 "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonunun-ucuncu-toplantisi-basladi/4167454": 1797958862.078425,
 "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonunun-ucuncu-toplantisi-bugun-yapilacak/4167122": 1797935446.2333694,
@@ -2780,6 +2793,7 @@
 "https://www.milatgazetesi.com/ankara-merkezli-bahis-sorusturmasinda-7-gozalti": 1797924032.8867896,
 "https://www.milatgazetesi.com/ankarada-ilac-kacakciligi-operasyonu-3-supheli-hakkinda-adli-islem-baslatildi": 1797918035.5928068,
 "https://www.milatgazetesi.com/arda-gulerden-ronaldoyu-geride-birakan-rekor": 1797849256.0348988,
+"https://www.milatgazetesi.com/asgari-ucret-aciklandi": 1797961835.047836,
 "https://www.milatgazetesi.com/asgari-ucrette-3-toplanti-basladi": 1797948056.1278672,
 "https://www.milatgazetesi.com/asgari-ucrette-3-toplanti-tarihi-belli-oldu": 1797935446.2333694,
 "https://www.milatgazetesi.com/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi": 1797855254.6407743,
@@ -3035,6 +3049,7 @@
 "https://www.trthaber.com/haber/ekonomi/turkiyede-nufusun-225i-genclerden-olusuyor-967434.html": 1797925232.9645345,
 "https://www.trthaber.com/haber/ekonomi/turkiyeden-70ten-fazla-ulkeye-15-milyon-dolarlik-cicek-ihracati-967445.html": 1797927632.9457364,
 "https://www.trthaber.com/haber/ekonomi/turkiyenin-ruzgar-ve-gunes-enerjisi-gucu-45-bin-megavati-asti-967465.html": 1797933034.638701,
+"https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucret-belli-oldu-967522.html": 1797961835.047836,
 "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucret-belli-oluyor-967522.html": 1797961235.683535,
 "https://www.trthaber.com/haber/gundem/1-ocakta-galata-koprusunde-tarihi-bulusma-967316.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/7-faili-mechul-cinayet-dosyasi-yeniden-acildi-6-tutuklama-12-gozalti-967358.html": 1797866203.8803167,
@@ -3163,7 +3178,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 193,
+"sayi": 194,
 "tarih": "2026-12-22"
 },
 "hatalar": {

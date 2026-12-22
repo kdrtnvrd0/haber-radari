@@ -2024,6 +2024,19 @@
 "ucret"
 ],
 1797980458.6453674
+],
+[
+[
+"araya",
+"basba",
+"eisen",
+"geldi",
+"ilk",
+"israi",
+"kez",
+"trump"
+],
+1797982831.153798
 ]
 ],
 "gorulen": {
@@ -2438,6 +2451,7 @@
 "https://www.aa.com.tr/tr/dunya/tahranda-suikasta-ugrayan-bilim-insaninin-iranin-kimyasal-silah-projesini-yuruttugu-iddia-edildi/4166818": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/trump-beyaz-saray-iletisim-direktorlugune-jarrod-ageni-atadi/4167812": 1797970756.9610755,
 "https://www.aa.com.tr/tr/dunya/trump-demokratlarin-2027-ulusal-savunma-yetkilendirme-yasasini-engelleyerek-irana-umut-verdigini-savundu/4166233": 1797868896.246684,
+"https://www.aa.com.tr/tr/dunya/trump-israil-in-yeni-basbakani-eisenkot-ile-ilk-kez-bir-araya-geldi/4167936": 1797982831.153798,
 "https://www.aa.com.tr/tr/dunya/trumpa-gore-netanyahu-eisenkot-hukumetini-sabote-etmeye-calisiyor-/4167875": 1797976855.7607806,
 "https://www.aa.com.tr/tr/dunya/turkiye-gurcistan-ve-azerbaycan-parlamentolari-11-dis-iliskiler-komiteleri-uclu-toplantisi-duzenlendi-/4167379": 1797946250.485013,
 "https://www.aa.com.tr/tr/dunya/ukmto-irakin-guneyindeki-el-fav-kenti-aciklarinda-bir-petrol-tankeri-vuruldu-/4166744": 1797922234.8024251,
@@ -3507,7 +3521,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 14,
+"sayi": 15,
 "tarih": "2026-12-23"
 },
 "hatalar": {

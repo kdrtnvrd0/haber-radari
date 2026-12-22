@@ -192,6 +192,20 @@
 "sag"
 ],
 1797911444.6098137
+],
+[
+[
+"artis",
+"capta",
+"koruk",
+"kures",
+"rekor",
+"saldi",
+"siber",
+"yapay",
+"zeka"
+],
+1797913847.1730719
 ]
 ],
 "gorulen": {
@@ -280,6 +294,7 @@
 "https://dogruhaber.com.tr/schengen-vizesinde-yeni-donem-1": 1797880832.1801152,
 "https://dogruhaber.com.tr/sirbistandaki-fabrika-patlamalarina-avrupadan-uluslararasi-sorusturma": 1797852121.7623222,
 "https://dogruhaber.com.tr/sogan-dogradiginizda-gozlerinizin-yasarmasinin-sebebi-nedir": 1797855254.6407743,
+"https://dogruhaber.com.tr/sozde-bakan-liberman-netanyahunun-irana-saldiri-icin-yasa-disi-emir-verdigini-soyledi": 1797913847.1730719,
 "https://dogruhaber.com.tr/sudanda-altin-madeninde-cokme": 1797881446.6856976,
 "https://dogruhaber.com.tr/trump-ile-eisenkot-gorusecek-masada-hangi-konular-var": 1797877849.591765,
 "https://dogruhaber.com.tr/trumpin-keyfi-isim-degisikligi-yargi-onunde-dava-acildi": 1797859660.1964889,
@@ -792,6 +807,7 @@
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi-967378.html": 1797885553.869869,
 "https://www.trthaber.com/haber/dunya/israil-hapishanelerinde-68-yasindaki-filistinli-esir-rizik-er-rucuba-iskence-edildi-967369.html": 1797874541.9681919,
 "https://www.trthaber.com/haber/dunya/israil-savunma-bakani-liberman-katil-netanyahunun-irana-saldiri-icin-yasa-disi-emir-verdigini-soyledi-967392.html": 1797910253.151523,
+"https://www.trthaber.com/haber/dunya/izlandada-anne-ve-yavrusu-oldugu-dusunulen-iki-kutup-ayisi-olduruldu-967398.html": 1797913847.1730719,
 "https://www.trthaber.com/haber/dunya/katil-israil-gazzede-bir-cocugu-daha-oldurdu-967326.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/katil-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-3-filistinli-hayatini-kaybetti-967335.html": 1797852121.7623222,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi-967376.html": 1797881446.6856976,
@@ -808,6 +824,7 @@
 "https://www.trthaber.com/haber/dunya/ukmto-hurmuz-bogazinda-bir-tanker-belirlenemeyen-bir-muhimmatla-vuruldu-967276.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/uluslararasi-stratejik-arastirmalar-enstitusu-raporunda-turkiyenin-arabuluculuk-faaliyetlerine-vurgu-967293.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-kendisine-verilen-gorevi-birakip-dugun-yapti-967283.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/yapay-zeka-siber-saldirilari-korukluyor-kuresel-capta-rekor-artis-967400.html": 1797913847.1730719,
 "https://www.trthaber.com/haber/egitim/mebin-yapay-zeka-uygulamalari-oecd-platformunda-ornek-gosterildi-967322.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/egitim/tubitakin-burs-miktarlari-artirildi-967297.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/egitim/turkiye-maarif-vakfi-avrupadaki-ilk-kresini-brukselde-acti-967284.html": 1797849256.0348988,
@@ -897,7 +914,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 29,
+"sayi": 30,
 "tarih": "2026-12-22"
 },
 "hatalar": {

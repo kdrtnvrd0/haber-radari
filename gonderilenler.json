@@ -1472,6 +1472,33 @@
 "yunan"
 ],
 1797945046.0015469
+],
+[
+[
+"baske",
+"daki",
+"hayat",
+"kaybe",
+"saldi",
+"sana",
+"yemen"
+],
+1797945634.816649
+],
+[
+[
+"beled",
+"buyuk",
+"cagri",
+"depre",
+"edilm",
+"esnaf",
+"gunah",
+"isten",
+"yazik",
+"yerin"
+],
+1797945634.816649
 ]
 ],
 "gorulen": {
@@ -1516,6 +1543,7 @@
 "https://dogruhaber.com.tr/belcikada-erken-secim-icin-anayasal-surec-basladi": 1797876632.6021574,
 "https://dogruhaber.com.tr/beyrut-limani-patlamasinda-9-eski-guvenlik-ve-askeri-yetkili-tutuklandi": 1797939046.9772284,
 "https://dogruhaber.com.tr/bilal-erdogandan-1-ocak-cagrisi-galata-koprusunde-gazze-icin-bulusalim": 1797849256.0348988,
+"https://dogruhaber.com.tr/camasir-makinesinin-gostergesindeki-kalan-son-1-dakika-neden-uzayip-gidiyor": 1797945634.816649,
 "https://dogruhaber.com.tr/cay-nedeniyle-cikan-tartismada-bir-kisiyi-olduren-zanli-tutuklandi": 1797849256.0348988,
 "https://dogruhaber.com.tr/cem-kucuk-ve-tahir-sarikaya-tahliye-edildi": 1797931409.8725407,
 "https://dogruhaber.com.tr/cin-yeni-bir-internet-uydu-grubunu-uzaya-gonderdi-1": 1797885553.869869,
@@ -1655,6 +1683,7 @@
 "https://dogruhaber.com.tr/washington-ve-pekin-libya-arenasini-silahlanma-yarisi-olarak-kullaniyor": 1797849256.0348988,
 "https://dogruhaber.com.tr/yaalondan-netanyahuya-tutuklama-cagrisi-siddeti-kiskirtiyor": 1797855254.6407743,
 "https://dogruhaber.com.tr/yahudi-cetelerden-yeni-saldiri": 1797930635.984535,
+"https://dogruhaber.com.tr/yerinden-edilmek-istenen-depremzede-esnaftan-buyuksehir-belediyesine-cagri-yazik-gunahtir": 1797945634.816649,
 "https://dogruhaber.com.tr/yolcu-ugurlanirken-arkasina-neden-su-dokulur": 1797938434.4548833,
 "https://dogruhaber.com.tr/zeytinlige-savrulan-otomobildeki-1-kisi-oldu-2-kisi-yaralandi": 1797934250.5227268,
 "https://www.aa.com.tr/tr/analiz/hurmuzde-kolonyal-gecmisi-hatirlamak/4165794": 1797849256.0348988,
@@ -1681,6 +1710,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor/4166836": 1797925556.355242,
 "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ingilterenin-kamu-maliyesinde-110-milyar-sterlinlik-aciga-yol-acabilir/4166782": 1797924032.8867896,
 "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kullaniminin-artisiyla-enerji-sektorunde-verimlilik-ve-tuketim-dengesi-one-cikiyor/4166933": 1797928832.9539974,
+"https://www.aa.com.tr/tr/dunya/ab-komisyonu-abdyi-match-yasasi-icin-elestirirken-turkiyeyi-made-in-eudan-dislama-cabasini-adil-rekabetle-savundu/4167397": 1797945634.816649,
 "https://www.aa.com.tr/tr/dunya/abd-baeye-yonelik-seyahat-uyarisini-guncelledi/4166503": 1797882657.1961024,
 "https://www.aa.com.tr/tr/dunya/abd-basini-sam-altman-kiyamet-siginagi-iceren-30-milyon-dolarlik-yerleske-insa-ediyor/4167079": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi/4166759": 1797923455.923148,
@@ -1805,6 +1835,7 @@
 "https://www.aa.com.tr/tr/dunya/wp-abd-yonetimi-kizilhac-merkezinin-trump-baskanlik-kutuphanesi-vakfina-satilmasi-icin-anlasti/4166840": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/wp-abdli-ebeveynler-cocuklarinin-egitimi-icin-rus-matematigine-yoneliyor/4167142": 1797936653.9767356,
 "https://www.aa.com.tr/tr/dunya/wsj-abd-saglik-bakani-kennedy-jr-2028-baskanlik-secimlerinde-vancei-desteklemeyi-dusunuyor/4166034": 1797859660.1964889,
+"https://www.aa.com.tr/tr/dunya/yemen-in-baskenti-sana-daki-saldirida-en-az-17-kisi-hayatini-kaybetti/4167388": 1797945634.816649,
 "https://www.aa.com.tr/tr/dunya/yemende-husilerin-kusatmasi-altindaki-taize-duzenledigi-saldirilarda-biri-cocuk-3-kisi-oldu/4166430": 1797876056.691861,
 "https://www.aa.com.tr/tr/dunya/yemende-ic-savas-ve-kurakligin-golgesinde-tarim-sektoru-ayakta-kalmakta-zorlaniyor/4167005": 1797933034.638701,
 "https://www.aa.com.tr/tr/dunya/yemendeki-husiler-kusatma-altinda-tuttuklari-taizin-dis-dunyayla-iletisimini-kesiyor/4167002": 1797933674.4303546,
@@ -2024,6 +2055,9 @@
 "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks": 1797913607.9556866,
 "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack": 1797934250.5227268,
 "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked": 1797940859.5589273,
+"https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do": 1797945634.816649,
+"https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us": 1797945634.816649,
+"https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement": 1797945634.816649,
 "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn": 1797927055.594863,
 "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us": 1797933034.638701,
 "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests": 1797942649.503498,
@@ -2356,6 +2390,7 @@
 "https://www.milatgazetesi.com/kilicdaroglundan-ahmet-turke-ziyaret": 1797855254.6407743,
 "https://www.milatgazetesi.com/kirli-hava-ozellikle-cocuklar-ve-yaslilar-icin-tehdit-olusturuyor": 1797939046.9772284,
 "https://www.milatgazetesi.com/kocaelispor-trabzonsporu-maglup-etti": 1797879657.5404887,
+"https://www.milatgazetesi.com/komsularini-sabahlari-calar-saatiyle-rahatsiz-eden-kisiye-para-cezasi-verildi": 1797945634.816649,
 "https://www.milatgazetesi.com/konyada-5-katli-bina-coktu": 1797887432.996279,
 "https://www.milatgazetesi.com/konyadaki-facianin-tanigi-o-anlari-anlatti-mahser-yeri-gibiydi": 1797928832.9539974,
 "https://www.milatgazetesi.com/kozmetik-urunlerde-her-derde-deva-tanitimina-izin-yok": 1797849256.0348988,
@@ -2633,7 +2668,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 147,
+"sayi": 150,
 "tarih": "2026-12-22"
 },
 "hatalar": {

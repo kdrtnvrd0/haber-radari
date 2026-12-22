@@ -243,7 +243,10 @@ def hazirla(h, ozetsiz=False):
         if ceviri:
             baslik = ceviri
             not_ = " (otomatik çeviri)"
-            ozet = ""  # çeviri hakkını korumak için yabancı özetler gösterilmez
+            if ozet and CEVIRI_EPOSTA:  # özet sadece e-posta tanımlıysa (yüksek çeviri hakkı) çevrilir
+                ozet = cevir(ozet, h["dil"]) or ""
+            else:
+                ozet = ""
             bas = "🔴 " + buyuk_harf(baslik)
         else:
             ozet = ""

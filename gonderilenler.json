@@ -1457,6 +1457,21 @@
 "yasam"
 ],
 1797943843.2980654
+],
+[
+[
+"bagla",
+"basba",
+"dinle",
+"israi",
+"micot",
+"muhal",
+"skand",
+"sorum",
+"tutuy",
+"yunan"
+],
+1797945046.0015469
 ]
 ],
 "gorulen": {
@@ -1774,6 +1789,7 @@
 "https://www.aa.com.tr/tr/dunya/rusya-arktikte-2-trilyon-metrekup-rezervli-gaz-sahasini-devreye-aldi/4166516": 1797884433.8643003,
 "https://www.aa.com.tr/tr/dunya/rusya-dost-olmayan-ulkelerden-seker-pancari-tohumu-kotasini-sifirladi/4165746": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/rusya-ukraynada-enerji-ve-ulasim-altyapisi-ile-yuk-gemilerini-vurduk/4166849": 1797934835.1377354,
+"https://www.aa.com.tr/tr/dunya/rusyada-googlea-7-6-milyon-ruble-para-cezasi-verildi/4167381": 1797945046.0015469,
 "https://www.aa.com.tr/tr/dunya/rusyanin-altin-maden-rezervlerinin-bu-yil-518-2-ton-arttigi-aciklandi/4165766": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/sap-fransiz-yapay-zeka-sirketi-pigmenti-satin-almayi-planliyor/4167312": 1797943232.615264,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-20ye-yukseldi/4167172": 1797936653.9767356,
@@ -1877,6 +1893,7 @@
 "https://www.aa.com.tr/tr/gundem/dogu-anadoluda-soguk-hava-buzlanma-ve-kiragiya-neden-oldu/4166780": 1797924032.8867896,
 "https://www.aa.com.tr/tr/gundem/gaziantepte-ofiste-cikan-yanginda-3-kisi-hayatini-kaybetti/4167303": 1797942034.0778875,
 "https://www.aa.com.tr/tr/gundem/hakemler-dosyasi-sorusturmasinda-2-zanli-tutuklandi-/4166502": 1797882657.1961024,
+"https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-zihni-disaridan-sekillendirilen-bir-toplumun-sandigi-da-iradesi-de-bagimsiz-ve-ozgur-sayilmaz/4167360": 1797945046.0015469,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-semasi-cikarildi/4166791": 1797932436.7154896,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-yoneticilerine-iliskin-degerlendirmeler-yer-aldi/4166727": 1797920432.790096,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-mutalaa-hazirlandi/4166511": 1797885553.869869,
@@ -1953,6 +1970,7 @@
 "https://www.aa.com.tr/tr/spor/team-turkiye-olimpik-sporcular-zirvesi-antalyada-basladi/4166164": 1797868896.246684,
 "https://www.aa.com.tr/tr/spor/tff-yonetim-kurulu-yarin-olaganustu-gundem-maddesiyle-toplanacak/4166401": 1797873633.5414019,
 "https://www.aa.com.tr/tr/spor/trabzonspor-ile-yenikoy-motors-arasinda-sponsorluk-anlasmasi-imzalandi/4166213": 1797866203.8803167,
+"https://www.aa.com.tr/tr/spor/trabzonspor-kulubu-eski-baskani-ozkan-sumer-vefatinin-6-yilinda-mezari-basinda-anildi/4167229": 1797945046.0015469,
 "https://www.aa.com.tr/tr/spor/trabzonspor-super-ligde-218-gun-sonra-sahasinda-kaybetti/4166928": 1797927632.9457364,
 "https://www.aa.com.tr/tr/spor/trabzonsporda-ernest-muci-kocaelispor-maci-kadrosunda-yer-almayacak/4165933": 1797855254.6407743,
 "https://www.aa.com.tr/tr/spor/trabzonsporda-puan-kayiplari-surdu/4166501": 1797882657.1961024,
@@ -2232,6 +2250,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-kills-iranian-officials-iraq-axios-reports": 1797876056.691861,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-13-killed-saudi-strike-sanaa-outskirts": 1797941433.5712268,
 "https://www.middleeasteye.net/news/anti-arab-violence-hits-israel-netanyahu-led-mobs-target-palestinian-workers": 1797855254.6407743,
+"https://www.middleeasteye.net/news/eisenkot-set-meet-trump-talks-iran-and-gaza": 1797945046.0015469,
 "https://www.middleeasteye.net/news/fourth-infant-dies-severe-cold-gaza-4700-homes-risk-collapse": 1797859660.1964889,
 "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza": 1797849256.0348988,
 "https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report": 1797879657.5404887,
@@ -2454,12 +2473,14 @@
 "https://www.trthaber.com/haber/dunya/kenyanin-yerli-halkindan-bilim-insanlarina-hirsizlik-suclamasi-967401.html": 1797914431.9485917,
 "https://www.trthaber.com/haber/dunya/kirgizistanda-salgin-tedbiri-kapsaminda-egitime-ara-verildi-ve-mesai-saatleri-kisaltildi-967341.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/kirim-koprusu-200den-fazla-iha-ve-fuzeyle-ikinci-kez-vuruldu-967278.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/komsularini-sabahlari-calar-saatiyle-rahatsiz-eden-kisiye-para-cezasi-verildi-967497.html": 1797945046.0015469,
 "https://www.trthaber.com/haber/dunya/kuzey-kore-nukleer-mudahale-kapasitesini-artirmak-icin-ek-onlemler-alacagini-duyurdu-967427.html": 1797923455.923148,
 "https://www.trthaber.com/haber/dunya/microsoft-ceosu-yapay-zekanin-her-yerde-acik-buldugu-uyarisinda-bulundu-967412.html": 1797918634.3278403,
 "https://www.trthaber.com/haber/dunya/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti-967393.html": 1797911444.6098137,
 "https://www.trthaber.com/haber/dunya/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti-967347.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/pakistan-maden-sahasina-yonelik-saldirida-hindistan-ve-afganistanin-rolu-var-967424.html": 1797923455.923148,
 "https://www.trthaber.com/haber/dunya/rapor-guney-korede-buyuk-firmalara-yonelik-siber-saldirilar-yaklasik-10-katina-cikti-967303.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/rusyada-googlea-76-milyon-ruble-para-cezasi-verildi-967495.html": 1797945046.0015469,
 "https://www.trthaber.com/haber/dunya/singapur-nvidia-ciplerinin-cine-aktarildigi-iddialari-nedeniyle-megaspeed-sorusturmasini-genisletiyo-967299.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-20ye-yukseldi-967476.html": 1797937830.8939507,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilde-catisma-cikti-967275.html": 1797849256.0348988,
@@ -2471,6 +2492,7 @@
 "https://www.trthaber.com/haber/dunya/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor-967438.html": 1797925556.355242,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-kendisine-verilen-gorevi-birakip-dugun-yapti-967283.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-siber-saldirilari-korukluyor-kuresel-capta-rekor-artis-967400.html": 1797913847.1730719,
+"https://www.trthaber.com/haber/dunya/yunanistanda-muhalefet-israil-baglantili-dinleme-skandalinda-basbakan-micotakisi-sorumlu-tutuyor-967496.html": 1797945046.0015469,
 "https://www.trthaber.com/haber/egitim/mebin-maarif-modeline-uygun-hazirladigi-calisma-kitaplari-ebada-967473.html": 1797935446.2333694,
 "https://www.trthaber.com/haber/egitim/mebin-yapay-zeka-uygulamalari-oecd-platformunda-ornek-gosterildi-967322.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/egitim/tubitakin-burs-miktarlari-artirildi-967297.html": 1797849256.0348988,
@@ -2611,7 +2633,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 145,
+"sayi": 147,
 "tarih": "2026-12-22"
 },
 "hatalar": {

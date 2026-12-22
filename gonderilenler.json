@@ -2013,6 +2013,17 @@
 "yonel"
 ],
 1797979835.430537
+],
+[
+[
+"aclik",
+"altin",
+"asgar",
+"kaldi",
+"sinir",
+"ucret"
+],
+1797980458.6453674
 ]
 ],
 "gorulen": {
@@ -2059,6 +2070,7 @@
 "https://dogruhaber.com.tr/arac-sahipleri-dikkat-motorine-bu-gece-yarisindan-gecerli-olmak-uzere-zam-geliyor": 1797866203.8803167,
 "https://dogruhaber.com.tr/aralarinda-ozgur-ozel-de-var-4-vekilin-dokunulmazlik-dosyasi-komisyona-sevk-edildi": 1797949853.1670697,
 "https://dogruhaber.com.tr/asgari-ucret-aciklandi-en-dusuk-issizlik-maasi-belli-oldu": 1797963033.7760234,
+"https://dogruhaber.com.tr/asgari-ucret-aclik-sinirinin-altinda-kaldi": 1797980458.6453674,
 "https://dogruhaber.com.tr/asgari-ucrette-3-toplanti-bugun-yapilacak": 1797934835.1377354,
 "https://dogruhaber.com.tr/asgari-ucrette-3-toplanti-sona-erdi-bakan-isikhandan-aciklamalar": 1797961235.683535,
 "https://dogruhaber.com.tr/asgari-ucrette-3-toplanti-tarihi-ve-saati-belli-oldu": 1797936032.156891,
@@ -2742,6 +2754,7 @@
 "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect": 1797916233.6754105,
 "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs": 1797975048.2049596,
 "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief": 1797909869.338752,
+"https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know": 1797980458.6453674,
 "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia": 1797953460.455079,
 "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org": 1797966057.6454697,
 "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next": 1797933034.638701,
@@ -3492,7 +3505,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 13,
+"sayi": 14,
 "tarih": "2026-12-23"
 },
 "hatalar": {

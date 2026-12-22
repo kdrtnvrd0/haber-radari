@@ -379,6 +379,21 @@
 "ortay"
 ],
 1797922234.8024251
+],
+[
+[
+"abd",
+"basba",
+"baska",
+"eisen",
+"flori",
+"gitti",
+"gorus",
+"israi",
+"trump",
+"uzere"
+],
+1797922861.111707
 ]
 ],
 "gorulen": {
@@ -564,6 +579,7 @@
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi/4166485": 1797885052.7340677,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abd-ye-ait-mq-1-tipi-iha-dusuruldu/4166485": 1797881446.6856976,
 "https://www.aa.com.tr/tr/dunya/ispanyol-aktor-javier-bardem-netanyahunun-insanliga-karsi-suclardan-yargilanmasi-cagrisinda-bulundu/4166576": 1797886860.4432766,
+"https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-abd-baskani-trump-ile-gorusmek-uzere-floridaya-gitti/4166761": 1797922861.111707,
 "https://www.aa.com.tr/tr/dunya/israil-basini-fransa-ve-israil-irana-karsi-ortak-gorev-gucu-kurulmasi-konusunda-mutabik-kaldi/4165811": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/israil-fasa-ilk-buyukelcisini-atadi/4165921": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/israil-ile-fransa-arasinda-gazze-ablukasi-tartismasi/4166068": 1797863037.5988955,
@@ -602,6 +618,7 @@
 "https://www.aa.com.tr/tr/ekonomi/abde-made-in-europe-ve-otomotiv-emisyon-duzenlemeleri-2027ye-kaldi/4165809": 1797849256.0348988,
 "https://www.aa.com.tr/tr/ekonomi/almanyada-sirketler-ekonomik-toparlanmaya-ragmen-istihdami-azaltmayi-planliyor/4165731": 1797849256.0348988,
 "https://www.aa.com.tr/tr/ekonomi/almanyada-zorlu-ekonomik-kosullarin-etkisiyle-ikinci-el-pazarinin-20-milyar-avroya-ulasmasi-bekleniyor/4165782": 1797849256.0348988,
+"https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4166770": 1797922861.111707,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4166237": 1797868896.246684,
 "https://www.aa.com.tr/tr/ekonomi/bundesbank-cin-rekabeti-alman-ihracatini-onemli-olcude-yavaslatiyor/4166075": 1797859660.1964889,
 "https://www.aa.com.tr/tr/ekonomi/fed-buyuk-bankalara-yonelik-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak/4166665": 1797900651.8486092,
@@ -832,6 +849,7 @@
 "https://www.haksozhaber.net/istanbul-bogazi-nda-insa-edilecek-ortodoks-kilisesine-karsilik-iskece-deki-tarihi-hemetli-camii-ni-yeniden-insa-etmeliyiz-1252313h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/iste-onlar-hayirli-islerde-yarisirlar-1252339h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/italya-da-gocmen-botu-kayaliklara-carpti-19-kisi-hayatini-kaybetti-1252344h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/izin-verilen-beyin-curumesi-universitelerdeki-yapay-zeka-derebeyleri-1252398h.htm": 1797922861.111707,
 "https://www.haksozhaber.net/kanada-da-filistin-yanlisi-hareketlere-yonelik-baskilar-ve-gozaltilar-protesto-edildi-1252359h.htm": 1797855254.6407743,
 "https://www.haksozhaber.net/karsi-devrim-bolgeyi-nasil-altust-etti-1252350h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/keder-inatci-bir-sevgiden-baska-ne-olabilir-ki-1252397h.htm": 1797922234.8024251,
@@ -943,6 +961,7 @@
 "https://www.milatgazetesi.com/basbakan-kacirilma-riskine-karsi-onlem-aldi": 1797880280.4656994,
 "https://www.milatgazetesi.com/baskan-erdogan-son-iki-anayasa-darbelerin-urunu": 1797855254.6407743,
 "https://www.milatgazetesi.com/basortulu-hakimleri-hedef-alan-avukatin-beraatine-itiraz": 1797849256.0348988,
+"https://www.milatgazetesi.com/brent-petrolun-varili-9027-dolar": 1797922861.111707,
 "https://www.milatgazetesi.com/cezadan-gazzeye-destek-cagrisi": 1797849256.0348988,
 "https://www.milatgazetesi.com/cukurova-belediyesine-yolsuzluk-sorusturmasi-2-tutuklama": 1797883844.8223848,
 "https://www.milatgazetesi.com/deprem-bolgesine-10-milyon-liralik-kaynak": 1797855254.6407743,
@@ -1030,6 +1049,7 @@
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-demansi-durdurabilecek-igneyi-buyuk-bir-ilerleme-olarak-nitelendirdi-967410.html": 1797917443.3017192,
 "https://www.trthaber.com/haber/dunya/bmde-genel-sekreter-krizi-gecici-aday-catherine-pollard-967394.html": 1797911444.6098137,
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8790-dolardan-islem-goruyor-967295.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9027-dolardan-islem-goruyor-967422.html": 1797922861.111707,
 "https://www.trthaber.com/haber/dunya/cekyada-siber-saldirinin-ardindan-siber-guvenlik-ajansinin-direktoru-gorevden-alindi-967404.html": 1797916233.6754105,
 "https://www.trthaber.com/haber/dunya/cin-2015ten-bu-yana-ilk-mers-vakalarini-dogruladi-bir-kisi-hayatini-kaybetti-967280.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/cin-guovang-takim-uydu-aginin-parcasini-olusturacak-internet-uydularini-firlatti-967273.html": 1797849256.0348988,
@@ -1099,6 +1119,7 @@
 "https://www.trthaber.com/haber/gundem/ak-partinin-81-il-ve-973-ilce-teskilati-cevrim-ici-toplantida-bulusacak-967374.html": 1797880248.8637545,
 "https://www.trthaber.com/haber/gundem/alihan-kuris-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari-967408.html": 1797916835.9430797,
 "https://www.trthaber.com/haber/gundem/anayasa-mahkemesi-baskanliginda-gorev-degisimi-967363.html": 1797869451.4949608,
+"https://www.trthaber.com/haber/gundem/bakan-goktas-psikososyal-destek-ekiplerimizle-sahada-vatandaslarimizin-ve-ailelerimizin-yanindayiz-967421.html": 1797922861.111707,
 "https://www.trthaber.com/haber/gundem/bestepede-yilin-son-kabine-toplantisi-967269.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/butce-maratonunun-ardindan-tbmmde-yogun-gundem-967272.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-15-temmuz-sehidi-omer-halisdemirin-kizi-ile-damadini-kabul-etti-967354.html": 1797863037.5988955,
@@ -1169,7 +1190,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 47,
+"sayi": 48,
 "tarih": "2026-12-22"
 },
 "hatalar": {

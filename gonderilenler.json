@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"calis",
-"duyur",
-"fuze",
-"iha",
-"kuvey",
-"onlem",
-"ordus",
-"saldi"
-],
-1797892834.9056337
-],
-[
-[
 "bina",
 "edild",
 "istan",
@@ -2011,6 +1998,21 @@
 "saray"
 ],
 1797978036.714383
+],
+[
+[
+"arabi",
+"arap",
+"batis",
+"engel",
+"fuze",
+"iha",
+"koali",
+"saldi",
+"suudi",
+"yonel"
+],
+1797979835.430537
 ]
 ],
 "gorulen": {
@@ -2311,6 +2313,7 @@
 "https://www.aa.com.tr/tr/dunya/alphabet-irlanda-disindaki-ab-ulkelerinde-2025te-362-milyon-dolar-kurumlar-vergisi-odedi/4166095": 1797863037.5988955,
 "https://www.aa.com.tr/tr/dunya/anadolu-efes-avrupa-liginde-yarin-israilin-maccabi-tel-aviv-takimina-konuk-olacak/4167077": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistanin-batisina-gonderdigi-iha-imha-edildi/4167024": 1797933674.4303546,
+"https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistanin-batisina-yonelik-fuze-ve-iha-saldirilari-engellendi/4167926": 1797979835.430537,
 "https://www.aa.com.tr/tr/dunya/asiri-sicaklik-kuraklik-ve-sel-riskleri-bolgelere-gore-buyuk-farklar-gosteriyor-/4166898": 1797927632.9457364,
 "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312": 1797871836.290514,
 "https://www.aa.com.tr/tr/dunya/avustralya-siber-saldirilar-konusunda-yabanci-devletlerden-degil-suc-sebekelerinden-supheleniyor/4167000": 1797932436.7154896,
@@ -2990,6 +2993,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-kills-child-during-raid-tubas": 1797972032.6123636,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-shells-hit-un-warehouse-gaza-killing-three": 1797855254.6407743,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-tanks-advance-area-deir-al-balah-containing-displaced": 1797849256.0348988,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-meets-trump-first-talks": 1797979835.430537,
 "https://www.middleeasteye.net/live-blog/live-blog-update/italy-investigating-whether-israeli-scrap-metal-shipments-came-gaza": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-hangs-nine-terror-convicts-largest-mass-execution-2017": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/kuwait-says-it-intercepts-missiles-drones": 1797890452.868014,
@@ -3488,7 +3492,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 11,
+"sayi": 13,
 "tarih": "2026-12-23"
 },
 "hatalar": {

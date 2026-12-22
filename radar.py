@@ -20,6 +20,7 @@ KELIME_DOSYASI = os.path.join(KLASOR, "kelimeler.txt")
 
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 NTFY_URL = "https://ntfy.sh/"
+CEVIRI_EPOSTA = os.environ.get("CEVIRI_EPOSTA", "").strip()  # verilirse günlük çeviri hakkı 5.000'den 50.000 karaktere çıkar
 
 TEK_TEK_GONDERIM = 20       # bir çalışmada tek tek gönderilecek en fazla haber
 GUNLUK_SINIR = 200          # ntfy.sh ücretsiz sınırı 250; altında kalıyoruz
@@ -217,7 +218,7 @@ def cevir(metin, dil):
     try:
         r = requests.get(
             "https://api.mymemory.translated.net/get",
-            params={"q": metin[:450], "langpair": f"{dil}|tr"},
+            params={"q": metin[:450], "langpair": f"{dil}|tr", **({"de": CEVIRI_EPOSTA} if CEVIRI_EPOSTA else {})},
             timeout=15,
         )
         veri = r.json()
@@ -242,10 +243,10 @@ def hazirla(h, ozetsiz=False):
         if ceviri:
             baslik = ceviri
             not_ = " (otomatik çeviri)"
-            if ozet:
-                ozet = cevir(ozet, h["dil"]) or ozet
+            ozet = ""  # çeviri hakkını korumak için yabancı özetler gösterilmez
             bas = "🔴 " + buyuk_harf(baslik)
         else:
+            ozet = ""
             bas = "🔴 " + baslik.upper()
     else:
         bas = "🔴 " + buyuk_harf(baslik)

@@ -266,6 +266,20 @@
 "suphe"
 ],
 1797916835.9430797
+],
+[
+[
+"adli",
+"ankar",
+"basla",
+"hakki",
+"ilac",
+"islem",
+"kacak",
+"opera",
+"suphe"
+],
+1797917443.3017192
 ]
 ],
 "gorulen": {
@@ -820,6 +834,7 @@
 "https://www.milatgazetesi.com/imamoglu-hakkinda-istenilen-ceza-belli-oldu": 1797885052.7340677,
 "https://www.milatgazetesi.com/iran-abdnin-deniz-ablukasini-yakinda-kiracagiz": 1797859660.1964889,
 "https://www.milatgazetesi.com/israil-fasa-ilk-buyukelcisini-atadi": 1797855254.6407743,
+"https://www.milatgazetesi.com/istanbulda-4-katli-bina-tahliye-edildi": 1797917443.3017192,
 "https://www.milatgazetesi.com/katil-israil-gazzede-bir-cocugu-daha-oldurdu": 1797849256.0348988,
 "https://www.milatgazetesi.com/kilicdaroglundan-ahmet-turke-ziyaret": 1797855254.6407743,
 "https://www.milatgazetesi.com/kocaelispor-trabzonsporu-maglup-etti": 1797879657.5404887,
@@ -831,6 +846,7 @@
 "https://www.milatgazetesi.com/muradiyede-okullar-1-hafta-tatil-edildi": 1797866203.8803167,
 "https://www.milatgazetesi.com/netanyahunun-iran-iddialarina-eisenkottan-yanit": 1797877849.591765,
 "https://www.milatgazetesi.com/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti": 1797849256.0348988,
+"https://www.milatgazetesi.com/siber-saldiri-sonrasi-cekyada-kritik-gorevden-alma": 1797917443.3017192,
 "https://www.milatgazetesi.com/siber-suclulara-15-ilde-darbe-196-supheli-tutuklandi": 1797849256.0348988,
 "https://www.milatgazetesi.com/ssb-adina-12-alanda-yurt-disi-yuksek-lisans-bursu-verilecek": 1797849256.0348988,
 "https://www.milatgazetesi.com/tcdd-isletmesi-genel-mudurlugu-77-isci-alacak": 1797849256.0348988,
@@ -868,6 +884,7 @@
 "https://www.trthaber.com/haber/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi-967379.html": 1797886256.0392919,
 "https://www.trthaber.com/haber/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu-967325.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/beyrut-limani-patlamasi-sorusturmasinda-eski-ordu-komutani-dahil-10-kisi-hakkinda-tutuklama-karari-967339.html": 1797855254.6407743,
+"https://www.trthaber.com/haber/dunya/bilim-insanlari-demansi-durdurabilecek-igneyi-buyuk-bir-ilerleme-olarak-nitelendirdi-967410.html": 1797917443.3017192,
 "https://www.trthaber.com/haber/dunya/bmde-genel-sekreter-krizi-gecici-aday-catherine-pollard-967394.html": 1797911444.6098137,
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8790-dolardan-islem-goruyor-967295.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/cekyada-siber-saldirinin-ardindan-siber-guvenlik-ajansinin-direktoru-gorevden-alindi-967404.html": 1797916233.6754105,
@@ -965,6 +982,7 @@
 "https://www.trthaber.com/haber/turkiye/14-yasindaki-mahmutun-olumunde-8-supheliye-hapis-talebi-967344.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/turkiye/22-ilde-uyusturucu-operasyonu-137-tutuklama-967300.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/afad-deprem-daire-baskani-akgun-vandaki-depremlerin-artcilari-bir-sure-daha-devam-eder-967365.html": 1797870032.6833937,
+"https://www.trthaber.com/haber/turkiye/ankarada-ilac-kacakciligi-operasyonu-3-supheli-hakkinda-adli-islem-baslatildi-967411.html": 1797917443.3017192,
 "https://www.trthaber.com/haber/turkiye/ardahan-buz-kesti-sicaklik-eksi-30-dereceye-dustu-967305.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/basortulu-hakimleri-hedef-alan-avukatin-beraatine-itiraz-967312.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/cukurova-belediyesine-yolsuzluk-sorusturmasinda-2-tutuklama-967377.html": 1797883844.8223848,
@@ -1000,7 +1018,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 36,
+"sayi": 37,
 "tarih": "2026-12-22"
 },
 "hatalar": {

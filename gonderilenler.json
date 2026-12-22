@@ -1683,6 +1683,22 @@
 "gazze"
 ],
 1797955838.7308626
+],
+[
+[
+"acikl",
+"ardin",
+"bakan",
+"calis",
+"ciftc",
+"daki",
+"den",
+"depre",
+"ilisk",
+"van",
+"yapil"
+],
+1797957636.5482373
 ]
 ],
 "gorulen": {
@@ -1699,6 +1715,7 @@
 "https://dogruhaber.com.tr/7-faili-mechul-cinayet-dosyasi-yeniden-acildi-cok-sayida-tutuklama-ve-gozalti-var": 1797866203.8803167,
 "https://dogruhaber.com.tr/ab-made-in-eu-icin-yine-uzlasamadi": 1797849256.0348988,
 "https://dogruhaber.com.tr/abd-kuba-yakinlarinda-tatbikatlar-yurutuyor": 1797927055.594863,
+"https://dogruhaber.com.tr/abd-savas-bakani-iran-konusunda-ifade-vermeye-cagrildi": 1797957636.5482373,
 "https://dogruhaber.com.tr/abd-savunma-bakani-senatoda-iran-konusunda-ifade-vermeye-cagrildi": 1797954656.8764737,
 "https://dogruhaber.com.tr/abd-yapay-zeka-ciplerinin-ihracatini-kisitladi": 1797915655.7855008,
 "https://dogruhaber.com.tr/abdde-firtina-felaketi-275-bin-hane-karanliga-gomuldu-binlerce-ucus-iptal-edildi": 1797954034.7698057,
@@ -2130,6 +2147,7 @@
 "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonunun-ucuncu-toplantisi-bugun-yapilacak/4167122": 1797935446.2333694,
 "https://www.aa.com.tr/tr/gundem/aym-baskani-kadir-ozkaya-gorevini-muhterem-inceye-devretti/4166245": 1797870032.6833937,
 "https://www.aa.com.tr/tr/gundem/bagcilarda-goztepe-millet-bahcesi-hizmete-acildi/4166970": 1797937830.8939507,
+"https://www.aa.com.tr/tr/gundem/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama/4167628": 1797957636.5482373,
 "https://www.aa.com.tr/tr/gundem/bakan-fidan-17-buyukelciler-konferansi-cercevesinde-bolgesel-ve-tematik-oturumlara-katildi/4166428": 1797879657.5404887,
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-vandaki-depremden-etkilenen-vatandaslar-icin-10-milyon-lira-kaynak-aktarildigini-duyurdu/4165934": 1797855254.6407743,
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-yeni-duzenlemeyle-15-yasini-doldurmamis-cocuklarimiz-sosyal-medyada-hesap-acamayacak/4167587": 1797954656.8764737,
@@ -2582,6 +2600,7 @@
 "https://www.middleeasteye.net/opinion/israel-lobby-lost-battle-congress-palestine-advocates-victory": 1797863037.5988955,
 "https://www.middleeasteye.net/opinion/us-iran-another-round-war-or-trump-deal": 1797951034.4840982,
 "https://www.middleeasteye.net/trending/egypt-mourns-loss-artist-mohamed-mounir": 1797883844.8223848,
+"https://www.middleeasteye.net/video/lana-nusseibeh-uaes-bid-uns-top-job": 1797957636.5482373,
 "https://www.milatgazetesi.com/1-ocakta-galata-koprusunde-tarihi-bulusma": 1797849256.0348988,
 "https://www.milatgazetesi.com/10-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-gozalti": 1797921651.944782,
 "https://www.milatgazetesi.com/22-aralik-2026-dolar-kuru-ne-kadar-oldu": 1797921651.944782,
@@ -2972,7 +2991,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 178,
+"sayi": 179,
 "tarih": "2026-12-22"
 },
 "hatalar": {

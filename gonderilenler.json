@@ -1387,6 +1387,17 @@
 "tekno"
 ],
 1797941858.3632174
+],
+[
+[
+"cikan",
+"gazia",
+"hayat",
+"kaybe",
+"ofist",
+"yangi"
+],
+1797942034.0778875
 ]
 ],
 "gorulen": {
@@ -1792,6 +1803,7 @@
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-kabinesi-toplandi/4166119": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-husilerin-suudi-arabistan-ve-yemendeki-saldirilarini-en-guclu-sekilde-kinadi/4167102": 1797934250.5227268,
 "https://www.aa.com.tr/tr/gundem/dogu-anadoluda-soguk-hava-buzlanma-ve-kiragiya-neden-oldu/4166780": 1797924032.8867896,
+"https://www.aa.com.tr/tr/gundem/gaziantepte-ofiste-cikan-yanginda-3-kisi-hayatini-kaybetti/4167303": 1797942034.0778875,
 "https://www.aa.com.tr/tr/gundem/hakemler-dosyasi-sorusturmasinda-2-zanli-tutuklandi-/4166502": 1797882657.1961024,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-semasi-cikarildi/4166791": 1797932436.7154896,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-yoneticilerine-iliskin-degerlendirmeler-yer-aldi/4166727": 1797920432.790096,
@@ -2502,7 +2514,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 133,
+"sayi": 134,
 "tarih": "2026-12-22"
 },
 "hatalar": {

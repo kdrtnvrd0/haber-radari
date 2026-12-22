@@ -1620,6 +1620,23 @@
 "ozgur"
 ],
 1797949234.6385026
+],
+[
+[
+"778",
+"anlas",
+"dolar",
+"holla",
+"imzal",
+"israi",
+"merke",
+"milyo",
+"nebiu",
+"sirke",
+"yapay",
+"zeka"
+],
+1797951662.098911
 ]
 ],
 "gorulen": {
@@ -1782,6 +1799,7 @@
 "https://dogruhaber.com.tr/suriyede-10-yildan-fazla-hizmet-disi-olan-petrol-boru-onarildi": 1797933034.638701,
 "https://dogruhaber.com.tr/sutun-kaynarken-tasmasina-ragmen-suyun-tasmamasinin-sebebi-nedir": 1797932436.7154896,
 "https://dogruhaber.com.tr/tarimsal-girdi-maliyetleri-ekimde-yuzde-3443-artti": 1797924667.3254128,
+"https://dogruhaber.com.tr/tomruk-cektigi-sirada-kopan-celik-halatin-carptigi-orman-iscisi-oldu": 1797951662.098911,
 "https://dogruhaber.com.tr/tramvay-hattinda-seferler-gecikmeli-yapiliyor": 1797921651.944782,
 "https://dogruhaber.com.tr/trump-ile-eisenkot-gorusecek-masada-hangi-konular-var": 1797877849.591765,
 "https://dogruhaber.com.tr/trumpin-keyfi-isim-degisikligi-yargi-onunde-dava-acildi": 1797859660.1964889,
@@ -1827,6 +1845,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/goksur-gece-dikey-atis-testini-basariyla-tamamladi/4166706": 1797919255.9412968,
 "https://www.aa.com.tr/tr/bilim-teknoloji/hidrojenli-yerli-kamyonda-hedef-tek-dolumla-800-kilometre/4165630": 1797866203.8803167,
 "https://www.aa.com.tr/tr/bilim-teknoloji/ifo-almanya-dijitallesmede-geride-kaliyor/4167262": 1797940859.5589273,
+"https://www.aa.com.tr/tr/bilim-teknoloji/israil-hollanda-merkezli-yapay-zeka-sirketi-nebius-ile-778-milyon-dolarlik-anlasma-imzaladi/4167523": 1797951662.098911,
 "https://www.aa.com.tr/tr/bilim-teknoloji/mebin-yapay-zeka-uygulamalari-etik-beyan-sistemi-oecd-platformunda-ornek-gosterildi/4165748": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/milli-fuze-sungura-avrupa-yolu-gorundu-/4166570": 1797886860.4432766,
 "https://www.aa.com.tr/tr/bilim-teknoloji/nadir-hastalik-arastirmalarinda-hasta-temsilcilerine-de-danisilacak/4166908": 1797927632.9457364,
@@ -2765,6 +2784,7 @@
 "https://www.trthaber.com/haber/gundem/gazeteci-hrant-dinkin-oldurulmesiyle-ilgili-yeni-sorusturma-967345.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/gundem/hakemler-dosyasi-sorusturmasinda-2-kisi-tutuklandi-967382.html": 1797888648.200635,
 "https://www.trthaber.com/haber/gundem/ibb-yolsuzluk-davasinda-1234-sayfalik-mutalaa-967375.html": 1797880248.8637545,
+"https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-dijital-cagda-demokrasinin-guvenligi-panelinde-konustu-967493.html": 1797951662.098911,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-sarikamis-sehitlerini-andi-967468.html": 1797934835.1377354,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-coken-binada-hayatini-kaybeden-kisi-icin-bassagligi-mesaji-967450.html": 1797928247.3214903,
 "https://www.trthaber.com/haber/gundem/iletisim-baskanliginin-egitim-programi-9-bin-700u-askin-kamu-calisanina-ulasti-967361.html": 1797868896.246684,
@@ -2772,6 +2792,7 @@
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-semasi-cikarildi-967432.html": 1797924667.3254128,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-uc-asamali-hedef-degerlendirmesi-967464.html": 1797932436.7154896,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-1234-sayfalik-mutalaa-967375.html": 1797880832.1801152,
+"https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-savcilik-mutalaasindan-jammer-ve-kamera-detayi-967507.html": 1797951662.098911,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-yeni-gozalti-967416.html": 1797920432.790096,
 "https://www.trthaber.com/haber/gundem/imamoglu-davasi-mutalaasinda-beylikduzundeki-rusvet-eylemleri-anlatildi-967472.html": 1797935017.3534849,
 "https://www.trthaber.com/haber/gundem/imamoglu-davasi-mutalaasinda-para-kulelerine-iliskin-sahte-bagis-makbuzlarinin-temin-edildigi-belirtildi-967498.html": 1797946250.485013,
@@ -2859,7 +2880,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 168,
+"sayi": 169,
 "tarih": "2026-12-22"
 },
 "hatalar": {

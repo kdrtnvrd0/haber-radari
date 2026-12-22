@@ -31,6 +31,7 @@ jobs:
       - name: Kaynaklari tara
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          CEVIRI_EPOSTA: ${{ secrets.CEVIRI_EPOSTA }}
         run: python radar.py
 
       - name: Gonderilenler listesini kaydet

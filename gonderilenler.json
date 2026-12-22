@@ -1370,6 +1370,23 @@
 "umut"
 ],
 1797941433.5712268
+],
+[
+[
+"alind",
+"belci",
+"daki",
+"dalga",
+"egiti",
+"hedef",
+"kez",
+"saldi",
+"siber",
+"signp",
+"sirke",
+"tekno"
+],
+1797941858.3632174
 ]
 ],
 "gorulen": {
@@ -1604,6 +1621,7 @@
 "https://www.aa.com.tr/tr/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi/4166504": 1797882657.1961024,
 "https://www.aa.com.tr/tr/dunya/bangladeste-hakkinda-idam-karari-bulunan-eski-basbakan-hasinadan-geri-donus-icin-yeni-tarih/4166821": 1797926470.778462,
 "https://www.aa.com.tr/tr/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu/4165781": 1797849256.0348988,
+"https://www.aa.com.tr/tr/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi/4167291": 1797941858.3632174,
 "https://www.aa.com.tr/tr/dunya/beyrut-limani-patlamasi-iddianamesi-hazirlandi-eski-cumhurbaskani-avnin-dosyasi-meclise-sevk-edilecek/4166240": 1797868896.246684,
 "https://www.aa.com.tr/tr/dunya/blair-ve-netanyahunun-israil-yanlisi-ellison-ailesini-cbs-ve-cnni-satin-almaya-tesvik-ettigi-iddiasi/4166789": 1797924667.3254128,
 "https://www.aa.com.tr/tr/dunya/bm-den-guney-sudan-in-3-bolgesinde-mart-2027-ye-kadar-kitlik-beklendigi-uyarisi/4166242": 1797868896.246684,
@@ -2241,6 +2259,7 @@
 "https://www.milatgazetesi.com/turistik-dogu-ekspresine-bahar-mujdesi": 1797855254.6407743,
 "https://www.milatgazetesi.com/turk-savunma-sanayisinin-gucu-avrupa-yolunda": 1797888648.200635,
 "https://www.milatgazetesi.com/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi": 1797849256.0348988,
+"https://www.milatgazetesi.com/turkiye-gazzeli-9-aylik-emele-umut-oldu": 1797941858.3632174,
 "https://www.milatgazetesi.com/turkiyede-nufusun-225i-genclerden-olusuyor": 1797926470.778462,
 "https://www.milatgazetesi.com/turkiyeden-husilerin-saldirilarina-tepki": 1797935446.2333694,
 "https://www.milatgazetesi.com/turkiyenin-ilk-proton-tedavi-cihazi-2027de-hizmet-verecek": 1797849256.0348988,
@@ -2280,6 +2299,7 @@
 "https://www.trthaber.com/haber/dunya/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi-967337.html": 1797855254.6407743,
 "https://www.trthaber.com/haber/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi-967379.html": 1797886256.0392919,
 "https://www.trthaber.com/haber/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu-967325.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi-967486.html": 1797941858.3632174,
 "https://www.trthaber.com/haber/dunya/beyrut-limani-patlamasi-sorusturmasinda-eski-ordu-komutani-dahil-10-kisi-hakkinda-tutuklama-karari-967339.html": 1797855254.6407743,
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-demansi-durdurabilecek-igneyi-buyuk-bir-ilerleme-olarak-nitelendirdi-967410.html": 1797917443.3017192,
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-havadaki-karbondioksitten-geri-donusturulebilir-plastik-uretmeyi-basardi-967440.html": 1797926470.778462,
@@ -2482,7 +2502,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 132,
+"sayi": 133,
 "tarih": "2026-12-22"
 },
 "hatalar": {

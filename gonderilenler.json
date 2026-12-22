@@ -1637,6 +1637,20 @@
 "zeka"
 ],
 1797951662.098911
+],
+[
+[
+"abd",
+"bakan",
+"cagri",
+"ifade",
+"iran",
+"konus",
+"savun",
+"senat",
+"verme"
+],
+1797952834.2365382
 ]
 ],
 "gorulen": {
@@ -1865,6 +1879,7 @@
 "https://www.aa.com.tr/tr/dunya/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi/4166759": 1797923455.923148,
 "https://www.aa.com.tr/tr/dunya/abd-ordusu-kuba-civarinda-askeri-tatbikat-yapti/4166974": 1797929432.576498,
 "https://www.aa.com.tr/tr/dunya/abd-rusya-ve-cinin-etkili-oldugu-orta-asyada-ekonomik-varligini-guclendirmeyi-hedefliyor/4165628": 1797849256.0348988,
+"https://www.aa.com.tr/tr/dunya/abd-savunma-bakani-senatoda-iran-konusunda-ifade-vermeye-cagrildi/4167556": 1797952834.2365382,
 "https://www.aa.com.tr/tr/dunya/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661": 1797899446.313675,
 "https://www.aa.com.tr/tr/dunya/abdde-doktora-programini-daha-secici-gosteren-universite-24-6-milyon-dolar-tazminat-odeyecek/4167146": 1797937260.6811373,
 "https://www.aa.com.tr/tr/dunya/abdde-firtina-yaklasik-275-bin-haneyi-elektriksiz-birakti/4166941": 1797928247.3214903,
@@ -2066,6 +2081,7 @@
 "https://www.aa.com.tr/tr/gundem/anadolu-universitesi-onculugunde-somalide-uzaktan-egitim-altyapisi-kurulacak/4165828": 1797855254.6407743,
 "https://www.aa.com.tr/tr/gundem/ankarada-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi/4166881": 1797926470.778462,
 "https://www.aa.com.tr/tr/gundem/ankarada-yeni-nesil-suc-orgutu-sorusturmasinda-24-gozalti/4166722": 1797920432.790096,
+"https://www.aa.com.tr/tr/gundem/antalyada-9-esenlik-merkezi-faaliyete-gecti/4167540": 1797952834.2365382,
 "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonunun-ucuncu-toplantisi-bugun-yapilacak/4167122": 1797935446.2333694,
 "https://www.aa.com.tr/tr/gundem/aym-baskani-kadir-ozkaya-gorevini-muhterem-inceye-devretti/4166245": 1797870032.6833937,
 "https://www.aa.com.tr/tr/gundem/bagcilarda-goztepe-millet-bahcesi-hizmete-acildi/4166970": 1797937830.8939507,
@@ -2267,6 +2283,7 @@
 "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link": 1797944457.9929552,
 "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death": 1797934250.5227268,
 "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season": 1797942649.503498,
+"https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales": 1797952834.2365382,
 "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international": 1797939046.9772284,
 "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback": 1797880248.8637545,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach": 1797891049.2046056,
@@ -2296,6 +2313,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters": 1797951034.4840982,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues": 1797917171.5093467,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump": 1797907235.3573947,
+"https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast": 1797952834.2365382,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian": 1797948056.1278672,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island": 1797942649.503498,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition": 1797913231.6777344,
@@ -2820,6 +2838,7 @@
 "https://www.trthaber.com/haber/savunma/en-uzun-geceyi-goksur-aydinlatti-967418.html": 1797922234.8024251,
 "https://www.trthaber.com/haber/savunma/slovakya-turkiyeden-40-hava-savunma-sistemi-almayi-planliyor-967380.html": 1797886860.4432766,
 "https://www.trthaber.com/haber/savunma/ssb-adina-12-alanda-yurt-disi-yuksek-lisans-bursu-verilecek-967320.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/savunma/turkiye-ve-suudi-arabistan-savunmada-is-birligini-guclendiriyor-967513.html": 1797952834.2365382,
 "https://www.trthaber.com/haber/spor/tffde-19-haziranda-genel-kurul-yapilacak-967487.html": 1797946703.2497122,
 "https://www.trthaber.com/haber/spor/trabzonsporda-puan-kayiplari-surdu-967385.html": 1797897035.4211862,
 "https://www.trthaber.com/haber/trt-akademi/isaret-dili-ile-iletisim-kurmak-isteyenlere-egitim-firsati-967448.html": 1797928247.3214903,
@@ -2885,7 +2904,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 170,
+"sayi": 171,
 "tarih": "2026-12-22"
 },
 "hatalar": {

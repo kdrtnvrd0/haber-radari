@@ -2035,6 +2035,17 @@
 "sarsi"
 ],
 1797975048.2049596
+],
+[
+[
+"gazet",
+"karar",
+"resmi",
+"secme",
+"uyeli",
+"yok"
+],
+1797975649.6022286
 ]
 ],
 "gorulen": {
@@ -2614,6 +2625,7 @@
 "https://www.aa.com.tr/tr/gundem/vanda-depremlerden-etkilenenler-kamu-misafirhanelerinde-agirlaniyor/4166846": 1797928832.9539974,
 "https://www.aa.com.tr/tr/gundem/yardim-malzemeleri-tasiyan-iyilik-treninin-26ncisi-afganistana-hareket-etti/4167531": 1797953460.455079,
 "https://www.aa.com.tr/tr/gundem/yeni-sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzuruma-ulasti/4167474": 1797949234.6385026,
+"https://www.aa.com.tr/tr/gundem/yok-uyeliklerine-secme-karari-resmi-gazetede/4167881": 1797975649.6022286,
 "https://www.aa.com.tr/tr/kultur/1-uluslararasi-filistin-filmleri-festivali-basladi/4165804": 1797922234.8024251,
 "https://www.aa.com.tr/tr/kultur/anadolunun-kadim-sehirlerinden-konyada-tarihten-kulture-uzanan-gezi-rotalari-ziyaretcilerini-bekliyor/4167095": 1797933674.4303546,
 "https://www.aa.com.tr/tr/kultur/bakan-ersoy-hedefimiz-antalya-nin-yaz-aylarindaki-turizm-hareketliligini-yilin-diger-aylarina-da-tasiyabilmek/4167131": 1797938244.1065006,
@@ -2967,6 +2979,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-says-targeted-killings-will-continue-even-if-board-peace": 1797966636.9154356,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-we-will-not-allow-iran-have-nuclear-weapon": 1797871236.2816405,
 "https://www.middleeasteye.net/live-blog/live-blog-update/foreign-ministers-iran-and-pakistan-discuss-bilateral-regional-issues": 1797849256.0348988,
+"https://www.middleeasteye.net/live-blog/live-blog-update/former-lebanese-prime-minister-and-president-among-those-indicted-over": 1797975649.6022286,
 "https://www.middleeasteye.net/live-blog/live-blog-update/frances-barrot-says-enters-gaza-briefly-first-foreign-minister-war": 1797852121.7623222,
 "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-rejects-french-fms-claim-israeli-blockade-has-been-lifted": 1797961235.683535,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-eisenkot-violating-gaza-board-peace-commitments": 1797849256.0348988,
@@ -2984,6 +2997,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-denies-gaza-blockade-breached-after-french-foreign-minister": 1797855254.6407743,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-eisenkot-spoke-egypts-sisi-dismantling-hamas-capacities": 1797852121.7623222,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-including-child-gaza": 1797870647.559329,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost": 1797975649.6022286,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-airstrike-kills-two-wounds-several-others-gaza": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-government-approves-framework-establishing-ultra-orthodox-army": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-kills-child-during-raid-tubas": 1797972032.6123636,
@@ -3394,6 +3408,7 @@
 "https://www.trthaber.com/haber/gundem/msb-dondurucu-soguga-karsi-yureklerindeki-vatan-sevgisiyle-yuruyen-kahramanlarimizi-unutmadik-unutmayacagiz-967474.html": 1797936653.9767356,
 "https://www.trthaber.com/haber/gundem/msb-rum-teror-orgutu-eokanin-katlettigi-kibris-turklerini-andi-967307.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/ozgur-ozel-ve-3-milletvekiline-ait-dokunulmazlik-dosyalari-mecliste-967508.html": 1797949234.6385026,
+"https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html": 1797975649.6022286,
 "https://www.trthaber.com/haber/gundem/tffde-19-haziranda-genel-kurul-yapilacak-967487.html": 1797942649.503498,
 "https://www.trthaber.com/haber/gundem/tugva-genel-baskani-ibrahim-besinciden-gazze-yuruyusune-davet-967346.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/gundem/turistik-dogu-ekspresine-bahar-mujdesi-967340.html": 1797855254.6407743,
@@ -3483,7 +3498,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 5,
+"sayi": 7,
 "tarih": "2026-12-23"
 },
 "hatalar": {

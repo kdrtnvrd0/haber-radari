@@ -1710,6 +1710,7 @@
 "https://dogruhaber.com.tr/aile-ve-genclik-fonu-ile-bu-ay-ne-kadar-odeme-yapildi": 1797849256.0348988,
 "https://dogruhaber.com.tr/aliyev-yonetiminin-hedefindeki-gazeteci-olu-bulundu": 1797939633.9931114,
 "https://dogruhaber.com.tr/almanyada-bir-havalimani-iflas-etti": 1797916233.6754105,
+"https://dogruhaber.com.tr/almanyada-yeni-dogan-bebeklere-en-cok-muhammed-ismi-verildi": 1797956788.2660012,
 "https://dogruhaber.com.tr/almanyanin-3-sehrinde-en-populer-isim-muhammed-oldu": 1797956437.4503813,
 "https://dogruhaber.com.tr/altin-6-bin-liranin-altina-geriledi": 1797922234.8024251,
 "https://dogruhaber.com.tr/altin-fiyatlarinda-son-durum-66": 1797863037.5988955,
@@ -2363,6 +2364,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran": 1797942649.503498,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters": 1797951034.4840982,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues": 1797917171.5093467,
+"https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer": 1797956788.2660012,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump": 1797907235.3573947,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza": 1797955838.7308626,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast": 1797952834.2365382,
@@ -2520,6 +2522,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-saudi-arabias-jazan-port-and-energy-facilities": 1797946250.485013,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-bans-sale-gta-6-over-violence-and-nudity-gaming-regulator-says": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-purse-uae-un-security-council-over-role-us-war": 1797877849.591765,
+"https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-attack-killed-iranians-iraq-will-not-go-unanswered": 1797956788.2660012,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-consul-three-iranians-dead-car-explosion-iraq": 1797882031.5717735,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-military-chief-warns-greater-risk-us-troops-if-war-resumes": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister": 1797849256.0348988,
@@ -2718,6 +2721,7 @@
 "https://www.trthaber.com/haber/dunya/ab-made-in-eu-icin-yine-uzlasamadi-967330.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/abd-9-kisinin-vizesini-cin-ile-isbirligi-yaptigi-gerekcesiyle-iptal-etti-967387.html": 1797900033.5704305,
 "https://www.trthaber.com/haber/dunya/abd-basini-sam-altman-kiyamet-siginagi-iceren-30-milyon-dolarlik-yerleske-insa-ediyor-967463.html": 1797932436.7154896,
+"https://www.trthaber.com/haber/dunya/abd-federal-ticaret-komisyonu-cocuk-guvenligi-ve-gizlilik-ihlali-iddiasiyla-robloxa-dava-acti-967518.html": 1797956788.2660012,
 "https://www.trthaber.com/haber/dunya/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi-967431.html": 1797925232.9645345,
 "https://www.trthaber.com/haber/dunya/abd-kongresi-yapay-zeka-ciplerine-yonelik-ihracat-kisitlamalarini-onayladi-967395.html": 1797912068.3544185,
 "https://www.trthaber.com/haber/dunya/abd-ordusu-kuba-civarinda-askeri-tatbikat-yapti-967452.html": 1797928832.9539974,
@@ -2968,7 +2972,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 177,
+"sayi": 178,
 "tarih": "2026-12-22"
 },
 "hatalar": {

@@ -1699,6 +1699,32 @@
 "yapil"
 ],
 1797957636.5482373
+],
+[
+[
+"eisen",
+"iran",
+"netan",
+"one",
+"oneri",
+"redde",
+"saldi",
+"surdu",
+"yonel"
+],
+1797958234.0433946
+],
+[
+[
+"ayagi",
+"gence",
+"kaybe",
+"kazad",
+"nakli",
+"parma",
+"yapil"
+],
+1797958234.0433946
 ]
 ],
 "gorulen": {
@@ -2042,6 +2068,7 @@
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-gosterileri-turizm-sektorunu-olumsuz-etkiledi/4166671": 1797902435.1841745,
 "https://www.aa.com.tr/tr/dunya/macrondan-trump-eisenkot-gorusmesi-oncesi-iran-ile-savasin-degil-barisin-cozum-olacagi-mesaji/4167375": 1797946250.485013,
 "https://www.aa.com.tr/tr/dunya/malezyada-koalisyon-ortaginin-cekildigi-enver-ibrahim-hukumeti-5-yillik-gorev-suresini-tamamlayacak/4167135": 1797936032.156891,
+"https://www.aa.com.tr/tr/dunya/netanyahu-irana-yonelik-saldiri-onerisinin-eisenkot-tarafindan-reddedildigini-one-surdu/4167638": 1797958234.0433946,
 "https://www.aa.com.tr/tr/dunya/nvidia-ceosu-huang-calisanlarinin-guvenini-yeniden-kazanmak-icin-calisacagini-belirtti-/4166675": 1797907235.3573947,
 "https://www.aa.com.tr/tr/dunya/nyt-nepal-hukumeti-sel-felaketinin-ardindan-dis-yardim-alma-konusunda-gecikti/4165790": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/pakistan-basbakani-serif-nukleer-guc-olmalarinin-en-onemli-basarilarindan-biri-oldugunu-soyledi/4167147": 1797937260.6811373,
@@ -2331,6 +2358,7 @@
 "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira": 1797907235.3573947,
 "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs": 1797947436.773767,
 "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know": 1797927055.594863,
+"https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know": 1797958234.0433946,
 "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets": 1797917171.5093467,
 "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty": 1797911444.6098137,
 "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks": 1797918035.5928068,
@@ -2717,6 +2745,7 @@
 "https://www.milatgazetesi.com/turk-savunma-sanayisinin-gucu-avrupa-yolunda": 1797888648.200635,
 "https://www.milatgazetesi.com/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi": 1797849256.0348988,
 "https://www.milatgazetesi.com/turkiye-gazzeli-9-aylik-emele-umut-oldu": 1797941858.3632174,
+"https://www.milatgazetesi.com/turkiye-ile-turkmenistan-arasinda-isbirligi": 1797958234.0433946,
 "https://www.milatgazetesi.com/turkiyede-nufusun-225i-genclerden-olusuyor": 1797926470.778462,
 "https://www.milatgazetesi.com/turkiyeden-husilerin-saldirilarina-tepki": 1797935446.2333694,
 "https://www.milatgazetesi.com/turkiyenin-ilk-proton-tedavi-cihazi-2027de-hizmet-verecek": 1797849256.0348988,
@@ -2956,6 +2985,7 @@
 "https://www.trthaber.com/haber/turkiye/istanbulda-organ-ve-doku-ticareti-operasyonu-8-gozalti-967489.html": 1797943232.615264,
 "https://www.trthaber.com/haber/turkiye/istanbulda-park-halindeki-hafif-ticari-aracta-patlama-967384.html": 1797889834.223738,
 "https://www.trthaber.com/haber/turkiye/istanbulda-teror-orgutu-dhkpcye-yonelik-operasyonda-16-kisi-yakalandi-967500.html": 1797946703.2497122,
+"https://www.trthaber.com/haber/turkiye/kazada-parmaklarini-kaybeden-gence-ayagindan-parmak-nakli-yapildi-967519.html": 1797958234.0433946,
 "https://www.trthaber.com/haber/turkiye/kisisel-verileri-panel-sistemiyle-ele-gecirdigi-belirlenen-20-supheli-yakalandi-967415.html": 1797920432.790096,
 "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-genel-mudurlugu-12-daimi-isci-alacak-967287.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/konyada-5-katli-bina-coktu-967381.html": 1797887432.996279,
@@ -2991,7 +3021,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 179,
+"sayi": 182,
 "tarih": "2026-12-22"
 },
 "hatalar": {

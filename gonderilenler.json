@@ -1269,6 +1269,43 @@
 "yemen"
 ],
 1797938434.4548833
+],
+[
+[
+"bati",
+"duzen",
+"filis",
+"gasbe",
+"israi",
+"saldi",
+"seria",
+"topra",
+"yaral"
+],
+1797939046.9772284
+],
+[
+[
+"asker",
+"beyru",
+"eski",
+"guven",
+"liman",
+"patla",
+"tutuk",
+"yetki"
+],
+1797939046.9772284
+],
+[
+[
+"cocuk",
+"diyar",
+"gazze",
+"oldul",
+"sefer"
+],
+1797939046.9772284
 ]
 ],
 "gorulen": {
@@ -1302,12 +1339,14 @@
 "https://dogruhaber.com.tr/bakan-ciftciden-vandaki-depreme-iliskin-son-durum-aciklamasi": 1797870647.559329,
 "https://dogruhaber.com.tr/bakan-goktastan-konyadaki-bina-cokmesine-iliskin-aciklama": 1797924032.8867896,
 "https://dogruhaber.com.tr/bakan-isikhandan-sendikalara-asgari-ucret-ziyareti": 1797849256.0348988,
+"https://dogruhaber.com.tr/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir": 1797939046.9772284,
 "https://dogruhaber.com.tr/bakan-kurumdan-vandaki-depremler-sonrasi-hasar-tespit-aciklamasi": 1797863037.5988955,
 "https://dogruhaber.com.tr/bakan-uraloglundan-3-sehre-mujde-iki-havalimani-daha-yapiliyor": 1797916233.6754105,
 "https://dogruhaber.com.tr/bakanlik-8-bin-939-surekli-isci-alacak-basvurular-basladi": 1797913607.9556866,
 "https://dogruhaber.com.tr/balik-tezgahlarinda-fiyatlar-ne-durumda": 1797852121.7623222,
 "https://dogruhaber.com.tr/bangladeste-siber-saldiri-alarmi-cok-sayida-banka-dijital-hizmetlerini-kisitladi": 1797883095.3096087,
 "https://dogruhaber.com.tr/belcikada-erken-secim-icin-anayasal-surec-basladi": 1797876632.6021574,
+"https://dogruhaber.com.tr/beyrut-limani-patlamasinda-9-eski-guvenlik-ve-askeri-yetkili-tutuklandi": 1797939046.9772284,
 "https://dogruhaber.com.tr/bilal-erdogandan-1-ocak-cagrisi-galata-koprusunde-gazze-icin-bulusalim": 1797849256.0348988,
 "https://dogruhaber.com.tr/cay-nedeniyle-cikan-tartismada-bir-kisiyi-olduren-zanli-tutuklandi": 1797849256.0348988,
 "https://dogruhaber.com.tr/cem-kucuk-ve-tahir-sarikaya-tahliye-edildi": 1797931409.8725407,
@@ -1319,6 +1358,7 @@
 "https://dogruhaber.com.tr/cumhurbaskanligi-kabinesi-toplandi-masada-hangi-basliklar-var-2": 1797863037.5988955,
 "https://dogruhaber.com.tr/deprem-bolgesine-10-milyon-liralik-kaynak": 1797855254.6407743,
 "https://dogruhaber.com.tr/deprem-bolgesine-konteyner-sevkiyati-basladi": 1797866203.8803167,
+"https://dogruhaber.com.tr/diyarbakirli-cocuklar-gazze-icin-seferber-oldular": 1797939046.9772284,
 "https://dogruhaber.com.tr/dolar-ve-euro-bugun-ne-kadar-5": 1797919255.9412968,
 "https://dogruhaber.com.tr/emekliler-icin-60-30-10-hesaplamasi-uzman-ozgur-erdursun-detayli-sekilde-hesapladi-en-dusuk-emekli-maasi-ne-kadar-tutacak": 1797931845.8670046,
 "https://dogruhaber.com.tr/epilepsi-nobetinde-bilincsiz-mudahaleler-tehlike-olusturuyor": 1797879050.3105593,
@@ -1481,6 +1521,7 @@
 "https://www.aa.com.tr/tr/dunya/abdnin-bm-daimi-temsilcisi-waltz-irani-bolgeyi-onlarca-yildir-etkisi-altina-alan-kansere-benzetti/4166105": 1797863037.5988955,
 "https://www.aa.com.tr/tr/dunya/abnin-dusunce-kurulusu-turkiyenin-afrika-orta-dogu-ve-korfezdeki-stratejik-gucunu-vurguladi/4165637": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/alman-rheinmetall-isvicre-ordusuna-skyranger-35-hava-savunma-sistemi-tedarik-edecek/4167145": 1797937260.6811373,
+"https://www.aa.com.tr/tr/dunya/almanya-basbakani-merz-afd-nin-geri-goc-planlarini-etnik-temizlik-olarak-nitelendirdi/4167227": 1797939046.9772284,
 "https://www.aa.com.tr/tr/dunya/almanyada-deutsche-telekomdan-yapay-zeka-gigafabrikasi-kurma-plani/4166192": 1797866203.8803167,
 "https://www.aa.com.tr/tr/dunya/almanyada-yaz-aylarindaki-kuraklik-ve-asiri-sicaklar-nedeniyle-elma-rekoltesi-dustu/4165696": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/almanyanin-kamu-borcu-ucuncu-ceyrekte-2-trilyon-807-1-milyar-avroya-cikti/4166979": 1797932436.7154896,
@@ -1508,6 +1549,7 @@
 "https://www.aa.com.tr/tr/dunya/eski-israil-savunma-bakani-yaalondan-netanyahunun-kiskirticilik-suclamasiyla-tutuklanmasi-cagrisi/4165830": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/f-35-alimi-abd-ile-belcika-arasinda-egemenlik-tartismasina-yol-acti/4167216": 1797938434.4548833,
 "https://www.aa.com.tr/tr/dunya/filistin-israilin-vergi-gelirlerini-alikoydugu-filistin-yonetiminin-kamu-borcu-17-milyar-dolara-ulasti/4166251": 1797868896.246684,
+"https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-duzenledikleri-saldirilarla-4-filistinliyi-yaraladi/4167220": 1797939046.9772284,
 "https://www.aa.com.tr/tr/dunya/fransada-hayat-pahaliligina-karsi-gosterilerde-448-kisi-gozaltina-alindi/4113752": 1797937830.8939507,
 "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi/4166999": 1797931409.8725407,
 "https://www.aa.com.tr/tr/dunya/gkry-buyuk-abd-ucaklari-icin-baf-hava-ussunu-genisletecek/4167114": 1797935446.2333694,
@@ -1599,6 +1641,7 @@
 "https://www.aa.com.tr/tr/ekonomi/almanyada-zorlu-ekonomik-kosullarin-etkisiyle-ikinci-el-pazarinin-20-milyar-avroya-ulasmasi-bekleniyor/4165782": 1797849256.0348988,
 "https://www.aa.com.tr/tr/ekonomi/arnavutlukta-turk-yatirimcilar-icin-enerji-lojistik-ve-turizm-one-cikiyor/4166924": 1797929432.576498,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir/4167065": 1797934250.5227268,
+"https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek/4167221": 1797939046.9772284,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4166770": 1797922861.111707,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4166237": 1797868896.246684,
 "https://www.aa.com.tr/tr/ekonomi/bundesbank-cin-rekabeti-alman-ihracatini-onemli-olcude-yavaslatiyor/4166075": 1797859660.1964889,
@@ -1686,6 +1729,7 @@
 "https://www.aa.com.tr/tr/gundem/msb-sarikamis-sehitlerini-andi/4167184": 1797937260.6811373,
 "https://www.aa.com.tr/tr/gundem/rizede-heyelanin-meydana-geldigi-bolgede-riskli-kayalar-temizleniyor/4165890": 1797855254.6407743,
 "https://www.aa.com.tr/tr/gundem/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak/4166664": 1797900033.5704305,
+"https://www.aa.com.tr/tr/gundem/sapanca-golunde-su-samurlari-goruntulendi/4166983": 1797939046.9772284,
 "https://www.aa.com.tr/tr/gundem/sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincana-ulasti/4166877": 1797927632.9457364,
 "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816": 1797849256.0348988,
 "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-tbmmnin-yeni-bir-anayasa-yapma-konusunda-muktedir-oldugu-kanaatindeyim/4165914": 1797855254.6407743,
@@ -1812,6 +1856,7 @@
 "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket": 1797852121.7623222,
 "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win": 1797849256.0348988,
 "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death": 1797934250.5227268,
+"https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international": 1797939046.9772284,
 "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback": 1797880248.8637545,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach": 1797891049.2046056,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever": 1797849256.0348988,
@@ -2091,6 +2136,7 @@
 "https://www.milatgazetesi.com/istanbulda-kasim-yagislari-onceki-yila-gore-yuzde-136-artti": 1797927632.9457364,
 "https://www.milatgazetesi.com/katil-israil-gazzede-bir-cocugu-daha-oldurdu": 1797849256.0348988,
 "https://www.milatgazetesi.com/kilicdaroglundan-ahmet-turke-ziyaret": 1797855254.6407743,
+"https://www.milatgazetesi.com/kirli-hava-ozellikle-cocuklar-ve-yaslilar-icin-tehdit-olusturuyor": 1797939046.9772284,
 "https://www.milatgazetesi.com/kocaelispor-trabzonsporu-maglup-etti": 1797879657.5404887,
 "https://www.milatgazetesi.com/konyada-5-katli-bina-coktu": 1797887432.996279,
 "https://www.milatgazetesi.com/konyadaki-facianin-tanigi-o-anlari-anlatti-mahser-yeri-gibiydi": 1797928832.9539974,
@@ -2146,6 +2192,7 @@
 "https://www.trthaber.com/haber/dunya/abdde-kongre-uyeleri-katil-israile-7-milyar-dolarlik-saldiri-silahlari-satis-planina-karsi-cikiyor-967296.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/abdde-olum-ve-savas-uzerine-bahse-yasak-geliyor-967397.html": 1797912634.959313,
 "https://www.trthaber.com/haber/dunya/abdde-yuz-binlerce-kisi-elektriksiz-kaldi-kis-firtinasi-noel-seyahatlerini-tehdit-ediyor-967405.html": 1797916835.9430797,
+"https://www.trthaber.com/haber/dunya/almanya-basbakani-merz-afdnin-geri-goc-planlarini-etnik-temizlik-olarak-nitelendirdi-967480.html": 1797939046.9772284,
 "https://www.trthaber.com/haber/dunya/anthropic-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-okullarda-degerlendirme-yonteminin-degistirilmesini-onerdi-967328.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/anthropicin-engel-karariyla-gundem-olan-buyuk-dil-modelleri-insan-dilini-taklit-icin-egitiliyor-967321.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/avengers-doomsday-kotu-elestirilere-ragmen-gise-rekoru-kirdi-967282.html": 1797849256.0348988,
@@ -2236,6 +2283,7 @@
 "https://www.trthaber.com/haber/ekonomi/fed-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak-967388.html": 1797900033.5704305,
 "https://www.trthaber.com/haber/ekonomi/ihtiyac-sahibi-cocuklar-icin-241-milyar-liralik-sosyal-ve-ekonomik-destek-odemesi-967309.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/isikhan-asgari-ucret-tespit-komisyonunun-yapisina-iliskin-calistay-duzenleyecegiz-967333.html": 1797852121.7623222,
+"https://www.trthaber.com/haber/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti-967479.html": 1797939046.9772284,
 "https://www.trthaber.com/haber/ekonomi/kozmetik-urunlerde-her-derde-deva-tanitimina-izin-yok-967308.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri-967317.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti-967310.html": 1797849256.0348988,
@@ -2349,7 +2397,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 122,
+"sayi": 125,
 "tarih": "2026-12-22"
 },
 "hatalar": {

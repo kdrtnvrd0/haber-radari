@@ -2,39 +2,6 @@
 "basliklar": [
 [
 [
-"aract",
-"hafif",
-"halin",
-"istan",
-"park",
-"patla",
-"ticar"
-],
-1797889834.223738
-],
-[
-[
-"anaya",
-"cumhu",
-"erdog",
-"metin",
-"mille",
-"olmal",
-"yazdi"
-],
-1797890452.868014
-],
-[
-[
-"bangl",
-"banka",
-"saldi",
-"siber"
-],
-1797890452.868014
-],
-[
-[
 "bina",
 "coktu",
 "hayat",
@@ -2429,6 +2396,7 @@
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi/4167854": 1797973254.9504426,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi/4166806": 1797925232.9645345,
 "https://www.aa.com.tr/tr/dunya/ispanyol-aktor-javier-bardem-netanyahunun-insanliga-karsi-suclardan-yargilanmasi-cagrisinda-bulundu/4166576": 1797886860.4432766,
+"https://www.aa.com.tr/tr/dunya/israil-askerleri-isgal-altindaki-bati-seriaya-duzenledigi-baskinda-bir-cocugu-oldurdu/4167874": 1797976855.7607806,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-abd-baskani-trump-ile-gorusmek-uzere-floridaya-gitti/4166761": 1797922861.111707,
 "https://www.aa.com.tr/tr/dunya/israil-basini-fransa-ve-israil-irana-karsi-ortak-gorev-gucu-kurulmasi-konusunda-mutabik-kaldi/4165811": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/israil-basini-genelkurmay-baskani-netanyahunun-irana-saldiri-hazirligi-talimatina-karsi-cikti-/4166777": 1797924032.8867896,
@@ -2483,9 +2451,11 @@
 "https://www.aa.com.tr/tr/dunya/tahranda-suikasta-ugrayan-bilim-insaninin-iranin-kimyasal-silah-projesini-yuruttugu-iddia-edildi/4166818": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/trump-beyaz-saray-iletisim-direktorlugune-jarrod-ageni-atadi/4167812": 1797970756.9610755,
 "https://www.aa.com.tr/tr/dunya/trump-demokratlarin-2027-ulusal-savunma-yetkilendirme-yasasini-engelleyerek-irana-umut-verdigini-savundu/4166233": 1797868896.246684,
+"https://www.aa.com.tr/tr/dunya/trumpa-gore-netanyahu-eisenkot-hukumetini-sabote-etmeye-calisiyor-/4167875": 1797976855.7607806,
 "https://www.aa.com.tr/tr/dunya/turkiye-gurcistan-ve-azerbaycan-parlamentolari-11-dis-iliskiler-komiteleri-uclu-toplantisi-duzenlendi-/4167379": 1797946250.485013,
 "https://www.aa.com.tr/tr/dunya/ukmto-irakin-guneyindeki-el-fav-kenti-aciklarinda-bir-petrol-tankeri-vuruldu-/4166744": 1797922234.8024251,
 "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-bir-tanker-bilinmeyen-bir-muhimmatla-vuruldu/4166003": 1797859660.1964889,
+"https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-deniz-guvenligi-olayi-meydana-geldi/4167903": 1797976855.7607806,
 "https://www.aa.com.tr/tr/dunya/ukraynanin-londra-buyukelcisinin-zelenskiy-ile-gergin-iliskileri-nedeniyle-istifasini-sundugu-belirtildi/4165808": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/washington-eyaletinde-kar-yagisi-yaklasik-400-bin-ev-ve-is-yerini-elektriksiz-birakti/4165659": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/wp-abd-yonetimi-kizilhac-merkezinin-trump-baskanlik-kutuphanesi-vakfina-satilmasi-icin-anlasti/4166840": 1797934835.1377354,
@@ -2961,6 +2931,7 @@
 "https://www.haksozhaber.net/izin-verilen-beyin-curumesi-universitelerdeki-yapay-zeka-derebeyleri-1252398h.htm": 1797922861.111707,
 "https://www.haksozhaber.net/kanada-da-filistin-yanlisi-hareketlere-yonelik-baskilar-ve-gozaltilar-protesto-edildi-1252359h.htm": 1797855254.6407743,
 "https://www.haksozhaber.net/karsi-devrim-bolgeyi-nasil-altust-etti-1252350h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/katar-lng-tankerinin-basra-korfezi-nde-vuruldugunu-acikladi-1252442h.htm": 1797976855.7607806,
 "https://www.haksozhaber.net/katil-israil-yapay-zeka-sistemleriyle-gazze-deki-katliamlarini-mesrulastirmaya-calisiyor-1252414h.htm": 1797943843.2980654,
 "https://www.haksozhaber.net/keder-inatci-bir-sevgiden-baska-ne-olabilir-ki-1252397h.htm": 1797922234.8024251,
 "https://www.haksozhaber.net/kenan-alpay-a-ideolojik-tasfiye-girisimi-mahkemeden-dondu-1252413h.htm": 1797939633.9931114,
@@ -3179,6 +3150,7 @@
 "https://www.milatgazetesi.com/irakin-basra-aciklarindaki-petrol-tankeri-hedef-alindi": 1797930635.984535,
 "https://www.milatgazetesi.com/iran-abdnin-deniz-ablukasini-yakinda-kiracagiz": 1797859660.1964889,
 "https://www.milatgazetesi.com/iran-ordusu-hurmuz-bogazinda-abdye-ait-mq-1-tipi-iha-dusuruldu": 1797927055.594863,
+"https://www.milatgazetesi.com/irandan-abdye-saldiri-tehdidi": 1797976855.7607806,
 "https://www.milatgazetesi.com/irandan-suikastlarin-intikami-alinacak-mesaji": 1797924667.3254128,
 "https://www.milatgazetesi.com/israil-fasa-ilk-buyukelcisini-atadi": 1797855254.6407743,
 "https://www.milatgazetesi.com/israil-genelkurmay-baskani-savas-henuz-sona-ermedi": 1797937830.8939507,

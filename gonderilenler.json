@@ -2031,6 +2031,22 @@
 "suriy"
 ],
 1797976233.4189014
+],
+[
+[
+"arasi",
+"cevre",
+"cikti",
+"deste",
+"gucle",
+"guven",
+"hizbu",
+"hukum",
+"lubna",
+"olayl",
+"saray"
+],
+1797978036.714383
 ]
 ],
 "gorulen": {
@@ -2418,6 +2434,7 @@
 "https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskani-avn-hizbullaha-iliskin-karardan-geri-adim-atmayacaklarini-belirtti/4167319": 1797946703.2497122,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatarak-gosterilerini-surdurdu/4166672": 1797903048.2107317,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-gosterileri-turizm-sektorunu-olumsuz-etkiledi/4166671": 1797902435.1841745,
+"https://www.aa.com.tr/tr/dunya/lubnanda-hukumet-sarayi-cevresinde-hizbullah-destekcileri-ile-guvenlik-gucleri-arasinda-olaylar-cikti/4167870": 1797978036.714383,
 "https://www.aa.com.tr/tr/dunya/macrondan-trump-eisenkot-gorusmesi-oncesi-iran-ile-savasin-degil-barisin-cozum-olacagi-mesaji/4167375": 1797946250.485013,
 "https://www.aa.com.tr/tr/dunya/malezyada-koalisyon-ortaginin-cekildigi-enver-ibrahim-hukumeti-5-yillik-gorev-suresini-tamamlayacak/4167135": 1797936032.156891,
 "https://www.aa.com.tr/tr/dunya/netanyahu-irana-yonelik-saldiri-onerisinin-eisenkot-tarafindan-reddedildigini-one-surdu/4167638": 1797958234.0433946,
@@ -3501,11 +3518,10 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 10,
+"sayi": 11,
 "tarih": "2026-12-23"
 },
 "hatalar": {
-"AA": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

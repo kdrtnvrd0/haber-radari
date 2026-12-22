@@ -1657,6 +1657,7 @@
 "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588": 1797889834.223738,
 "https://www.aa.com.tr/tr/gundem/konyada-binanin-kismen-cokmesine-tanik-olan-kisi-olay-anini-anlatti/4166920": 1797927632.9457364,
 "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-bina-enkazindan-kurtarilan-cocuk-gorevlilerce-teselli-edildi-/4167001": 1797931249.7324204,
+"https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binadan-cikarilan-depremzedenin-akli-enkaz-altindaki-esinde/4167209": 1797938244.1065006,
 "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binanin-enkazindan-1-kisi-daha-sag-cikarildi/4166588": 1797911444.6098137,
 "https://www.aa.com.tr/tr/gundem/mahkeme-salonu-saglik-sorunlari-nedeniyle-durusmaya-gelemeyen-tanigin-evine-tasindi/4167115": 1797934835.1377354,
 "https://www.aa.com.tr/tr/gundem/mebin-maarif-modeline-uygun-hazirladigi-calisma-kitaplari-ebada-yayimlandi/4166985": 1797929432.576498,
@@ -1678,6 +1679,7 @@
 "https://www.aa.com.tr/tr/gundem/vanda-depremlerden-etkilenenler-kamu-misafirhanelerinde-agirlaniyor/4166846": 1797928832.9539974,
 "https://www.aa.com.tr/tr/kultur/1-uluslararasi-filistin-filmleri-festivali-basladi/4165804": 1797922234.8024251,
 "https://www.aa.com.tr/tr/kultur/anadolunun-kadim-sehirlerinden-konyada-tarihten-kulture-uzanan-gezi-rotalari-ziyaretcilerini-bekliyor/4167095": 1797933674.4303546,
+"https://www.aa.com.tr/tr/kultur/bakan-ersoy-hedefimiz-antalya-nin-yaz-aylarindaki-turizm-hareketliligini-yilin-diger-aylarina-da-tasiyabilmek/4167131": 1797938244.1065006,
 "https://www.aa.com.tr/tr/kultur/bakan-uraloglu-demir-yollarimiz-nesilleri-birbirine-bagliyor/4165992": 1797863037.5988955,
 "https://www.aa.com.tr/tr/kultur/devlet-korumasindaki-kizlar-dunyalarini-fotograf-karelerine-sigdirdi/4167072": 1797933034.638701,
 "https://www.aa.com.tr/tr/kultur/dunyada-bu-hafta-bir-dizi-etkinlik-sanatseverlerle-bulusacak/4166399": 1797873633.5414019,
@@ -1980,6 +1982,7 @@
 "https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report": 1797879657.5404887,
 "https://www.middleeasteye.net/news/how-turkey-new-hybrid-missile-could-give-it-edge-space-race": 1797936653.9767356,
 "https://www.middleeasteye.net/news/israel-pushes-mandatory-three-year-military-service-after-reported-shortage-soldiers": 1797849256.0348988,
+"https://www.middleeasteye.net/news/israeli-defence-minister-says-netanyahu-wants-blood-streets": 1797938244.1065006,
 "https://www.middleeasteye.net/news/israeli-forces-enter-palestinian-areas-deir-al-balah-aid-groups-accuse-eisenkot-no-change-gaza": 1797849256.0348988,
 "https://www.middleeasteye.net/news/jewish-settlers-wound-five-palestinians-including-11-year-old-boy-latest-west-bank-attack": 1797849256.0348988,
 "https://www.middleeasteye.net/news/least-57-palestinians-killed-eisenkot-took-office-10-days-ago": 1797849256.0348988,
@@ -2230,6 +2233,7 @@
 "https://www.trthaber.com/haber/gundem/alihan-kuris-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari-967408.html": 1797916835.9430797,
 "https://www.trthaber.com/haber/gundem/anayasa-mahkemesi-baskanliginda-gorev-degisimi-967363.html": 1797869451.4949608,
 "https://www.trthaber.com/haber/gundem/bakan-goktas-psikososyal-destek-ekiplerimizle-sahada-vatandaslarimizin-ve-ailelerimizin-yanindayiz-967421.html": 1797922861.111707,
+"https://www.trthaber.com/haber/gundem/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-967478.html": 1797938244.1065006,
 "https://www.trthaber.com/haber/gundem/bestepede-yilin-son-kabine-toplantisi-967269.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/butce-maratonunun-ardindan-tbmmde-yogun-gundem-967272.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-15-temmuz-sehidi-omer-halisdemirin-kizi-ile-damadini-kabul-etti-967354.html": 1797863037.5988955,
@@ -2323,7 +2327,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 119,
+"sayi": 120,
 "tarih": "2026-12-22"
 },
 "hatalar": {

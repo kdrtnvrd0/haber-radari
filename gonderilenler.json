@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"ciple",
-"ilgil",
-"mecli",
-"onay",
-"tasar",
-"temsi",
-"yasa"
-],
-1797899446.313675
-],
-[
-[
 "deste",
 "etkil",
 "goste",
@@ -3591,6 +3578,7 @@
 "tarih": "2026-12-23"
 },
 "hatalar": {
+"AA": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

@@ -2002,6 +2002,22 @@
 "yol"
 ],
 1798012250.5507867
+],
+[
+[
+"asker",
+"catis",
+"giril",
+"husil",
+"kenti",
+"komut",
+"ordu",
+"taiz",
+"yasam",
+"yemen",
+"yitir"
+],
+1798012854.9906495
 ]
 ],
 "gorulen": {
@@ -2487,6 +2503,7 @@
 "https://www.aa.com.tr/tr/dunya/yemendeki-husiler-kusatma-altinda-tuttuklari-taizin-dis-dunyayla-iletisimini-kesiyor/4167002": 1797933674.4303546,
 "https://www.aa.com.tr/tr/dunya/yemendeki-taiz-valiligi-husiler-kizilhaca-ait-ilac-yuklu-tirlarin-kente-girisini-engelledi/4167946": 1797985254.7867389,
 "https://www.aa.com.tr/tr/dunya/yemenin-taiz-kentinde-husilerin-saldirilarinda-20-gunde-41-sivil-hayatini-kaybetti/4167212": 1797938434.4548833,
+"https://www.aa.com.tr/tr/dunya/yemenin-taiz-kentinde-husilerle-girilen-catismalarda-bir-ordu-komutani-ile-6-asker-yasamini-yitirdi/4168088": 1798012854.9906495,
 "https://www.aa.com.tr/tr/dunya/yunan-sagci-eski-milletvekilinin-apye-borcunun-oldugu-yillar-sonra-ortaya-cikti/4165638": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-ana-muhalefet-dinleme-skandali-nedeniyle-hukumet-hakkinda-gensoru-onergesi-verecek/4167066": 1797932436.7154896,
 "https://www.aa.com.tr/tr/dunya/yunanistandaki-israil-baglantili-dinleme-skandalinda-mahkemeye-yeni-belgeler-sunuldu/4166235": 1797868896.246684,
@@ -3324,6 +3341,7 @@
 "https://www.milatgazetesi.com/video/turk-savas-ucaklari-kibris-adasinin-guneyine-indi": 1797849256.0348988,
 "https://www.milatgazetesi.com/video/vatandastan-sirri-sakika-veto": 1797849256.0348988,
 "https://www.milatgazetesi.com/yemende-biri-cocuk-3-kisi-katledildi": 1797876632.6021574,
+"https://www.milatgazetesi.com/yere-cop-atanlara-11-bin-104-lira-ceza-kesilecek": 1798012854.9906495,
 "https://www.milatgazetesi.com/yok-uyeliklerine-4-yeni-atama": 1797974083.924244,
 "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/cevre/yere-cop-atanlara-11-bin-104-lira-ceza-kesilecek-967593.html": 1798011898.759969,
@@ -3431,6 +3449,7 @@
 "https://www.trthaber.com/haber/dunya/kirim-koprusu-200den-fazla-iha-ve-fuzeyle-ikinci-kez-vuruldu-967278.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/komsularini-sabahlari-calar-saatiyle-rahatsiz-eden-kisiye-para-cezasi-verildi-967497.html": 1797945046.0015469,
 "https://www.trthaber.com/haber/dunya/kuzey-kore-nukleer-mudahale-kapasitesini-artirmak-icin-ek-onlemler-alacagini-duyurdu-967427.html": 1797923455.923148,
+"https://www.trthaber.com/haber/dunya/lukasenko-pasinyanin-elestirileri-uzerine-ermenistandan-ozur-diledi-967596.html": 1798012854.9906495,
 "https://www.trthaber.com/haber/dunya/maradonanin-olumune-iliskin-davada-ozel-doktoru-dahil-6-saglik-calisanina-hapis-cezasi-967524.html": 1797963033.7760234,
 "https://www.trthaber.com/haber/dunya/maradonanin-saglik-ekibinden-alti-kisi-taksirle-oldurmekten-suclu-bulundu-967567.html": 1797997831.441992,
 "https://www.trthaber.com/haber/dunya/microsoft-ceosu-yapay-zekanin-her-yerde-acik-buldugu-uyarisinda-bulundu-967412.html": 1797918634.3278403,
@@ -3660,7 +3679,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 55,
+"sayi": 56,
 "tarih": "2026-12-23"
 },
 "hatalar": {

@@ -2,15 +2,6 @@
 "basliklar": [
 [
 [
-"canli",
-"cumhu",
-"erdog",
-"konus"
-],
-1797958862.078425
-],
-[
-[
 "atmis",
 "binle",
 "cumhu",
@@ -1652,6 +1643,16 @@
 "ziyar"
 ],
 1798044636.0720787
+],
+[
+[
+"devri",
+"edirn",
+"isci",
+"servi",
+"yaral"
+],
+1798045262.2448163
 ]
 ],
 "gorulen": {
@@ -1789,6 +1790,7 @@
 "https://dogruhaber.com.tr/faizsiz-evlilik-kredisi-artirildi-cumhurbaskani-erdogan-yeni-tutarlari-acikladi": 1797873633.5414019,
 "https://dogruhaber.com.tr/farkli-zam-oranlarina-gore-asgari-ucret-hesaplamalari": 1797866203.8803167,
 "https://dogruhaber.com.tr/filistin-yonetiminin-kamu-borcu-17-milyar-dolara-ulasti": 1797870032.6833937,
+"https://dogruhaber.com.tr/finlandiya-hava-sahasina-giren-iha-imha-edildiu": 1798045262.2448163,
 "https://dogruhaber.com.tr/foto-galeri/altin-borcu-olanlar-sevinecek-gram-altin-6-bin-tlnin-altina-dusmek-uzere": 1797849256.0348988,
 "https://dogruhaber.com.tr/foto-galeri/altin-cakildi-gram-altin-5-bin-740-lira-seviyesinde": 1797849256.0348988,
 "https://dogruhaber.com.tr/foto-galeri/diyanet-vakfi-gazzede-1200-ogrenci-kapasiteli-okul-acti": 1797849256.0348988,
@@ -1846,6 +1848,7 @@
 "https://dogruhaber.com.tr/irandan-abdye-irak-tehdidi-saldiriya-guclu-karsilik-verilecek": 1798002056.7556908,
 "https://dogruhaber.com.tr/irandan-aciklama-abdnin-deniz-ablukasini-yakinda-kiracagiz": 1797859660.1964889,
 "https://dogruhaber.com.tr/irandan-suikastlarin-intikami-alinacak-mesaji": 1797928247.3214903,
+"https://dogruhaber.com.tr/isci-servisi-devrildi-14-yarali-var": 1798045262.2448163,
 "https://dogruhaber.com.tr/isgal-ordusu-gazzede-bir-cocugu-daha-katletti": 1797849256.0348988,
 "https://dogruhaber.com.tr/isgal-rejimi-gozunu-karartti-turkiyeye-karsi-birleselim-teklifi": 1797916835.9430797,
 "https://dogruhaber.com.tr/isgalciler-filistinli-esire-suikast-girisiminde-bulundu-hamastan-tepki": 1797859660.1964889,
@@ -2699,6 +2702,7 @@
 "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria": 1798032648.0390012,
 "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs": 1798015834.9175167,
 "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire": 1797986435.4201713,
+"https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem": 1798045262.2448163,
 "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year": 1798042832.394164,
 "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely": 1798007447.0287898,
 "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran": 1797993045.0784295,
@@ -2802,6 +2806,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza": 1798036836.6405904,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness": 1798033103.1618414,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch": 1798008653.333086,
+"https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures": 1798045262.2448163,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas": 1797996649.2941082,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket": 1797988833.3021255,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and": 1798002056.7556908,
@@ -3173,6 +3178,7 @@
 "https://www.milatgazetesi.com/foto-galeri/israilli-teroristler-camiyi-kundakladi": 1797849256.0348988,
 "https://www.milatgazetesi.com/foto-galeri/marmariste-baskan-erdogani-hedef-alan-feto-izleri": 1797849256.0348988,
 "https://www.milatgazetesi.com/foto-galeri/turkiyede-ramazanin-gelisi-coskuyla-kutlaniyor": 1797849256.0348988,
+"https://www.milatgazetesi.com/fransada-cumhurbaskani-secim-tarihleri-netlesti": 1798045262.2448163,
 "https://www.milatgazetesi.com/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi": 1797930635.984535,
 "https://www.milatgazetesi.com/futbolda-bahis-sorusturmasi-tahir-ediz-kiray-adliyede": 1797852121.7623222,
 "https://www.milatgazetesi.com/gazeteci-hrant-dinkin-oldurulmesiyle-ilgili-yeni-sorusturma": 1797859660.1964889,
@@ -3639,6 +3645,7 @@
 "https://www.trthaber.com/haber/turkiye/bursada-kofteci-dukkaninda-1-gun-arayla-ikinci-yangin-967574.html": 1798001433.4291399,
 "https://www.trthaber.com/haber/turkiye/cekme-belgeli-aracla-cocuga-carpan-ehliyetsiz-surucuye-246-bin-lira-ceza-967536.html": 1797969054.345189,
 "https://www.trthaber.com/haber/turkiye/cukurova-belediyesine-yolsuzluk-sorusturmasinda-2-tutuklama-967377.html": 1797883844.8223848,
+"https://www.trthaber.com/haber/turkiye/edirnede-isci-servisi-devrildi-14-yarali-967667.html": 1798045262.2448163,
 "https://www.trthaber.com/haber/turkiye/eminonu-alibeykoy-tramvay-hattinda-teknik-ariza-967417.html": 1797920624.9803462,
 "https://www.trthaber.com/haber/turkiye/erciste-deprem-nedeniyle-egitime-bir-gun-ara-967367.html": 1797872461.8430467,
 "https://www.trthaber.com/haber/turkiye/eyupsultanda-zincirleme-trafik-kazasi-967342.html": 1797859660.1964889,
@@ -3701,7 +3708,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 149,
+"sayi": 152,
 "tarih": "2026-12-23"
 },
 "hatalar": {

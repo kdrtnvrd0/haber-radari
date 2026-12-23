@@ -2,32 +2,6 @@
 "basliklar": [
 [
 [
-"fabri",
-"muhim",
-"olu",
-"patla",
-"sayis",
-"sirbi",
-"yukse"
-],
-1797936653.9767356
-],
-[
-[
-"gazze",
-"golge",
-"insan",
-"kaldi",
-"sayis",
-"sehit",
-"sinif",
-"soyki",
-"yukse"
-],
-1797936653.9767356
-],
-[
-[
 "baska",
 "ermed",
 "genel",
@@ -1849,6 +1823,16 @@
 "tanik"
 ],
 1798022435.237812
+],
+[
+[
+"iranl",
+"oldur",
+"sofor",
+"tekno",
+"uzman"
+],
+1798023659.8423154
 ]
 ],
 "gorulen": {
@@ -2073,6 +2057,7 @@
 "https://dogruhaber.com.tr/omer-celikten-yeni-parti-genel-baskani-ozgur-ozele-tepki-kiniyoruz": 1797951034.4840982,
 "https://dogruhaber.com.tr/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti": 1797915033.8489242,
 "https://dogruhaber.com.tr/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri": 1797849256.0348988,
+"https://dogruhaber.com.tr/ozel-egitimde-erken-telafi-egitimi-donemi-basliyor": 1798023659.8423154,
 "https://dogruhaber.com.tr/pakistan-ile-hindistan-afganistan-arasinda-gerilim-askeri-mudahale-olabilir": 1797999033.9242854,
 "https://dogruhaber.com.tr/pakistanda-bir-binanin-catisi-coktu": 1797879050.3105593,
 "https://dogruhaber.com.tr/pekin-japonyayi-uyardi": 1797849256.0348988,
@@ -2084,6 +2069,7 @@
 "https://dogruhaber.com.tr/rusya-2-trilyon-metrekup-rezervli-gaz-sahasini-devreye-aldi": 1797888022.2058766,
 "https://dogruhaber.com.tr/rusya-ukraynanin-enerji-ve-ulasim-altyapisini-hedef-aldi": 1797954034.7698057,
 "https://dogruhaber.com.tr/rusya-zaporojyede-kopru-vurdu": 1797927055.594863,
+"https://dogruhaber.com.tr/rutte-biz-cok-daha-gucluyuz-ve-putin-bunu-biliyor": 1798023659.8423154,
 "https://dogruhaber.com.tr/sanliurfada-operasyon-uzun-namlulu-silahlar-ele-gecirildi": 1797878433.9343202,
 "https://dogruhaber.com.tr/schengen-vizesinde-yeni-donem-1": 1797880832.1801152,
 "https://dogruhaber.com.tr/siber-saldirinin-ardindan-siber-guvenlik-ajansinin-direktoru-gorevden-alindi": 1797918035.5928068,
@@ -2155,6 +2141,7 @@
 "https://www.aa.com.tr/tr/analiz/zengezur-koridoru-jeopolitik-belirsizlikler-ve-ekonomik-etkiler/4165722": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/-yapay-zekanin-yayginlasmasi-yeni-kopya-yontemlerini-beraberinde-getirdi/4168149": 1798014652.8220947,
 "https://www.aa.com.tr/tr/bilim-teknoloji/abd-ordusunu-hedef-alan-iran-ihalarinda-nvidia-ciplerinin-kullanildigi-iddia-edildi/4168014": 1798008653.333086,
+"https://www.aa.com.tr/tr/bilim-teknoloji/almanyadan-tiktoka-avrupa-ortakligi-icin-gorusme-cagrisi/4168454": 1798023659.8423154,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claude-opus-ve-sonnet-modellerinin-yeni-surumlerini-kullanima-sundu/4166663": 1797900033.5704305,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-guncellenen-guvenlik-kurallariyla-claudeun-insan-denetimi-disinda-calismasini-onlemeyi-hedefliyor/4168425": 1798021849.7957551,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-okullarda-degerlendirme-yonteminin-degistirilmesini-onerdi/4165787": 1797849256.0348988,
@@ -2252,6 +2239,7 @@
 "https://www.aa.com.tr/tr/dunya/bm-den-guney-sudan-in-3-bolgesinde-mart-2027-ye-kadar-kitlik-beklendigi-uyarisi/4166242": 1797868896.246684,
 "https://www.aa.com.tr/tr/dunya/bm-hurmuz-bogazi-mekanizmasina-iliskin-gorusmelerde-acik-ilerleme-kaydedildi/4167744": 1797964245.7855742,
 "https://www.aa.com.tr/tr/dunya/bm-sudanda-ocak-ekim-doneminde-2-bin-230dan-fazla-sivil-olduruldu/4166407": 1797874249.8951633,
+"https://www.aa.com.tr/tr/dunya/bulgaristanin-varna-kentinde-grip-salgini-nedeniyle-uzaktan-egitime-gecildi/4168456": 1798023659.8423154,
 "https://www.aa.com.tr/tr/dunya/centcom-irana-uygulanan-ablukayi-ihlal-etmeye-calisan-panama-bayrakli-ticari-gemi-etkisiz-hale-getirildi/4167940": 1797983432.248684,
 "https://www.aa.com.tr/tr/dunya/cin-abd-kongresinin-yapay-zeka-ve-cip-kisitlamalarini-genisleten-yasa-tasarisina-karsi-cikiyor/4167081": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/cindeki-vakalarla-yeniden-gundeme-gelen-mers-ciddi-solunum-yolu-rahatsizliklarina-ve-olume-yol-acabiliyor/4165625": 1797849256.0348988,
@@ -2962,6 +2950,7 @@
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-nin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi-1252264h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/iran-kuveyt-te-bulunan-abd-ye-ait-patriot-sistemini-hedef-aldik-1252403h.htm": 1797930635.984535,
 "https://www.haksozhaber.net/iran-ordusu-hurmuz-bogazi-nda-abd-ye-ait-mq-1-tipi-iha-dusuruldu-1252412h.htm": 1797936032.156891,
+"https://www.haksozhaber.net/iranli-teknoloji-uzmani-ve-soforu-olduruldu-1252475h.htm": 1798023659.8423154,
 "https://www.haksozhaber.net/isgal-ordusu-isgal-altindaki-bati-seria-ve-dogu-kudus-te-76-filistinliyi-gozaltina-aldi-1252296h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/isgalci-israil-de-psikolojik-tedavi-gorenlerin-sayisi-gazze-saldirilarini-da-kapsayan-donemde-yuzde-85-5-artti-1252301h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/isgalci-israil-lubnan-in-guneyinde-bint-cubeyl-i-bombaladi-nebatiye-de-2-evi-iha-larla-hedef-aldi-1252452h.htm": 1797977743.357357,
@@ -3592,6 +3581,7 @@
 "https://www.trthaber.com/haber/gundem/vanda-okul-servisine-isabet-eden-mermiyle-ilgili-2-supheli-tutuklandi-967611.html": 1798017632.5325184,
 "https://www.trthaber.com/haber/gundem/yerin-derinliklerinden-gelen-numuneler-tpao-laboratuvarlarinda-ekonomik-degere-donusuyor-967624.html": 1798023035.2562752,
 "https://www.trthaber.com/haber/gundem/yok-uyeliklerine-4-yeni-isim-secildi-967545.html": 1797973834.1930344,
+"https://www.trthaber.com/haber/kultur-sanat/abdde-muzayedeye-cikarilan-iznik-cinileri-ana-vatanina-donuyor-967628.html": 1798023659.8423154,
 "https://www.trthaber.com/haber/kultur-sanat/cumhurbaskanligi-millet-kutuphanesi-dunya-siralamasinda-ucuncu-oldu-967318.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/kultur-sanat/trt-dinle-2-milyon-indirmeyi-asti-967511.html": 1797950432.6950903,
 "https://www.trthaber.com/haber/kultur-sanat/turk-diplomasi-tarihi-sergisi-millet-kutuphenesinde-acildi-967583.html": 1798010435.3184056,
@@ -3688,7 +3678,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 96,
+"sayi": 97,
 "tarih": "2026-12-23"
 },
 "hatalar": {

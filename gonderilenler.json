@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"duzen",
-"gecti",
-"icere",
-"ilisk",
-"kanun",
-"komis",
-"sinem",
-"tekli",
-"turiz"
-],
-1797965434.8627446
-],
-[
-[
 "altin",
 "asker",
 "baski",
@@ -2665,6 +2651,7 @@
 "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say": 1797994867.6451766,
 "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment": 1798048234.2407446,
 "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay": 1797987035.2498026,
+"https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike": 1798052470.7749474,
 "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars": 1797849256.0348988,
 "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning": 1797882657.1961024,
 "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm": 1797859660.1964889,
@@ -2777,6 +2764,7 @@
 "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean": 1798009275.2951987,
 "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation": 1798003231.0878983,
 "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash": 1798027836.6880875,
+"https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026": 1798052470.7749474,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm": 1797970235.574746,
 "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response": 1797984633.1327808,
@@ -2800,6 +2788,7 @@
 "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game": 1798041657.781509,
 "https://www.aljazeera.com/sports/2026/12/23/cooper-flagg-leads-mavericks-past-warriors-as-stephen-curry-misses-out": 1798032648.0390012,
 "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban": 1798039496.0536957,
+"https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling": 1798052470.7749474,
 "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash": 1798017632.5325184,
 "https://www.aljazeera.com/sports/2026/12/23/japans-akira-santillan-given-record-seven-year-tennis-doping-ban": 1798032648.0390012,
 "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen": 1798035035.5367525,
@@ -2952,6 +2941,7 @@
 "https://www.haksozhaber.net/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-yeni-gozalti-1252401h.htm": 1797925833.7126124,
 "https://www.haksozhaber.net/inancini-yitirenlerin-muminlerle-bitmeyen-mesaisi-1252354h.htm": 1797852121.7623222,
 "https://www.haksozhaber.net/independent-trump-evanjeliklerden-bir-donem-aldigi-buyuk-destegi-kaybediyor-1252363h.htm": 1797859660.1964889,
+"https://www.haksozhaber.net/influenza-ve-kovid-19-avrupa-dan-asya-ya-amerika-dan-afrika-ya-kadar-bircok-ulkede-artis-gosteriyor-1252490h.htm": 1798052470.7749474,
 "https://www.haksozhaber.net/ingiltere-de-gida-kitligi-ve-karne-uygulamasi-endisesi-1252399h.htm": 1797925232.9645345,
 "https://www.haksozhaber.net/irak-basini-basra-da-bir-araca-duzenlenen-saldirida-4-kisi-oldu-1252375h.htm": 1797876900.663473,
 "https://www.haksozhaber.net/irak-in-basra-limani-nda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi-1252481h.htm": 1798037436.89292,
@@ -3304,6 +3294,7 @@
 "https://www.milatgazetesi.com/kirli-hava-ozellikle-cocuklar-ve-yaslilar-icin-tehdit-olusturuyor": 1797939046.9772284,
 "https://www.milatgazetesi.com/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe": 1798006834.8652053,
 "https://www.milatgazetesi.com/kocaelispor-trabzonsporu-maglup-etti": 1797879657.5404887,
+"https://www.milatgazetesi.com/komsuda-israil-krizi-micotakisin-yegenine-gozalti-karari": 1798052470.7749474,
 "https://www.milatgazetesi.com/komsularini-sabahlari-calar-saatiyle-rahatsiz-eden-kisiye-para-cezasi-verildi": 1797945634.816649,
 "https://www.milatgazetesi.com/konyada-5-katli-bina-coktu": 1797887432.996279,
 "https://www.milatgazetesi.com/konyada-coken-binada-vefat-sayisi-yukseldi": 1798014652.8220947,

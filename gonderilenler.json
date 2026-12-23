@@ -2,105 +2,6 @@
 "basliklar": [
 [
 [
-"baska",
-"ermed",
-"genel",
-"henuz",
-"israi",
-"savas",
-"sona",
-"zamir"
-],
-1797937260.6811373
-],
-[
-[
-"basar",
-"basba",
-"biri",
-"guc",
-"nukle",
-"oldug",
-"olmal",
-"oneml",
-"pakis",
-"serif",
-"soyle"
-],
-1797937260.6811373
-],
-[
-[
-"abd",
-"baska",
-"ilett",
-"irak",
-"izin",
-"kulla",
-"mesaj",
-"saldi",
-"topra",
-"ulkel",
-"verme"
-],
-1797937260.6811373
-],
-[
-[
-"dan",
-"fazla",
-"filis",
-"kudus",
-"tehdi",
-"tesis",
-"yakin",
-"yikim"
-],
-1797937260.6811373
-],
-[
-[
-"anild",
-"kanli",
-"katli",
-"kktc",
-"noel",
-"olanl",
-"once",
-"sehit",
-"yil"
-],
-1797937830.8939507
-],
-[
-[
-"arabi",
-"celik",
-"kinad",
-"parti",
-"saldi",
-"sozcu",
-"suudi",
-"yemen",
-"yonel"
-],
-1797937830.8939507
-],
-[
-[
-"abd",
-"irak",
-"iran",
-"oldug",
-"saldi",
-"sorum",
-"tuttu",
-"vatan"
-],
-1797937830.8939507
-],
-[
-[
 "gunde",
 "hayat",
 "husil",
@@ -2016,6 +1917,7 @@
 "https://dogruhaber.com.tr/istifa-edip-uyardi-cernobile-benzeyecek-buyuk-bir-felakete-surukleniyoruz": 1797927632.9457364,
 "https://dogruhaber.com.tr/iyilik-treninin-26ncisi-afganistana-hareket-etti": 1797955262.055694,
 "https://dogruhaber.com.tr/kabine-toplantisi-sona-erdi-cumhurbaskani-erdogandan-aciklamalar": 1797870647.559329,
+"https://dogruhaber.com.tr/kabus-geri-dondu-tehlike-buyuyor-yogun-bakimlar-yuzde-100-dolu": 1798024236.6551478,
 "https://dogruhaber.com.tr/kacis-yolu-kalmadi-cocuklarin-sosyal-medya-hesaplari-icin-geri-sayim-basladi": 1798011042.771169,
 "https://dogruhaber.com.tr/kamyon-ile-otobus-carpisti-12-olu-31-yarali": 1797859660.1964889,
 "https://dogruhaber.com.tr/kargo-gemilerini-hedef-alan-iha-saldirilari-tansiyonu-yukseltti": 1797849256.0348988,
@@ -3055,6 +2957,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-denies-gaza-blockade-breached-after-french-foreign-minister": 1797855254.6407743,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-eisenkot-spoke-egypts-sisi-dismantling-hamas-capacities": 1797852121.7623222,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-including-child-gaza": 1797870647.559329,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israel-launches-strikes-lebanon-amid-hezbollah-protests": 1798024236.6551478,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost": 1797975649.6022286,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-airstrike-kills-two-wounds-several-others-gaza": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-government-approves-framework-establishing-ultra-orthodox-army": 1797849256.0348988,
@@ -3678,7 +3581,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 97,
+"sayi": 98,
 "tarih": "2026-12-23"
 },
 "hatalar": {

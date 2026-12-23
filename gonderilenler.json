@@ -2,32 +2,6 @@
 "basliklar": [
 [
 [
-"eisen",
-"iran",
-"netan",
-"one",
-"oneri",
-"redde",
-"saldi",
-"surdu",
-"yonel"
-],
-1797958234.0433946
-],
-[
-[
-"ayagi",
-"gence",
-"kaybe",
-"kazad",
-"nakli",
-"parma",
-"yapil"
-],
-1797958234.0433946
-],
-[
-[
 "canli",
 "cumhu",
 "erdog",
@@ -1652,6 +1626,32 @@
 "olu"
 ],
 1798042832.394164
+],
+[
+[
+"basra",
+"deniz",
+"duzen",
+"ingil",
+"korfe",
+"nde",
+"opera",
+"saldi",
+"tanke",
+"ticar"
+],
+1798044636.0720787
+],
+[
+[
+"aktur",
+"cocuk",
+"gazze",
+"ndan",
+"yetim",
+"ziyar"
+],
+1798044636.0720787
 ]
 ],
 "gorulen": {
@@ -1745,6 +1745,7 @@
 "https://dogruhaber.com.tr/balik-tezgahlarinda-fiyatlar-ne-durumda": 1797852121.7623222,
 "https://dogruhaber.com.tr/bangladeste-siber-saldiri-alarmi-cok-sayida-banka-dijital-hizmetlerini-kisitladi": 1797883095.3096087,
 "https://dogruhaber.com.tr/bati-seriada-genis-capli-baskin": 1798020632.0114346,
+"https://dogruhaber.com.tr/bati-seriada-yaklasik-900-kisi-gozaltina-alindi": 1798044636.0720787,
 "https://dogruhaber.com.tr/batmanda-genc-sada-kuran-i-kerimi-guzel-okuma-yarismasi-duzenlendi": 1798033103.1618414,
 "https://dogruhaber.com.tr/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak": 1797976233.4189014,
 "https://dogruhaber.com.tr/belcikada-erken-secim-icin-anayasal-surec-basladi": 1797876632.6021574,
@@ -2135,6 +2136,7 @@
 "https://www.aa.com.tr/tr/dunya/husiler-yemende-kusatma-altinda-tuttuklari-taizde-saldirilariyla-binlerce-aileyi-goce-zorluyor/4166972": 1797934250.5227268,
 "https://www.aa.com.tr/tr/dunya/husilerin-kusatmasi-altindaki-taizde-yemenliler-su-ve-gidaya-erismekte-buyuk-gucluk-yasiyor-/4166909": 1797931249.7324204,
 "https://www.aa.com.tr/tr/dunya/independent-trump-evanjeliklerden-bir-donem-aldigi-buyuk-destegi-kaybediyor/4166010": 1797859660.1964889,
+"https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticaret-operasyonlari-basra-korfezinde-bir-tankere-saldiri-duzenlendi/4168999": 1798044636.0720787,
 "https://www.aa.com.tr/tr/dunya/ingiltere-ekonomisi-ucuncu-ceyrekte-yuzde-0-6-buyudu/4166858": 1797926470.778462,
 "https://www.aa.com.tr/tr/dunya/ingilterede-700-yillik-gecmise-sahip-lordlar-kamarasinin-gelecegi-tartisiliyor/4165635": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/ingilterede-isci-partisi-kaldirmaya-hazirlandigi-lordlar-kamarasina-ilk-darbeyi-1999da-indirdi/4166892": 1797930635.984535,
@@ -3007,6 +3009,8 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-launches-strikes-lebanon-amid-hezbollah-protests": 1798024236.6551478,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost": 1797975649.6022286,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-airstrike-kills-two-wounds-several-others-gaza": 1797849256.0348988,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-ambassador-denies-gaza-blockade-ever-existed-rebuke-french": 1798044636.0720787,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-set-explosives-southern-lebanon": 1798044636.0720787,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-government-approves-framework-establishing-ultra-orthodox-army": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-kills-child-during-raid-tubas": 1797972032.6123636,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-shells-hit-un-warehouse-gaza-killing-three": 1797855254.6407743,
@@ -3098,6 +3102,7 @@
 "https://www.milatgazetesi.com/abdde-kar-firtinasi-1": 1797969054.345189,
 "https://www.milatgazetesi.com/ajet-4-ucagi-daha-filosuna-katti": 1797925833.7126124,
 "https://www.milatgazetesi.com/akifin-izinde-uluslararasi-kultur-projesi-istanbulda-basladi": 1797870032.6833937,
+"https://www.milatgazetesi.com/akturkoglundan-gazzeli-yetim-cocuklara-ziyaret": 1798044636.0720787,
 "https://www.milatgazetesi.com/alihan-kuris-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari": 1797917171.5093467,
 "https://www.milatgazetesi.com/almanyadan-tiktoka-avrupa-ortakligi-icin-gorusme-cagrisi": 1798017632.5325184,
 "https://www.milatgazetesi.com/altin-fiyatlarinda-son-durum-21": 1798038633.785737,
@@ -3696,7 +3701,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 145,
+"sayi": 149,
 "tarih": "2026-12-23"
 },
 "hatalar": {

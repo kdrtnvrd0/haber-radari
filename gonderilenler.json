@@ -2,41 +2,6 @@
 "basliklar": [
 [
 [
-"acikl",
-"endek",
-"gencl",
-"ilk",
-"kez",
-"tuik",
-"turki",
-"veril"
-],
-1797926470.778462
-],
-[
-[
-"besik",
-"coktu",
-"gecid",
-"merdi",
-"ust"
-],
-1797926470.778462
-],
-[
-[
-"abito",
-"deki",
-"gorev",
-"istif",
-"kamil",
-"mhk",
-"musta"
-],
-1797926470.778462
-],
-[
-[
 "degis",
 "denge",
 "donem",
@@ -2018,6 +1983,22 @@
 "yitir"
 ],
 1798012854.9906495
+],
+[
+[
+"avust",
+"cin",
+"deger",
+"deste",
+"kulla",
+"mense",
+"saldi",
+"siber",
+"yapay",
+"yazil",
+"zeka"
+],
+1798013433.4054615
 ]
 ],
 "gorulen": {
@@ -2293,6 +2274,7 @@
 "https://dogruhaber.com.tr/zelenskiy-ile-trump-esir-takasi-ve-ateskesi-gorustu": 1797961235.683535,
 "https://dogruhaber.com.tr/zeytinlige-savrulan-otomobildeki-1-kisi-oldu-2-kisi-yaralandi": 1797934250.5227268,
 "https://www.aa.com.tr/tr/analiz/hurmuzde-kolonyal-gecmisi-hatirlamak/4165794": 1797849256.0348988,
+"https://www.aa.com.tr/tr/analiz/insanin-modern-divani-terapiye-gitmek-neden-populer/4168107": 1798013433.4054615,
 "https://www.aa.com.tr/tr/analiz/putinin-zelenskiy-itirazi-ve-ukraynada-ateskesin-gelecegi/4166944": 1797931249.7324204,
 "https://www.aa.com.tr/tr/analiz/savunmada-turkiye-modeli-kuresel-rekabette-yeni-guc/4166918": 1797927632.9457364,
 "https://www.aa.com.tr/tr/analiz/veto-siyasetinin-golgesinde-bm-nin-gelecek-arayisi-nasil-bir-lider-nasil-bir-orgut/4165761": 1797849256.0348988,
@@ -2304,6 +2286,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-buyuk-dil-modellerine-iliskin-tedbiri-teknoloji-devlerinin-tepkisine-neden-oldu/4165819": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-engel-karariyla-gundem-olan-buyuk-dil-modelleri-insan-dilini-taklit-icin-egitiliyor/4165740": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-yapay-zeka-ajanlari-sanilandan-daha-fazla-yalana-ve-hileye-basvurdu/4167982": 1798006235.2471397,
+"https://www.aa.com.tr/tr/bilim-teknoloji/avustralya-siber-saldirilarda-cin-menseli-yapay-zeka-destekli-yazilimin-kullanildigini-degerlendiriyor/4168099": 1798013433.4054615,
 "https://www.aa.com.tr/tr/bilim-teknoloji/beyin-taramalari-otizmli-cocuklarin-ihtiyaclarinin-erken-yasta-belirlenmesine-yardimci-olabilir/4168083": 1798012250.5507867,
 "https://www.aa.com.tr/tr/bilim-teknoloji/bilim-insanlari-havadaki-karbondioksitten-geri-donusturulebilir-plastik-uretmeyi-basardi/4166876": 1797926470.778462,
 "https://www.aa.com.tr/tr/bilim-teknoloji/cumhurbaskanligi-savunma-sanayii-baskani-haluk-gorgunden-kizilelma-paylasimi/4167804": 1797969654.346316,
@@ -2323,10 +2306,12 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/palantir-ortagi-lonsdalee-gore-yapay-zeka-abdnin-ileri-imalatta-cine-yetismesine-yardim-edecek/4167448": 1797948056.1278672,
 "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-aya-donus-projesinde-kullanilacak-starship-flight-16-isimli-uzay-aracini-basariyla-firlatti/4166667": 1797899446.313675,
 "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi/4167905": 1797977452.2388468,
+"https://www.aa.com.tr/tr/bilim-teknoloji/teknoloji-milyarderleri-kuresel-istikrarsizlik-ortaminda-kiyamet-siginaklarina-yoneliyor/4168125": 1798013433.4054615,
 "https://www.aa.com.tr/tr/bilim-teknoloji/tiktok-turkiye-etkisi-ekonomik-ve-sosyal-etki-raporu-yayimlandi/4167130": 1797936032.156891,
 "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor/4166836": 1797925556.355242,
 "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ingilterenin-kamu-maliyesinde-110-milyar-sterlinlik-aciga-yol-acabilir/4166782": 1797924032.8867896,
 "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kullaniminin-artisiyla-enerji-sektorunde-verimlilik-ve-tuketim-dengesi-one-cikiyor/4166933": 1797928832.9539974,
+"https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zekanin-gelisimine-yonelik-endiseler-2026da-teknoloji-dunyasinda-ses-getirdi/4168118": 1798013433.4054615,
 "https://www.aa.com.tr/tr/bilim-teknoloji/yazilimi-tamamlanan-akilli-gozluk-gorme-engellilere-yoldas-olacak/4167923": 1797984073.5852647,
 "https://www.aa.com.tr/tr/dunya/-gazzeli-ressamlar-galata-koprusu-ndeki-gazze-yuruyusu-icin-turkiye-ye-cizimleriyle-tesekkur-etti/4167831": 1797972032.6123636,
 "https://www.aa.com.tr/tr/dunya/ab-komisyonu-abdyi-match-yasasi-icin-elestirirken-turkiyeyi-made-in-eudan-dislama-cabasini-adil-rekabetle-savundu/4167397": 1797945634.816649,
@@ -2452,6 +2437,7 @@
 "https://www.aa.com.tr/tr/dunya/katar-lng-tankerinin-basra-korfezinde-vuruldugunu-acikladi/4167815": 1797971448.7869852,
 "https://www.aa.com.tr/tr/dunya/katz-irana-yeni-saldiri-baslatilmamasinin-abd-ile-iran-arasinda-kotu-bir-anlasmaya-yol-acacagini-savundu/4165697": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/ketaib-hizbullah-irak-basbakani-zeydi-ile-arabuluculuk-surecine-gerek-kalmadi/4166450": 1797878433.9343202,
+"https://www.aa.com.tr/tr/dunya/kirgizistan-da-cumhurbaskanligi-secimi-kampanya-sureci-basladi/4168108": 1798013433.4054615,
 "https://www.aa.com.tr/tr/dunya/kktcde-63-yil-once-kanli-noel-katliaminda-sehit-olanlar-anildi/4167137": 1797937830.8939507,
 "https://www.aa.com.tr/tr/dunya/kktcde-basbakan-ustel-hukumetin-istifasini-cumhurbaskani-erhurman-a-sundu/4165879": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/kuveyt-iranin-saldirilari-bolgesel-guvenligi-tehdit-ediyor/4166891": 1797930635.984535,
@@ -2536,6 +2522,7 @@
 "https://www.aa.com.tr/tr/ekonomi/fed-buyuk-bankalara-yonelik-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak/4166665": 1797900651.8486092,
 "https://www.aa.com.tr/tr/ekonomi/gazprom-2027-butcesini-enerji-fiyatlarinin-dusecegi-varsayimiyla-hazirladi/4167648": 1797958862.078425,
 "https://www.aa.com.tr/tr/ekonomi/guven-endeksi-aralikta-insaat-ve-hizmet-sektorunde-artti-perakende-ticarette-azaldi/4168057": 1798011650.5234988,
+"https://www.aa.com.tr/tr/ekonomi/hidrojen-sektoru-2027de-mevzuat-duzenlemeleri-ve-yatirim-ortaminin-gelistirilmesini-bekliyor/4168115": 1798013433.4054615,
 "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-kuresel-enerji-sektorunde-siber-guvenligin-one-cikacagini-belirtti/4166024": 1797859660.1964889,
 "https://www.aa.com.tr/tr/ekonomi/ikv-ve-ksodan-turkiyenin-made-in-europe-kapsamina-alinmasi-cagrisi/4166832": 1797925232.9645345,
 "https://www.aa.com.tr/tr/ekonomi/imf-dijital-finansin-dusuk-gelirli-ulkelerde-finansal-hizmetlere-erisimi-artirdigina-isaret-etti/4166427": 1797875435.1980116,
@@ -3199,6 +3186,7 @@
 "https://www.milatgazetesi.com/asgari-ucretin-detaylari-belli-oldu": 1797972032.6123636,
 "https://www.milatgazetesi.com/asgari-ucrette-3-toplanti-basladi": 1797948056.1278672,
 "https://www.milatgazetesi.com/asgari-ucrette-3-toplanti-tarihi-belli-oldu": 1797935446.2333694,
+"https://www.milatgazetesi.com/avustralya-asiri-sicaklarin-yol-actigi-orman-yanginlariyla-mucadele-ediyor": 1798013433.4054615,
 "https://www.milatgazetesi.com/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi": 1797855254.6407743,
 "https://www.milatgazetesi.com/aymde-gorev-degisimi": 1797870647.559329,
 "https://www.milatgazetesi.com/aziz-yildirim-gazze-bir-hapishane": 1797855254.6407743,
@@ -3416,6 +3404,7 @@
 "https://www.trthaber.com/haber/dunya/iran-abdnin-iraktaki-saldirisina-guclu-sekilde-karsilik-verilecek-967540.html": 1797972032.6123636,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdnin-deniz-ablukasini-yakinda-kiracagiz-967349.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-kuveytteki-hava-ussunde-bulunan-abdye-ait-patriot-sistemini-hedef-aldik-967391.html": 1797910253.151523,
+"https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-967597.html": 1798013433.4054615,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-oldu-967390.html": 1797907235.3573947,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi-967378.html": 1797885553.869869,
 "https://www.trthaber.com/haber/dunya/iran-irakta-3-vatandasinin-oldugu-saldiridan-abdyi-sorumlu-tuttu-967469.html": 1797937830.8939507,
@@ -3679,7 +3668,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 56,
+"sayi": 57,
 "tarih": "2026-12-23"
 },
 "hatalar": {

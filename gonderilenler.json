@@ -2,16 +2,6 @@
 "basliklar": [
 [
 [
-"aylik",
-"emel",
-"gazze",
-"turki",
-"umut"
-],
-1797941433.5712268
-],
-[
-[
 "alind",
 "belci",
 "daki",
@@ -2346,6 +2336,7 @@
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-eski-aym-baskani-ozkayayi-kabul-etti/4166146": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-eski-kktc-basbakani-unal-usteli-kabul-etti/4167492": 1797949234.6385026,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiye-kuresel-siyasetteki-agirligini-artiriyor/4166067": 1797871836.290514,
+"https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiye-olarak-bolgemizdeki-her-ulke-icin-huzur-baris-ve-istikrar-istiyoruz/4168480": 1798027836.6880875,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-bir-metin-olmalidir/4165774": 1797855254.6407743,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-vefat-eden-resat-sozen-icin-bassagligi-mesaji/4167969": 1798003547.3023925,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-dengeli-ve-kesintisiz-iletisim-vazgecilmez-bir-ilke-haline-gelmistir/4166231": 1797868896.246684,
@@ -2617,6 +2608,7 @@
 "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting": 1798021502.212656,
 "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean": 1798009275.2951987,
 "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation": 1798003231.0878983,
+"https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash": 1798027836.6880875,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm": 1797970235.574746,
 "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response": 1797984633.1327808,
@@ -3172,6 +3164,7 @@
 "https://www.trthaber.com/haber/dunya/abdde-olum-ve-savas-uzerine-bahse-yasak-geliyor-967397.html": 1797912634.959313,
 "https://www.trthaber.com/haber/dunya/abdde-yuz-binlerce-kisi-elektriksiz-kaldi-kis-firtinasi-noel-seyahatlerini-tehdit-ediyor-967405.html": 1797916835.9430797,
 "https://www.trthaber.com/haber/dunya/abdli-senator-fbidan-nvidia-ceosunun-cihazlarina-el-konulmasini-istedi-967563.html": 1797996140.952353,
+"https://www.trthaber.com/haber/dunya/abdli-z-kusagi-yapay-zeka-iceriklerini-tuketmek-istemiyor-967635.html": 1798027836.6880875,
 "https://www.trthaber.com/haber/dunya/abdnin-kizamigin-ortadan-kaldirildigi-ulke-statusune-kavusmasi-3-ila-7-yil-surebilir-967523.html": 1797963033.7760234,
 "https://www.trthaber.com/haber/dunya/abdnin-kubaya-yonelik-olasi-operasyon-planlarini-hizlandirdigi-iddia-edildi-967562.html": 1797996140.952353,
 "https://www.trthaber.com/haber/dunya/almanya-basbakani-merz-afdnin-geri-goc-planlarini-etnik-temizlik-olarak-nitelendirdi-967480.html": 1797939046.9772284,
@@ -3407,6 +3400,7 @@
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-semasi-cikarildi-967432.html": 1797924667.3254128,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-uc-asamali-hedef-degerlendirmesi-967464.html": 1797932436.7154896,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-1234-sayfalik-mutalaa-967375.html": 1797880832.1801152,
+"https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-siluet-onaylarindan-menfaat-saglanmasi-anlatildi-967636.html": 1798027836.6880875,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-savcilik-mutalaasindan-jammer-ve-kamera-detayi-967507.html": 1797951662.098911,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-yeni-gozalti-967416.html": 1797920432.790096,
 "https://www.trthaber.com/haber/gundem/imamoglu-davasi-mutalaasinda-avm-ruhsati-sozlesme-devri-ve-ust-gecit-izinlerine-iliskin-rusvet-eylemleri-anlatildi-967610.html": 1798016456.714202,

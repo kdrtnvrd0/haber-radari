@@ -2070,6 +2070,20 @@
 "pakis"
 ],
 1797999033.9242854
+],
+[
+[
+"2027",
+"adale",
+"bakan",
+"duyur",
+"gazet",
+"resmi",
+"tanik",
+"tarif",
+"ucret"
+],
+1798000078.612392
 ]
 ],
 "gorulen": {
@@ -2100,6 +2114,7 @@
 "https://dogruhaber.com.tr/abdden-orta-dogudaki-vatandaslarina-guvenlik-ve-seyahat-uyarisi": 1797967236.3568242,
 "https://dogruhaber.com.tr/abdye-11-eylul-uyarisi-tarih-verip-acikladi-vatandaslar-paralarina-erisemeyecek": 1797849256.0348988,
 "https://dogruhaber.com.tr/abdye-ait-mq-1-tipi-iha-dusuruldu": 1797926470.778462,
+"https://dogruhaber.com.tr/adalet-bakanligi-duyurdu-2027-taniklik-ucreti-tarifesi-resmi-gazetede": 1798000078.612392,
 "https://dogruhaber.com.tr/afad-duyurdu-vanda-depremler-devam-ediyor": 1797870032.6833937,
 "https://dogruhaber.com.tr/afganistanin-onemli-ulasim-koridorunu-kapandi": 1797849256.0348988,
 "https://dogruhaber.com.tr/agaca-carpan-otomobildeki-4-kisi-oldu": 1797960047.088666,
@@ -2195,6 +2210,7 @@
 "https://dogruhaber.com.tr/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi": 1797880832.1801152,
 "https://dogruhaber.com.tr/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklanmisti-uc-asamali-hedef-degerlendirmesi": 1797933034.638701,
 "https://dogruhaber.com.tr/iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi": 1797859660.1964889,
+"https://dogruhaber.com.tr/ilac-fiyatlandirmasinda-yeni-donem-en-dusuk-5-ulkenin-ortalamasi-esas-alinacak": 1798000078.612392,
 "https://dogruhaber.com.tr/imamoglu-icin-377-yil-9-aya-kadar-hapis-cezasi-talep-edildi": 1797913231.6777344,
 "https://dogruhaber.com.tr/imamoglu-sorusturmasi-gelisme-cok-sayida-gozalti-karari": 1797920624.9803462,
 "https://dogruhaber.com.tr/imamoglu-ve-yavas-aday-olamazsa-ne-olacak-ozgur-ozelden-aciklama": 1797866203.8803167,
@@ -3343,6 +3359,7 @@
 "https://www.trthaber.com/haber/dunya/gronland-basbakani-abd-tarafindan-kacirilma-ihtimaline-karsi-hazirlik-yapmis-967396.html": 1797912634.959313,
 "https://www.trthaber.com/haber/dunya/gronland-basbakani-nielsen-kacirilma-ihtimaline-karsi-onlemler-alindigini-soyledi-967373.html": 1797879657.5404887,
 "https://www.trthaber.com/haber/dunya/hamas-fransa-disisleri-bakaninin-gazze-ablukasina-iliskin-sozlerine-aciklik-getirmesini-istedi-967425.html": 1797924032.8867896,
+"https://www.trthaber.com/haber/dunya/hollywooddan-silikon-vadisine-yapay-zekayi-dizginleme-cagrilari-yukseliyor-967571.html": 1798000078.612392,
 "https://www.trthaber.com/haber/dunya/husiler-yemende-kusatma-altinda-tuttuklari-taizde-saldirilariyla-binlerce-aileyi-goce-zorluyor-967453.html": 1797929432.576498,
 "https://www.trthaber.com/haber/dunya/ingilterede-gida-kitligi-ve-karne-uygulamasi-endisesi-967409.html": 1797917171.5093467,
 "https://www.trthaber.com/haber/dunya/iran-abdnin-iraktaki-saldirisina-guclu-sekilde-karsilik-verilecek-967540.html": 1797972032.6123636,
@@ -3595,7 +3612,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 30,
+"sayi": 31,
 "tarih": "2026-12-23"
 },
 "hatalar": {

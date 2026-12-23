@@ -2085,6 +2085,7 @@
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-duzenledikleri-saldirilarla-4-filistinliyi-yaraladi/4167220": 1797939046.9772284,
 "https://www.aa.com.tr/tr/dunya/fransa-cumhurbaskani-macron-beyrutta-lubnanli-mevkidasi-avn-ile-bir-araya-geldi/4167337": 1797946703.2497122,
 "https://www.aa.com.tr/tr/dunya/fransa-disisleri-bakani-barrot-onceligimiz-ukrayna-hava-sahasini-korumak/4168441": 1798023035.2562752,
+"https://www.aa.com.tr/tr/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-11-ve-25-nisan-olarak-belirlendi/4168940": 1798041035.1884303,
 "https://www.aa.com.tr/tr/dunya/fransada-hayat-pahaliligina-karsi-gosterilerde-448-kisi-gozaltina-alindi/4113752": 1797937830.8939507,
 "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi/4166999": 1797931409.8725407,
 "https://www.aa.com.tr/tr/dunya/gagauz-ozerk-yeri-kurulusunun-32-yilini-kutluyor/4168146": 1798014652.8220947,
@@ -2461,6 +2462,7 @@
 "https://www.aa.com.tr/tr/gundem/vanda-depremlerden-etkilenenler-kamu-misafirhanelerinde-agirlaniyor/4166846": 1797928832.9539974,
 "https://www.aa.com.tr/tr/gundem/vandaki-depremlerin-ardindan-uzmanlardan-yapi-stoku-uyarisi/4168147": 1798014652.8220947,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremlerin-ardindan-hasar-tespit-calismalari-suruyor/4168794": 1798036246.062133,
+"https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak/4168944": 1798041035.1884303,
 "https://www.aa.com.tr/tr/gundem/yardim-malzemeleri-tasiyan-iyilik-treninin-26ncisi-afganistana-hareket-etti/4167531": 1797953460.455079,
 "https://www.aa.com.tr/tr/gundem/yargitay-karar-arama-portali-yenilendi/4168032": 1798009833.514458,
 "https://www.aa.com.tr/tr/gundem/yeni-sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzuruma-ulasti/4167474": 1797949234.6385026,
@@ -2849,6 +2851,7 @@
 "https://www.haksozhaber.net/isgal-ordusu-isgal-altindaki-bati-seria-ve-dogu-kudus-te-76-filistinliyi-gozaltina-aldi-1252296h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/isgalci-israil-de-psikolojik-tedavi-gorenlerin-sayisi-gazze-saldirilarini-da-kapsayan-donemde-yuzde-85-5-artti-1252301h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/isgalci-israil-lubnan-in-guneyinde-bint-cubeyl-i-bombaladi-nebatiye-de-2-evi-iha-larla-hedef-aldi-1252452h.htm": 1797977743.357357,
+"https://www.haksozhaber.net/isgalci-israil-ordusu-suriye-nin-kuneytra-ilinde-tarlalarini-suren-5-ciftciyi-alikoydu-1252483h.htm": 1798041035.1884303,
 "https://www.haksozhaber.net/isgalci-israil-suriye-nin-dera-ili-kirsalinda-askeri-tahkimat-yapiyor-1252434h.htm": 1797973254.9504426,
 "https://www.haksozhaber.net/isgalci-israil-unrwa-nin-dogu-kudus-te-el-konulan-genel-merkezini-askeri-tesise-donusturuyor-1252435h.htm": 1797970756.9610755,
 "https://www.haksozhaber.net/isgalci-israilliler-bir-aileyi-77-gundur-evine-hapsetti-1252346h.htm": 1797849256.0348988,
@@ -3646,6 +3649,7 @@
 "tarih": "2026-12-23"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

@@ -2,33 +2,6 @@
 "basliklar": [
 [
 [
-"adale",
-"asirl",
-"dayan",
-"filis",
-"gelec",
-"yarim",
-"zaman"
-],
-1797921063.1377728
-],
-[
-[
-"alind",
-"ele",
-"gecir",
-"gozal",
-"kisis",
-"panel",
-"siste",
-"suphe",
-"uzeri",
-"veril"
-],
-1797921063.1377728
-],
-[
-[
 "gazze",
 "hakla",
 "insan",
@@ -2135,6 +2108,7 @@
 "https://dogruhaber.com.tr/altin-madeninde-cokme-30-olu-var": 1797869184.341579,
 "https://dogruhaber.com.tr/altinda-buyuk-dusus-alarmi-2013ten-bu-yana-en-kotu-yil-olabilir": 1798005034.7333586,
 "https://dogruhaber.com.tr/ankarada-ilac-kacakciligi-operasyonu": 1797918634.3278403,
+"https://dogruhaber.com.tr/arac-sahipleri-dikkat-bir-gun-bile-geciktirirseniz-22-bin-954-tl-odeyeceksiniz": 1798008041.54962,
 "https://dogruhaber.com.tr/arac-sahipleri-dikkat-motorine-bu-gece-yarisindan-gecerli-olmak-uzere-zam-geliyor": 1797866203.8803167,
 "https://dogruhaber.com.tr/aralarinda-ozgur-ozel-de-var-4-vekilin-dokunulmazlik-dosyasi-komisyona-sevk-edildi": 1797949853.1670697,
 "https://dogruhaber.com.tr/asgari-ucret-aciklandi-en-dusuk-issizlik-maasi-belli-oldu": 1797963033.7760234,
@@ -2273,6 +2247,7 @@
 "https://dogruhaber.com.tr/lubnanda-eski-genelkurmay-baskani-ve-istihbarat-muduru-gozaltina-alindi": 1797849256.0348988,
 "https://dogruhaber.com.tr/macron-ve-avn-beyruttta-bir-araya-geldi": 1797958862.078425,
 "https://dogruhaber.com.tr/madurodan-sonra-sirada-kubada-1": 1797934835.1377354,
+"https://dogruhaber.com.tr/mebden-ozel-egitim-yonetmeliginde-degisiklik-ders-suresi-kisaldi": 1798008041.54962,
 "https://dogruhaber.com.tr/meteorolojiden-bircok-il-icin-uyari": 1797919255.9412968,
 "https://dogruhaber.com.tr/mgmden-olumsuzluklara-karsi-tedbir-cagrisi": 1797938434.4548833,
 "https://dogruhaber.com.tr/milyonlarin-gozu-yeni-rakamda-asgari-ucrette-ucuncu-toplanti-basladi": 1797947436.773767,
@@ -2607,6 +2582,7 @@
 "https://www.aa.com.tr/tr/ekonomi/turkiyenin-11-aylik-makine-ihracati-26-milyar-dolara-yukseldi/4165762": 1797849256.0348988,
 "https://www.aa.com.tr/tr/ekonomi/turkiyenin-aricilik-ve-hayvancilik-deneyimi-turk-cumhuriyetlerine-ve-dogu-avrupaya-tasindi/4166968": 1797936653.9767356,
 "https://www.aa.com.tr/tr/ekonomi/turkiyenin-elektrik-kurulu-gucunde-ruzgar-ve-gunesin-payi-yuzde-35i-asti/4167074": 1797933034.638701,
+"https://www.aa.com.tr/tr/ekonomi/tutun-mamulleri-ve-alkollu-icki-satis-belgelerinin-2027-yili-bedelleri-belirlendi/4168001": 1798008041.54962,
 "https://www.aa.com.tr/tr/ekonomi/vodafonedan-20-yilda-turkiye-ekonomisine-3-5-trilyon-liralik-katki/4165862": 1797855254.6407743,
 "https://www.aa.com.tr/tr/ekonomi/volkswagende-ocak-ayinda-grev-yolu-acildi/4166215": 1797866203.8803167,
 "https://www.aa.com.tr/tr/ekonomi/yukselen-akaryakit-fiyatlari-abde-elektrikli-otomobil-talebini-destekledi/4166969": 1797929432.576498,
@@ -3194,6 +3170,7 @@
 "https://www.middleeasteye.net/video/lana-nusseibeh-uaes-bid-uns-top-job": 1797957636.5482373,
 "https://www.milatgazetesi.com/1-ocakta-galata-koprusunde-tarihi-bulusma": 1797849256.0348988,
 "https://www.milatgazetesi.com/10-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-gozalti": 1797921651.944782,
+"https://www.milatgazetesi.com/2027-yili-taniklik-ucret-tarifesi-ne-kadar-oldu": 1798008041.54962,
 "https://www.milatgazetesi.com/22-aralik-2026-dolar-kuru-ne-kadar-oldu": 1797921651.944782,
 "https://www.milatgazetesi.com/22-ilde-zehir-tacirlerine-operasyon-137-tutuklama": 1797849256.0348988,
 "https://www.milatgazetesi.com/23-aralik-2026-dolar-kuru-ne-kadar-oldu": 1798006235.2471397,
@@ -3230,7 +3207,9 @@
 "https://www.milatgazetesi.com/bmden-israile-gazze-tepkisi-degisen-hicbir-sey-yok": 1797939633.9931114,
 "https://www.milatgazetesi.com/borsa-gunu-dususle-tamamladi-25": 1797956437.4503813,
 "https://www.milatgazetesi.com/brent-petrolun-varili-9027-dolar": 1797922861.111707,
+"https://www.milatgazetesi.com/brent-petrolun-varili-9050-dolar": 1798008041.54962,
 "https://www.milatgazetesi.com/bursada-kofteci-dukkaninda-1-gun-arayla-ikinci-yangin": 1798003845.7601845,
+"https://www.milatgazetesi.com/ceza-muhakemesindeki-taniklara-170-ila-260-lira-ucret-odenecek": 1798008041.54962,
 "https://www.milatgazetesi.com/cezadan-gazzeye-destek-cagrisi": 1797849256.0348988,
 "https://www.milatgazetesi.com/cukurova-belediyesine-yolsuzluk-sorusturmasi-2-tutuklama": 1797883844.8223848,
 "https://www.milatgazetesi.com/cumhurbaskani-erdogandan-taziye-mesaji": 1798003845.7601845,

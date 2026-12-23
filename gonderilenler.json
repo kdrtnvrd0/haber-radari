@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"bakan",
-"daki",
-"disis",
-"hayat",
-"kaybe",
-"kazas",
-"maden",
-"mesaj",
-"sudan",
-"taziy"
-],
-1797973254.9504426
-],
-[
-[
 "araka",
 "arsa",
 "budis",
@@ -1684,6 +1669,23 @@
 "tiybi"
 ],
 1798057234.8387845
+],
+[
+[
+"atesk",
+"daki",
+"deger",
+"filis",
+"forum",
+"gazze",
+"ilerl",
+"kayda",
+"mosko",
+"uygul",
+"vurgu",
+"yok"
+],
+1798059674.0141664
 ]
 ],
 "gorulen": {
@@ -1888,6 +1890,7 @@
 "https://dogruhaber.com.tr/irandan-abdye-irak-tehdidi-saldiriya-guclu-karsilik-verilecek": 1798002056.7556908,
 "https://dogruhaber.com.tr/irandan-aciklama-abdnin-deniz-ablukasini-yakinda-kiracagiz": 1797859660.1964889,
 "https://dogruhaber.com.tr/irandan-suikastlarin-intikami-alinacak-mesaji": 1797928247.3214903,
+"https://dogruhaber.com.tr/isbak-istanbul-bilisim-ve-akilli-kent-teknolojileri-as": 1798059674.0141664,
 "https://dogruhaber.com.tr/isci-servisi-devrildi-14-yarali-var": 1798045262.2448163,
 "https://dogruhaber.com.tr/isgal-ordusu-gazzede-bir-cocugu-daha-katletti": 1797849256.0348988,
 "https://dogruhaber.com.tr/isgal-rejimi-gozunu-karartti-turkiyeye-karsi-birleselim-teklifi": 1797916835.9430797,
@@ -1950,6 +1953,7 @@
 "https://dogruhaber.com.tr/meteorolojiden-cuma-gunune-dikkat-uyarisi-soguklar-ve-yagis-geri-mi-geliyor": 1798011650.5234988,
 "https://dogruhaber.com.tr/mgmden-olumsuzluklara-karsi-tedbir-cagrisi": 1797938434.4548833,
 "https://dogruhaber.com.tr/milyonlarin-gozu-yeni-rakamda-asgari-ucrette-ucuncu-toplanti-basladi": 1797947436.773767,
+"https://dogruhaber.com.tr/moskovadaki-forumdan-gazze-ateskesi-ve-filistin-vurgusu-ateskesin-uygulanmasinda-kayda-deger-ilerleme-yok": 1798059674.0141664,
 "https://dogruhaber.com.tr/motorin-bazi-illerde-92-liraya-ulasti": 1797919255.9412968,
 "https://dogruhaber.com.tr/muradiye-ilcesinde-depremlerin-ardindan-hasar-tespit-calismalari-suruyor": 1798038633.785737,
 "https://dogruhaber.com.tr/muslumanlar-geride-biraktiklari-yili-muhasebe-etmeli-bu-kutlama-bizim-degil": 1797883095.3096087,
@@ -2000,6 +2004,7 @@
 "https://dogruhaber.com.tr/turkiyede-2026da-en-fazla-siparis-alan-yemegi-aciklandi-ilk-10da-uc-durum-yer-aldi": 1797943843.2980654,
 "https://dogruhaber.com.tr/turkiyede-hava-yeniden-soguyor-meteoroloji-ve-akomdan-pes-pese-uyarilar-saganak-firtina-ve-kar-geliyor": 1798002056.7556908,
 "https://dogruhaber.com.tr/turkiyeden-afganistana-yardim-malzemesi-tasiyacak-tren-yola-cikiyor": 1797874249.8951633,
+"https://dogruhaber.com.tr/turkiyeden-peruya-taziye-mesaji": 1798059674.0141664,
 "https://dogruhaber.com.tr/turkiyenin-11-aylik-makine-ihracati-yukseldi": 1797849256.0348988,
 "https://dogruhaber.com.tr/turkiyenin-nufusu-alarm-veriyor-bakan-goktas-acikladi-2100-yili-icin-25-milyonluk-kritik-senaryo": 1798008653.333086,
 "https://dogruhaber.com.tr/turkiyenin-vergi-yuzsuzleri-tam-liste-borclarini-odemeyenler-duyuruldu": 1797859660.1964889,
@@ -2790,6 +2795,7 @@
 "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs": 1798015834.9175167,
 "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats": 1798056054.3837926,
 "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire": 1797986435.4201713,
+"https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire": 1798059674.0141664,
 "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem": 1798045262.2448163,
 "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year": 1798042832.394164,
 "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely": 1798007447.0287898,
@@ -2836,6 +2842,7 @@
 "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international": 1797939046.9772284,
 "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback": 1797880248.8637545,
 "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict": 1797969654.346316,
+"https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning": 1798059674.0141664,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach": 1797891049.2046056,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever": 1797849256.0348988,
 "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72": 1797888022.2058766,
@@ -3164,6 +3171,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-13-killed-saudi-strike-sanaa-outskirts": 1797941433.5712268,
 "https://www.middleeasteye.net/news/abu-dhabi-offloads-major-stake-trump-owned-crypto-firm-ahead-investigations-democrats": 1798051233.437634,
 "https://www.middleeasteye.net/news/anti-arab-violence-hits-israel-netanyahu-led-mobs-target-palestinian-workers": 1797855254.6407743,
+"https://www.middleeasteye.net/news/conditions-gaza-are-hell-earth-says-former-world-food-programme-head": 1798059674.0141664,
 "https://www.middleeasteye.net/news/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza": 1798038633.785737,
 "https://www.middleeasteye.net/news/eisenkot-set-meet-trump-talks-iran-and-gaza": 1797945046.0015469,
 "https://www.middleeasteye.net/news/eisenkots-first-gift-trump-olive-sculpture-made-rubble-gazas-jabalia": 1798028433.928054,
@@ -3396,6 +3404,7 @@
 "https://www.milatgazetesi.com/turkiyede-5g-abone-sayisi-nufusun-yarisini-asti": 1798016456.714202,
 "https://www.milatgazetesi.com/turkiyede-nufusun-225i-genclerden-olusuyor": 1797926470.778462,
 "https://www.milatgazetesi.com/turkiyeden-husilerin-saldirilarina-tepki": 1797935446.2333694,
+"https://www.milatgazetesi.com/turkiyeden-peruya-taziye-mesaji": 1798059674.0141664,
 "https://www.milatgazetesi.com/turkiyeden-sudana-bassagligi-mesaji": 1797973254.9504426,
 "https://www.milatgazetesi.com/turkiyenin-ilk-proton-tedavi-cihazi-2027de-hizmet-verecek": 1797849256.0348988,
 "https://www.milatgazetesi.com/turkiyenin-savunma-teknolojileri-saglik-alaninda-da-kullaniliyor": 1798016456.714202,
@@ -3425,6 +3434,7 @@
 "https://www.milatgazetesi.com/yok-uyeliklerine-4-yeni-atama": 1797974083.924244,
 "https://www.milatgazetesi.com/yunanistanda-son-8-yilin-en-buyuk-grip-salgini-yasaniyor": 1798025468.0662065,
 "https://www.milatgazetesi.com/zelenski-ukrayna-hava-saldirilari-altinda": 1798019435.118395,
+"https://www.milatgazetesi.com/zeytinburnu-belediye-baskanligi-2": 1798059674.0141664,
 "https://www.trthaber.com/haber/bilim-teknoloji/turkiyede-5g-abone-sayisi-nufusun-yarisini-asti-967609.html": 1798015834.9175167,
 "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/cevre/yere-cop-atanlara-11-bin-104-lira-ceza-kesilecek-967593.html": 1798011898.759969,
@@ -3853,8 +3863,8 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 181,
-"tarih": "2026-12-23"
+"sayi": 4,
+"tarih": "2026-12-24"
 },
 "hatalar": {
 "Milli Gazete": 1,

@@ -2,67 +2,6 @@
 "basliklar": [
 [
 [
-"atesk",
-"gelec",
-"itira",
-"putin",
-"ukray",
-"zelen"
-],
-1797931249.7324204
-],
-[
-[
-"altin",
-"buyuk",
-"erism",
-"giday",
-"guclu",
-"husil",
-"kusat",
-"taiz",
-"yasiy",
-"yemen"
-],
-1797931249.7324204
-],
-[
-[
-"anlat",
-"dehse",
-"filis",
-"geces",
-"kadin",
-"saldi",
-"siyon",
-"ugray"
-],
-1797931249.7324204
-],
-[
-[
-"antal",
-"carpi",
-"kamyo",
-"minib",
-"servi",
-"yaral"
-],
-1797931409.8725407
-],
-[
-[
-"cem",
-"edild",
-"kucuk",
-"sarik",
-"tahir",
-"tahli"
-],
-1797931409.8725407
-],
-[
-[
 "alaca",
 "emekl",
 "formu",
@@ -2767,6 +2706,7 @@
 "https://www.aa.com.tr/tr/spor/turkiye-gures-sampiyonasi-ankarada-basladi/4166411": 1797874249.8951633,
 "https://www.aa.com.tr/tr/spor/turkiye-yagli-gures-ligi-2026-sezonu-odul-toreni-gerceklestirildi/4167710": 1797962454.9559941,
 "https://www.aa.com.tr/tr/spor/turkiyenin-los-angeles-2028-olimpiyatlari-hedefi-ilk-20/4168152": 1798017034.9902415,
+"https://www.aa.com.tr/tr/spor/uefa-baskani-ceferin-rusyanin-men-edilmesi-icin-siyasi-baski-gorduklerini-soyledi/4168242": 1798017834.611294,
 "https://www.aa.com.tr/tr/spor/vakifbankin-genc-pasor-caprazi-aylin-uysalcanin-hayali-genc-voleybolculara-ilham-olmak/4165654": 1797849256.0348988,
 "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter": 1797849256.0348988,
 "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse": 1797910253.151523,
@@ -3490,6 +3430,7 @@
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzede-bir-araca-duzenledigi-saldirida-3-kisi-hayatini-kaybetti-967505.html": 1797948056.1278672,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi-967376.html": 1797881446.6856976,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-9-kisi-hayatini-kaybetti-967462.html": 1797932436.7154896,
+"https://www.trthaber.com/haber/dunya/kendi-kendini-gelistiren-yapay-zeka-yarisi-sektordeki-guvenlik-istifalarini-yeniden-gundeme-tasidi-967615.html": 1798017834.611294,
 "https://www.trthaber.com/haber/dunya/kenyanin-yerli-halkindan-bilim-insanlarina-hirsizlik-suclamasi-967401.html": 1797914431.9485917,
 "https://www.trthaber.com/haber/dunya/kirgizistanda-salgin-tedbiri-kapsaminda-egitime-ara-verildi-ve-mesai-saatleri-kisaltildi-967341.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/kirim-koprusu-200den-fazla-iha-ve-fuzeyle-ikinci-kez-vuruldu-967278.html": 1797849256.0348988,
@@ -3527,6 +3468,7 @@
 "https://www.trthaber.com/haber/dunya/yapay-zeka-siber-saldirilari-korukluyor-kuresel-capta-rekor-artis-967400.html": 1797913847.1730719,
 "https://www.trthaber.com/haber/dunya/yapay-zekayla-hiz-kazanan-siber-saldirilar-2026da-egitimden-istihbarata-bircok-alani-hedef-aldi-967600.html": 1798014033.1053135,
 "https://www.trthaber.com/haber/dunya/yunanistanda-muhalefet-israil-baglantili-dinleme-skandalinda-basbakan-micotakisi-sorumlu-tutuyor-967496.html": 1797945046.0015469,
+"https://www.trthaber.com/haber/dunya/zelenski-ukrayna-hava-saldirilari-altinda-967613.html": 1798017834.611294,
 "https://www.trthaber.com/haber/dunya/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-967551.html": 1797983432.248684,
 "https://www.trthaber.com/haber/egitim/1-donem-2-ortak-yazili-sinav-tarihleri-belli-oldu-967501.html": 1797947436.773767,
 "https://www.trthaber.com/haber/egitim/mebin-maarif-modeline-uygun-hazirladigi-calisma-kitaplari-ebada-967473.html": 1797935446.2333694,
@@ -3597,6 +3539,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-kafede-vatandaslarla-sohbet-etti-967535.html": 1797969054.345189,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967336.html": 1797855254.6407743,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967360.html": 1797870647.559329,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967614.html": 1798017834.611294,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html": 1797961235.683535,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html": 1797871836.290514,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-parametrelerini-milletin-belirledigi-bir-metin-olmalidir-967336.html": 1797859660.1964889,
@@ -3638,6 +3581,7 @@
 "https://www.trthaber.com/haber/gundem/turizm-ve-sinemaya-iliskin-duzenlemeleri-de-iceren-kanun-teklifi-komisyondan-gecti-967526.html": 1797965434.8627446,
 "https://www.trthaber.com/haber/gundem/turkiyeden-husilerin-saldirilarina-tepki-967467.html": 1797934835.1377354,
 "https://www.trthaber.com/haber/gundem/turkiyeden-sudana-bassagligi-mesaji-967534.html": 1797969054.345189,
+"https://www.trthaber.com/haber/gundem/turkiyenin-kara-yolu-verileri-milli-yazilima-emanet-967598.html": 1798017834.611294,
 "https://www.trthaber.com/haber/gundem/vanda-okul-servisine-isabet-eden-mermiyle-ilgili-2-supheli-tutuklandi-967611.html": 1798017632.5325184,
 "https://www.trthaber.com/haber/gundem/yok-uyeliklerine-4-yeni-isim-secildi-967545.html": 1797973834.1930344,
 "https://www.trthaber.com/haber/kultur-sanat/cumhurbaskanligi-millet-kutuphanesi-dunya-siralamasinda-ucuncu-oldu-967318.html": 1797849256.0348988,

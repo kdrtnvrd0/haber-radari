@@ -2,30 +2,6 @@
 "basliklar": [
 [
 [
-"artis",
-"capta",
-"koruk",
-"kures",
-"rekor",
-"saldi",
-"siber",
-"yapay",
-"zeka"
-],
-1797913847.1730719
-],
-[
-[
-"altin",
-"atesk",
-"gazze",
-"hangi",
-"saldi"
-],
-1797914431.9485917
-],
-[
-[
 "alarm",
 "cin",
 "hayat",
@@ -2099,6 +2075,22 @@
 "yogun"
 ],
 1798000246.5788875
+],
+[
+[
+"asker",
+"birak",
+"deste",
+"eisen",
+"gorus",
+"hamas",
+"ilk",
+"mudah",
+"silah",
+"trump",
+"verir"
+],
+1798000851.0409422
 ]
 ],
 "gorulen": {
@@ -2116,6 +2108,7 @@
 "https://dogruhaber.com.tr/26-yildir-vatandasligi-bulunmayan-mehmet-ozgezer-her-seyden-mahrum-kaldim": 1797948635.5036683,
 "https://dogruhaber.com.tr/4-bin-400-elektrikli-aracin-bulundugu-limanda-yangin-cikti": 1797849256.0348988,
 "https://dogruhaber.com.tr/4-milletvekilinin-dokunulmazlik-dosyasi-meclise-sunuldu": 1797954034.7698057,
+"https://dogruhaber.com.tr/5-6-7-9-10-ve-11-siniflar-icin-ortak-yazili-sinav-takvimi-duyuruldu": 1798000851.0409422,
 "https://dogruhaber.com.tr/7-faili-mechul-cinayet-dosyasi-yeniden-acildi-cok-sayida-tutuklama-ve-gozalti-var": 1797866203.8803167,
 "https://dogruhaber.com.tr/ab-made-in-eu-icin-yine-uzlasamadi": 1797849256.0348988,
 "https://dogruhaber.com.tr/abd-ile-belcika-arasinda-f-35-gerilimi": 1797960047.088666,
@@ -2186,6 +2179,7 @@
 "https://dogruhaber.com.tr/deprem-bolgesine-konteyner-sevkiyati-basladi": 1797866203.8803167,
 "https://dogruhaber.com.tr/diyarbakirli-cocuklar-gazze-icin-seferber-oldular": 1797939046.9772284,
 "https://dogruhaber.com.tr/dolar-ve-euro-bugun-ne-kadar-5": 1797919255.9412968,
+"https://dogruhaber.com.tr/eisenkot-ile-ilk-gorusme-trump-hamas-silah-birakmazsa-askeri-mudahaleye-destek-veririz": 1798000851.0409422,
 "https://dogruhaber.com.tr/emekliler-icin-60-30-10-hesaplamasi-uzman-ozgur-erdursun-detayli-sekilde-hesapladi-en-dusuk-emekli-maasi-ne-kadar-tutacak": 1797931845.8670046,
 "https://dogruhaber.com.tr/epilepsi-nobetinde-bilincsiz-mudahaleler-tehlike-olusturuyor": 1797879050.3105593,
 "https://dogruhaber.com.tr/eski-sirbistan-basbakani-gozaltina-alindi": 1797852121.7623222,
@@ -2222,6 +2216,7 @@
 "https://dogruhaber.com.tr/huda-par-milletvekili-dincin-diyarbakirda-destek-verdigi-mera-mucadelesi-sonuc-verdi": 1797943843.2980654,
 "https://dogruhaber.com.tr/huda-par-sozcusu-ramanli-hakkarinin-sorunlarini-meclis-gundemine-tasidi": 1797961235.683535,
 "https://dogruhaber.com.tr/hurmuz-bogazinda-2-petrol-tankeri-daha-mayina-carpti": 1797915655.7855008,
+"https://dogruhaber.com.tr/hurmuz-bogazinda-2-tankeri-alev-aldi": 1798000851.0409422,
 "https://dogruhaber.com.tr/ibbdeki-veri-skandalinda-yeni-detaylar": 1797944457.9929552,
 "https://dogruhaber.com.tr/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi": 1797880832.1801152,
 "https://dogruhaber.com.tr/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklanmisti-uc-asamali-hedef-degerlendirmesi": 1797933034.638701,
@@ -2339,6 +2334,7 @@
 "https://dogruhaber.com.tr/yok-baskani-ozvar-universiteler-yeni-bolum-acmak-yerine-nitelige-odaklanmali": 1797954034.7698057,
 "https://dogruhaber.com.tr/yok-engelli-adaylarin-sinav-haklarina-iliskin-saglik-sartlarini-guncelledi": 1797966636.9154356,
 "https://dogruhaber.com.tr/yok-uyeliklerine-4-yeni-isim-secildi": 1797974083.924244,
+"https://dogruhaber.com.tr/yok-uyeliklerine-4-yeni-isim-secildi-1": 1798000851.0409422,
 "https://dogruhaber.com.tr/yolcu-ugurlanirken-arkasina-neden-su-dokulur": 1797938434.4548833,
 "https://dogruhaber.com.tr/zelenskiy-ile-trump-esir-takasi-ve-ateskesi-gorustu": 1797961235.683535,
 "https://dogruhaber.com.tr/zeytinlige-savrulan-otomobildeki-1-kisi-oldu-2-kisi-yaralandi": 1797934250.5227268,
@@ -3629,7 +3625,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 32,
+"sayi": 33,
 "tarih": "2026-12-23"
 },
 "hatalar": {

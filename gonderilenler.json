@@ -2,39 +2,6 @@
 "basliklar": [
 [
 [
-"abluk",
-"bayra",
-"calis",
-"centc",
-"etkis",
-"etmey",
-"gemi",
-"getir",
-"hale",
-"ihlal",
-"iran",
-"panam",
-"ticar",
-"uygul"
-],
-1797983432.248684
-],
-[
-[
-"alan",
-"egeme",
-"goste",
-"hedef",
-"hicbi",
-"musam",
-"saldi",
-"ulken",
-"zeydi"
-],
-1797983432.248684
-],
-[
-[
 "aylik",
 "bebek",
 "bekli",
@@ -3086,6 +3053,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/monday-afternoon-recap": 1797852121.7623222,
 "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/no-situation-where-hamas-will-remain-gaza-eisenkot-tells-trump": 1798043115.5054905,
+"https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker": 1798069851.2459717,
 "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-tanker": 1798053651.6887627,
 "https://www.middleeasteye.net/live-blog/live-blog-update/revolutionary-guards-iraq-militia-commander-killed-iraq-attack-regional": 1797942649.503498,
 "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues": 1797849256.0348988,
@@ -3531,6 +3499,7 @@
 "https://www.trthaber.com/haber/dunya/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti-967393.html": 1797911444.6098137,
 "https://www.trthaber.com/haber/dunya/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti-967347.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/pakistan-maden-sahasina-yonelik-saldirida-hindistan-ve-afganistanin-rolu-var-967424.html": 1797923455.923148,
+"https://www.trthaber.com/haber/dunya/paraguayda-120-gun-iklim-felaketi-ilan-edildi-967689.html": 1798069851.2459717,
 "https://www.trthaber.com/haber/dunya/peruda-toprak-kaymasi-sonucu-23-kisi-hayatini-kaybetti-967558.html": 1797996649.2941082,
 "https://www.trthaber.com/haber/dunya/polonyada-covid-19-vakalari-artarken-tatil-sonrasi-zirve-uyarisi-yapildi-967662.html": 1798037436.89292,
 "https://www.trthaber.com/haber/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi-967668.html": 1798045832.6382203,
@@ -3813,7 +3782,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 13,
+"sayi": 14,
 "tarih": "2026-12-24"
 },
 "hatalar": {

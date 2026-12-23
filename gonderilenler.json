@@ -1710,6 +1710,22 @@
 "goste"
 ],
 1798056632.4761086
+],
+[
+[
+"atand",
+"baska",
+"israi",
+"komis",
+"lider",
+"liste",
+"mecli",
+"nin",
+"ortak",
+"sagli",
+"tiybi"
+],
+1798057234.8387845
 ]
 ],
 "gorulen": {
@@ -1917,6 +1933,7 @@
 "https://dogruhaber.com.tr/isci-servisi-devrildi-14-yarali-var": 1798045262.2448163,
 "https://dogruhaber.com.tr/isgal-ordusu-gazzede-bir-cocugu-daha-katletti": 1797849256.0348988,
 "https://dogruhaber.com.tr/isgal-rejimi-gozunu-karartti-turkiyeye-karsi-birleselim-teklifi": 1797916835.9430797,
+"https://dogruhaber.com.tr/isgalciler-el-halilde-ciftcilere-ve-evlere-saldirdi": 1798057234.8387845,
 "https://dogruhaber.com.tr/isgalciler-filistinli-esire-suikast-girisiminde-bulundu-hamastan-tepki": 1797859660.1964889,
 "https://dogruhaber.com.tr/isgalciler-suriye-kirsalina-sizarak-5-kisiyi-kacirdi": 1798036836.6405904,
 "https://dogruhaber.com.tr/isgalcilerin-gazze-saldirilarinda-8-kisi-sehit-oldu": 1797855254.6407743,
@@ -2298,6 +2315,7 @@
 "https://www.aa.com.tr/tr/dunya/netanyahu-irana-yonelik-saldiri-onerisinin-eisenkot-tarafindan-reddedildigini-one-surdu/4167638": 1797958234.0433946,
 "https://www.aa.com.tr/tr/dunya/nvidia-ceosu-huang-calisanlarinin-guvenini-yeniden-kazanmak-icin-calisacagini-belirtti-/4166675": 1797907235.3573947,
 "https://www.aa.com.tr/tr/dunya/nyt-nepal-hukumeti-sel-felaketinin-ardindan-dis-yardim-alma-konusunda-gecikti/4165790": 1797855254.6407743,
+"https://www.aa.com.tr/tr/dunya/ortak-listenin-liderlerinden-tiybi-israil-meclisi-saglik-komisyonu-baskani-olarak-atandi/4169181": 1798057234.8387845,
 "https://www.aa.com.tr/tr/dunya/pakistan-basbakani-serif-nukleer-guc-olmalarinin-en-onemli-basarilarindan-biri-oldugunu-soyledi/4167147": 1797937260.6811373,
 "https://www.aa.com.tr/tr/dunya/pakistan-maden-sahasina-yonelik-saldirida-hindistan-ve-afganistanin-rolu-var/4166758": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/papa-kabinesini-cinsel-istismar-hadiselerine-karsi-kararli-adimlar-atmaya-cagirdi/4166013": 1797859660.1964889,
@@ -3188,6 +3206,7 @@
 "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza": 1797849256.0348988,
 "https://www.middleeasteye.net/news/gaza-rubble-looted-israel-and-shipped-italy-could-contain-human-remains-activists-warn": 1797948056.1278672,
 "https://www.middleeasteye.net/news/hamas-dismantling-not-discussion-eisenkot-tells-trump": 1798030859.6236987,
+"https://www.middleeasteye.net/news/hegseth-denies-he-lobbying-resumption-iran-war-pay-tennessee-compound": 1798057234.8387845,
 "https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report": 1797879657.5404887,
 "https://www.middleeasteye.net/news/how-turkey-new-hybrid-missile-could-give-it-edge-space-race": 1797936653.9767356,
 "https://www.middleeasteye.net/news/israel-pushes-mandatory-three-year-military-service-after-reported-shortage-soldiers": 1797849256.0348988,
@@ -3865,7 +3884,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 177,
+"sayi": 179,
 "tarih": "2026-12-23"
 },
 "hatalar": {

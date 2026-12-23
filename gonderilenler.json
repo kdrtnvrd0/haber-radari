@@ -2755,6 +2755,7 @@
 "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases": 1798035035.5367525,
 "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm": 1798004434.183604,
 "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut": 1798006834.8652053,
+"https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official": 1798063832.204901,
 "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know": 1798063254.7310038,
 "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza": 1798023035.2562752,
 "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens": 1798030859.6236987,
@@ -2882,6 +2883,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures": 1798045262.2448163,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas": 1797996649.2941082,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire": 1798060481.9095747,
+"https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice": 1798063832.204901,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket": 1797988833.3021255,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests": 1798053651.6887627,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us": 1798057849.567695,
@@ -2919,6 +2921,7 @@
 "https://www.haksozhaber.net/banglades-teki-arakanli-musluman-cocuklar-egitim-hakkindan-mahrum-kaliyor-1252358h.htm": 1797855254.6407743,
 "https://www.haksozhaber.net/bati-seria-da-bir-haftada-230-dan-fazla-filistinli-alikonuldu-1252266h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/berlin-de-filistin-e-destek-gosterisi-duzenlendi-1252263h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/berlin-de-filistin-e-destek-gosterisi-duzenlendi-2-1252493h.htm": 1798063832.204901,
 "https://www.haksozhaber.net/beyrut-limani-patlamasi-sorusturmasinda-eski-ordu-komutani-hakkinda-tutuklama-karari-1252357h.htm": 1797855254.6407743,
 "https://www.haksozhaber.net/beyrut-ta-hukumet-karsiti-gosteri-sonrasi-kola-bolgesinde-acilan-ateste-1-kisi-hayatini-kaybetti-1252304h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/bir-teror-operasyonu-fiyaskosu-daha-1252423h.htm": 1797954656.8764737,
@@ -3847,7 +3850,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 9,
+"sayi": 10,
 "tarih": "2026-12-24"
 },
 "hatalar": {

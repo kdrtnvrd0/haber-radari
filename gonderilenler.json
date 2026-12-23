@@ -2,34 +2,6 @@
 "basliklar": [
 [
 [
-"deste",
-"etkil",
-"goste",
-"hizbu",
-"lubna",
-"olums",
-"sekto",
-"turiz"
-],
-1797902435.1841745
-],
-[
-[
-"bazi",
-"beyru",
-"deste",
-"goste",
-"hizbu",
-"kapat",
-"lubna",
-"surdu",
-"trafi",
-"yolla"
-],
-1797903048.2107317
-],
-[
-[
 "bakan",
 "disi",
 "emir",
@@ -2897,6 +2869,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch": 1797907833.2412674,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls": 1797917171.5093467,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste": 1797920432.790096,
+"https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump": 1797989466.55039,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket": 1797988833.3021255,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side": 1797873633.5414019,
 "https://www.haksozhaber.net/19-yasindaki-musluman-maryam-nasim-avustralya-nin-en-genc-milletvekili-oldu-1252258h.htm": 1797849256.0348988,
@@ -3578,7 +3551,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 22,
+"sayi": 23,
 "tarih": "2026-12-23"
 },
 "hatalar": {

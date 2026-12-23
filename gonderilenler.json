@@ -2,33 +2,6 @@
 "basliklar": [
 [
 [
-"baris",
-"cozum",
-"dan",
-"degil",
-"eisen",
-"gorus",
-"iran",
-"macro",
-"mesaj",
-"olaca",
-"onces",
-"savas",
-"trump"
-],
-1797946250.485013
-],
-[
-[
-"eridi",
-"gelme",
-"maasl",
-"zam"
-],
-1797946250.485013
-],
-[
-[
 "araya",
 "avn",
 "beyru",
@@ -1628,6 +1601,20 @@
 "sirbi"
 ],
 1798032648.0390012
+],
+[
+[
+"283",
+"anild",
+"ankar",
+"gazet",
+"gazze",
+"nin",
+"sehit",
+"sustu",
+"tanik"
+],
+1798033103.1618414
 ]
 ],
 "gorulen": {
@@ -1716,6 +1703,7 @@
 "https://dogruhaber.com.tr/balik-tezgahlarinda-fiyatlar-ne-durumda": 1797852121.7623222,
 "https://dogruhaber.com.tr/bangladeste-siber-saldiri-alarmi-cok-sayida-banka-dijital-hizmetlerini-kisitladi": 1797883095.3096087,
 "https://dogruhaber.com.tr/bati-seriada-genis-capli-baskin": 1798020632.0114346,
+"https://dogruhaber.com.tr/batmanda-genc-sada-kuran-i-kerimi-guzel-okuma-yarismasi-duzenlendi": 1798033103.1618414,
 "https://dogruhaber.com.tr/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak": 1797976233.4189014,
 "https://dogruhaber.com.tr/belcikada-erken-secim-icin-anayasal-surec-basladi": 1797876632.6021574,
 "https://dogruhaber.com.tr/belgrad-belediye-baskani-gozaltina-alindi": 1798006235.2471397,
@@ -1849,6 +1837,7 @@
 "https://dogruhaber.com.tr/kudus-yakinlarinda-30dan-fazla-filistinli-tesise-yikim-tehdidi": 1797937260.6811373,
 "https://dogruhaber.com.tr/kurdistan-yonetimi-bagdatin-taleplerini-bir-kez-daha-reddetti": 1797954034.7698057,
 "https://dogruhaber.com.tr/kushnerden-kustah-aciklama-gazze-kurulu-ile-ortak-hedefimiz-hamasi-silahsizlandirmak": 1797849256.0348988,
+"https://dogruhaber.com.tr/kuzey-koreden-japonyaya-tehdit": 1798033103.1618414,
 "https://dogruhaber.com.tr/lubnanda-eski-genelkurmay-baskani-ve-istihbarat-muduru-gozaltina-alindi": 1797849256.0348988,
 "https://dogruhaber.com.tr/macron-ve-avn-beyruttta-bir-araya-geldi": 1797958862.078425,
 "https://dogruhaber.com.tr/madurodan-sonra-sirada-kubada-1": 1797934835.1377354,
@@ -2209,6 +2198,7 @@
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-21-aralik-2026/4166159": 1797863037.5988955,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-22-aralik-2026/4167451": 1797949234.6385026,
 "https://www.aa.com.tr/tr/ekonomi/ab-rus-lngsine-alternatif-ararken-moskova-yeni-pazarlara-yoneliyor/4166934": 1797928247.3214903,
+"https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-bu-yilin-ucuncu-ceyreginde-yuzde-4-3-buyudu/4168757": 1798033103.1618414,
 "https://www.aa.com.tr/tr/ekonomi/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661": 1797913231.6777344,
 "https://www.aa.com.tr/tr/ekonomi/abdden-ulusal-guvenlik-gerekcesiyle-antrasit-komuru-ithalatina-yuzde-100-gumruk-vergisi/4166746": 1797922234.8024251,
 "https://www.aa.com.tr/tr/ekonomi/abde-made-in-europe-ve-otomotiv-emisyon-duzenlemeleri-2027ye-kaldi/4165809": 1797849256.0348988,
@@ -2404,6 +2394,7 @@
 "https://www.aa.com.tr/tr/gundem/okul-servisinde-merminin-isabet-ettigi-cocugun-olumune-iliskin-2-tutuklama/4168270": 1798018832.5856223,
 "https://www.aa.com.tr/tr/gundem/oscarli-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti/4167970": 1798004434.183604,
 "https://www.aa.com.tr/tr/gundem/rizede-heyelanin-meydana-geldigi-bolgede-riskli-kayalar-temizleniyor/4165890": 1797855254.6407743,
+"https://www.aa.com.tr/tr/gundem/rus-turistlerin-tatil-tercihlerinde-turkiye-liderligini-korudu/4168743": 1798033103.1618414,
 "https://www.aa.com.tr/tr/gundem/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak/4166664": 1797900033.5704305,
 "https://www.aa.com.tr/tr/gundem/sapanca-golunde-su-samurlari-goruntulendi/4166983": 1797939046.9772284,
 "https://www.aa.com.tr/tr/gundem/sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincana-ulasti/4166877": 1797927632.9457364,
@@ -2706,6 +2697,9 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire": 1798019435.118395,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting": 1798014652.8220947,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump": 1797989466.55039,
+"https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests": 1798033103.1618414,
+"https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return": 1798033103.1618414,
+"https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness": 1798033103.1618414,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch": 1798008653.333086,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas": 1797996649.2941082,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket": 1797988833.3021255,
@@ -3333,6 +3327,7 @@
 "https://www.trthaber.com/haber/dunya/ukmto-irak-aciklarinda-bir-tankere-saldiri-duzenlendi-967559.html": 1797996033.571332,
 "https://www.trthaber.com/haber/dunya/uluslararasi-stratejik-arastirmalar-enstitusu-raporunda-turkiyenin-arabuluculuk-faaliyetlerine-vurgu-967293.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/usta-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti-967565.html": 1797997234.9221716,
+"https://www.trthaber.com/haber/dunya/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu-967652.html": 1798033103.1618414,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor-967438.html": 1797925556.355242,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-kendisine-verilen-gorevi-birakip-dugun-yapti-967283.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-siber-saldirilari-korukluyor-kuresel-capta-rekor-artis-967400.html": 1797913847.1730719,
@@ -3433,6 +3428,7 @@
 "https://www.trthaber.com/haber/gundem/ege-denizinde-deprem-izmirde-de-hissedildi-967578.html": 1798002637.499763,
 "https://www.trthaber.com/haber/gundem/erdogan-turkiyeyi-dislamaya-calisan-hicbir-girisimin-basarili-olma-sansi-yoktur-967632.html": 1798028188.5322776,
 "https://www.trthaber.com/haber/gundem/gazeteci-hrant-dinkin-oldurulmesiyle-ilgili-yeni-sorusturma-967345.html": 1797859660.1964889,
+"https://www.trthaber.com/haber/gundem/gazzenin-susturulamayan-taniklari-sehit-283-gazeteci-ankarada-anildi-967653.html": 1798033103.1618414,
 "https://www.trthaber.com/haber/gundem/hakemler-dosyasi-sorusturmasinda-2-kisi-tutuklandi-967382.html": 1797888648.200635,
 "https://www.trthaber.com/haber/gundem/ibb-yolsuzluk-davasinda-1234-sayfalik-mutalaa-967375.html": 1797880248.8637545,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-dijital-cagda-demokrasinin-guvenligi-panelinde-konustu-967493.html": 1797951662.098911,
@@ -3477,6 +3473,7 @@
 "https://www.trthaber.com/haber/saglik/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi-967334.html": 1797852121.7623222,
 "https://www.trthaber.com/haber/saglik/bitki-caylari-gercekten-faydali-mi-uzmanlar-degerlendirdi-967568.html": 1797999033.9242854,
 "https://www.trthaber.com/haber/saglik/kalbi-duran-hastaya-koridorda-hayat-kurtaran-mudahale-967494.html": 1797946250.485013,
+"https://www.trthaber.com/haber/saglik/kirgiz-hastanin-tumorlu-dokulari-antalyada-ameliyatla-temizlendi-967654.html": 1798033103.1618414,
 "https://www.trthaber.com/haber/saglik/turkiye-gazzeli-9-aylik-emele-umut-oldu-967485.html": 1797941433.5712268,
 "https://www.trthaber.com/haber/saglik/turkiyenin-ilk-proton-tedavi-cihazi-2027de-hizmet-verecek-967315.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/savunma/aselsan-gokbagi-projesiyle-198-uyduluk-haberlesme-sistemi-kuracak-967625.html": 1798023035.2562752,
@@ -3572,7 +3569,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 118,
+"sayi": 119,
 "tarih": "2026-12-23"
 },
 "hatalar": {

@@ -2,57 +2,6 @@
 "basliklar": [
 [
 [
-"gunde",
-"hayat",
-"husil",
-"kaybe",
-"kenti",
-"saldi",
-"sivil",
-"taiz",
-"yemen"
-],
-1797938434.4548833
-],
-[
-[
-"bati",
-"duzen",
-"filis",
-"gasbe",
-"israi",
-"saldi",
-"seria",
-"topra",
-"yaral"
-],
-1797939046.9772284
-],
-[
-[
-"asker",
-"beyru",
-"eski",
-"guven",
-"liman",
-"patla",
-"tutuk",
-"yetki"
-],
-1797939046.9772284
-],
-[
-[
-"cocuk",
-"diyar",
-"gazze",
-"oldul",
-"sefer"
-],
-1797939046.9772284
-],
-[
-[
 "degis",
 "gazze",
 "getir",
@@ -1776,6 +1725,7 @@
 "https://dogruhaber.com.tr/agaca-carpan-otomobildeki-4-kisi-oldu": 1797960047.088666,
 "https://dogruhaber.com.tr/ahira-giren-ac-kurt-surusu-15-keciyi-telef-etti": 1797952236.2741535,
 "https://dogruhaber.com.tr/aile-ve-genclik-fonu-ile-bu-ay-ne-kadar-odeme-yapildi": 1797849256.0348988,
+"https://dogruhaber.com.tr/ailede-huzurun-anahtari-kuran-ve-sunnetin-rehberliginde-sakli": 1798025468.0662065,
 "https://dogruhaber.com.tr/ak-partide-made-in-eu-mesaisi-bakan-bolat-sunum-yapacak": 1798017034.9902415,
 "https://dogruhaber.com.tr/aliyev-yonetiminin-hedefindeki-gazeteci-olu-bulundu": 1797939633.9931114,
 "https://dogruhaber.com.tr/almanyada-bir-havalimani-iflas-etti": 1797916233.6754105,
@@ -2034,6 +1984,7 @@
 "https://dogruhaber.com.tr/yolcu-ugurlanirken-arkasina-neden-su-dokulur": 1797938434.4548833,
 "https://dogruhaber.com.tr/zelenskiy-ile-trump-esir-takasi-ve-ateskesi-gorustu": 1797961235.683535,
 "https://dogruhaber.com.tr/zeytinlige-savrulan-otomobildeki-1-kisi-oldu-2-kisi-yaralandi": 1797934250.5227268,
+"https://www.aa.com.tr/tr/analiz/abnin-butce-ikilemi-ve-anlasmazliklar/4168488": 1798025468.0662065,
 "https://www.aa.com.tr/tr/analiz/hurmuzde-kolonyal-gecmisi-hatirlamak/4165794": 1797849256.0348988,
 "https://www.aa.com.tr/tr/analiz/insanin-modern-divani-terapiye-gitmek-neden-populer/4168107": 1798013433.4054615,
 "https://www.aa.com.tr/tr/analiz/putinin-zelenskiy-itirazi-ve-ukraynada-ateskesin-gelecegi/4166944": 1797931249.7324204,
@@ -2378,6 +2329,7 @@
 "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-istanbul-13-agir-ceza-mahkemesinin-tayfun-kahraman-kararini-degerlendirdi/4168254": 1798019435.118395,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-terzioglu-sehit-aileleri-ve-gazilerle-bir-araya-geldi/4166519": 1797884433.8643003,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-teroru-gundemden-kaldirdigimizda-guclu-turkiyeyi-insa-etmek-mumkun-olacak/4165834": 1797921063.1377728,
+"https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-made-in-turkic-states-adli-calismayi-tamamladik/4168483": 1798025468.0662065,
 "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celik-suudi-arabistan-ve-yemene-yonelik-saldirilari-kinadi/4167193": 1797937830.8939507,
 "https://www.aa.com.tr/tr/gundem/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari/4166699": 1797918035.5928068,
 "https://www.aa.com.tr/tr/gundem/anadolu-ajansinin-ilk-genel-muduru-alaeddin-beyin-vefatinin-uzerinden-96-yil-gecti/4165646": 1797849256.0348988,
@@ -3023,6 +2975,7 @@
 "https://www.middleeasteye.net/opinion/eu-rewards-israel-changing-tone-while-wars-rage": 1797943843.2980654,
 "https://www.middleeasteye.net/opinion/how-mainstream-politics-propelled-milwaukee-mosque-attack": 1797855254.6407743,
 "https://www.middleeasteye.net/opinion/israel-elections-netanyahu-bloc-votes-palestinian-citizens-eisenkot-genocide": 1797868896.246684,
+"https://www.middleeasteye.net/opinion/israel-genocide-west-bank-palestinians-settlers-hebron-jenin-intent": 1798025468.0662065,
 "https://www.middleeasteye.net/opinion/israel-lobby-lost-battle-congress-palestine-advocates-victory": 1797863037.5988955,
 "https://www.middleeasteye.net/opinion/us-iran-another-round-war-or-trump-deal": 1797951034.4840982,
 "https://www.middleeasteye.net/trending/egypt-mourns-loss-artist-mohamed-mounir": 1797883844.8223848,
@@ -3215,6 +3168,7 @@
 "https://www.milatgazetesi.com/yemende-biri-cocuk-3-kisi-katledildi": 1797876632.6021574,
 "https://www.milatgazetesi.com/yere-cop-atanlara-11-bin-104-lira-ceza-kesilecek": 1798012854.9906495,
 "https://www.milatgazetesi.com/yok-uyeliklerine-4-yeni-atama": 1797974083.924244,
+"https://www.milatgazetesi.com/yunanistanda-son-8-yilin-en-buyuk-grip-salgini-yasaniyor": 1798025468.0662065,
 "https://www.milatgazetesi.com/zelenski-ukrayna-hava-saldirilari-altinda": 1798019435.118395,
 "https://www.trthaber.com/haber/bilim-teknoloji/turkiyede-5g-abone-sayisi-nufusun-yarisini-asti-967609.html": 1798015834.9175167,
 "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html": 1797849256.0348988,
@@ -3336,6 +3290,7 @@
 "https://www.trthaber.com/haber/dunya/maradonanin-olumune-iliskin-davada-ozel-doktoru-dahil-6-saglik-calisanina-hapis-cezasi-967524.html": 1797963033.7760234,
 "https://www.trthaber.com/haber/dunya/maradonanin-saglik-ekibinden-alti-kisi-taksirle-oldurmekten-suclu-bulundu-967567.html": 1797997831.441992,
 "https://www.trthaber.com/haber/dunya/microsoft-ceosu-yapay-zekanin-her-yerde-acik-buldugu-uyarisinda-bulundu-967412.html": 1797918634.3278403,
+"https://www.trthaber.com/haber/dunya/nato-genel-sekreteri-rutte-biz-cok-daha-gucluyuz-ve-putin-bunu-biliyor-967629.html": 1798025468.0662065,
 "https://www.trthaber.com/haber/dunya/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi-967542.html": 1797972634.8333337,
 "https://www.trthaber.com/haber/dunya/openai-bazi-ortaklarina-halka-acik-olmayan-gelismis-yapay-zeka-modelleri-sunuyor-967576.html": 1798002056.7556908,
 "https://www.trthaber.com/haber/dunya/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti-967393.html": 1797911444.6098137,
@@ -3587,7 +3542,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 99,
+"sayi": 100,
 "tarih": "2026-12-23"
 },
 "hatalar": {

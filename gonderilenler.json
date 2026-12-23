@@ -2,41 +2,6 @@
 "basliklar": [
 [
 [
-"atmis",
-"binle",
-"cumhu",
-"defte",
-"erdog",
-"imza",
-"insan",
-"mille",
-"ortak",
-"sanat",
-"topra",
-"yetis"
-],
-1797960047.088666
-],
-[
-[
-"2027",
-"asgar",
-"bilgi",
-"burha",
-"ilk",
-"kez",
-"kulis",
-"net",
-"payla",
-"rakam",
-"sinan",
-"ucret",
-"veril"
-],
-1797960047.088666
-],
-[
-[
 "bizde",
 "cumhu",
 "erdog",
@@ -1885,6 +1850,7 @@
 "https://dogruhaber.com.tr/hakkari-merkezli-10-ilde-ihale-yolsuzlugu-ve-rusvet-operasyonu": 1798020632.0114346,
 "https://dogruhaber.com.tr/hakkinda-47-yil-kesinlesmis-hapis-cezasi-bulunan-hukumlu-yakalandi": 1797889834.223738,
 "https://dogruhaber.com.tr/hamastan-baris-konseyi-aciklamasi": 1798028433.928054,
+"https://dogruhaber.com.tr/hamastan-son-dakika-aciklamasi-geldi-gazzedeki-soykirim-durmadi": 1798046679.983674,
 "https://dogruhaber.com.tr/hamastan-yemene-cagri": 1797924032.8867896,
 "https://dogruhaber.com.tr/hangi-ateskes-gazze-saldiri-altinda": 1797914431.9485917,
 "https://dogruhaber.com.tr/haydut-abd-basbakan-kacirilma-ihtimaline-karsi-hazirlik-yapmis": 1797914431.9485917,
@@ -3116,6 +3082,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-condemns-houthi-attacks-taiz-governorate": 1797959432.9507463,
 "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-another-vessel-hit-near-iraqs-basra": 1798046433.7136445,
 "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-struck-projectile-north-omans-sohar": 1797859660.1964889,
+"https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-deeply-troubled-anti-arab-violence-israel": 1798046679.983674,
 "https://www.middleeasteye.net/live-blog/live-blog-update/un-housing-rights-experts-urge-world-leaders-force-israel-let-mobile": 1797956437.4503813,
 "https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks": 1797977743.357357,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-congressman-joins-democrats-opposing-7bn-israel-arms-sale": 1797849256.0348988,
@@ -3788,7 +3755,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 157,
+"sayi": 158,
 "tarih": "2026-12-23"
 },
 "hatalar": {

@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"arabi",
-"arap",
-"batis",
-"engel",
-"fuze",
-"iha",
-"koali",
-"saldi",
-"suudi",
-"yonel"
-],
-1797979835.430537
-],
-[
-[
 "aclik",
 "altin",
 "asgar",
@@ -3076,6 +3061,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-eisenkot-violating-gaza-board-peace-commitments": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-mediators-act-ceasefire-violations-increase-under-eisenkot": 1797883844.8223848,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hegseth-denies-pushing-new-iran-strikes-pay-mortgage-tennessee-home": 1798059034.199428,
+"https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-wound-14-civilians-including-six-children-yemens-taiz": 1798066247.042324,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-weapons-network-runs-through-djibouti-red-sea-country-us-naval": 1797885635.7368023,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-saudi-arabias-jazan-port-and-energy-facilities": 1797946250.485013,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-bans-sale-gta-6-over-violence-and-nudity-gaming-regulator-says": 1797849256.0348988,
@@ -3837,7 +3823,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 10,
+"sayi": 11,
 "tarih": "2026-12-24"
 },
 "hatalar": {

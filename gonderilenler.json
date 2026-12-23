@@ -2,111 +2,6 @@
 "basliklar": [
 [
 [
-"arabi",
-"bakan",
-"deki",
-"disis",
-"guclu",
-"husil",
-"kinad",
-"saldi",
-"sekil",
-"suudi",
-"yemen"
-],
-1797934250.5227268
-],
-[
-[
-"ani",
-"cocuk",
-"edild",
-"enkaz",
-"gorev",
-"kamer",
-"konya",
-"kurta",
-"tesel"
-],
-1797934250.5227268
-],
-[
-[
-"otomo",
-"savru",
-"yaral",
-"zeyti"
-],
-1797934250.5227268
-],
-[
-[
-"bilim",
-"edild",
-"iddia",
-"insan",
-"iran",
-"kimya",
-"proje",
-"silah",
-"suika",
-"tahra",
-"ugray",
-"yurut"
-],
-1797934835.1377354
-],
-[
-[
-"anado",
-"aviv",
-"avrup",
-"efes",
-"israi",
-"konuk",
-"ligi",
-"macca",
-"nde",
-"olaca",
-"takim",
-"tel",
-"yarin"
-],
-1797934835.1377354
-],
-[
-[
-"andi",
-"baska",
-"duran",
-"ileti",
-"sarik",
-"sehit"
-],
-1797934835.1377354
-],
-[
-[
-"den",
-"husil",
-"saldi",
-"tepki",
-"turki"
-],
-1797934835.1377354
-],
-[
-[
-"asgar",
-"bugun",
-"topla",
-"ucret",
-"yapil"
-],
-1797934835.1377354
-],
-[
-[
 "fabri",
 "muhim",
 "olu",
@@ -1916,6 +1811,18 @@
 "yolsu"
 ],
 1798020632.0114346
+],
+[
+[
+"cumhu",
+"degil",
+"erdog",
+"grubu",
+"proje",
+"teror",
+"turki"
+],
+1798021254.4770062
 ]
 ],
 "gorulen": {
@@ -2179,6 +2086,7 @@
 "https://dogruhaber.com.tr/turkiyenin-nufusu-alarm-veriyor-bakan-goktas-acikladi-2100-yili-icin-25-milyonluk-kritik-senaryo": 1798008653.333086,
 "https://dogruhaber.com.tr/turkiyenin-vergi-yuzsuzleri-tam-liste-borclarini-odemeyenler-duyuruldu": 1797859660.1964889,
 "https://dogruhaber.com.tr/uc-haftayi-asan-ses-kisikligi-girtlak-kanserinin-habercisi-olabilir": 1797855254.6407743,
+"https://dogruhaber.com.tr/ukraynadaki-enerji-ve-ulasim-altyapisi-hedef-alindi": 1798021254.4770062,
 "https://dogruhaber.com.tr/umraniyede-bir-bina-daha-tahliye-edildi": 1797916233.6754105,
 "https://dogruhaber.com.tr/umut-kervanindan-agrida-kis-mesaisi-yuzlerce-aileye-komur": 1798020054.9559588,
 "https://dogruhaber.com.tr/usak-hashasi-tescillendi": 1797934250.5227268,
@@ -2596,6 +2504,7 @@
 "https://www.aa.com.tr/tr/gundem/hakkari-merkezli-10-ildeki-ihalelerde-usulsuzluk-operasyonunda-yakalanan-28-supheli-tutuklandi/4168000": 1798008653.333086,
 "https://www.aa.com.tr/tr/gundem/hastanede-beklerken-kalbi-duran-hasta-koridordan-gecen-doktorun-mudahalesiyle-hayata-tutundu/4167423": 1797946703.2497122,
 "https://www.aa.com.tr/tr/gundem/havalimanlarinda-saglik-ekipleri-yolcularin-sagligi-icin-24-saat-kesintisiz-calisiyor/4168113": 1798014033.1053135,
+"https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-terorsuz-turkiye-surecinin-her-asamasini-degerlendirecegiz/4168386": 1798021254.4770062,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-klasik-yontemlerle-asamadiklari-iradeyi-organize-dezenformasyonla-yipratmaya-calisiyorlar/4167967": 1798006834.8652053,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-zihni-disaridan-sekillendirilen-bir-toplumun-sandigi-da-iradesi-de-bagimsiz-ve-ozgur-sayilmaz/4167360": 1797945046.0015469,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-eylemleri-anlatildi/4168180": 1798015231.838123,
@@ -3052,6 +2961,7 @@
 "https://www.haksozhaber.net/modern-dunyada-muslumanca-yasamak-6-1252247h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/nato-dan-teknoloji-ve-siber-guvenlik-sirketlerine-cagri-savasa-hazirlikli-olun-1252352h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/nijerya-da-10-ayda-kizamik-salgini-nedeniyle-119-cocuk-hayatini-kaybetti-1252314h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/ocalan-a-yonelik-tepkilerin-adresi-neden-degisti-1252474yy.htm": 1798021254.4770062,
 "https://www.haksozhaber.net/ozgur-der-beykoz-subesi-baskani-ali-ihsan-kayagil-kardesimiz-vefat-etti-1252338h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/ozgur-der-gencligi-modern-barbarligin-enkazinda-kitabini-degerlendirdi-1252299h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/ozgur-der-gencligi-yahudi-ile-savasimiz-kitabini-degerlendirdi-1252300h.htm": 1797849256.0348988,
@@ -3514,6 +3424,7 @@
 "https://www.trthaber.com/haber/dunya/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-967551.html": 1797983432.248684,
 "https://www.trthaber.com/haber/egitim/1-donem-2-ortak-yazili-sinav-tarihleri-belli-oldu-967501.html": 1797947436.773767,
 "https://www.trthaber.com/haber/egitim/mebin-maarif-modeline-uygun-hazirladigi-calisma-kitaplari-ebada-967473.html": 1797935446.2333694,
+"https://www.trthaber.com/haber/egitim/mebin-platformu-dilim-ile-yabanci-dil-ogrenimi-kolaylasiyor-967621.html": 1798021254.4770062,
 "https://www.trthaber.com/haber/egitim/mebin-yapay-zeka-uygulamalari-oecd-platformunda-ornek-gosterildi-967322.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/egitim/tubitakin-burs-miktarlari-artirildi-967297.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/egitim/turkiye-maarif-vakfi-avrupadaki-ilk-kresini-brukselde-acti-967284.html": 1797849256.0348988,
@@ -3585,6 +3496,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967336.html": 1797855254.6407743,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967360.html": 1797870647.559329,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967614.html": 1798017834.611294,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-projesi-bir-grubun-projesi-degil-turkiye-projesidir-967614.html": 1798021254.4770062,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html": 1797961235.683535,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html": 1797871836.290514,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-parametrelerini-milletin-belirledigi-bir-metin-olmalidir-967336.html": 1797859660.1964889,
@@ -3723,7 +3635,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 87,
+"sayi": 88,
 "tarih": "2026-12-23"
 },
 "hatalar": {

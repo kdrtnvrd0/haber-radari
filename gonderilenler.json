@@ -1574,6 +1574,19 @@
 "suriy"
 ],
 1798036836.6405904
+],
+[
+[
+"abd",
+"dan",
+"guclu",
+"irak",
+"iran",
+"karsi",
+"tehdi",
+"veril"
+],
+1798038058.1001058
 ]
 ],
 "gorulen": {
@@ -1755,6 +1768,7 @@
 "https://dogruhaber.com.tr/iran-kuveytteki-abd-ussunu-vurdu": 1797912634.959313,
 "https://dogruhaber.com.tr/iran-yakinda-karmasik-bir-operasyonla-kusatmayi-kiracagiz": 1797930060.2870712,
 "https://dogruhaber.com.tr/irandan-abdye-irak-resti": 1798010435.3184056,
+"https://dogruhaber.com.tr/irandan-abdye-irak-tehdidi-guclu-bir-karsilik-verilecek": 1798038058.1001058,
 "https://dogruhaber.com.tr/irandan-abdye-irak-tehdidi-saldiriya-guclu-karsilik-verilecek": 1798002056.7556908,
 "https://dogruhaber.com.tr/irandan-aciklama-abdnin-deniz-ablukasini-yakinda-kiracagiz": 1797859660.1964889,
 "https://dogruhaber.com.tr/irandan-suikastlarin-intikami-alinacak-mesaji": 1797928247.3214903,
@@ -3345,6 +3359,7 @@
 "https://www.trthaber.com/haber/ekonomi/aile-ve-genclik-fonu-ile-bu-ay-1-milyar-42-milyon-lira-odeme-yapildi-967306.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/ajet-4-ucagi-daha-filosuna-katti-967439.html": 1797925833.7126124,
 "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967352.html": 1797863037.5988955,
+"https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967664.html": 1798038058.1001058,
 "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-967585.html": 1798008653.333086,
 "https://www.trthaber.com/haber/ekonomi/altin-haftaya-artisla-basladi-967286.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/altinda-dusus-suruyor-iste-son-fiyatlar-967419.html": 1797921651.944782,
@@ -3565,7 +3580,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 127,
+"sayi": 128,
 "tarih": "2026-12-23"
 },
 "hatalar": {

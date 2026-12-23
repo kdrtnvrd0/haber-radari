@@ -1823,6 +1823,18 @@
 "turki"
 ],
 1798021254.4770062
+],
+[
+[
+"diyan",
+"edece",
+"istih",
+"mufet",
+"turki",
+"vakfi",
+"yardi"
+],
+1798021502.212656
 ]
 ],
 "gorulen": {
@@ -2556,6 +2568,7 @@
 "https://www.aa.com.tr/tr/gundem/tgtv-mutevelli-heyeti-baskani-erdogandan-galata-koprusundeki-gazze-yuruyusune-davet/4165869": 1797855254.6407743,
 "https://www.aa.com.tr/tr/gundem/turk-diplomasisinin-hafizasi-soz-ve-muhur-sergisi-acildi/4167979": 1798008653.333086,
 "https://www.aa.com.tr/tr/gundem/turkiye-bilisim-odulleri-2026-sahiplerini-buldu/4167858": 1797973834.1930344,
+"https://www.aa.com.tr/tr/gundem/turkiye-diyanet-vakfi-mufettis-yardimcisi-istihdam-edecek/4168420": 1798021502.212656,
 "https://www.aa.com.tr/tr/gundem/turkiye-ile-turkmenistan-arasinda-goc-alaninda-isbirligi-mutabakati-imzalandi/4167593": 1797955262.055694,
 "https://www.aa.com.tr/tr/gundem/turkiyede-bu-kis-sicakliklarin-mevsim-normallerinin-uzerinde-seyretmesi-bekleniyor/4166895": 1797927632.9457364,
 "https://www.aa.com.tr/tr/gundem/turkiyede-yilin-en-uzun-gecesi-sinopta-yasaniyor/4166408": 1797876900.663473,
@@ -2740,6 +2753,7 @@
 "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org": 1797966057.6454697,
 "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next": 1797933034.638701,
 "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike": 1798010435.3184056,
+"https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran": 1798021502.212656,
 "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96": 1798005034.7333586,
 "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm": 1798004434.183604,
 "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut": 1798006834.8652053,
@@ -2750,6 +2764,7 @@
 "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely": 1798007447.0287898,
 "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran": 1797993045.0784295,
 "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong": 1797994867.6451766,
+"https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting": 1798021502.212656,
 "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean": 1798009275.2951987,
 "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation": 1798003231.0878983,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
@@ -3238,6 +3253,7 @@
 "https://www.milatgazetesi.com/tcdd-isletmesi-genel-mudurlugu-77-isci-alacak": 1797849256.0348988,
 "https://www.milatgazetesi.com/tffde-19-haziranda-genel-kurul-yapilacak": 1797942649.503498,
 "https://www.milatgazetesi.com/ticari-diplomasi-ekseninde-afrika-ve-orta-asya": 1797855254.6407743,
+"https://www.milatgazetesi.com/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi": 1798021502.212656,
 "https://www.milatgazetesi.com/turistik-dogu-ekspresine-bahar-mujdesi": 1797855254.6407743,
 "https://www.milatgazetesi.com/turk-savunma-sanayisinin-gucu-avrupa-yolunda": 1797888648.200635,
 "https://www.milatgazetesi.com/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi": 1797849256.0348988,
@@ -3635,7 +3651,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 88,
+"sayi": 91,
 "tarih": "2026-12-23"
 },
 "hatalar": {

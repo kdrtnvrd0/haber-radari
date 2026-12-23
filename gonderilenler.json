@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"araka",
-"arsa",
-"budis",
-"dan",
-"darbe",
-"denge",
-"maung",
-"ordus",
-"sarsi"
-],
-1797975048.2049596
-],
-[
-[
 "gazet",
 "karar",
 "resmi",
@@ -1831,6 +1817,7 @@
 "https://dogruhaber.com.tr/diyarbakirli-cocuklar-gazze-icin-seferber-oldular": 1797939046.9772284,
 "https://dogruhaber.com.tr/dolar-ve-euro-bugun-ne-kadar-5": 1797919255.9412968,
 "https://dogruhaber.com.tr/dolar-ve-euro-gune-yukselisle-basladi-1": 1798009833.514458,
+"https://dogruhaber.com.tr/dsoden-beklenen-covid-19-uyarisi-geldi": 1798062033.3275592,
 "https://dogruhaber.com.tr/dunden-bu-yana-cok-sayida-gazzeli-sehit-edildi": 1798015231.838123,
 "https://dogruhaber.com.tr/dunyayi-kavuracak-el-nino-alarmi-76-yilin-en-siddetlisi-geliyor": 1798020054.9559588,
 "https://dogruhaber.com.tr/ege-denizinde-deprem-izmirde-de-hissedildi": 1798001433.4291399,
@@ -2975,6 +2962,7 @@
 "https://www.haksozhaber.net/bm-sudan-da-ocak-ekim-doneminde-2-bin-230-dan-fazla-sivil-olduruldu-1252374h.htm": 1797876900.663473,
 "https://www.haksozhaber.net/cin-den-abd-ye-cip-ihracati-kisitlamalarina-sert-tepki-1252355h.htm": 1797852121.7623222,
 "https://www.haksozhaber.net/cok-insancil-olan-trump-in-yuregine-olum-korkusu-dusmus-1252305yy.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/dar-alana-sikistirilan-turk-kimligi-yoksa-geri-kalan-tum-kimlikler-mi-1252495h.htm": 1798062033.3275592,
 "https://www.haksozhaber.net/davet-platformu-sokaklarda-islam-in-mesajini-genclere-ulastiriyor-1252261h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/dunyevilesme-ve-tamahkarlik-gecici-olana-gonul-baglamak-1252404h.htm": 1797930635.984535,
 "https://www.haksozhaber.net/eisenkot-doneminde-bati-seria-da-10-gunde-600-den-fazla-gozalti-1252411h.htm": 1797933034.638701,
@@ -3000,6 +2988,7 @@
 "https://www.haksozhaber.net/guclu-kadin-soyleminin-golgesinde-degersizlestirilen-annelik-1252291h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/guterres-isgal-altindaki-filistin-topraklari-buyuk-acilara-sahne-olmaya-devam-ediyor-1252485h.htm": 1798043449.1835673,
 "https://www.haksozhaber.net/hamas-ateskes-anlasmasina-ve-israil-deki-hukumet-degisikligine-ragmen-gazze-deki-soykirim-durmadi-1252489h.htm": 1798053651.6887627,
+"https://www.haksozhaber.net/hamas-avrupa-nin-israil-le-iliskilerini-normallestirmesi-israil-in-suclarini-odullendirmek-anlamina-gelir-1252494h.htm": 1798062033.3275592,
 "https://www.haksozhaber.net/hamas-fransa-disisleri-bakani-nin-gazze-ablukasina-iliskin-sozlerine-aciklik-getirmesini-istedi-1252400h.htm": 1797925232.9645345,
 "https://www.haksozhaber.net/haydut-israil-bir-haftada-230-dan-fazla-filistinliyi-gozaltina-aldi-1252345h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/hayir-onlarin-kalpleri-bu-hususta-tam-bir-gaflet-icindedir-1252464h.htm": 1798006235.2471397,
@@ -3226,6 +3215,7 @@
 "https://www.middleeasteye.net/news/tony-blair-and-netanyahu-backed-ellisons-ambitions-dominate-us-media": 1797959432.9507463,
 "https://www.middleeasteye.net/news/uk-academic-wins-compensation-after-university-refers-her-prevent-social-media-posts-october-7": 1797870647.559329,
 "https://www.middleeasteye.net/news/un-housing-experts-urge-world-leaders-force-israel-let-mobile-homes-gaza": 1797952236.2741535,
+"https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees": 1798062033.3275592,
 "https://www.middleeasteye.net/news/us-remove-thousands-somalis-who-have-not-integrated-american-society": 1797882031.5717735,
 "https://www.middleeasteye.net/news/waiting-death-lebanese-villagers-left-behind-un-peacekeepers-withdraw": 1797943843.2980654,
 "https://www.middleeasteye.net/news/why-university-toronto-reject-report-discrimination-muslims-palestinians": 1797970756.9610755,
@@ -3611,6 +3601,7 @@
 "https://www.trthaber.com/haber/dunya/polonyada-covid-19-vakalari-artarken-tatil-sonrasi-zirve-uyarisi-yapildi-967662.html": 1798037436.89292,
 "https://www.trthaber.com/haber/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi-967668.html": 1798045832.6382203,
 "https://www.trthaber.com/haber/dunya/rapor-guney-korede-buyuk-firmalara-yonelik-siber-saldirilar-yaklasik-10-katina-cikti-967303.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi-967687.html": 1798062033.3275592,
 "https://www.trthaber.com/haber/dunya/rusyada-googlea-76-milyon-ruble-para-cezasi-verildi-967495.html": 1797945046.0015469,
 "https://www.trthaber.com/haber/dunya/rusyanin-ukraynaya-saldirilarinda-noel-ateskesinden-saatler-once-7-kisi-oldu-967573.html": 1798001433.4291399,
 "https://www.trthaber.com/haber/dunya/singapur-nvidia-ciplerinin-cine-aktarildigi-iddialari-nedeniyle-megaspeed-sorusturmasini-genisletiyo-967299.html": 1797849256.0348988,

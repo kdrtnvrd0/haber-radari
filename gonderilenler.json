@@ -2,100 +2,6 @@
 "basliklar": [
 [
 [
-"duzen",
-"gazze",
-"hayat",
-"israi",
-"katil",
-"kaybe",
-"saatt",
-"saldi"
-],
-1797932436.7154896
-],
-[
-[
-"aliko",
-"borcu",
-"dolar",
-"filis",
-"gelir",
-"israi",
-"kamu",
-"milya",
-"ulast",
-"vergi"
-],
-1797932436.7154896
-],
-[
-[
-"filis",
-"gazze",
-"katle",
-"saatt"
-],
-1797932436.7154896
-],
-[
-[
-"abd",
-"donus",
-"isgal",
-"kuba",
-"olasi",
-"opera",
-"senat",
-"soluk",
-"ulkes",
-"uyari",
-"uzun"
-],
-1797933034.638701
-],
-[
-[
-"ayakt",
-"golge",
-"kalma",
-"kurak",
-"savas",
-"sekto",
-"tarim",
-"yemen",
-"zorla"
-],
-1797933034.638701
-],
-[
-[
-"600",
-"bati",
-"den",
-"donem",
-"eisen",
-"fazla",
-"gozal",
-"gunde",
-"seria"
-],
-1797933034.638701
-],
-[
-[
-"boru",
-"disi",
-"fazla",
-"hizme",
-"onari",
-"petro",
-"suriy",
-"yilda"
-],
-1797933034.638701
-],
-[
-[
 "altin",
 "deki",
 "dis",
@@ -1951,6 +1857,36 @@
 "gun"
 ],
 1798018832.5856223
+],
+[
+[
+"basba",
+"degis",
+"eisen",
+"hava",
+"iran",
+"israi",
+"mumku",
+"olmad",
+"saldi",
+"soyle",
+"yonet"
+],
+1798019435.118395
+],
+[
+[
+"altin",
+"artis",
+"asgar",
+"cevir",
+"firsa",
+"islet",
+"istey",
+"merce",
+"ucret"
+],
+1798019435.118395
 ]
 ],
 "gorulen": {
@@ -2028,6 +1964,7 @@
 "https://dogruhaber.com.tr/bakan-isikhandan-sendikalara-asgari-ucret-ziyareti": 1797849256.0348988,
 "https://dogruhaber.com.tr/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir": 1797939046.9772284,
 "https://dogruhaber.com.tr/bakan-kurumdan-vandaki-depremler-sonrasi-hasar-tespit-aciklamasi": 1797863037.5988955,
+"https://dogruhaber.com.tr/bakan-uraloglu-5g-abone-sayisi-48-milyona-ulasti": 1798019435.118395,
 "https://dogruhaber.com.tr/bakan-uraloglundan-3-sehre-mujde-iki-havalimani-daha-yapiliyor": 1797916233.6754105,
 "https://dogruhaber.com.tr/bakanlik-8-bin-939-surekli-isci-alacak-basvurular-basladi": 1797913607.9556866,
 "https://dogruhaber.com.tr/balik-tezgahlarinda-fiyatlar-ne-durumda": 1797852121.7623222,
@@ -2337,6 +2274,7 @@
 "https://www.aa.com.tr/tr/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu/4165781": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi/4167291": 1797941858.3632174,
 "https://www.aa.com.tr/tr/dunya/beyrut-limani-patlamasi-iddianamesi-hazirlandi-eski-cumhurbaskani-avnin-dosyasi-meclise-sevk-edilecek/4166240": 1797868896.246684,
+"https://www.aa.com.tr/tr/dunya/bilim-insanlari-13-milyar-yildan-daha-uzun-suredir-var-oldugu-tahmin-edilen-bir-yildiz-kesfetti/4168265": 1798019435.118395,
 "https://www.aa.com.tr/tr/dunya/blair-ve-netanyahunun-israil-yanlisi-ellison-ailesini-cbs-ve-cnni-satin-almaya-tesvik-ettigi-iddiasi/4166789": 1797924667.3254128,
 "https://www.aa.com.tr/tr/dunya/bm-den-guney-sudan-in-3-bolgesinde-mart-2027-ye-kadar-kitlik-beklendigi-uyarisi/4166242": 1797868896.246684,
 "https://www.aa.com.tr/tr/dunya/bm-hurmuz-bogazi-mekanizmasina-iliskin-gorusmelerde-acik-ilerleme-kaydedildi/4167744": 1797964245.7855742,
@@ -2392,6 +2330,7 @@
 "https://www.aa.com.tr/tr/dunya/ispanyol-aktor-javier-bardem-netanyahunun-insanliga-karsi-suclardan-yargilanmasi-cagrisinda-bulundu/4166576": 1797886860.4432766,
 "https://www.aa.com.tr/tr/dunya/israil-askerleri-isgal-altindaki-bati-seriaya-duzenledigi-baskinda-bir-cocugu-oldurdu/4167874": 1797976855.7607806,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-abd-baskani-trump-ile-gorusmek-uzere-floridaya-gitti/4166761": 1797922861.111707,
+"https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-hava-saldirilariyla-iranda-yonetim-degisikliginin-mumkun-olmadigini-soyledi/4168272": 1798019435.118395,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-suriye-konusunda-diyalog-kurmayi-kabul-ettiklerini-acikladi/4168004": 1798008653.333086,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-turkiye-ile-iliskilerin-yeniden-ele-alinmasi-gerektigini-soyledi/4168160": 1798014652.8220947,
 "https://www.aa.com.tr/tr/dunya/israil-basini-fransa-ve-israil-irana-karsi-ortak-gorev-gucu-kurulmasi-konusunda-mutabik-kaldi/4165811": 1797855254.6407743,
@@ -2560,6 +2499,7 @@
 "https://www.aa.com.tr/tr/gundem/35-tgc-aydin-dogan-genc-iletisimciler-yarismasinda-oduller-sahiplerini-buldu/4167373": 1797944457.9929552,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-21-aralik-2026/4166061": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-22-aralik-2026/4167452": 1797949234.6385026,
+"https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-istanbul-13-agir-ceza-mahkemesinin-tayfun-kahraman-kararini-degerlendirdi/4168254": 1798019435.118395,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-terzioglu-sehit-aileleri-ve-gazilerle-bir-araya-geldi/4166519": 1797884433.8643003,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-teroru-gundemden-kaldirdigimizda-guclu-turkiyeyi-insa-etmek-mumkun-olacak/4165834": 1797921063.1377728,
 "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celik-suudi-arabistan-ve-yemene-yonelik-saldirilari-kinadi/4167193": 1797937830.8939507,
@@ -2939,6 +2879,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director": 1798002056.7556908,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod": 1797993045.0784295,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze": 1798014652.8220947,
+"https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire": 1798019435.118395,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting": 1798014652.8220947,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump": 1797989466.55039,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch": 1798008653.333086,
@@ -3200,6 +3141,7 @@
 "https://www.milatgazetesi.com/22-ilde-zehir-tacirlerine-operasyon-137-tutuklama": 1797849256.0348988,
 "https://www.milatgazetesi.com/23-aralik-2026-dolar-kuru-ne-kadar-oldu": 1798006235.2471397,
 "https://www.milatgazetesi.com/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi": 1797852121.7623222,
+"https://www.milatgazetesi.com/30-yillik-bir-iyilik-hikayesi-mehir-vakfi-yuva-kurma-vesile-oluyor": 1798019435.118395,
 "https://www.milatgazetesi.com/7-faili-mechul-cinayet-dosyasi-yeniden-acildi": 1797868896.246684,
 "https://www.milatgazetesi.com/ab-made-in-eu-icin-yine-uzlasamadi": 1797849256.0348988,
 "https://www.milatgazetesi.com/abd-ordusu-kuba-civarinda-askeri-tatbikat-yapti": 1797928832.9539974,
@@ -3374,6 +3316,7 @@
 "https://www.milatgazetesi.com/yemende-biri-cocuk-3-kisi-katledildi": 1797876632.6021574,
 "https://www.milatgazetesi.com/yere-cop-atanlara-11-bin-104-lira-ceza-kesilecek": 1798012854.9906495,
 "https://www.milatgazetesi.com/yok-uyeliklerine-4-yeni-atama": 1797974083.924244,
+"https://www.milatgazetesi.com/zelenski-ukrayna-hava-saldirilari-altinda": 1798019435.118395,
 "https://www.trthaber.com/haber/bilim-teknoloji/turkiyede-5g-abone-sayisi-nufusun-yarisini-asti-967609.html": 1798015834.9175167,
 "https://www.trthaber.com/haber/bilim-teknoloji/yerli-meteoroloji-platformu-dunyanin-hava-durumu-verilerini-haritaya-tasiyor-967302.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/cevre/yere-cop-atanlara-11-bin-104-lira-ceza-kesilecek-967593.html": 1798011898.759969,
@@ -3541,6 +3484,7 @@
 "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-967585.html": 1798008653.333086,
 "https://www.trthaber.com/haber/ekonomi/altin-haftaya-artisla-basladi-967286.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/altinda-dusus-suruyor-iste-son-fiyatlar-967419.html": 1797921651.944782,
+"https://www.trthaber.com/haber/ekonomi/asgari-ucret-artisini-firsata-cevirmek-isteyen-isletmeler-mercek-altinda-967618.html": 1798019435.118395,
 "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-3-toplanti-basladi-967504.html": 1797947436.773767,
 "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-3-toplanti-bugun-yapilacak-967470.html": 1797935017.3534849,
 "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-kritik-hafta-967271.html": 1797849256.0348988,
@@ -3613,6 +3557,7 @@
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-yapay-zeka-destekli-sahte-icerikler-milyonlarca-kisiyi-etkileyebiliyor-967580.html": 1798003547.3023925,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-coken-binada-hayatini-kaybeden-kisi-icin-bassagligi-mesaji-967450.html": 1797928247.3214903,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-sudanda-hayatini-kaybedenler-icin-taziye-mesaji-967557.html": 1797992437.7867367,
+"https://www.trthaber.com/haber/gundem/iletisim-baskanligi-turkiye-marka-izleme-sistemi-verilerini-paylasti-967619.html": 1798019435.118395,
 "https://www.trthaber.com/haber/gundem/iletisim-baskanliginin-egitim-programi-9-bin-700u-askin-kamu-calisanina-ulasti-967361.html": 1797868896.246684,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-kacak-hafriyat-ve-madencilik-tespiti-967488.html": 1797942649.503498,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-kamu-zararlari-aktarildi-967581.html": 1798005034.7333586,
@@ -3727,12 +3672,13 @@
 "https://www.trthaber.com/haber/turkiye/yurdun-batisinda-yagis-etkili-olacak-967399.html": 1797915033.8489242,
 "https://www.trthaber.com/haber/turkiye/yurt-genelinde-sicakliklar-mevsim-normallerinin-uzerinde-seyredecek-967274.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/yasam/400-yillik-degirmenin-taslari-aile-emanetini-yasatmak-icin-donuyor-967475.html": 1797936653.9767356,
+"https://www.trthaber.com/haber/yasam/ac-kalan-geyik-yerlesim-yerine-indi-967607.html": 1798019435.118395,
 "https://www.trthaber.com/haber/yasam/sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincana-ulasti-967451.html": 1797930635.984535,
 "https://www.trthaber.com/haber/yasam/turistik-dogu-ekspresi-karsta-coskuyla-karsilandi-967549.html": 1797978646.1892903,
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 76,
+"sayi": 79,
 "tarih": "2026-12-23"
 },
 "hatalar": {

@@ -2067,6 +2067,22 @@
 "trump"
 ],
 1797990212.659349
+],
+[
+[
+"abd",
+"cami",
+"cemaa",
+"isten",
+"kapsa",
+"kisiy",
+"nefre",
+"saldi",
+"sorus",
+"sucu",
+"yonel"
+],
+1797996033.571332
 ]
 ],
 "gorulen": {
@@ -3288,6 +3304,7 @@
 "https://www.trthaber.com/haber/dunya/abd-ordusu-kuba-civarinda-askeri-tatbikat-yapti-967452.html": 1797928832.9539974,
 "https://www.trthaber.com/haber/dunya/abd-savunma-bakani-senatoda-iran-konusunda-ifade-vermeye-cagrildi-967514.html": 1797953014.494657,
 "https://www.trthaber.com/haber/dunya/abd-senatosu-trumpin-farkli-gorevlere-aday-gosterdigi-103-kisiyi-onayladi-967298.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/abdde-cami-cemaatinden-kisiye-yonelik-saldirinin-nefret-sucu-kapsaminda-sorusturulmasi-istendi-967561.html": 1797996033.571332,
 "https://www.trthaber.com/haber/dunya/abdde-kar-firtinasi-binlerce-ucusu-aksatti-967532.html": 1797968452.8104532,
 "https://www.trthaber.com/haber/dunya/abdde-kongre-uyeleri-katil-israile-7-milyar-dolarlik-saldiri-silahlari-satis-planina-karsi-cikiyor-967296.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/abdde-olum-ve-savas-uzerine-bahse-yasak-geliyor-967397.html": 1797912634.959313,
@@ -3380,10 +3397,12 @@
 "https://www.trthaber.com/haber/dunya/soykirimci-israilde-catisma-cikti-967275.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilin-basbakani-eisenkot-gazze-baris-kurulunun-uyeleriyle-gorustu-967351.html": 1797863037.5988955,
 "https://www.trthaber.com/haber/dunya/spacex-firlatma-rampasindaki-ariza-nedeniyle-starship-test-ucusunu-erteledi-967281.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi-967560.html": 1797996033.571332,
 "https://www.trthaber.com/haber/dunya/sudanin-dogusundaki-altin-madeninde-meydana-gelen-gocukte-35-kisi-oldu-967364.html": 1797870032.6833937,
 "https://www.trthaber.com/haber/dunya/trump-cumhurbaskani-erdogana-buyuk-saygi-duyuyorum-o-benim-dostum-967552.html": 1797990212.659349,
 "https://www.trthaber.com/haber/dunya/trumpa-gore-netanyahu-eisenkot-hukumetini-sabote-etmeye-calisiyor-967531.html": 1797968452.8104532,
 "https://www.trthaber.com/haber/dunya/ukmto-hurmuz-bogazinda-bir-tanker-belirlenemeyen-bir-muhimmatla-vuruldu-967276.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/ukmto-irak-aciklarinda-bir-tankere-saldiri-duzenlendi-967559.html": 1797996033.571332,
 "https://www.trthaber.com/haber/dunya/uluslararasi-stratejik-arastirmalar-enstitusu-raporunda-turkiyenin-arabuluculuk-faaliyetlerine-vurgu-967293.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor-967438.html": 1797925556.355242,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-kendisine-verilen-gorevi-birakip-dugun-yapti-967283.html": 1797849256.0348988,
@@ -3574,7 +3593,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 26,
+"sayi": 27,
 "tarih": "2026-12-23"
 },
 "hatalar": {

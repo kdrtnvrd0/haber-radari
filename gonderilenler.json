@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"alind",
-"amacl",
-"cikar",
-"gozal",
-"imamo",
-"orgut",
-"sorus",
-"suc",
-"suphe"
-],
-1797919834.4029703
-],
-[
-[
 "adale",
 "asirl",
 "dayan",
@@ -2079,6 +2065,16 @@
 "zam"
 ],
 1798005034.7333586
+],
+[
+[
+"alind",
+"baska",
+"beled",
+"belgr",
+"gozal"
+],
+1798006235.2471397
 ]
 ],
 "gorulen": {
@@ -2151,6 +2147,7 @@
 "https://dogruhaber.com.tr/bangladeste-siber-saldiri-alarmi-cok-sayida-banka-dijital-hizmetlerini-kisitladi": 1797883095.3096087,
 "https://dogruhaber.com.tr/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak": 1797976233.4189014,
 "https://dogruhaber.com.tr/belcikada-erken-secim-icin-anayasal-surec-basladi": 1797876632.6021574,
+"https://dogruhaber.com.tr/belgrad-belediye-baskani-gozaltina-alindi": 1798006235.2471397,
 "https://dogruhaber.com.tr/benzine-zam-geliyor-akaryakit-fiyatlarinda-yeni-artis-beklentisi": 1798005034.7333586,
 "https://dogruhaber.com.tr/beyrut-limani-patlamasinda-9-eski-guvenlik-ve-askeri-yetkili-tutuklandi": 1797939046.9772284,
 "https://dogruhaber.com.tr/bilal-erdogandan-1-ocak-cagrisi-galata-koprusunde-gazze-icin-bulusalim": 1797849256.0348988,
@@ -2342,6 +2339,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-okullarda-degerlendirme-yonteminin-degistirilmesini-onerdi/4165787": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-buyuk-dil-modellerine-iliskin-tedbiri-teknoloji-devlerinin-tepkisine-neden-oldu/4165819": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-engel-karariyla-gundem-olan-buyuk-dil-modelleri-insan-dilini-taklit-icin-egitiliyor/4165740": 1797849256.0348988,
+"https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-yapay-zeka-ajanlari-sanilandan-daha-fazla-yalana-ve-hileye-basvurdu/4167982": 1798006235.2471397,
 "https://www.aa.com.tr/tr/bilim-teknoloji/bilim-insanlari-havadaki-karbondioksitten-geri-donusturulebilir-plastik-uretmeyi-basardi/4166876": 1797926470.778462,
 "https://www.aa.com.tr/tr/bilim-teknoloji/cumhurbaskanligi-savunma-sanayii-baskani-haluk-gorgunden-kizilelma-paylasimi/4167804": 1797969654.346316,
 "https://www.aa.com.tr/tr/bilim-teknoloji/financial-times-anthropic-2027de-kendi-kendini-gelistiren-bir-yapay-zekanin-ortaya-cikmasini-bekliyor/4167811": 1797970756.9610755,
@@ -2568,6 +2566,7 @@
 "https://www.aa.com.tr/tr/ekonomi/kozmetik-ihracatinda-hedef-uzak-pazarlarda-da-buyumek/4167070": 1797932436.7154896,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-ham-celik-uretimi-kasimda-yuzde-2-4-azaldi/4167151": 1797936653.9767356,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor/4166717": 1797919834.4029703,
+"https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-kritik-abd-verilerinde/4167980": 1798006235.2471397,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-yuksek-faiz-donemi-dengeleri-degistiriyor/4166897": 1797927055.594863,
 "https://www.aa.com.tr/tr/ekonomi/pegasus-9-ayda-33-4-milyon-yolcu-tasiyarak-gelirini-2-8-milyar-avroya-cikardi/4166984": 1797929432.576498,
 "https://www.aa.com.tr/tr/ekonomi/rosatom-ukrayna-zaporijya-ngs-ve-cevresine-binden-fazla-saldiri-duzenledi/4166098": 1797863037.5988955,
@@ -2714,6 +2713,7 @@
 "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850": 1797973254.9504426,
 "https://www.aa.com.tr/tr/kultur/yapay-zeka-kitap-sektorunde-yeni-bir-donemin-kapisini-araliyor/4167008": 1797930635.984535,
 "https://www.aa.com.tr/tr/kurumsal-haberler/aa-ekonomi-finans-haberleri-direktorlugu-2027-hedeflerini-belirledi/4165848": 1797855254.6407743,
+"https://www.aa.com.tr/tr/spor/ankara-keciorengucu-ziraat-turkiye-kupasinda-yarin-kocaelisporu-agirlayacak/4167981": 1798006235.2471397,
 "https://www.aa.com.tr/tr/spor/arca-corum-fk-super-ligde-ciktigi-son-6-macini-kaybetti/4165764": 1797849256.0348988,
 "https://www.aa.com.tr/tr/spor/besiktas-basin-sozcusu-mete-durenden-hapoel-beer-sheva-macina-iliskin-aciklama/4166464": 1797879657.5404887,
 "https://www.aa.com.tr/tr/spor/diego-maradonanin-olumuyle-ilgili-davada-karar-cikti/4167753": 1797964847.6966224,
@@ -2986,6 +2986,7 @@
 "https://www.haksozhaber.net/guclu-kadin-soyleminin-golgesinde-degersizlestirilen-annelik-1252291h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/hamas-fransa-disisleri-bakani-nin-gazze-ablukasina-iliskin-sozlerine-aciklik-getirmesini-istedi-1252400h.htm": 1797925232.9645345,
 "https://www.haksozhaber.net/haydut-israil-bir-haftada-230-dan-fazla-filistinliyi-gozaltina-aldi-1252345h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/hayir-onlarin-kalpleri-bu-hususta-tam-bir-gaflet-icindedir-1252464h.htm": 1798006235.2471397,
 "https://www.haksozhaber.net/hedefli-bir-yasam-besmele-nin-anlami-1252342h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/hint-zulmune-karsi-asiye-andrabi-ile-dayanisma-cagrisi-1252254h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/icisleri-bakani-ciftci-yeni-nesil-suc-cetelerinin-finans-kaynaklarini-kurutacagiz-1252310h.htm": 1797849256.0348988,
@@ -3170,6 +3171,7 @@
 "https://www.milatgazetesi.com/10-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-gozalti": 1797921651.944782,
 "https://www.milatgazetesi.com/22-aralik-2026-dolar-kuru-ne-kadar-oldu": 1797921651.944782,
 "https://www.milatgazetesi.com/22-ilde-zehir-tacirlerine-operasyon-137-tutuklama": 1797849256.0348988,
+"https://www.milatgazetesi.com/23-aralik-2026-dolar-kuru-ne-kadar-oldu": 1798006235.2471397,
 "https://www.milatgazetesi.com/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi": 1797852121.7623222,
 "https://www.milatgazetesi.com/7-faili-mechul-cinayet-dosyasi-yeniden-acildi": 1797868896.246684,
 "https://www.milatgazetesi.com/ab-made-in-eu-icin-yine-uzlasamadi": 1797849256.0348988,
@@ -3246,6 +3248,7 @@
 "https://www.milatgazetesi.com/hegseth-iran-konusunda-ifade-verecek": 1797954656.8764737,
 "https://www.milatgazetesi.com/hurmuzde-bir-tanker-daha-patladi": 1797886860.4432766,
 "https://www.milatgazetesi.com/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-para-kuleleri-detayi": 1797947436.773767,
+"https://www.milatgazetesi.com/imamoglu-cikar-amacli-suc-orgutu-davasinda-milyonluk-kamu-zarari": 1798006235.2471397,
 "https://www.milatgazetesi.com/imamoglu-davasi-mutalaasinda-beylikduzundeki-rusvet-eylemleri-anlatildi": 1797936032.156891,
 "https://www.milatgazetesi.com/imamoglu-hakkinda-istenilen-ceza-belli-oldu": 1797885052.7340677,
 "https://www.milatgazetesi.com/imamoglu-sorusturmasinda-yeni-operasyon-26-kisi-gozaltinda": 1797921063.1377728,
@@ -3642,7 +3645,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 39,
+"sayi": 40,
 "tarih": "2026-12-23"
 },
 "hatalar": {

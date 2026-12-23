@@ -2,36 +2,6 @@
 "basliklar": [
 [
 [
-"altin",
-"derec",
-"kars",
-"nobet",
-"sarik",
-"sehit",
-"sifir",
-"temsi",
-"tutul"
-],
-1797964847.6966224
-],
-[
-[
-"asker",
-"dogu",
-"donus",
-"genel",
-"israi",
-"konul",
-"kudus",
-"merke",
-"nin",
-"tesis",
-"unrwa"
-],
-1797964847.6966224
-],
-[
-[
 "duzen",
 "gecti",
 "icere",
@@ -1692,6 +1662,35 @@
 "yurut"
 ],
 1798051233.437634
+],
+[
+[
+"avust",
+"ele",
+"enerj",
+"gecir",
+"kelag",
+"muste",
+"saldi",
+"siber",
+"sirke",
+"ugray",
+"veril"
+],
+1798051834.5111709
+],
+[
+[
+"festi",
+"filis",
+"filml",
+"konuk",
+"omar",
+"saleh",
+"ulusl",
+"yonet"
+],
+1798051834.5111709
 ]
 ],
 "gorulen": {
@@ -2283,6 +2282,7 @@
 "https://www.aa.com.tr/tr/dunya/rusyada-googlea-7-6-milyon-ruble-para-cezasi-verildi/4167381": 1797945046.0015469,
 "https://www.aa.com.tr/tr/dunya/rusyanin-altin-maden-rezervlerinin-bu-yil-518-2-ton-arttigi-aciklandi/4165766": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/sap-fransiz-yapay-zeka-sirketi-pigmenti-satin-almayi-planliyor/4167312": 1797943232.615264,
+"https://www.aa.com.tr/tr/dunya/siber-saldiriya-ugrayan-avusturyali-enerji-sirketi-kelagda-musteri-verileri-ele-gecirildi/4169104": 1798051834.5111709,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-20ye-yukseldi/4167172": 1797936653.9767356,
 "https://www.aa.com.tr/tr/dunya/suriye-ulusal-kayiplar-kurumu-suriyede-toplu-mezar-suphesi-bulunan-mezze-havalimaninda-deliller-korunacak/4166204": 1797866203.8803167,
 "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-dogu-bolgesinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4166633": 1797892247.1388147,
@@ -2582,6 +2582,7 @@
 "https://www.aa.com.tr/tr/kultur/disisleri-bakani-fidan-turk-diplomasi-tarihi-sergisini-ziyaret-etti/4169076": 1798049935.097826,
 "https://www.aa.com.tr/tr/kultur/dunyada-bu-hafta-bir-dizi-etkinlik-sanatseverlerle-bulusacak/4166399": 1797873633.5414019,
 "https://www.aa.com.tr/tr/kultur/eskisehir-tarihi-sokaklarindan-sanat-duraklarina-uzanan-rotasiyla-dikkati-cekiyor/4168167": 1798016456.714202,
+"https://www.aa.com.tr/tr/kultur/filistinli-yonetmen-omar-saleh-1-uluslararasi-filistin-filmleri-festivaline-konuk-oldu/4169084": 1798051834.5111709,
 "https://www.aa.com.tr/tr/kultur/filozof-byung-chul-han-toplumsal-baglarin-zayiflamasinin-insani-bagimliliga-surukledigini-vurguladi/4166439": 1797876632.6021574,
 "https://www.aa.com.tr/tr/kultur/fotograf-sanatcisi-suleyman-gunduzun-eserleri-sakaryada-sanatseverlerle-bulustu/4167706": 1797962454.9559941,
 "https://www.aa.com.tr/tr/kultur/guney-korede-insan-katkisinin-agirlikli-oldugu-yapay-zeka-destekli-sarkilara-telif-hakki-taninacak/4168164": 1798016456.714202,
@@ -2754,6 +2755,7 @@
 "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran": 1798021502.212656,
 "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas": 1798035035.5367525,
 "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96": 1798005034.7333586,
+"https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill": 1798051834.5111709,
 "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon": 1798023035.2562752,
 "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases": 1798035035.5367525,
 "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm": 1798004434.183604,
@@ -3718,6 +3720,7 @@
 "https://www.trthaber.com/haber/turkiye/72-metre-bakir-kablo-calindi-6-binden-fazla-kisi-elektriksiz-kaldi-967586.html": 1798008653.333086,
 "https://www.trthaber.com/haber/turkiye/acik-kalan-damper-isikli-uyari-levhasini-yerinden-soktu-967564.html": 1797996140.952353,
 "https://www.trthaber.com/haber/turkiye/afad-deprem-daire-baskani-akgun-vandaki-depremlerin-artcilari-bir-sure-daha-devam-eder-967365.html": 1797870032.6833937,
+"https://www.trthaber.com/haber/turkiye/afad-van-muradiyeye-205-yasam-konteyneri-sevk-edildi-967680.html": 1798051834.5111709,
 "https://www.trthaber.com/haber/turkiye/ankara-merkezli-bahis-sorusturmasinda-7-gozalti-967429.html": 1797924667.3254128,
 "https://www.trthaber.com/haber/turkiye/ankarada-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi-967442.html": 1797927055.594863,
 "https://www.trthaber.com/haber/turkiye/ankarada-faturasiz-ve-yetkisiz-ilac-sevkiyatina-3-gozalti-967447.html": 1797928247.3214903,
@@ -3795,7 +3798,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 167,
+"sayi": 169,
 "tarih": "2026-12-23"
 },
 "hatalar": {

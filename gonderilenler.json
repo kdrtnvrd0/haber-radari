@@ -2057,6 +2057,19 @@
 "yonet"
 ],
 1797997234.9221716
+],
+[
+[
+"afgan",
+"arasi",
+"asker",
+"geril",
+"hindi",
+"mudah",
+"olabi",
+"pakis"
+],
+1797999033.9242854
 ]
 ],
 "gorulen": {
@@ -2066,6 +2079,7 @@
 "https://dogruhaber.com.tr/2-kisi-enkazdan-sag-cikarildi": 1797868896.246684,
 "https://dogruhaber.com.tr/2026da-dunya-besik-gibi-sallandi": 1797940859.5589273,
 "https://dogruhaber.com.tr/2027-asgari-ucret-aciklandi": 1797961835.047836,
+"https://dogruhaber.com.tr/2027-asgari-ucret-belli-oldu-sendikalardan-pes-pese-tepki-iste-ilk-aciklamalar": 1797999033.9242854,
 "https://dogruhaber.com.tr/2027-asgari-ucret-icin-ilk-kez-net-rakam-verildi-sinan-burhan-kulis-bilgisini-paylasti": 1797960047.088666,
 "https://dogruhaber.com.tr/2027-yili-noterlik-ucret-tarifesi-belirlendi": 1797976233.4189014,
 "https://dogruhaber.com.tr/22-ilde-uyusturucu-operasyonu": 1797849256.0348988,
@@ -2235,6 +2249,7 @@
 "https://dogruhaber.com.tr/omer-celikten-yeni-parti-genel-baskani-ozgur-ozele-tepki-kiniyoruz": 1797951034.4840982,
 "https://dogruhaber.com.tr/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti": 1797915033.8489242,
 "https://dogruhaber.com.tr/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri": 1797849256.0348988,
+"https://dogruhaber.com.tr/pakistan-ile-hindistan-afganistan-arasinda-gerilim-askeri-mudahale-olabilir": 1797999033.9242854,
 "https://dogruhaber.com.tr/pakistanda-bir-binanin-catisi-coktu": 1797879050.3105593,
 "https://dogruhaber.com.tr/pekin-japonyayi-uyardi": 1797849256.0348988,
 "https://dogruhaber.com.tr/pitbull-sahiplerinin-dikkatine-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi-verildi": 1797928832.9539974,
@@ -3494,6 +3509,7 @@
 "https://www.trthaber.com/haber/kultur-sanat/cumhurbaskanligi-millet-kutuphanesi-dunya-siralamasinda-ucuncu-oldu-967318.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/kultur-sanat/trt-dinle-2-milyon-indirmeyi-asti-967511.html": 1797950432.6950903,
 "https://www.trthaber.com/haber/saglik/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi-967334.html": 1797852121.7623222,
+"https://www.trthaber.com/haber/saglik/bitki-caylari-gercekten-faydali-mi-uzmanlar-degerlendirdi-967568.html": 1797999033.9242854,
 "https://www.trthaber.com/haber/saglik/kalbi-duran-hastaya-koridorda-hayat-kurtaran-mudahale-967494.html": 1797946250.485013,
 "https://www.trthaber.com/haber/saglik/turkiye-gazzeli-9-aylik-emele-umut-oldu-967485.html": 1797941433.5712268,
 "https://www.trthaber.com/haber/saglik/turkiyenin-ilk-proton-tedavi-cihazi-2027de-hizmet-verecek-967315.html": 1797849256.0348988,
@@ -3576,7 +3592,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 29,
+"sayi": 30,
 "tarih": "2026-12-23"
 },
 "hatalar": {

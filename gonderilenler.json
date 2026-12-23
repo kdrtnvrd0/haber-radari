@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"edild",
-"hizla",
-"iddia",
-"kuba",
-"nin",
-"olasi",
-"opera",
-"planl",
-"yonel"
-],
-1797971448.7869852
-],
-[
-[
 "cizim",
 "galat",
 "gazze",
@@ -2176,6 +2161,7 @@
 "https://www.aa.com.tr/tr/dunya/almanyanin-silahlanma-programlari-ve-askerlik-sistemi-adimlari/4168177": 1798015834.9175167,
 "https://www.aa.com.tr/tr/dunya/alphabet-irlanda-disindaki-ab-ulkelerinde-2025te-362-milyon-dolar-kurumlar-vergisi-odedi/4166095": 1797863037.5988955,
 "https://www.aa.com.tr/tr/dunya/anadolu-efes-avrupa-liginde-yarin-israilin-maccabi-tel-aviv-takimina-konuk-olacak/4167077": 1797934835.1377354,
+"https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistana-4-iha-ile-duzenledigi-saldirilarin-engellendigini-acikladi/4169184": 1798057849.567695,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistanin-batisina-gonderdigi-iha-imha-edildi/4167024": 1797933674.4303546,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistanin-batisina-yonelik-fuze-ve-iha-saldirilari-engellendi/4167926": 1797979835.430537,
 "https://www.aa.com.tr/tr/dunya/asiri-sicaklik-kuraklik-ve-sel-riskleri-bolgelere-gore-buyuk-farklar-gosteriyor-/4166898": 1797927632.9457364,
@@ -2319,6 +2305,7 @@
 "https://www.aa.com.tr/tr/dunya/pakistan-basbakani-serif-nukleer-guc-olmalarinin-en-onemli-basarilarindan-biri-oldugunu-soyledi/4167147": 1797937260.6811373,
 "https://www.aa.com.tr/tr/dunya/pakistan-maden-sahasina-yonelik-saldirida-hindistan-ve-afganistanin-rolu-var/4166758": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/papa-kabinesini-cinsel-istismar-hadiselerine-karsi-kararli-adimlar-atmaya-cagirdi/4166013": 1797859660.1964889,
+"https://www.aa.com.tr/tr/dunya/peruda-toprak-kaymasi-sonucu-olenlerin-sayisi-54e-yukseldi/4169186": 1798057849.567695,
 "https://www.aa.com.tr/tr/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi/4168946": 1798041657.781509,
 "https://www.aa.com.tr/tr/dunya/putin-aebnin-cok-kutuplu-dunyanin-merkezlerinden-biri-haline-geldigini-soyledi/4167374": 1797948056.1278672,
 "https://www.aa.com.tr/tr/dunya/putin-bdt-ulkeleri-arasindaki-isbirliginin-guclendirilmesi-cagrisinda-bulundu/4166673": 1797903635.4940891,
@@ -2943,6 +2930,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas": 1797996649.2941082,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket": 1797988833.3021255,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests": 1798053651.6887627,
+"https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us": 1798057849.567695,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and": 1798002056.7556908,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire": 1798039496.0536957,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side": 1797873633.5414019,
@@ -3422,6 +3410,7 @@
 "https://www.milatgazetesi.com/trumptan-isgal-tehdidi-ve-turkiye-detayi": 1798047634.647001,
 "https://www.milatgazetesi.com/turistik-dogu-ekspresine-bahar-mujdesi": 1797855254.6407743,
 "https://www.milatgazetesi.com/turk-savunma-sanayisinin-gucu-avrupa-yolunda": 1797888648.200635,
+"https://www.milatgazetesi.com/turkakimda-kritik-dava-sonuclandi": 1798057849.567695,
 "https://www.milatgazetesi.com/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi": 1797849256.0348988,
 "https://www.milatgazetesi.com/turkiye-gazzeli-9-aylik-emele-umut-oldu": 1797941858.3632174,
 "https://www.milatgazetesi.com/turkiye-ile-turkmenistan-arasinda-isbirligi": 1797958234.0433946,
@@ -3770,6 +3759,7 @@
 "https://www.trthaber.com/haber/gundem/turistik-dogu-ekspresine-bahar-mujdesi-967340.html": 1797855254.6407743,
 "https://www.trthaber.com/haber/gundem/turizm-ve-sinemaya-iliskin-duzenlemeleri-de-iceren-kanun-teklifi-komisyondan-gecti-967526.html": 1797965434.8627446,
 "https://www.trthaber.com/haber/gundem/turkiyeden-husilerin-saldirilarina-tepki-967467.html": 1797934835.1377354,
+"https://www.trthaber.com/haber/gundem/turkiyeden-peruya-taziye-mesaji-967685.html": 1798057849.567695,
 "https://www.trthaber.com/haber/gundem/turkiyeden-sudana-bassagligi-mesaji-967534.html": 1797969054.345189,
 "https://www.trthaber.com/haber/gundem/turkiyenin-kara-yolu-verileri-milli-yazilima-emanet-967598.html": 1798017834.611294,
 "https://www.trthaber.com/haber/gundem/vanda-okul-servisine-isabet-eden-mermiyle-ilgili-2-supheli-tutuklandi-967611.html": 1798017632.5325184,

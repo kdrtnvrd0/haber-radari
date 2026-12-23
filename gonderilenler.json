@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"altin",
-"asker",
-"baski",
-"bati",
-"cocug",
-"duzen",
-"isgal",
-"israi",
-"katil",
-"oldur",
-"seria"
-],
-1797968452.8104532
-],
-[
-[
 "cumhu",
 "erdog",
 "kafed",
@@ -1991,6 +1975,7 @@
 "https://dogruhaber.com.tr/mazlumder-gannusi-ve-tunuslu-muhaliflere-verilen-siyasi-cezalar-kabul-edilemez": 1798027259.4053419,
 "https://dogruhaber.com.tr/mazlumderden-tepki-verilen-siyasi-cezalar-kabul-edilemez": 1798035035.5367525,
 "https://dogruhaber.com.tr/mebden-ozel-egitim-yonetmeliginde-degisiklik-ders-suresi-kisaldi": 1798008041.54962,
+"https://dogruhaber.com.tr/meksika-devlet-baskani-sheinbaum-abdnin-kubaya-mudahalesine-karsiyiz": 1798055433.1001782,
 "https://dogruhaber.com.tr/menenjit-alarmi-hastalarin-yuzde-73u-bebek": 1798014033.1053135,
 "https://dogruhaber.com.tr/meteorolojiden-bircok-il-icin-uyari": 1797919255.9412968,
 "https://dogruhaber.com.tr/meteorolojiden-cuma-gunune-dikkat-uyarisi-soguklar-ve-yagis-geri-mi-geliyor": 1798011650.5234988,
@@ -2652,6 +2637,8 @@
 "https://www.aa.com.tr/tr/kultur/yapay-zeka-kitap-sektorunde-yeni-bir-donemin-kapisini-araliyor/4167008": 1797930635.984535,
 "https://www.aa.com.tr/tr/kultur/yapimci-selman-ecirli-yapay-zekanin-sinema-sektorundeki-donusumunu-degerlendirdi/4168137": 1798017034.9902415,
 "https://www.aa.com.tr/tr/kurumsal-haberler/aa-ekonomi-finans-haberleri-direktorlugu-2027-hedeflerini-belirledi/4165848": 1797855254.6407743,
+"https://www.aa.com.tr/tr/spor/a-milli-satranc-takiminda-antrenorluge-gm-ramesh-getirildi/4169151": 1798055433.1001782,
+"https://www.aa.com.tr/tr/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu/4169078": 1798055433.1001782,
 "https://www.aa.com.tr/tr/spor/ankara-keciorengucu-ziraat-turkiye-kupasinda-yarin-kocaelisporu-agirlayacak/4167981": 1798006235.2471397,
 "https://www.aa.com.tr/tr/spor/arca-corum-fk-super-ligde-ciktigi-son-6-macini-kaybetti/4165764": 1797849256.0348988,
 "https://www.aa.com.tr/tr/spor/besiktas-basin-sozcusu-mete-durenden-hapoel-beer-sheva-macina-iliskin-aciklama/4166464": 1797879657.5404887,
@@ -3177,6 +3164,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-struck-projectile-north-omans-sohar": 1797859660.1964889,
 "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-deeply-troubled-anti-arab-violence-israel": 1798046679.983674,
 "https://www.middleeasteye.net/live-blog/live-blog-update/un-housing-rights-experts-urge-world-leaders-force-israel-let-mobile": 1797956437.4503813,
+"https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-2026-record-year-israeli-settler-attacks-west-bank": 1798055433.1001782,
 "https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks": 1797977743.357357,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-congressman-joins-democrats-opposing-7bn-israel-arms-sale": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-defense-secretary-hegseth-called-testify-iran-january": 1797949853.1670697,
@@ -3533,6 +3521,7 @@
 "https://www.trthaber.com/haber/dunya/ingilterede-12-yasindaki-cocuk-sahilde-700-bin-yillik-mamut-disi-buldu-967639.html": 1798029047.4824483,
 "https://www.trthaber.com/haber/dunya/ingilterede-gida-kitligi-ve-karne-uygulamasi-endisesi-967409.html": 1797917171.5093467,
 "https://www.trthaber.com/haber/dunya/ingilterede-grip-vakalarinda-artis-bekleniyor-967675.html": 1798048234.2407446,
+"https://www.trthaber.com/haber/dunya/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-kullanilmasina-izin-vermeyecegiz-967684.html": 1798055433.1001782,
 "https://www.trthaber.com/haber/dunya/iran-abdnin-iraktaki-saldirisina-guclu-sekilde-karsilik-verilecek-967540.html": 1797972032.6123636,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdnin-deniz-ablukasini-yakinda-kiracagiz-967349.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-kuveytteki-hava-ussunde-bulunan-abdye-ait-patriot-sistemini-hedef-aldik-967391.html": 1797910253.151523,
@@ -3868,7 +3857,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 172,
+"sayi": 173,
 "tarih": "2026-12-23"
 },
 "hatalar": {

@@ -2,30 +2,6 @@
 "basliklar": [
 [
 [
-"bebek",
-"biri",
-"can",
-"gazia",
-"verdi",
-"yangi"
-],
-1797943843.2980654
-],
-[
-[
-"avrup",
-"demok",
-"gazze",
-"hakki",
-"nin",
-"telas",
-"unuta",
-"yasam"
-],
-1797943843.2980654
-],
-[
-[
 "bagla",
 "basba",
 "dinle",
@@ -1669,6 +1645,18 @@
 "yangi"
 ],
 1798030235.8241649
+],
+[
+[
+"cadir",
+"camil",
+"gazze",
+"istiy",
+"kavus",
+"kilan",
+"namaz"
+],
+1798030859.6236987
 ]
 ],
 "gorulen": {
@@ -1881,6 +1869,7 @@
 "https://dogruhaber.com.tr/konyadaki-binanin-cokmeden-onceki-hali-ortaya-cikti": 1797922234.8024251,
 "https://dogruhaber.com.tr/korkutan-depremlerin-ardindan-okullar-4-gun-tatil-edildi": 1797866203.8803167,
 "https://dogruhaber.com.tr/kuba-adina-casusluk-yapan-eski-abd-buyukelcisi-vatandasliktan-cikmayi-kabul-etti": 1797937830.8939507,
+"https://dogruhaber.com.tr/kubaya-askeri-mudahale-sinyali": 1798030859.6236987,
 "https://dogruhaber.com.tr/kucuk-yureginden-gazzeye-buyuk-destek": 1797855254.6407743,
 "https://dogruhaber.com.tr/kudus-yakinlarinda-30dan-fazla-filistinli-tesise-yikim-tehdidi": 1797937260.6811373,
 "https://dogruhaber.com.tr/kurdistan-yonetimi-bagdatin-taleplerini-bir-kez-daha-reddetti": 1797954034.7698057,
@@ -2287,6 +2276,7 @@
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor/4166717": 1797919834.4029703,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-kritik-abd-verilerinde/4167980": 1798006235.2471397,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-yuksek-faiz-donemi-dengeleri-degistiriyor/4166897": 1797927055.594863,
+"https://www.aa.com.tr/tr/ekonomi/kuresel-veri-merkezi-sogutma-pazarinda-2033-buyume-ongorusu-37-62-milyar-dolar/4168141": 1798030859.6236987,
 "https://www.aa.com.tr/tr/ekonomi/otobus-firmalarinda-yilbasi-tatili-yogunlugu-yasaniyor/4168131": 1798014033.1053135,
 "https://www.aa.com.tr/tr/ekonomi/pegasus-9-ayda-33-4-milyon-yolcu-tasiyarak-gelirini-2-8-milyar-avroya-cikardi/4166984": 1797929432.576498,
 "https://www.aa.com.tr/tr/ekonomi/qnb-turkiye-genel-muduru-tan-net-faiz-marjinda-iyilesmenin-surmesini-bekliyor/4168535": 1798027259.4053419,
@@ -2399,6 +2389,7 @@
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-para-kuleleri-detayi/4167402": 1797946250.485013,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-rusvet-eylemleri-anlatildi/4168180": 1798016456.714202,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-mutalaa-hazirlandi/4166511": 1797885553.869869,
+"https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasindaki-mutalaada-kiptasa-iliskin-eylemler-anlatildi/4168671": 1798030859.6236987,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-orgutun-ibb-doneminde-genisletildigi-degerlendirmesi/4166884": 1797927055.594863,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-oteldeki-toplantilarda-jammer-kullanimi-anlatildi/4167468": 1797949234.6385026,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-uygulamalara-secmenin-profillendigi-belirtildi/4167232": 1797939633.9931114,
@@ -2638,6 +2629,7 @@
 "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm": 1798004434.183604,
 "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut": 1798006834.8652053,
 "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza": 1798023035.2562752,
+"https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens": 1798030859.6236987,
 "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast": 1797988833.3021255,
 "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza": 1798015834.9175167,
 "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs": 1798015834.9175167,
@@ -2855,6 +2847,7 @@
 "https://www.haksozhaber.net/lubnan-cumhurbaskanligi-hizbullah-lideri-kasim-in-dis-baskiyla-hareket-edildigi-iddiasini-yalanladi-1252309h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/lubnan-ile-suriye-arasindaki-son-kara-sinir-kapisi-da-acildi-1252312h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/malezya-da-koalisyon-ortaginin-cekildigi-enver-ibrahim-hukumeti-gorev-suresini-tamamlayacak-1252416h.htm": 1797944457.9929552,
+"https://www.haksozhaber.net/mansette-teror-orgutu-mahkeme-de-beraat-zulmu-bir-kez-daha-tekrarlandi-1252479h.htm": 1798030859.6236987,
 "https://www.haksozhaber.net/milwaukee-camisine-saldiran-kisi-ingiltere-de-nasil-yetistirildi-1252394h.htm": 1797919834.4029703,
 "https://www.haksozhaber.net/milyarlara-nezaket-330-liraya-safak-operasyonu-fatf-raporu-ne-soyluyor-1252307h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/modern-dunyada-muslumanca-yasamak-6-1252247h.htm": 1797849256.0348988,
@@ -2963,6 +2956,7 @@
 "https://www.middleeasteye.net/news/fourth-infant-dies-severe-cold-gaza-4700-homes-risk-collapse": 1797859660.1964889,
 "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza": 1797849256.0348988,
 "https://www.middleeasteye.net/news/gaza-rubble-looted-israel-and-shipped-italy-could-contain-human-remains-activists-warn": 1797948056.1278672,
+"https://www.middleeasteye.net/news/hamas-dismantling-not-discussion-eisenkot-tells-trump": 1798030859.6236987,
 "https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report": 1797879657.5404887,
 "https://www.middleeasteye.net/news/how-turkey-new-hybrid-missile-could-give-it-edge-space-race": 1797936653.9767356,
 "https://www.middleeasteye.net/news/israel-pushes-mandatory-three-year-military-service-after-reported-shortage-soldiers": 1797849256.0348988,
@@ -3045,6 +3039,7 @@
 "https://www.milatgazetesi.com/brent-petrolun-varili-9027-dolar": 1797922861.111707,
 "https://www.milatgazetesi.com/brent-petrolun-varili-9050-dolar": 1798008041.54962,
 "https://www.milatgazetesi.com/bursada-kofteci-dukkaninda-1-gun-arayla-ikinci-yangin": 1798003845.7601845,
+"https://www.milatgazetesi.com/cadirlarda-namaz-kilan-gazzeliler-camilerine-kavusmak-istiyor": 1798030859.6236987,
 "https://www.milatgazetesi.com/ceza-muhakemesindeki-taniklara-170-ila-260-lira-ucret-odenecek": 1798008041.54962,
 "https://www.milatgazetesi.com/cezadan-gazzeye-destek-cagrisi": 1797849256.0348988,
 "https://www.milatgazetesi.com/cocuk-istismari-riski-ortadayken-sosyal-medya-devleri-neyi-bekliyor": 1798029634.6804953,
@@ -3250,6 +3245,7 @@
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8790-dolardan-islem-goruyor-967295.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9027-dolardan-islem-goruyor-967422.html": 1797922861.111707,
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9050-dolardan-islem-goruyor-967588.html": 1798009833.514458,
+"https://www.trthaber.com/haber/dunya/cadirlarda-namaz-kilan-gazzeliler-camilerine-kavusmak-istiyor-967645.html": 1798030859.6236987,
 "https://www.trthaber.com/haber/dunya/cekyada-siber-saldirinin-ardindan-siber-guvenlik-ajansinin-direktoru-gorevden-alindi-967404.html": 1797916233.6754105,
 "https://www.trthaber.com/haber/dunya/cin-2015ten-bu-yana-ilk-mers-vakalarini-dogruladi-bir-kisi-hayatini-kaybetti-967280.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/cin-guovang-takim-uydu-aginin-parcasini-olusturacak-internet-uydularini-firlatti-967273.html": 1797849256.0348988,
@@ -3274,6 +3270,7 @@
 "https://www.trthaber.com/haber/dunya/gronland-basbakani-abd-tarafindan-kacirilma-ihtimaline-karsi-hazirlik-yapmis-967396.html": 1797912634.959313,
 "https://www.trthaber.com/haber/dunya/gronland-basbakani-nielsen-kacirilma-ihtimaline-karsi-onlemler-alindigini-soyledi-967373.html": 1797879657.5404887,
 "https://www.trthaber.com/haber/dunya/hamas-fransa-disisleri-bakaninin-gazze-ablukasina-iliskin-sozlerine-aciklik-getirmesini-istedi-967425.html": 1797924032.8867896,
+"https://www.trthaber.com/haber/dunya/hizbullah-milletvekili-musavi-hukumet-karsiti-gosterilerin-artarak-surecegini-soyledi-967640.html": 1798030859.6236987,
 "https://www.trthaber.com/haber/dunya/hollywooddan-silikon-vadisine-yapay-zekayi-dizginleme-cagrilari-yukseliyor-967571.html": 1798000078.612392,
 "https://www.trthaber.com/haber/dunya/husiler-yemende-kusatma-altinda-tuttuklari-taizde-saldirilariyla-binlerce-aileyi-goce-zorluyor-967453.html": 1797929432.576498,
 "https://www.trthaber.com/haber/dunya/ingilterede-12-yasindaki-cocuk-sahilde-700-bin-yillik-mamut-disi-buldu-967639.html": 1798029047.4824483,
@@ -3582,7 +3579,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 111,
+"sayi": 114,
 "tarih": "2026-12-23"
 },
 "hatalar": {

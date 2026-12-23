@@ -2,16 +2,6 @@
 "basliklar": [
 [
 [
-"alaca",
-"emekl",
-"formu",
-"kim",
-"zam"
-],
-1797931845.8670046
-],
-[
-[
 "duzen",
 "gazze",
 "hayat",
@@ -1907,6 +1897,49 @@
 "van"
 ],
 1798017632.5325184
+],
+[
+[
+"aldi",
+"askiy",
+"avust",
+"karsi",
+"kiyme",
+"komis",
+"menku",
+"saldi",
+"siber",
+"siste",
+"yatir"
+],
+1798018267.3301659
+],
+[
+[
+"artan",
+"avrup",
+"ediyo",
+"guven",
+"nin",
+"saldi",
+"siber",
+"tehdi",
+"yapay",
+"zekay"
+],
+1798018267.3301659
+],
+[
+[
+"abdul",
+"gazze",
+"gerce",
+"gunde",
+"ilk",
+"lapid",
+"temas"
+],
+1798018267.3301659
 ]
 ],
 "gorulen": {
@@ -1939,6 +1972,7 @@
 "https://dogruhaber.com.tr/abdde-firtina-felaketi-275-bin-hane-karanliga-gomuldu-binlerce-ucus-iptal-edildi": 1797954034.7698057,
 "https://dogruhaber.com.tr/abdde-kar-firtinasi-binlerce-ucusu-aksatti": 1797968452.8104532,
 "https://dogruhaber.com.tr/abdden-orta-dogudaki-vatandaslarina-guvenlik-ve-seyahat-uyarisi": 1797967236.3568242,
+"https://dogruhaber.com.tr/abdullati-ile-lapidin-ilk-temasi-gazze-gundemiyle-gerceklesti": 1798018267.3301659,
 "https://dogruhaber.com.tr/abdye-11-eylul-uyarisi-tarih-verip-acikladi-vatandaslar-paralarina-erisemeyecek": 1797849256.0348988,
 "https://dogruhaber.com.tr/abdye-ait-mq-1-tipi-iha-dusuruldu": 1797926470.778462,
 "https://dogruhaber.com.tr/adalet-bakanligi-duyurdu-2027-taniklik-ucreti-tarifesi-resmi-gazetede": 1798000078.612392,
@@ -2079,6 +2113,7 @@
 "https://dogruhaber.com.tr/isgalcilerin-gazze-saldirilarinda-8-kisi-sehit-oldu": 1797855254.6407743,
 "https://dogruhaber.com.tr/isim-degisti-isgal-politakasi-degismedi": 1797948635.5036683,
 "https://dogruhaber.com.tr/istanbul-104-kilo-800-gram-skunk-ele-gecirildi": 1797927055.594863,
+"https://dogruhaber.com.tr/istanbulda-ramazan-hazirliklari-basladi": 1798018267.3301659,
 "https://dogruhaber.com.tr/istifa-edip-uyardi-cernobile-benzeyecek-buyuk-bir-felakete-surukleniyoruz": 1797927632.9457364,
 "https://dogruhaber.com.tr/iyilik-treninin-26ncisi-afganistana-hareket-etti": 1797955262.055694,
 "https://dogruhaber.com.tr/kabine-toplantisi-sona-erdi-cumhurbaskani-erdogandan-aciklamalar": 1797870647.559329,
@@ -2282,6 +2317,7 @@
 "https://www.aa.com.tr/tr/dunya/asiri-sicaklik-kuraklik-ve-sel-riskleri-bolgelere-gore-buyuk-farklar-gosteriyor-/4166898": 1797927632.9457364,
 "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312": 1797871836.290514,
 "https://www.aa.com.tr/tr/dunya/avustralya-asiri-sicaklarin-yol-actigi-orman-yanginlariyla-mucadele-ediyor/4168077": 1798012250.5507867,
+"https://www.aa.com.tr/tr/dunya/avustralya-menkul-kiymetler-ve-yatirim-komisyonu-siber-saldirilara-karsi-sistemlerini-askiya-aldi/4168249": 1798018267.3301659,
 "https://www.aa.com.tr/tr/dunya/avustralya-siber-saldirilar-konusunda-yabanci-devletlerden-degil-suc-sebekelerinden-supheleniyor/4167000": 1797932436.7154896,
 "https://www.aa.com.tr/tr/dunya/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi/4165906": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi/4166504": 1797882657.1961024,
@@ -3364,6 +3400,7 @@
 "https://www.trthaber.com/haber/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi-967486.html": 1797941858.3632174,
 "https://www.trthaber.com/haber/dunya/beyin-taramalari-otizmli-cocuklarin-ihtiyaclarinin-erken-yasta-belirlenmesine-yardimci-olabilir-967595.html": 1798015231.838123,
 "https://www.trthaber.com/haber/dunya/beyrut-limani-patlamasi-sorusturmasinda-eski-ordu-komutani-dahil-10-kisi-hakkinda-tutuklama-karari-967339.html": 1797855254.6407743,
+"https://www.trthaber.com/haber/dunya/bilim-insanlari-13-milyar-yildan-daha-uzun-suredir-var-oldugu-tahmin-edilen-bir-yildiz-kesfetti-967617.html": 1798018267.3301659,
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-demansi-durdurabilecek-igneyi-buyuk-bir-ilerleme-olarak-nitelendirdi-967410.html": 1797917443.3017192,
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-havadaki-karbondioksitten-geri-donusturulebilir-plastik-uretmeyi-basardi-967440.html": 1797926470.778462,
 "https://www.trthaber.com/haber/dunya/blair-ve-netanyahunun-israil-yanlisi-ellison-ailesini-cbs-ve-cnni-satin-almaya-tesvik-ettigi-iddiasi-967428.html": 1797924032.8867896,
@@ -3466,6 +3503,7 @@
 "https://www.trthaber.com/haber/dunya/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor-967438.html": 1797925556.355242,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-kendisine-verilen-gorevi-birakip-dugun-yapti-967283.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-siber-saldirilari-korukluyor-kuresel-capta-rekor-artis-967400.html": 1797913847.1730719,
+"https://www.trthaber.com/haber/dunya/yapay-zekayla-artan-siber-saldirilar-avrupanin-guvenligini-tehdit-ediyor-967616.html": 1798018267.3301659,
 "https://www.trthaber.com/haber/dunya/yapay-zekayla-hiz-kazanan-siber-saldirilar-2026da-egitimden-istihbarata-bircok-alani-hedef-aldi-967600.html": 1798014033.1053135,
 "https://www.trthaber.com/haber/dunya/yunanistanda-muhalefet-israil-baglantili-dinleme-skandalinda-basbakan-micotakisi-sorumlu-tutuyor-967496.html": 1797945046.0015469,
 "https://www.trthaber.com/haber/dunya/zelenski-ukrayna-hava-saldirilari-altinda-967613.html": 1798017834.611294,
@@ -3529,6 +3567,7 @@
 "https://www.trthaber.com/haber/gundem/anayasa-mahkemesi-baskanliginda-gorev-degisimi-967363.html": 1797869451.4949608,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek-967525.html": 1797965434.8627446,
 "https://www.trthaber.com/haber/gundem/bakan-goktas-psikososyal-destek-ekiplerimizle-sahada-vatandaslarimizin-ve-ailelerimizin-yanindayiz-967421.html": 1797922861.111707,
+"https://www.trthaber.com/haber/gundem/bakan-gurlek-cocuklarimizin-can-guvenligini-tehlikeye-atan-hicbir-eyleme-musamaha-gostermeyecegiz-967611.html": 1798018267.3301659,
 "https://www.trthaber.com/haber/gundem/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir-967478.html": 1797938244.1065006,
 "https://www.trthaber.com/haber/gundem/bestepede-yilin-son-kabine-toplantisi-967269.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/butce-maratonunun-ardindan-tbmmde-yogun-gundem-967272.html": 1797849256.0348988,
@@ -3676,7 +3715,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 72,
+"sayi": 75,
 "tarih": "2026-12-23"
 },
 "hatalar": {

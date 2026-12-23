@@ -1605,6 +1605,24 @@
 "usler"
 ],
 1798039235.9488642
+],
+[
+[
+"acil",
+"cagri",
+"dan",
+"depre",
+"deste",
+"duyuy",
+"huda",
+"ihtiy",
+"kalic",
+"murad",
+"par",
+"raman",
+"sozcu"
+],
+1798039850.8860526
 ]
 ],
 "gorulen": {
@@ -1713,6 +1731,7 @@
 "https://dogruhaber.com.tr/cem-kucuk-ve-tahir-sarikaya-tahliye-edildi": 1797931409.8725407,
 "https://dogruhaber.com.tr/cin-yeni-bir-internet-uydu-grubunu-uzaya-gonderdi-1": 1797885553.869869,
 "https://dogruhaber.com.tr/cinde-olumcul-mers-virusu-alarmi": 1797962454.9559941,
+"https://dogruhaber.com.tr/cinden-japon-sirketlere-yaptirim-karari": 1798039850.8860526,
 "https://dogruhaber.com.tr/cukurova-belediyesine-yolsuzluk-sorusturmasinda-sicak-gelisme": 1797883844.8223848,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-darbe-anayasasindan-kurtulmak-rustunu-ispat-sinavidir": 1797863037.5988955,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-bir-metin-olmali": 1797890452.868014,
@@ -1771,6 +1790,7 @@
 "https://dogruhaber.com.tr/huda-par-milletvekili-dincin-destek-verdigi-mera-mucadelesi-sonuc-verdi-ges-projesi-iptal-edildi": 1797929432.576498,
 "https://dogruhaber.com.tr/huda-par-milletvekili-dincin-diyarbakirda-destek-verdigi-mera-mucadelesi-sonuc-verdi": 1797943843.2980654,
 "https://dogruhaber.com.tr/huda-par-sozcusu-ramanli-hakkarinin-sorunlarini-meclis-gundemine-tasidi": 1797961235.683535,
+"https://dogruhaber.com.tr/huda-par-sozcusu-ramanlidan-cagri-muradiyede-depremzedeler-acil-ve-kalici-destege-ihtiyac-duyuyor": 1798039850.8860526,
 "https://dogruhaber.com.tr/hurmuz-bogazinda-2-petrol-tankeri-daha-mayina-carpti": 1797915655.7855008,
 "https://dogruhaber.com.tr/hurmuz-bogazinda-2-tankeri-alev-aldi": 1798000851.0409422,
 "https://dogruhaber.com.tr/ibbdeki-veri-skandalinda-yeni-detaylar": 1797944457.9929552,
@@ -2946,6 +2966,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/revolutionary-guards-iraq-militia-commander-killed-iraq-attack-regional": 1797942649.503498,
 "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues": 1797849256.0348988,
+"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-offers-host-talks-two-state-solution": 1798039850.8860526,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi": 1797970235.574746,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh": 1797893430.4874372,
 "https://www.middleeasteye.net/live-blog/live-blog-update/spain-announces-boycott-eurovision-2027": 1798024720.6920927,
@@ -3615,7 +3636,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 133,
+"sayi": 134,
 "tarih": "2026-12-23"
 },
 "hatalar": {

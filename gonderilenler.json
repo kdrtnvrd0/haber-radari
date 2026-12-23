@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"bagla",
-"basba",
-"dinle",
-"israi",
-"micot",
-"muhal",
-"skand",
-"sorum",
-"tutuy",
-"yunan"
-],
-1797945046.0015469
-],
-[
-[
 "baske",
 "daki",
 "hayat",
@@ -1921,6 +1906,7 @@
 "https://dogruhaber.com.tr/tff-tahkim-kurulundan-bahis-kararlari": 1797999633.0631118,
 "https://dogruhaber.com.tr/ticaret-bakani-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-vermeyecegiz": 1797972032.6123636,
 "https://dogruhaber.com.tr/ticaret-bakanligi-denetledi-milyonlarca-lira-ceza-kesildi": 1798009275.2951987,
+"https://dogruhaber.com.tr/tokyoda-yolcu-treni-raydan-cikti": 1798032031.0871887,
 "https://dogruhaber.com.tr/tomruk-cektigi-sirada-kopan-celik-halatin-carptigi-orman-iscisi-oldu": 1797951662.098911,
 "https://dogruhaber.com.tr/tramvay-hattinda-seferler-gecikmeli-yapiliyor": 1797921651.944782,
 "https://dogruhaber.com.tr/trump-ile-eisenkot-gorusecek-masada-hangi-konular-var": 1797877849.591765,
@@ -2241,6 +2227,7 @@
 "https://www.aa.com.tr/tr/ekonomi/abdnin-ihracat-kurallarini-ihlal-ettiginden-suphelenilen-sirketlere-kisitlama-getirmedigi-iddia-edildi/4168028": 1798009833.514458,
 "https://www.aa.com.tr/tr/ekonomi/ajet-fabrika-cikisli-4-ucagi-daha-filosuna-katti/4166845": 1797925556.355242,
 "https://www.aa.com.tr/tr/ekonomi/ajetten-yurt-disi-ucuslarda-indirimli-bilet-kampanyasi/4167019": 1797930635.984535,
+"https://www.aa.com.tr/tr/ekonomi/aksa-jenerator-suudi-arabistanli-gulf-powerin-hisselerinin-yuzde-51ini-almak-icin-anlasma-imzaladi/4168703": 1798032031.0871887,
 "https://www.aa.com.tr/tr/ekonomi/almanyada-sirketler-ekonomik-toparlanmaya-ragmen-istihdami-azaltmayi-planliyor/4165731": 1797849256.0348988,
 "https://www.aa.com.tr/tr/ekonomi/almanyada-zorlu-ekonomik-kosullarin-etkisiyle-ikinci-el-pazarinin-20-milyar-avroya-ulasmasi-bekleniyor/4165782": 1797849256.0348988,
 "https://www.aa.com.tr/tr/ekonomi/arnavutlukta-turk-yatirimcilar-icin-enerji-lojistik-ve-turizm-one-cikiyor/4166924": 1797929432.576498,
@@ -2838,6 +2825,7 @@
 "https://www.haksozhaber.net/katar-lng-tankerinin-basra-korfezi-nde-vuruldugunu-acikladi-1252442h.htm": 1797976855.7607806,
 "https://www.haksozhaber.net/katil-israil-yapay-zeka-sistemleriyle-gazze-deki-katliamlarini-mesrulastirmaya-calisiyor-1252414h.htm": 1797943843.2980654,
 "https://www.haksozhaber.net/keder-inatci-bir-sevgiden-baska-ne-olabilir-ki-1252397h.htm": 1797922234.8024251,
+"https://www.haksozhaber.net/kemalist-putperestligin-trafik-levhasi-versiyonu-1252480h.htm": 1798032031.0871887,
 "https://www.haksozhaber.net/kemalistlerin-96-yildir-uzerinde-tepinip-durdugu-menemen-de-ne-oldu-1252463h.htm": 1798005034.7333586,
 "https://www.haksozhaber.net/kenan-alpay-a-ideolojik-tasfiye-girisimi-mahkemeden-dondu-1252413h.htm": 1797939633.9931114,
 "https://www.haksozhaber.net/kitapyurdu-nda-ekin-temmuz-alaz-ve-balik-kitap-ta-kampanya-1252341h.htm": 1797849256.0348988,
@@ -3248,6 +3236,7 @@
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8790-dolardan-islem-goruyor-967295.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9027-dolardan-islem-goruyor-967422.html": 1797922861.111707,
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9050-dolardan-islem-goruyor-967588.html": 1798009833.514458,
+"https://www.trthaber.com/haber/dunya/bulgaristanin-varna-kentinde-grip-salgini-nedeniyle-uzaktan-egitime-gecildi-967649.html": 1798032031.0871887,
 "https://www.trthaber.com/haber/dunya/cadirlarda-namaz-kilan-gazzeliler-camilerine-kavusmak-istiyor-967645.html": 1798030859.6236987,
 "https://www.trthaber.com/haber/dunya/cekyada-siber-saldirinin-ardindan-siber-guvenlik-ajansinin-direktoru-gorevden-alindi-967404.html": 1797916233.6754105,
 "https://www.trthaber.com/haber/dunya/cin-2015ten-bu-yana-ilk-mers-vakalarini-dogruladi-bir-kisi-hayatini-kaybetti-967280.html": 1797849256.0348988,
@@ -3300,6 +3289,7 @@
 "https://www.trthaber.com/haber/dunya/james-webb-uzay-teleskobundan-yeni-kesif-967435.html": 1797927632.9457364,
 "https://www.trthaber.com/haber/dunya/japonya-fukusima-santralinin-devreden-cikarilmasi-takvimini-2027de-revize-edecek-967499.html": 1797946703.2497122,
 "https://www.trthaber.com/haber/dunya/japonyada-ezme-videolari-icin-hamsterlari-olduren-adama-hapis-cezasi-967406.html": 1797916835.9430797,
+"https://www.trthaber.com/haber/dunya/japonyada-sismik-manipulasyon-saptanan-nukleer-santralde-guvenlik-incelemeleri-donduruldu-967648.html": 1798032031.0871887,
 "https://www.trthaber.com/haber/dunya/kanadada-halka-72-saatlik-temel-ihtiyaclar-icin-ellerinde-nakit-para-bulundurmalari-cagrisi-967490.html": 1797943843.2980654,
 "https://www.trthaber.com/haber/dunya/katil-israil-askerleri-isgal-altindaki-bati-seriaya-duzenledigi-baskinda-bir-cocugu-oldurdu-967533.html": 1797968452.8104532,
 "https://www.trthaber.com/haber/dunya/katil-israil-gazzede-bir-cocugu-daha-oldurdu-967326.html": 1797849256.0348988,
@@ -3501,6 +3491,7 @@
 "https://www.trthaber.com/haber/spor/tffde-19-haziranda-genel-kurul-yapilacak-967487.html": 1797946703.2497122,
 "https://www.trthaber.com/haber/spor/trabzonsporda-puan-kayiplari-surdu-967385.html": 1797897035.4211862,
 "https://www.trthaber.com/haber/trt-akademi/isaret-dili-ile-iletisim-kurmak-isteyenlere-egitim-firsati-967448.html": 1797928247.3214903,
+"https://www.trthaber.com/haber/turk-dunyasi/ak-parti-genel-baskan-yardimcisi-zorlu-made-in-turkic-states-calismasini-tamamladik-967647.html": 1798032031.0871887,
 "https://www.trthaber.com/haber/turk-dunyasi/kibrista-yasanan-acilar-turk-askerinin-ses-kayitlariyla-gunumuze-ulasti-967301.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/10-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-gozalti-967413.html": 1797919255.9412968,
 "https://www.trthaber.com/haber/turkiye/14-yasindaki-mahmutun-olumunde-8-supheliye-hapis-talebi-967344.html": 1797859660.1964889,

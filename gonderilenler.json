@@ -2,14 +2,6 @@
 "basliklar": [
 [
 [
-"fiyas",
-"opera",
-"teror"
-],
-1797954656.8764737
-],
-[
-[
 "ameli",
 "bebek",
 "edild",
@@ -1625,6 +1617,21 @@
 "topra"
 ],
 1798040434.751854
+],
+[
+[
+"bulun",
+"cagri",
+"karsi",
+"nakit",
+"para",
+"polon",
+"saldi",
+"siber",
+"vatan",
+"yakit"
+],
+1798041657.781509
 ]
 ],
 "gorulen": {
@@ -1931,6 +1938,7 @@
 "https://dogruhaber.com.tr/usumezsoydan-istanbul-depremi-aciklamasi-giyotin-altina-kafami-koyarim": 1797933674.4303546,
 "https://dogruhaber.com.tr/van-erciste-egitime-ara": 1797874249.8951633,
 "https://dogruhaber.com.tr/van-korkutan-deprem": 1797859660.1964889,
+"https://dogruhaber.com.tr/vanin-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak": 1798041657.781509,
 "https://dogruhaber.com.tr/video/besiktas-sheva-macinda-filistin-krizi": 1797849256.0348988,
 "https://dogruhaber.com.tr/video/bir-kisi-londra-buyukelciliginin-catisina-cikarak-filistin-bayragi-acti": 1797849256.0348988,
 "https://dogruhaber.com.tr/video/butun-gece-sogukta-ve-sokaklarda-kaldik": 1797849256.0348988,
@@ -1944,6 +1952,7 @@
 "https://dogruhaber.com.tr/washington-ve-pekin-libya-arenasini-silahlanma-yarisi-olarak-kullaniyor": 1797849256.0348988,
 "https://dogruhaber.com.tr/yaalondan-netanyahuya-tutuklama-cagrisi-siddeti-kiskirtiyor": 1797855254.6407743,
 "https://dogruhaber.com.tr/yahudi-cetelerden-yeni-saldiri": 1797930635.984535,
+"https://dogruhaber.com.tr/yapay-zekanin-donusturdugu-dunyada-insanin-ve-liderligin-nasil-sekillenecek-prof-dr-pekerden-aciklama": 1798041657.781509,
 "https://dogruhaber.com.tr/yeni-asgari-ucret-aciklaniyor": 1797961235.683535,
 "https://dogruhaber.com.tr/yeni-yilda-cevreyi-kirletmenin-bedeli-agirlasiyor-iste-yeni-cezalar": 1798014033.1053135,
 "https://dogruhaber.com.tr/yerinden-edilmek-istenen-depremzede-esnaftan-buyuksehir-belediyesine-cagri-yazik-gunahtir": 1797945634.816649,
@@ -2180,6 +2189,7 @@
 "https://www.aa.com.tr/tr/dunya/pakistan-basbakani-serif-nukleer-guc-olmalarinin-en-onemli-basarilarindan-biri-oldugunu-soyledi/4167147": 1797937260.6811373,
 "https://www.aa.com.tr/tr/dunya/pakistan-maden-sahasina-yonelik-saldirida-hindistan-ve-afganistanin-rolu-var/4166758": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/papa-kabinesini-cinsel-istismar-hadiselerine-karsi-kararli-adimlar-atmaya-cagirdi/4166013": 1797859660.1964889,
+"https://www.aa.com.tr/tr/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi/4168946": 1798041657.781509,
 "https://www.aa.com.tr/tr/dunya/putin-aebnin-cok-kutuplu-dunyanin-merkezlerinden-biri-haline-geldigini-soyledi/4167374": 1797948056.1278672,
 "https://www.aa.com.tr/tr/dunya/putin-bdt-ulkeleri-arasindaki-isbirliginin-guclendirilmesi-cagrisinda-bulundu/4166673": 1797903635.4940891,
 "https://www.aa.com.tr/tr/dunya/rapor-guney-korede-buyuk-firmalara-yonelik-siber-saldirilar-yaklasik-10-katina-cikti-/4165657": 1797849256.0348988,
@@ -2672,6 +2682,7 @@
 "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover": 1797849256.0348988,
 "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends": 1797951034.4840982,
 "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy": 1797928832.9539974,
+"https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience": 1798041657.781509,
 "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it": 1798011898.759969,
 "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming": 1797859660.1964889,
 "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi": 1797849256.0348988,
@@ -2684,6 +2695,7 @@
 "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine": 1797963033.7760234,
 "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death": 1797958862.078425,
 "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales": 1797952834.2365382,
+"https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game": 1798041657.781509,
 "https://www.aljazeera.com/sports/2026/12/23/cooper-flagg-leads-mavericks-past-warriors-as-stephen-curry-misses-out": 1798032648.0390012,
 "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban": 1798039496.0536957,
 "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash": 1798017632.5325184,
@@ -3191,6 +3203,7 @@
 "https://www.milatgazetesi.com/ozgur-ozel-ve-3-milletvekiline-ait-dokunulmazlik-dosyalari-mecliste": 1797952236.2741535,
 "https://www.milatgazetesi.com/pakistan-maden-saldirisinin-arkasinda-hindistan-ve-afganistan-var": 1797923455.923148,
 "https://www.milatgazetesi.com/pitbull-dehsetinde-kopek-sahiplerine-hapis-cezasi": 1797927055.594863,
+"https://www.milatgazetesi.com/polonyada-kovid-vakalarinda-artis": 1798041657.781509,
 "https://www.milatgazetesi.com/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti": 1797849256.0348988,
 "https://www.milatgazetesi.com/siber-saldiri-sonrasi-cekyada-kritik-gorevden-alma": 1797917443.3017192,
 "https://www.milatgazetesi.com/siber-suclulara-15-ilde-darbe-196-supheli-tutuklandi": 1797849256.0348988,
@@ -3645,11 +3658,10 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 136,
+"sayi": 138,
 "tarih": "2026-12-23"
 },
 "hatalar": {
-"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

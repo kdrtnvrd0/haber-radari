@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"bizde",
-"cumhu",
-"erdog",
-"guzel",
-"rahma",
-"sanat",
-"yonel"
-],
-1797960647.7866104
-],
-[
-[
 "asgar",
 "belli",
 "oluyo",
@@ -1702,6 +1690,21 @@
 "yol"
 ],
 1798047044.6428614
+],
+[
+[
+"bagla",
+"basba",
+"dinle",
+"gozal",
+"israi",
+"karar",
+"micot",
+"skand",
+"yegen",
+"yunan"
+],
+1798047634.647001
 ]
 ],
 "gorulen": {
@@ -3327,6 +3330,7 @@
 "https://www.milatgazetesi.com/ticari-diplomasi-ekseninde-afrika-ve-orta-asya": 1797855254.6407743,
 "https://www.milatgazetesi.com/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi": 1798021502.212656,
 "https://www.milatgazetesi.com/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilir": 1798029047.4824483,
+"https://www.milatgazetesi.com/trumptan-isgal-tehdidi-ve-turkiye-detayi": 1798047634.647001,
 "https://www.milatgazetesi.com/turistik-dogu-ekspresine-bahar-mujdesi": 1797855254.6407743,
 "https://www.milatgazetesi.com/turk-savunma-sanayisinin-gucu-avrupa-yolunda": 1797888648.200635,
 "https://www.milatgazetesi.com/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi": 1797849256.0348988,
@@ -3463,6 +3467,7 @@
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi-967436.html": 1797925232.9645345,
 "https://www.trthaber.com/haber/dunya/irandan-suikastlarin-intikami-alinacak-mesaji-967430.html": 1797924667.3254128,
 "https://www.trthaber.com/haber/dunya/ispanyada-helikopter-dustu-3-kisi-oldu-967651.html": 1798032648.0390012,
+"https://www.trthaber.com/haber/dunya/israil-baglantili-dinleme-skandalinda-yunanistan-basbakani-micotakisin-yegenine-gozalti-karari-967673.html": 1798047634.647001,
 "https://www.trthaber.com/haber/dunya/israil-genelkurmay-baskani-savas-henuz-sona-ermedi-967477.html": 1797937830.8939507,
 "https://www.trthaber.com/haber/dunya/israil-hapishanelerinde-68-yasindaki-filistinli-esir-rizik-er-rucuba-iskence-edildi-967369.html": 1797874541.9681919,
 "https://www.trthaber.com/haber/dunya/israil-hollanda-merkezli-yapay-zeka-sirketi-nebius-ile-778-milyon-dolarlik-anlasma-imzaladi-967512.html": 1797952236.2741535,
@@ -3630,6 +3635,7 @@
 "https://www.trthaber.com/haber/gundem/deprem-bolgesine-10-milyon-liralik-kaynak-967338.html": 1797855254.6407743,
 "https://www.trthaber.com/haber/gundem/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak-967665.html": 1798039496.0536957,
 "https://www.trthaber.com/haber/gundem/ege-denizinde-deprem-izmirde-de-hissedildi-967578.html": 1798002637.499763,
+"https://www.trthaber.com/haber/gundem/ekrem-imamoglu-ile-3-sanigin-yargilandigi-casusluk-davasi-967674.html": 1798047634.647001,
 "https://www.trthaber.com/haber/gundem/erdogan-turkiyeyi-dislamaya-calisan-hicbir-girisimin-basarili-olma-sansi-yoktur-967632.html": 1798028188.5322776,
 "https://www.trthaber.com/haber/gundem/gazeteci-hrant-dinkin-oldurulmesiyle-ilgili-yeni-sorusturma-967345.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/gundem/gazzenin-susturulamayan-taniklari-sehit-283-gazeteci-ankarada-anildi-967653.html": 1798033103.1618414,
@@ -3777,7 +3783,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 159,
+"sayi": 160,
 "tarih": "2026-12-23"
 },
 "hatalar": {

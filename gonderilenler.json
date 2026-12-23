@@ -1617,6 +1617,15 @@
 "ukray"
 ],
 1798061444.6047697
+],
+[
+[
+"gazze",
+"hesap",
+"katil",
+"saldi"
+],
+1798066857.698691
 ]
 ],
 "gorulen": {
@@ -1846,6 +1855,7 @@
 "https://dogruhaber.com.tr/kacis-yolu-kalmadi-cocuklarin-sosyal-medya-hesaplari-icin-geri-sayim-basladi": 1798011042.771169,
 "https://dogruhaber.com.tr/kamyon-ile-otobus-carpisti-12-olu-31-yarali": 1797859660.1964889,
 "https://dogruhaber.com.tr/kargo-gemilerini-hedef-alan-iha-saldirilari-tansiyonu-yukseltti": 1797849256.0348988,
+"https://dogruhaber.com.tr/katillerden-gazzeye-yeni-saldiri-hesaplari": 1798066857.698691,
 "https://dogruhaber.com.tr/kayan-kamyonunu-durdurmak-isteyen-sofor-yasamini-yitirdi": 1797962454.9559941,
 "https://dogruhaber.com.tr/kaygiyi-azaltmanin-yollari": 1797924667.3254128,
 "https://dogruhaber.com.tr/kayseride-boykot-90-haftasinda": 1797937830.8939507,
@@ -2626,6 +2636,7 @@
 "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute": 1797968452.8104532,
 "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say": 1797994867.6451766,
 "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment": 1798048234.2407446,
+"https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis": 1798066857.698691,
 "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay": 1797987035.2498026,
 "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike": 1798052470.7749474,
 "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars": 1797849256.0348988,
@@ -3823,7 +3834,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 11,
+"sayi": 12,
 "tarih": "2026-12-24"
 },
 "hatalar": {

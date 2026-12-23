@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"bakan",
-"cagri",
-"ifade",
-"iran",
-"konus",
-"savun",
-"senat",
-"verme"
-],
-1797952834.2365382
-],
-[
-[
 "afgan",
 "harek",
 "iyili",
@@ -1587,6 +1573,38 @@
 "tasiy"
 ],
 1798038633.785737
+],
+[
+[
+"bebek",
+"cocuk",
+"gazze",
+"hava",
+"hayat",
+"hipot",
+"kaybe",
+"kis",
+"kosul",
+"kotu",
+"neden",
+"unice",
+"yasam"
+],
+1798039235.9488642
+],
+[
+[
+"anlas",
+"asker",
+"bekli",
+"deki",
+"ilisk",
+"imzal",
+"rusya",
+"suriy",
+"usler"
+],
+1798039235.9488642
 ]
 ],
 "gorulen": {
@@ -1705,6 +1723,7 @@
 "https://dogruhaber.com.tr/deprem-bolgesine-10-milyon-liralik-kaynak": 1797855254.6407743,
 "https://dogruhaber.com.tr/deprem-bolgesine-konteyner-sevkiyati-basladi": 1797866203.8803167,
 "https://dogruhaber.com.tr/devrim-muhafizlarindan-abdnin-iraktaki-suikastlarina-sert-tepki": 1798011650.5234988,
+"https://dogruhaber.com.tr/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak": 1798039235.9488642,
 "https://dogruhaber.com.tr/diyarbakirli-cocuklar-gazze-icin-seferber-oldular": 1797939046.9772284,
 "https://dogruhaber.com.tr/dolar-ve-euro-bugun-ne-kadar-5": 1797919255.9412968,
 "https://dogruhaber.com.tr/dolar-ve-euro-gune-yukselisle-basladi-1": 1798009833.514458,
@@ -2142,6 +2161,7 @@
 "https://www.aa.com.tr/tr/dunya/rapor-guney-korede-buyuk-firmalara-yonelik-siber-saldirilar-yaklasik-10-katina-cikti-/4165657": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/rusya-arktikte-2-trilyon-metrekup-rezervli-gaz-sahasini-devreye-aldi/4166516": 1797884433.8643003,
 "https://www.aa.com.tr/tr/dunya/rusya-dost-olmayan-ulkelerden-seker-pancari-tohumu-kotasini-sifirladi/4165746": 1797849256.0348988,
+"https://www.aa.com.tr/tr/dunya/rusya-suriyedeki-askeri-uslere-iliskin-anlasmanin-imzalanmasini-bekliyoruz/4168896": 1798039235.9488642,
 "https://www.aa.com.tr/tr/dunya/rusya-ukraynada-enerji-ve-ulasim-altyapisi-ile-yuk-gemilerini-vurduk/4166849": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/rusyada-googlea-7-6-milyon-ruble-para-cezasi-verildi/4167381": 1797945046.0015469,
 "https://www.aa.com.tr/tr/dunya/rusyanin-altin-maden-rezervlerinin-bu-yil-518-2-ton-arttigi-aciklandi/4165766": 1797849256.0348988,
@@ -2163,6 +2183,7 @@
 "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-deniz-guvenligi-olayi-meydana-geldi/4167903": 1797976855.7607806,
 "https://www.aa.com.tr/tr/dunya/ukrayna-rusyanin-kiev-ve-zaporijyaya-yonelik-saldirilarinda-9-kisi-hayatini-kaybetti/4168019": 1798009275.2951987,
 "https://www.aa.com.tr/tr/dunya/ukraynanin-londra-buyukelcisinin-zelenskiy-ile-gergin-iliskileri-nedeniyle-istifasini-sundugu-belirtildi/4165808": 1797855254.6407743,
+"https://www.aa.com.tr/tr/dunya/unicef-gazzede-bu-kis-5-bebek-hipotermi-7-cocuk-kotu-hava-ve-yasam-kosullari-nedeniyle-hayatini-kaybetti/4168912": 1798039235.9488642,
 "https://www.aa.com.tr/tr/dunya/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu/4168798": 1798034473.0519593,
 "https://www.aa.com.tr/tr/dunya/washington-eyaletinde-kar-yagisi-yaklasik-400-bin-ev-ve-is-yerini-elektriksiz-birakti/4165659": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/wp-abd-yonetimi-kizilhac-merkezinin-trump-baskanlik-kutuphanesi-vakfina-satilmasi-icin-anlasti/4166840": 1797934835.1377354,
@@ -3589,7 +3610,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 130,
+"sayi": 132,
 "tarih": "2026-12-23"
 },
 "hatalar": {

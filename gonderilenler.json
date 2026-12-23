@@ -2,23 +2,6 @@
 "basliklar": [
 [
 [
-"alind",
-"belci",
-"daki",
-"dalga",
-"egiti",
-"hedef",
-"kez",
-"saldi",
-"siber",
-"signp",
-"sirke",
-"tekno"
-],
-1797941858.3632174
-],
-[
-[
 "cikan",
 "gazia",
 "hayat",
@@ -1672,6 +1655,16 @@
 "yoktu"
 ],
 1798028188.5322776
+],
+[
+[
+"acikl",
+"baris",
+"hamas",
+"konse",
+"tan"
+],
+1798028433.928054
 ]
 ],
 "gorulen": {
@@ -1821,6 +1814,7 @@
 "https://dogruhaber.com.tr/hakemler-sorusturmasinda-sicak-gelisme-bir-istifa-geldi": 1797928832.9539974,
 "https://dogruhaber.com.tr/hakkari-merkezli-10-ilde-ihale-yolsuzlugu-ve-rusvet-operasyonu": 1798020632.0114346,
 "https://dogruhaber.com.tr/hakkinda-47-yil-kesinlesmis-hapis-cezasi-bulunan-hukumlu-yakalandi": 1797889834.223738,
+"https://dogruhaber.com.tr/hamastan-baris-konseyi-aciklamasi": 1798028433.928054,
 "https://dogruhaber.com.tr/hamastan-yemene-cagri": 1797924032.8867896,
 "https://dogruhaber.com.tr/hangi-ateskes-gazze-saldiri-altinda": 1797914431.9485917,
 "https://dogruhaber.com.tr/haydut-abd-basbakan-kacirilma-ihtimaline-karsi-hazirlik-yapmis": 1797914431.9485917,
@@ -2433,6 +2427,7 @@
 "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-yeni-sivil-demokrat-katilimci-bir-anayasayi-yapmak-icin-kollari-sivamak-zorundayiz/4167273": 1797941433.5712268,
 "https://www.aa.com.tr/tr/gundem/tbmmye-yeni-dokunulmazlik-dosyalari-sevk-edildi/4167487": 1797949853.1670697,
 "https://www.aa.com.tr/tr/gundem/tgtv-mutevelli-heyeti-baskani-erdogandan-galata-koprusundeki-gazze-yuruyusune-davet/4165869": 1797855254.6407743,
+"https://www.aa.com.tr/tr/gundem/ticaret-bakani-bolat-made-in-eu-duzenlemesine-iliskin-ak-parti-milletvekillerini-bilgilendirdi/4168609": 1798028433.928054,
 "https://www.aa.com.tr/tr/gundem/turk-diplomasisinin-hafizasi-soz-ve-muhur-sergisi-acildi/4167979": 1798008653.333086,
 "https://www.aa.com.tr/tr/gundem/turkiye-bilisim-odulleri-2026-sahiplerini-buldu/4167858": 1797973834.1930344,
 "https://www.aa.com.tr/tr/gundem/turkiye-diyanet-vakfi-mufettis-yardimcisi-istihdam-edecek/4168420": 1798021502.212656,
@@ -2944,6 +2939,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-13-killed-saudi-strike-sanaa-outskirts": 1797941433.5712268,
 "https://www.middleeasteye.net/news/anti-arab-violence-hits-israel-netanyahu-led-mobs-target-palestinian-workers": 1797855254.6407743,
 "https://www.middleeasteye.net/news/eisenkot-set-meet-trump-talks-iran-and-gaza": 1797945046.0015469,
+"https://www.middleeasteye.net/news/eisenkots-first-gift-trump-olive-sculpture-made-rubble-gazas-jabalia": 1798028433.928054,
 "https://www.middleeasteye.net/news/former-lebanese-prime-minister-and-president-indicted-over-2020-beirut-port-blast": 1797973834.1930344,
 "https://www.middleeasteye.net/news/fourth-infant-dies-severe-cold-gaza-4700-homes-risk-collapse": 1797859660.1964889,
 "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza": 1797849256.0348988,
@@ -3050,6 +3046,7 @@
 "https://www.milatgazetesi.com/erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz": 1797872461.8430467,
 "https://www.milatgazetesi.com/erdogandan-asgari-ucrete-ilk-aciklama": 1798018832.5856223,
 "https://www.milatgazetesi.com/fenerbahce-kupada-tarihi-farkla-turladi": 1797967729.4674442,
+"https://www.milatgazetesi.com/finlandiya-hava-sahasina-giren-ihayi-dusurdu": 1798028433.928054,
 "https://www.milatgazetesi.com/foto-galeri/efes-2026-tatbikatindan-nefes-kesen-goruntuler": 1797849256.0348988,
 "https://www.milatgazetesi.com/foto-galeri/gazzede-ramazan-enkazda-kuran": 1797849256.0348988,
 "https://www.milatgazetesi.com/foto-galeri/gazzede-ramazan-sevinci": 1797849256.0348988,
@@ -3554,7 +3551,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 105,
+"sayi": 107,
 "tarih": "2026-12-23"
 },
 "hatalar": {

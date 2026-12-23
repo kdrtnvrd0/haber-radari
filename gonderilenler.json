@@ -3,21 +3,6 @@
 [
 [
 "abd",
-"basba",
-"baska",
-"eisen",
-"flori",
-"gitti",
-"gorus",
-"israi",
-"trump",
-"uzere"
-],
-1797922861.111707
-],
-[
-[
-"abd",
 "actio",
 "getir",
 "ingil",
@@ -2084,6 +2069,20 @@
 "suriy"
 ],
 1798008653.333086
+],
+[
+[
+"hayat",
+"kaybe",
+"kiev",
+"nin",
+"rusya",
+"saldi",
+"ukray",
+"yonel",
+"zapor"
+],
+1798009275.2951987
 ]
 ],
 "gorulen": {
@@ -2095,6 +2094,7 @@
 "https://dogruhaber.com.tr/2027-asgari-ucret-aciklandi": 1797961835.047836,
 "https://dogruhaber.com.tr/2027-asgari-ucret-belli-oldu-sendikalardan-pes-pese-tepki-iste-ilk-aciklamalar": 1797999033.9242854,
 "https://dogruhaber.com.tr/2027-asgari-ucret-icin-ilk-kez-net-rakam-verildi-sinan-burhan-kulis-bilgisini-paylasti": 1797960047.088666,
+"https://dogruhaber.com.tr/2027-yediemin-otopark-ucretleri-belli-oldu-arac-sahipleri-gunluk-ne-kadar-odeyecek": 1798009275.2951987,
 "https://dogruhaber.com.tr/2027-yili-noterlik-ucret-tarifesi-belirlendi": 1797976233.4189014,
 "https://dogruhaber.com.tr/22-ilde-uyusturucu-operasyonu": 1797849256.0348988,
 "https://dogruhaber.com.tr/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi": 1797852121.7623222,
@@ -2304,6 +2304,7 @@
 "https://dogruhaber.com.tr/tarimsal-girdi-maliyetleri-ekimde-yuzde-3443-artti": 1797924667.3254128,
 "https://dogruhaber.com.tr/tff-tahkim-kurulundan-bahis-kararlari": 1797999633.0631118,
 "https://dogruhaber.com.tr/ticaret-bakani-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-vermeyecegiz": 1797972032.6123636,
+"https://dogruhaber.com.tr/ticaret-bakanligi-denetledi-milyonlarca-lira-ceza-kesildi": 1798009275.2951987,
 "https://dogruhaber.com.tr/tomruk-cektigi-sirada-kopan-celik-halatin-carptigi-orman-iscisi-oldu": 1797951662.098911,
 "https://dogruhaber.com.tr/tramvay-hattinda-seferler-gecikmeli-yapiliyor": 1797921651.944782,
 "https://dogruhaber.com.tr/trump-ile-eisenkot-gorusecek-masada-hangi-konular-var": 1797877849.591765,
@@ -2539,6 +2540,7 @@
 "https://www.aa.com.tr/tr/dunya/ukmto-irakin-guneyindeki-el-fav-kenti-aciklarinda-bir-petrol-tankeri-vuruldu-/4166744": 1797922234.8024251,
 "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-bir-tanker-bilinmeyen-bir-muhimmatla-vuruldu/4166003": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-deniz-guvenligi-olayi-meydana-geldi/4167903": 1797976855.7607806,
+"https://www.aa.com.tr/tr/dunya/ukrayna-rusyanin-kiev-ve-zaporijyaya-yonelik-saldirilarinda-9-kisi-hayatini-kaybetti/4168019": 1798009275.2951987,
 "https://www.aa.com.tr/tr/dunya/ukraynanin-londra-buyukelcisinin-zelenskiy-ile-gergin-iliskileri-nedeniyle-istifasini-sundugu-belirtildi/4165808": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/washington-eyaletinde-kar-yagisi-yaklasik-400-bin-ev-ve-is-yerini-elektriksiz-birakti/4165659": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/wp-abd-yonetimi-kizilhac-merkezinin-trump-baskanlik-kutuphanesi-vakfina-satilmasi-icin-anlasti/4166840": 1797934835.1377354,
@@ -2880,6 +2882,7 @@
 "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely": 1798007447.0287898,
 "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran": 1797993045.0784295,
 "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong": 1797994867.6451766,
+"https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean": 1798009275.2951987,
 "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation": 1798003231.0878983,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm": 1797970235.574746,
@@ -3257,6 +3260,7 @@
 "https://www.milatgazetesi.com/elbistandaki-deprem-konutlarin-yuzde-95i-teslim-edildi": 1797852121.7623222,
 "https://www.milatgazetesi.com/eminonu-alibeykoy-tramvay-hattinda-teknik-ariza": 1797920624.9803462,
 "https://www.milatgazetesi.com/en-uzun-gece-karakoc-siirleriyle-taclandi": 1797948635.5036683,
+"https://www.milatgazetesi.com/epdkdan-lisanssiz-elektrik-uretimine-yeni-duzenleme": 1798009275.2951987,
 "https://www.milatgazetesi.com/erciste-deprem-nedeniyle-egitime-bir-gun-ara": 1797873034.150364,
 "https://www.milatgazetesi.com/erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz": 1797872461.8430467,
 "https://www.milatgazetesi.com/fenerbahce-kupada-tarihi-farkla-turladi": 1797967729.4674442,
@@ -3374,6 +3378,7 @@
 "https://www.trthaber.com/haber/dunya/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi-967431.html": 1797925232.9645345,
 "https://www.trthaber.com/haber/dunya/abd-kongresi-yapay-zeka-ciplerine-yonelik-ihracat-kisitlamalarini-onayladi-967395.html": 1797912068.3544185,
 "https://www.trthaber.com/haber/dunya/abd-ordusu-kuba-civarinda-askeri-tatbikat-yapti-967452.html": 1797928832.9539974,
+"https://www.trthaber.com/haber/dunya/abd-ordusunu-hedef-alan-iran-ihalarinda-nvidia-ciplerinin-kullanildigi-iddia-edildi-967587.html": 1798009275.2951987,
 "https://www.trthaber.com/haber/dunya/abd-savunma-bakani-senatoda-iran-konusunda-ifade-vermeye-cagrildi-967514.html": 1797953014.494657,
 "https://www.trthaber.com/haber/dunya/abd-senatosu-trumpin-farkli-gorevlere-aday-gosterdigi-103-kisiyi-onayladi-967298.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/abdde-cami-cemaatinden-kisiye-yonelik-saldirinin-nefret-sucu-kapsaminda-sorusturulmasi-istendi-967561.html": 1797996033.571332,
@@ -3520,6 +3525,7 @@
 "https://www.trthaber.com/haber/ekonomi/borsa-gunu-1109800-puandan-kapatti-967362.html": 1797868896.246684,
 "https://www.trthaber.com/haber/ekonomi/borsa-gunu-dususle-tamamladi-967516.html": 1797955838.7308626,
 "https://www.trthaber.com/haber/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi-967491.html": 1797943843.2980654,
+"https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html": 1798009275.2951987,
 "https://www.trthaber.com/haber/ekonomi/fed-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak-967388.html": 1797900033.5704305,
 "https://www.trthaber.com/haber/ekonomi/ihtiyac-sahibi-cocuklar-icin-241-milyar-liralik-sosyal-ve-ekonomik-destek-odemesi-967309.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/imfden-ukraynaya-16-milyar-dolarlik-finansman-imkani-967555.html": 1797991832.5610309,
@@ -3690,7 +3696,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 47,
+"sayi": 48,
 "tarih": "2026-12-23"
 },
 "hatalar": {

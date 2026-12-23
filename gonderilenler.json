@@ -2104,6 +2104,16 @@
 "nde"
 ],
 1798001433.4291399
+],
+[
+[
+"cumhu",
+"dan",
+"erdog",
+"mesaj",
+"taziy"
+],
+1798003231.0878983
 ]
 ],
 "gorulen": {
@@ -2863,6 +2873,7 @@
 "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire": 1797986435.4201713,
 "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran": 1797993045.0784295,
 "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong": 1797994867.6451766,
+"https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation": 1798003231.0878983,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm": 1797970235.574746,
 "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response": 1797984633.1327808,
@@ -3527,6 +3538,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html": 1797961235.683535,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html": 1797871836.290514,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-parametrelerini-milletin-belirledigi-bir-metin-olmalidir-967336.html": 1797859660.1964889,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-taziye-mesaji-967579.html": 1798003231.0878983,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967515.html": 1797958862.078425,
 "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-kabinesi-toplandi-967355.html": 1797863037.5988955,
 "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-kultur-sanat-buyuk-odulleri-sahiplerini-buldu-967541.html": 1797972634.8333337,
@@ -3649,10 +3661,11 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 37,
+"sayi": 38,
 "tarih": "2026-12-23"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

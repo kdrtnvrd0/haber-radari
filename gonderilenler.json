@@ -1663,6 +1663,15 @@
 "yaral"
 ],
 1798048856.969462
+],
+[
+[
+"alisv",
+"merke",
+"umran",
+"yangi"
+],
+1798049451.9215274
 ]
 ],
 "gorulen": {
@@ -2309,6 +2318,7 @@
 "https://www.aa.com.tr/tr/ekonomi/askon-avrupadan-abye-made-in-eu-uyarisi/4168333": 1798020054.9559588,
 "https://www.aa.com.tr/tr/ekonomi/avrupa-piyasalari-2027ye-siyasi-ve-ekonomik-belirsizliklerin-golgesinde-giriyor/4168233": 1798017632.5325184,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir/4167065": 1797934250.5227268,
+"https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-sanayisinin-gelecegini-baskalarinin-alacagi-kararlara-teslim-etmeyecektir/4169064": 1798049451.9215274,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiyede-elektrikli-arac-donusumunu-hizlandiracagiz/4169003": 1798046433.7136445,
 "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek/4167221": 1797939046.9772284,
 "https://www.aa.com.tr/tr/ekonomi/bitmine-ethereumun-gelecegi-icin-kuantum-sonrasi-ittifakin-kuruldugunu-duyurdu/4167526": 1797952236.2741535,
@@ -3728,6 +3738,7 @@
 "https://www.trthaber.com/haber/turkiye/tekirdagin-16nci-tescilli-urunu-kinali-bamya-oldu-967366.html": 1797872461.8430467,
 "https://www.trthaber.com/haber/turkiye/trafik-sigortasinda-surus-aliskanliklari-donemi-967319.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi-967327.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/turkiye/umraniyede-alisveris-merkezinde-yangin-967679.html": 1798049451.9215274,
 "https://www.trthaber.com/haber/turkiye/usak-hashasi-tescillendi-967466.html": 1797933674.4303546,
 "https://www.trthaber.com/haber/turkiye/vanda-54-buyuklugunde-deprem-967348.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/turkiye/vanda-deprem-bolgesine-konteyner-sevkiyati-basladi-967356.html": 1797863037.5988955,
@@ -3750,7 +3761,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 163,
+"sayi": 164,
 "tarih": "2026-12-23"
 },
 "hatalar": {

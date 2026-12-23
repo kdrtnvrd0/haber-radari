@@ -2912,6 +2912,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch": 1798008653.333086,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures": 1798045262.2448163,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas": 1797996649.2941082,
+"https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire": 1798060481.9095747,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket": 1797988833.3021255,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests": 1798053651.6887627,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us": 1798057849.567695,
@@ -3286,6 +3287,7 @@
 "https://www.milatgazetesi.com/eisenkot-gazze-baris-kurulunun-uyeleriyle-gorustu": 1797863037.5988955,
 "https://www.milatgazetesi.com/eisenkot-netanyahunun-iran-teklifini-reddetti": 1797960647.7866104,
 "https://www.milatgazetesi.com/eisenkot-trump-ile-gorusmek-uzere-floridaya-gitti": 1797924667.3254128,
+"https://www.milatgazetesi.com/eisenkottan-trump-aciklamasi": 1798060481.9095747,
 "https://www.milatgazetesi.com/el-nino-alarmi-dunya-genelinde-gida-fiyatlarini-yukseltiyor": 1798015231.838123,
 "https://www.milatgazetesi.com/elbistandaki-deprem-konutlarin-yuzde-95i-teslim-edildi": 1797852121.7623222,
 "https://www.milatgazetesi.com/eminonu-alibeykoy-tramvay-hattinda-teknik-ariza": 1797920624.9803462,
@@ -3866,7 +3868,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 4,
+"sayi": 5,
 "tarih": "2026-12-24"
 },
 "hatalar": {

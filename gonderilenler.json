@@ -2,16 +2,6 @@
 "basliklar": [
 [
 [
-"ameli",
-"bebek",
-"edild",
-"emel",
-"gazze"
-],
-1797955838.7308626
-],
-[
-[
 "acikl",
 "ardin",
 "bakan",
@@ -1651,6 +1641,33 @@
 "yerle"
 ],
 1798042234.737374
+],
+[
+[
+"900",
+"bati",
+"gerce",
+"gozal",
+"hafta",
+"iki",
+"israi",
+"saha",
+"seria",
+"sorgu",
+"yakla"
+],
+1798042832.394164
+],
+[
+[
+"bulun",
+"istan",
+"karav",
+"korku",
+"olay",
+"olu"
+],
+1798042832.394164
 ]
 ],
 "gorulen": {
@@ -1666,6 +1683,7 @@
 "https://dogruhaber.com.tr/2027-asgari-ucret-icin-ilk-kez-net-rakam-verildi-sinan-burhan-kulis-bilgisini-paylasti": 1797960047.088666,
 "https://dogruhaber.com.tr/2027-yediemin-otopark-ucretleri-belli-oldu-arac-sahipleri-gunluk-ne-kadar-odeyecek": 1798009275.2951987,
 "https://dogruhaber.com.tr/2027-yili-noterlik-ucret-tarifesi-belirlendi": 1797976233.4189014,
+"https://dogruhaber.com.tr/2027-yili-taniklik-ucretleri-belli-oldu-yol-konaklama-ve-beslenme-giderleri-karsilanacak": 1798042832.394164,
 "https://dogruhaber.com.tr/22-ilde-uyusturucu-operasyonu": 1797849256.0348988,
 "https://dogruhaber.com.tr/24-25-aralik-12-noktada-elektrik-kesintisi-iste-ilce-ilce-mahalle-mahalle-tam-liste": 1798011650.5234988,
 "https://dogruhaber.com.tr/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi": 1797852121.7623222,
@@ -1851,6 +1869,7 @@
 "https://dogruhaber.com.tr/isim-degisti-isgal-politakasi-degismedi": 1797948635.5036683,
 "https://dogruhaber.com.tr/ispanyada-helikopter-dustu-3-kisi-oldu": 1798032648.0390012,
 "https://dogruhaber.com.tr/istanbul-104-kilo-800-gram-skunk-ele-gecirildi": 1797927055.594863,
+"https://dogruhaber.com.tr/istanbulda-korkunc-olay-2-kisi-karavanda-olu-bulundu": 1798042832.394164,
 "https://dogruhaber.com.tr/istanbulda-ramazan-hazirliklari-basladi": 1798018267.3301659,
 "https://dogruhaber.com.tr/istifa-edip-uyardi-cernobile-benzeyecek-buyuk-bir-felakete-surukleniyoruz": 1797927632.9457364,
 "https://dogruhaber.com.tr/italyada-huzurevinde-cikan-yanginda-3-kisi-hayatini-kaybetti": 1798030235.8241649,
@@ -2166,6 +2185,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-basini-genelkurmay-baskani-netanyahunun-irana-saldiri-hazirligi-talimatina-karsi-cikti-/4166777": 1797924032.8867896,
 "https://www.aa.com.tr/tr/dunya/israil-fasa-ilk-buyukelcisini-atadi/4165921": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/israil-genelkurmay-baskani-zamir-savas-henuz-sona-ermedi/4167186": 1797937260.6811373,
+"https://www.aa.com.tr/tr/dunya/israil-iki-haftada-bati-seriada-yaklasik-900-gozalti-ve-saha-sorgusu-gerceklestirdi/4168974": 1798042832.394164,
 "https://www.aa.com.tr/tr/dunya/israil-ile-fransa-arasinda-gazze-ablukasi-tartismasi/4166068": 1797863037.5988955,
 "https://www.aa.com.tr/tr/dunya/israil-lubnanin-guneyinde-bint-cubeyli-bombaladi-nebatiyede-2-evi-ihalarla-hedef-aldi/4167882": 1797976233.4189014,
 "https://www.aa.com.tr/tr/dunya/israil-maliye-bakani-bati-seriadaki-yasa-disi-yerlesimlerin-guvenligi-icin-30-milyon-dolar-odenegi-onayladi/4168959": 1798042234.737374,
@@ -2352,6 +2372,7 @@
 "https://www.aa.com.tr/tr/ekonomi/yilbasi-rezervasyonlarinda-sahte-ilanlara-karsi-dikkatli-olunmasi-onem-tasiyor/4168185": 1798015834.9175167,
 "https://www.aa.com.tr/tr/ekonomi/yukselen-akaryakit-fiyatlari-abde-elektrikli-otomobil-talebini-destekledi/4166969": 1797929432.576498,
 "https://www.aa.com.tr/tr/gundem/-cumhurbaskani-erdogan-turkiye-barisin-mucadelesini-veriyor/4168172": 1798020632.0114346,
+"https://www.aa.com.tr/tr/gundem/2026-yilinin-kelimesi-kavraminda-5-kelime-ve-kavram-halk-oylamasina-acildi/4168972": 1798042832.394164,
 "https://www.aa.com.tr/tr/gundem/35-tgc-aydin-dogan-genc-iletisimciler-yarismasinda-oduller-sahiplerini-buldu/4167373": 1797944457.9929552,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-21-aralik-2026/4166061": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-22-aralik-2026/4167452": 1797949234.6385026,
@@ -2690,6 +2711,7 @@
 "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria": 1798032648.0390012,
 "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs": 1798015834.9175167,
 "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire": 1797986435.4201713,
+"https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year": 1798042832.394164,
 "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely": 1798007447.0287898,
 "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran": 1797993045.0784295,
 "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong": 1797994867.6451766,
@@ -3554,6 +3576,7 @@
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-semasi-cikarildi-967432.html": 1797924667.3254128,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-uc-asamali-hedef-degerlendirmesi-967464.html": 1797932436.7154896,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-1234-sayfalik-mutalaa-967375.html": 1797880832.1801152,
+"https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-chp-istanbul-il-baskanligi-binasinin-musaderesi-istendi-967666.html": 1798042832.394164,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-siluet-onaylarindan-menfaat-saglanmasi-anlatildi-967636.html": 1798027836.6880875,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-savcilik-mutalaasindan-jammer-ve-kamera-detayi-967507.html": 1797951662.098911,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-yeni-gozalti-967416.html": 1797920432.790096,
@@ -3682,7 +3705,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 139,
+"sayi": 142,
 "tarih": "2026-12-23"
 },
 "hatalar": {

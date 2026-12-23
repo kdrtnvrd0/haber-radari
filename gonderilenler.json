@@ -2,14 +2,6 @@
 "basliklar": [
 [
 [
-"geldi",
-"motor",
-"zam"
-],
-1797918634.3278403
-],
-[
-[
 "gozal",
 "ilde",
 "nesil",
@@ -2086,6 +2078,18 @@
 "taziy"
 ],
 1798003231.0878983
+],
+[
+[
+"akary",
+"artis",
+"bekle",
+"benzi",
+"fiyat",
+"geliy",
+"zam"
+],
+1798005034.7333586
 ]
 ],
 "gorulen": {
@@ -2131,6 +2135,7 @@
 "https://dogruhaber.com.tr/altin-fiyatlarinda-son-durum-66": 1797863037.5988955,
 "https://dogruhaber.com.tr/altin-fiyatlarinda-yeni-dususler-kapida-2027-icin-yatirimci-uyarisi-tuna-kaya-ocaka-dikkat-cekti": 1797849256.0348988,
 "https://dogruhaber.com.tr/altin-madeninde-cokme-30-olu-var": 1797869184.341579,
+"https://dogruhaber.com.tr/altinda-buyuk-dusus-alarmi-2013ten-bu-yana-en-kotu-yil-olabilir": 1798005034.7333586,
 "https://dogruhaber.com.tr/ankarada-ilac-kacakciligi-operasyonu": 1797918634.3278403,
 "https://dogruhaber.com.tr/arac-sahipleri-dikkat-motorine-bu-gece-yarisindan-gecerli-olmak-uzere-zam-geliyor": 1797866203.8803167,
 "https://dogruhaber.com.tr/aralarinda-ozgur-ozel-de-var-4-vekilin-dokunulmazlik-dosyasi-komisyona-sevk-edildi": 1797949853.1670697,
@@ -2157,6 +2162,7 @@
 "https://dogruhaber.com.tr/bangladeste-siber-saldiri-alarmi-cok-sayida-banka-dijital-hizmetlerini-kisitladi": 1797883095.3096087,
 "https://dogruhaber.com.tr/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak": 1797976233.4189014,
 "https://dogruhaber.com.tr/belcikada-erken-secim-icin-anayasal-surec-basladi": 1797876632.6021574,
+"https://dogruhaber.com.tr/benzine-zam-geliyor-akaryakit-fiyatlarinda-yeni-artis-beklentisi": 1798005034.7333586,
 "https://dogruhaber.com.tr/beyrut-limani-patlamasinda-9-eski-guvenlik-ve-askeri-yetkili-tutuklandi": 1797939046.9772284,
 "https://dogruhaber.com.tr/bilal-erdogandan-1-ocak-cagrisi-galata-koprusunde-gazze-icin-bulusalim": 1797849256.0348988,
 "https://dogruhaber.com.tr/camasir-makinesinin-gostergesindeki-kalan-son-1-dakika-neden-uzayip-gidiyor": 1797945634.816649,
@@ -2713,6 +2719,7 @@
 "https://www.aa.com.tr/tr/kultur/harry-potter-dizisinin-dunya-galasi-londrada-yapildi/4166126": 1797863037.5988955,
 "https://www.aa.com.tr/tr/kultur/meddahlik-gelenegi-rami-kutuphanesinde-yeni-anlaticilarla-yasatilacak/4167727": 1797964245.7855742,
 "https://www.aa.com.tr/tr/kultur/misirin-kadim-karnak-tapinagi-ile-karun-sarayina-kis-gunesi-vurdu/4165853": 1797855254.6407743,
+"https://www.aa.com.tr/tr/kultur/oscarli-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti/4167970": 1798005034.7333586,
 "https://www.aa.com.tr/tr/kultur/sezai-karakocun-siirleri-yilin-en-uzun-gecesinde-seslendirildi/4166755": 1797924667.3254128,
 "https://www.aa.com.tr/tr/kultur/sultan-2-selimin-muhru-edirnede-ziyaretcilerle-bulusuyor/4166992": 1797930060.2870712,
 "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850": 1797973254.9504426,
@@ -2845,6 +2852,7 @@
 "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia": 1797953460.455079,
 "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org": 1797966057.6454697,
 "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next": 1797933034.638701,
+"https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96": 1798005034.7333586,
 "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm": 1798004434.183604,
 "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast": 1797988833.3021255,
 "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire": 1797986435.4201713,
@@ -3030,6 +3038,7 @@
 "https://www.haksozhaber.net/katar-lng-tankerinin-basra-korfezi-nde-vuruldugunu-acikladi-1252442h.htm": 1797976855.7607806,
 "https://www.haksozhaber.net/katil-israil-yapay-zeka-sistemleriyle-gazze-deki-katliamlarini-mesrulastirmaya-calisiyor-1252414h.htm": 1797943843.2980654,
 "https://www.haksozhaber.net/keder-inatci-bir-sevgiden-baska-ne-olabilir-ki-1252397h.htm": 1797922234.8024251,
+"https://www.haksozhaber.net/kemalistlerin-96-yildir-uzerinde-tepinip-durdugu-menemen-de-ne-oldu-1252463h.htm": 1798005034.7333586,
 "https://www.haksozhaber.net/kenan-alpay-a-ideolojik-tasfiye-girisimi-mahkemeden-dondu-1252413h.htm": 1797939633.9931114,
 "https://www.haksozhaber.net/kitapyurdu-nda-ekin-temmuz-alaz-ve-balik-kitap-ta-kampanya-1252341h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/kotulugu-cesaretlendiren-tepkisizlik-musibeti-1252285h.htm": 1797849256.0348988,
@@ -3535,6 +3544,7 @@
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-sudanda-hayatini-kaybedenler-icin-taziye-mesaji-967557.html": 1797992437.7867367,
 "https://www.trthaber.com/haber/gundem/iletisim-baskanliginin-egitim-programi-9-bin-700u-askin-kamu-calisanina-ulasti-967361.html": 1797868896.246684,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-kacak-hafriyat-ve-madencilik-tespiti-967488.html": 1797942649.503498,
+"https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-kamu-zararlari-aktarildi-967581.html": 1798005034.7333586,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-semasi-cikarildi-967432.html": 1797924667.3254128,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-uc-asamali-hedef-degerlendirmesi-967464.html": 1797932436.7154896,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-1234-sayfalik-mutalaa-967375.html": 1797880832.1801152,
@@ -3643,7 +3653,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 38,
+"sayi": 39,
 "tarih": "2026-12-23"
 },
 "hatalar": {

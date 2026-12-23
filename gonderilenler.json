@@ -2,44 +2,6 @@
 "basliklar": [
 [
 [
-"degis",
-"gazze",
-"getir",
-"giris",
-"hukum",
-"insan",
-"israi",
-"somut",
-"yardi"
-],
-1797939633.9931114
-],
-[
-[
-"aliye",
-"bulun",
-"gazet",
-"hedef",
-"olu",
-"yonet"
-],
-1797939633.9931114
-],
-[
-[
-"degis",
-"den",
-"gazze",
-"hicbi",
-"israi",
-"sey",
-"tepki",
-"yok"
-],
-1797939633.9931114
-],
-[
-[
 "avrup",
 "enkaz",
 "gazze",
@@ -2143,6 +2105,7 @@
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-patladi/4168075": 1798011898.759969,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abd-ye-ait-mq-1-tipi-iha-dusuruldu/4166485": 1797881446.6856976,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi/4167854": 1797973254.9504426,
+"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-3-petrol-tankeri-daha-alev-aldi/4168515": 1798026034.4889948,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi/4166806": 1797925232.9645345,
 "https://www.aa.com.tr/tr/dunya/ispanyol-aktor-javier-bardem-netanyahunun-insanliga-karsi-suclardan-yargilanmasi-cagrisinda-bulundu/4166576": 1797886860.4432766,
 "https://www.aa.com.tr/tr/dunya/israil-askerleri-isgal-altindaki-bati-seriaya-duzenledigi-baskinda-bir-cocugu-oldurdu/4167874": 1797976855.7607806,
@@ -2418,6 +2381,7 @@
 "https://www.aa.com.tr/tr/gundem/mahkeme-salonu-saglik-sorunlari-nedeniyle-durusmaya-gelemeyen-tanigin-evine-tasindi/4167115": 1797934835.1377354,
 "https://www.aa.com.tr/tr/gundem/mardin-merkezli-yasa-disi-bahis-operasyonunda-yakalanan-83-supheli-tutuklandi/4168117": 1798017034.9902415,
 "https://www.aa.com.tr/tr/gundem/mebin-maarif-modeline-uygun-hazirladigi-calisma-kitaplari-ebada-yayimlandi/4166985": 1797929432.576498,
+"https://www.aa.com.tr/tr/gundem/mebin-ogretmenlik-meslegi-kariyer-basamaklarinda-ilerlemeye-iliskin-kilavuzu-yayimlandi/4168520": 1798026034.4889948,
 "https://www.aa.com.tr/tr/gundem/mebin-veli-randevu-sisteminden-400-binden-fazla-veli-randevu-olusturdu/4165653": 1797849256.0348988,
 "https://www.aa.com.tr/tr/gundem/mebin-yapay-zeka-destekli-dil-platformu-dilim-453-bin-kullaniciyi-asti-/4168144": 1798014033.1053135,
 "https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-egitim-ogretimde-bircok-ulke-tarafindan-yakindan-takip-edilen-bir-ulke-haline-geldik/4168484": 1798024833.981412,
@@ -3375,6 +3339,7 @@
 "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucret-belli-oluyor-967522.html": 1797961235.683535,
 "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucretin-detaylari-belli-oldu-967538.html": 1797970235.574746,
 "https://www.trthaber.com/haber/gundem/1-ocakta-galata-koprusunde-tarihi-bulusma-967316.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/gundem/2026da-cevre-ve-sehircilik-yatirimlari-23-trilyon-lirayi-asti-967630.html": 1798026034.4889948,
 "https://www.trthaber.com/haber/gundem/2027-yili-taniklik-ucret-tarifesi-ne-kadar-oldu-967584.html": 1798008653.333086,
 "https://www.trthaber.com/haber/gundem/7-faili-mechul-cinayet-dosyasi-yeniden-acildi-6-tutuklama-12-gozalti-967358.html": 1797866203.8803167,
 "https://www.trthaber.com/haber/gundem/abdnin-savas-gemisi-ihtiyaci-turk-tersaneleri-bu-isi-basarabilir-967290.html": 1797849256.0348988,

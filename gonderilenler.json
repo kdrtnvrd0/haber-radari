@@ -1686,6 +1686,21 @@
 "yok"
 ],
 1798059674.0141664
+],
+[
+[
+"arasi",
+"atesk",
+"basla",
+"edile",
+"gecic",
+"ilan",
+"neden",
+"noel",
+"rusya",
+"ukray"
+],
+1798061444.6047697
 ]
 ],
 "gorulen": {
@@ -2293,6 +2308,7 @@
 "https://www.aa.com.tr/tr/dunya/rapor-guney-korede-buyuk-firmalara-yonelik-siber-saldirilar-yaklasik-10-katina-cikti-/4165657": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/rusya-arktikte-2-trilyon-metrekup-rezervli-gaz-sahasini-devreye-aldi/4166516": 1797884433.8643003,
 "https://www.aa.com.tr/tr/dunya/rusya-dost-olmayan-ulkelerden-seker-pancari-tohumu-kotasini-sifirladi/4165746": 1797849256.0348988,
+"https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-noel-nedeniyle-ilan-edilen-gecici-ateskes-basladi/4169228": 1798061444.6047697,
 "https://www.aa.com.tr/tr/dunya/rusya-suriyedeki-askeri-uslere-iliskin-anlasmanin-imzalanmasini-bekliyoruz/4168896": 1798039235.9488642,
 "https://www.aa.com.tr/tr/dunya/rusya-ukraynada-enerji-ve-ulasim-altyapisi-ile-yuk-gemilerini-vurduk/4166849": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/rusyada-googlea-7-6-milyon-ruble-para-cezasi-verildi/4167381": 1797945046.0015469,
@@ -3066,6 +3082,7 @@
 "https://www.haksozhaber.net/seyyid-kutub-un-cagrisi-ve-modern-cahiliye-1252407h.htm": 1797936032.156891,
 "https://www.haksozhaber.net/siber-saldiri-dalgasi-buyuyor-bankalar-marketler-ve-kamu-kurumlari-hedefte-1252255h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/siyonist-influencer-larla-israil-somurgeciligini-sosyal-medya-uzerinden-guzellestirme-1252478h.htm": 1798030235.8241649,
+"https://www.haksozhaber.net/siyonist-yerlesimciler-el-halil-de-ciftcilere-ve-evlere-saldirdi-1252492h.htm": 1798061444.6047697,
 "https://www.haksozhaber.net/siyonistlerin-saldirisina-ugrayan-filistinli-kadin-dehset-gecesini-anlatti-1252405h.htm": 1797931249.7324204,
 "https://www.haksozhaber.net/siyonistlerin-yardim-girisini-kisitladigi-gazze-de-bir-bebek-daha-soguktan-can-verdi-1252303h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/sorun-esiniz-degil-ikinizin-birlikte-cozeceginiz-problemin-kendisidir-1252349h.htm": 1797849256.0348988,
@@ -3100,6 +3117,7 @@
 "https://www.haksozhaber.net/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-1252466h.htm": 1798014652.8220947,
 "https://www.middleeasteye.net/explainers/palestinian-christians-settlers-west-bank-gaza-israel": 1797955262.055694,
 "https://www.middleeasteye.net/live-blog/live-blog-update/baghdad-condemns-killing-iranian-citizens-iraq": 1797889233.3241105,
+"https://www.middleeasteye.net/live-blog/live-blog-update/conditions-gaza-are-hell-earth-says-former-world-food-programme-head": 1798061444.6047697,
 "https://www.middleeasteye.net/live-blog/live-blog-update/dozens-palestinians-detained-israeli-forces-during-west-bank-raids": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza": 1798043115.5054905,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-praises-trumps-unwavering-support-israel-us-partnership": 1798048856.969462,
@@ -3327,6 +3345,7 @@
 "https://www.milatgazetesi.com/gurbulak-gumruk-kapisinda-214-kilo-uyusturucu-ele-gecirildi": 1797863037.5988955,
 "https://www.milatgazetesi.com/guvensiz-urunlere-goz-actirilmiyor-2-bin-7-firmaya-301-milyon-liralik-ceza": 1798011042.771169,
 "https://www.milatgazetesi.com/hakemler-dosyasi-sorusturmasi-6-zanli-adliyede": 1797849256.0348988,
+"https://www.milatgazetesi.com/hamasta-avrupaya-israil-tepkisi": 1798061444.6047697,
 "https://www.milatgazetesi.com/hatayda-soba-faciasi-1-kisi-oldu": 1798056054.3837926,
 "https://www.milatgazetesi.com/hegseth-iran-konusunda-ifade-verecek": 1797954656.8764737,
 "https://www.milatgazetesi.com/hurmuzde-2-petrol-tankerinde-patlama-meydana-geldi": 1798014033.1053135,
@@ -3869,7 +3888,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 5,
+"sayi": 7,
 "tarih": "2026-12-24"
 },
 "hatalar": {

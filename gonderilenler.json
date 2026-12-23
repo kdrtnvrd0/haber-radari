@@ -2,32 +2,6 @@
 "basliklar": [
 [
 [
-"asker",
-"dera",
-"ili",
-"israi",
-"kirsa",
-"nin",
-"suriy",
-"tahki",
-"yapiy"
-],
-1797964245.7855742
-],
-[
-[
-"801",
-"afgan",
-"ankar",
-"dan",
-"gonde",
-"ton",
-"yardi"
-],
-1797964245.7855742
-],
-[
-[
 "altin",
 "derec",
 "kars",
@@ -1702,6 +1676,22 @@
 "veriy"
 ],
 1798050645.4763699
+],
+[
+[
+"1601",
+"afad",
+"ardin",
+"calis",
+"daki",
+"depre",
+"iyile",
+"mudah",
+"perso",
+"van",
+"yurut"
+],
+1798051233.437634
 ]
 ],
 "gorulen": {
@@ -1949,6 +1939,7 @@
 "https://dogruhaber.com.tr/kurdistan-yonetimi-bagdatin-taleplerini-bir-kez-daha-reddetti": 1797954034.7698057,
 "https://dogruhaber.com.tr/kushnerden-kustah-aciklama-gazze-kurulu-ile-ortak-hedefimiz-hamasi-silahsizlandirmak": 1797849256.0348988,
 "https://dogruhaber.com.tr/kuzey-koreden-japonyaya-tehdit": 1798033103.1618414,
+"https://dogruhaber.com.tr/lavrov-ile-seybani-moskovada-gorustu": 1798051233.437634,
 "https://dogruhaber.com.tr/lubnanda-eski-genelkurmay-baskani-ve-istihbarat-muduru-gozaltina-alindi": 1797849256.0348988,
 "https://dogruhaber.com.tr/macron-ve-avn-beyruttta-bir-araya-geldi": 1797958862.078425,
 "https://dogruhaber.com.tr/madurodan-sonra-sirada-kubada-1": 1797934835.1377354,
@@ -2021,6 +2012,7 @@
 "https://dogruhaber.com.tr/usumezsoydan-istanbul-depremi-aciklamasi-giyotin-altina-kafami-koyarim": 1797933674.4303546,
 "https://dogruhaber.com.tr/van-erciste-egitime-ara": 1797874249.8951633,
 "https://dogruhaber.com.tr/van-korkutan-deprem": 1797859660.1964889,
+"https://dogruhaber.com.tr/van-valisi-duyurdu-7-mahalleye-konteyner-kent-kurulacak": 1798051233.437634,
 "https://dogruhaber.com.tr/vanin-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak": 1798041657.781509,
 "https://dogruhaber.com.tr/video/besiktas-sheva-macinda-filistin-krizi": 1797849256.0348988,
 "https://dogruhaber.com.tr/video/bir-kisi-londra-buyukelciliginin-catisina-cikarak-filistin-bayragi-acti": 1797849256.0348988,
@@ -2436,6 +2428,7 @@
 "https://www.aa.com.tr/tr/gundem/aanin-tanik-eserindeki-fotograflar-gazzenin-susturulamayan-taniklari-panelinde-sergilendi/4168417": 1798022435.237812,
 "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-13-yargi-paketini-adalet-komisyonuna-gonderecegiz/4168722": 1798032648.0390012,
 "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-istanbul-13-agir-ceza-mahkemesinin-tayfun-kahraman-kararini-degerlendirdi/4168254": 1798019435.118395,
+"https://www.aa.com.tr/tr/gundem/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor/4169086": 1798051233.437634,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-terzioglu-sehit-aileleri-ve-gazilerle-bir-araya-geldi/4166519": 1797884433.8643003,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-teroru-gundemden-kaldirdigimizda-guclu-turkiyeyi-insa-etmek-mumkun-olacak/4165834": 1797921063.1377728,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-made-in-turkic-states-adli-calismayi-tamamladik/4168483": 1798025468.0662065,
@@ -2533,6 +2526,7 @@
 "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binada-can-kaybi-3e-yukseldi/4168182": 1798015231.838123,
 "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binadan-cikarilan-depremzedenin-akli-enkaz-altindaki-esinde/4167209": 1797938244.1065006,
 "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binanin-enkazindan-1-kisi-daha-sag-cikarildi/4166588": 1797911444.6098137,
+"https://www.aa.com.tr/tr/gundem/kultur-ve-turizm-bakani-ersoy-rusyada-temaslarda-bulundu/4169096": 1798051233.437634,
 "https://www.aa.com.tr/tr/gundem/mahkeme-salonu-saglik-sorunlari-nedeniyle-durusmaya-gelemeyen-tanigin-evine-tasindi/4167115": 1797934835.1377354,
 "https://www.aa.com.tr/tr/gundem/mardin-merkezli-yasa-disi-bahis-operasyonunda-yakalanan-83-supheli-tutuklandi/4168117": 1798017034.9902415,
 "https://www.aa.com.tr/tr/gundem/mebin-maarif-modeline-uygun-hazirladigi-calisma-kitaplari-ebada-yayimlandi/4166985": 1797929432.576498,
@@ -3124,6 +3118,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-kills-iranian-officials-iraq-axios-reports": 1797876056.691861,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait": 1797966057.6454697,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-13-killed-saudi-strike-sanaa-outskirts": 1797941433.5712268,
+"https://www.middleeasteye.net/news/abu-dhabi-offloads-major-stake-trump-owned-crypto-firm-ahead-investigations-democrats": 1798051233.437634,
 "https://www.middleeasteye.net/news/anti-arab-violence-hits-israel-netanyahu-led-mobs-target-palestinian-workers": 1797855254.6407743,
 "https://www.middleeasteye.net/news/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza": 1798038633.785737,
 "https://www.middleeasteye.net/news/eisenkot-set-meet-trump-talks-iran-and-gaza": 1797945046.0015469,
@@ -3353,6 +3348,7 @@
 "https://www.milatgazetesi.com/turkiyeden-sudana-bassagligi-mesaji": 1797973254.9504426,
 "https://www.milatgazetesi.com/turkiyenin-ilk-proton-tedavi-cihazi-2027de-hizmet-verecek": 1797849256.0348988,
 "https://www.milatgazetesi.com/turkiyenin-savunma-teknolojileri-saglik-alaninda-da-kullaniliyor": 1798016456.714202,
+"https://www.milatgazetesi.com/umraniyede-alisveris-merkezinde-yangin": 1798051233.437634,
 "https://www.milatgazetesi.com/usak-hashasi-tescillendi": 1797935446.2333694,
 "https://www.milatgazetesi.com/vali-gul-ayrintilari-acikladi-istanbulda-fiyatlara-ramazan-indirimi": 1798024720.6920927,
 "https://www.milatgazetesi.com/vanda-54-buyuklugunde-deprem-1": 1797859660.1964889,
@@ -3799,7 +3795,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 166,
+"sayi": 167,
 "tarih": "2026-12-23"
 },
 "hatalar": {

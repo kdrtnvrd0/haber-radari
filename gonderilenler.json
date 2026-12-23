@@ -2077,6 +2077,24 @@
 "yurt"
 ],
 1797984073.5852647
+],
+[
+[
+"ait",
+"deki",
+"engel",
+"giris",
+"husil",
+"ilac",
+"kente",
+"kizil",
+"taiz",
+"tirla",
+"valil",
+"yemen",
+"yuklu"
+],
+1797985254.7867389
 ]
 ],
 "gorulen": {
@@ -2424,6 +2442,7 @@
 "https://www.aa.com.tr/tr/dunya/ingilterede-isci-partisi-kaldirmaya-hazirlandigi-lordlar-kamarasina-ilk-darbeyi-1999da-indirdi/4166892": 1797930635.984535,
 "https://www.aa.com.tr/tr/dunya/irak-abdye-topraklarimizin-baska-ulkelere-saldiri-icin-kullanilmasina-izin-vermeyecegiz-mesaji-iletti/4167144": 1797937260.6811373,
 "https://www.aa.com.tr/tr/dunya/irak-basbakani-kalkinma-yolu-projesi-nin-yakin-zamanda-uygulanmaya-baslanmasi-hedefleniyor/4166108": 1797863037.5988955,
+"https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek/4167943": 1797985254.7867389,
 "https://www.aa.com.tr/tr/dunya/irak-basini-basra-limaninda-bir-petrol-tankeri-kaynagi-belirsiz-bir-muhimmatla-hedef-alindi/4166950": 1797928247.3214903,
 "https://www.aa.com.tr/tr/dunya/irak-basini-basrada-bir-araca-duzenlenen-saldirida-4-kisi-oldu/4166398": 1797873034.150364,
 "https://www.aa.com.tr/tr/dunya/irak-kara-sularinda-bir-petrol-tankerine-iha-saldirisi-duzenlendi/4167309": 1797942649.503498,
@@ -2509,6 +2528,7 @@
 "https://www.aa.com.tr/tr/dunya/yemende-husilerin-kusatmasi-altindaki-taize-duzenledigi-saldirilarda-biri-cocuk-3-kisi-oldu/4166430": 1797876056.691861,
 "https://www.aa.com.tr/tr/dunya/yemende-ic-savas-ve-kurakligin-golgesinde-tarim-sektoru-ayakta-kalmakta-zorlaniyor/4167005": 1797933034.638701,
 "https://www.aa.com.tr/tr/dunya/yemendeki-husiler-kusatma-altinda-tuttuklari-taizin-dis-dunyayla-iletisimini-kesiyor/4167002": 1797933674.4303546,
+"https://www.aa.com.tr/tr/dunya/yemendeki-taiz-valiligi-husiler-kizilhaca-ait-ilac-yuklu-tirlarin-kente-girisini-engelledi/4167946": 1797985254.7867389,
 "https://www.aa.com.tr/tr/dunya/yemenin-taiz-kentinde-husilerin-saldirilarinda-20-gunde-41-sivil-hayatini-kaybetti/4167212": 1797938434.4548833,
 "https://www.aa.com.tr/tr/dunya/yunan-sagci-eski-milletvekilinin-apye-borcunun-oldugu-yillar-sonra-ortaya-cikti/4165638": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-ana-muhalefet-dinleme-skandali-nedeniyle-hukumet-hakkinda-gensoru-onergesi-verecek/4167066": 1797932436.7154896,
@@ -3034,6 +3054,7 @@
 "https://www.haksozhaber.net/yardim-malzemeleri-tasiyan-iyilik-treni-nin-26-ncisi-afganistan-a-hareket-etti-1252424h.htm": 1797954656.8764737,
 "https://www.haksozhaber.net/yemen-in-baskenti-sana-daki-saldirida-en-az-17-kisi-hayatini-kaybetti-1252419h.htm": 1797948056.1278672,
 "https://www.haksozhaber.net/yemen-suudi-arabistan-daki-petrol-ve-gaz-tesisleri-ile-liman-hedef-alindi-1252418h.htm": 1797948056.1278672,
+"https://www.haksozhaber.net/yeni-asgari-ucret-belli-oldu-2-1252462h.htm": 1797985254.7867389,
 "https://www.haksozhaber.net/yunanistan-daki-israil-baglantili-dinleme-skandalinda-mahkemeye-yeni-belgeler-sunuldu-1252371h.htm": 1797869184.341579,
 "https://www.haksozhaber.net/zebihullah-mucahid-savasimiz-bitmedi-medyada-suruyor-1252391v.htm": 1797886860.4432766,
 "https://www.middleeasteye.net/explainers/palestinian-christians-settlers-west-bank-gaza-israel": 1797955262.055694,
@@ -3566,7 +3587,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 19,
+"sayi": 20,
 "tarih": "2026-12-23"
 },
 "hatalar": {

@@ -1653,6 +1653,22 @@
 "yaral"
 ],
 1798045262.2448163
+],
+[
+[
+"acikl",
+"bakan",
+"engel",
+"icisl",
+"kriti",
+"kuvey",
+"plani",
+"saldi",
+"tesis",
+"ulked",
+"yonel"
+],
+1798045832.6382203
 ]
 ],
 "gorulen": {
@@ -1938,6 +1954,7 @@
 "https://dogruhaber.com.tr/sutun-kaynarken-tasmasina-ragmen-suyun-tasmamasinin-sebebi-nedir": 1797932436.7154896,
 "https://dogruhaber.com.tr/tarimsal-girdi-maliyetleri-ekimde-yuzde-3443-artti": 1797924667.3254128,
 "https://dogruhaber.com.tr/tcmb-aralik-ayi-enflasyon-beklentilerini-yayimladi": 1798011650.5234988,
+"https://dogruhaber.com.tr/tdk-yilin-kelimesi-icin-5-aday-belirledi": 1798045832.6382203,
 "https://dogruhaber.com.tr/tff-tahkim-kurulundan-bahis-kararlari": 1797999633.0631118,
 "https://dogruhaber.com.tr/ticaret-bakani-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-vermeyecegiz": 1797972032.6123636,
 "https://dogruhaber.com.tr/ticaret-bakanligi-denetledi-milyonlarca-lira-ceza-kesildi": 1798009275.2951987,
@@ -2419,6 +2436,7 @@
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-kabinesi-toplandi/4166119": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/dijital-cagda-demokrasinin-guvenligi-panelinde-dijitallesmenin-siyasal-davranislara-etkisi-ele-alindi/4167264": 1797943232.615264,
 "https://www.aa.com.tr/tr/gundem/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak/4168830": 1798035635.7200093,
+"https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti/4169012": 1798045832.6382203,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-eski-kktc-basbakani-ustel-ile-ankarada-bir-araya-geldi/4168591": 1798029047.4824483,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-husilerin-suudi-arabistan-ve-yemendeki-saldirilarini-en-guclu-sekilde-kinadi/4167102": 1797934250.5227268,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-sudandaki-maden-kazasinda-hayatini-kaybedenler-icin-taziye-mesaji/4167849": 1797973254.9504426,
@@ -2975,6 +2993,7 @@
 "https://www.haksozhaber.net/uluslararasi-af-orgutu-rasid-gannusi-derhal-serbest-birakilmali-1252259h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/umman-11-eski-guantanamo-tutsagini-yemen-e-sinir-disi-etmeye-hazirlaniyor-1252366h.htm": 1797863037.5988955,
 "https://www.haksozhaber.net/van-da-deprem-bolgesine-konteyner-sevkiyati-basladi-1252369h.htm": 1797868896.246684,
+"https://www.haksozhaber.net/van-in-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak-1252486h.htm": 1798045832.6382203,
 "https://www.haksozhaber.net/yardim-malzemeleri-tasiyan-iyilik-treni-nin-26-ncisi-afganistan-a-hareket-etti-1252424h.htm": 1797954656.8764737,
 "https://www.haksozhaber.net/yargidaki-usulsuzluk-iddialarina-her-gecen-gun-bir-yenisi-daha-ekleniyor-1252472h.htm": 1798020632.0114346,
 "https://www.haksozhaber.net/yemen-in-baskenti-sana-daki-saldirida-en-az-17-kisi-hayatini-kaybetti-1252419h.htm": 1797948056.1278672,
@@ -3154,6 +3173,7 @@
 "https://www.milatgazetesi.com/deprem-bolgesine-10-milyon-liralik-kaynak": 1797855254.6407743,
 "https://www.milatgazetesi.com/dogum-yardimi-2-bin-lira-oluyor": 1798012250.5507867,
 "https://www.milatgazetesi.com/dort-buyukler-gazze-icin-tek-yurek": 1797855254.6407743,
+"https://www.milatgazetesi.com/edirnede-isci-servisi-devrildi-14-yarali": 1798045832.6382203,
 "https://www.milatgazetesi.com/ege-denizinde-deprem-izmirde-de-hissedildi": 1798003845.7601845,
 "https://www.milatgazetesi.com/eisenkot-gazze-baris-kurulunun-uyeleriyle-gorustu": 1797863037.5988955,
 "https://www.milatgazetesi.com/eisenkot-netanyahunun-iran-teklifini-reddetti": 1797960647.7866104,
@@ -3426,6 +3446,7 @@
 "https://www.trthaber.com/haber/dunya/kirgizistanda-salgin-tedbiri-kapsaminda-egitime-ara-verildi-ve-mesai-saatleri-kisaltildi-967341.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/kirim-koprusu-200den-fazla-iha-ve-fuzeyle-ikinci-kez-vuruldu-967278.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/komsularini-sabahlari-calar-saatiyle-rahatsiz-eden-kisiye-para-cezasi-verildi-967497.html": 1797945046.0015469,
+"https://www.trthaber.com/haber/dunya/kuveyt-icisleri-bakanligi-ulkede-kritik-bir-tesise-yonelik-saldiri-planinin-engellendigini-acikladi-967669.html": 1798045832.6382203,
 "https://www.trthaber.com/haber/dunya/kuzey-kore-nukleer-mudahale-kapasitesini-artirmak-icin-ek-onlemler-alacagini-duyurdu-967427.html": 1797923455.923148,
 "https://www.trthaber.com/haber/dunya/lukasenko-pasinyanin-elestirileri-uzerine-ermenistandan-ozur-diledi-967596.html": 1798012854.9906495,
 "https://www.trthaber.com/haber/dunya/maradonanin-olumune-iliskin-davada-ozel-doktoru-dahil-6-saglik-calisanina-hapis-cezasi-967524.html": 1797963033.7760234,
@@ -3439,6 +3460,7 @@
 "https://www.trthaber.com/haber/dunya/pakistan-maden-sahasina-yonelik-saldirida-hindistan-ve-afganistanin-rolu-var-967424.html": 1797923455.923148,
 "https://www.trthaber.com/haber/dunya/peruda-toprak-kaymasi-sonucu-23-kisi-hayatini-kaybetti-967558.html": 1797996649.2941082,
 "https://www.trthaber.com/haber/dunya/polonyada-covid-19-vakalari-artarken-tatil-sonrasi-zirve-uyarisi-yapildi-967662.html": 1798037436.89292,
+"https://www.trthaber.com/haber/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi-967668.html": 1798045832.6382203,
 "https://www.trthaber.com/haber/dunya/rapor-guney-korede-buyuk-firmalara-yonelik-siber-saldirilar-yaklasik-10-katina-cikti-967303.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/rusyada-googlea-76-milyon-ruble-para-cezasi-verildi-967495.html": 1797945046.0015469,
 "https://www.trthaber.com/haber/dunya/rusyanin-ukraynaya-saldirilarinda-noel-ateskesinden-saatler-once-7-kisi-oldu-967573.html": 1798001433.4291399,
@@ -3450,6 +3472,7 @@
 "https://www.trthaber.com/haber/dunya/spacex-firlatma-rampasindaki-ariza-nedeniyle-starship-test-ucusunu-erteledi-967281.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi-967560.html": 1797996033.571332,
 "https://www.trthaber.com/haber/dunya/sudanin-dogusundaki-altin-madeninde-meydana-gelen-gocukte-35-kisi-oldu-967364.html": 1797870032.6833937,
+"https://www.trthaber.com/haber/dunya/terorist-israil-iki-haftada-bati-seriada-yaklasik-900-gozalti-ve-saha-sorgusu-gerceklestirdi-967670.html": 1798045832.6382203,
 "https://www.trthaber.com/haber/dunya/trump-cumhurbaskani-erdogana-buyuk-saygi-duyuyorum-o-benim-dostum-967552.html": 1797990212.659349,
 "https://www.trthaber.com/haber/dunya/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilir-967638.html": 1798028188.5322776,
 "https://www.trthaber.com/haber/dunya/trumpa-gore-netanyahu-eisenkot-hukumetini-sabote-etmeye-calisiyor-967531.html": 1797968452.8104532,
@@ -3708,7 +3731,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 152,
+"sayi": 153,
 "tarih": "2026-12-23"
 },
 "hatalar": {

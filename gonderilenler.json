@@ -2084,6 +2084,21 @@
 "ucret"
 ],
 1798000078.612392
+],
+[
+[
+"arasi",
+"artti",
+"dort",
+"firti",
+"gazze",
+"kat",
+"menen",
+"sel",
+"vakal",
+"yogun"
+],
+1798000246.5788875
 ]
 ],
 "gorulen": {
@@ -2166,6 +2181,7 @@
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-bir-metin-olmali": 1797890452.868014,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogandan-avrupaya-made-in-eu-uyarisi": 1797872461.8430467,
 "https://dogruhaber.com.tr/cumhurbaskanligi-kabinesi-toplandi-masada-hangi-basliklar-var-2": 1797863037.5988955,
+"https://dogruhaber.com.tr/deniz-kirliligi-ve-yasa-disi-avciliga-milyonlarca-liralik-ceza": 1798000246.5788875,
 "https://dogruhaber.com.tr/deprem-bolgesine-10-milyon-liralik-kaynak": 1797855254.6407743,
 "https://dogruhaber.com.tr/deprem-bolgesine-konteyner-sevkiyati-basladi": 1797866203.8803167,
 "https://dogruhaber.com.tr/diyarbakirli-cocuklar-gazze-icin-seferber-oldular": 1797939046.9772284,
@@ -3354,6 +3370,7 @@
 "https://www.trthaber.com/haber/dunya/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi-967457.html": 1797930060.2870712,
 "https://www.trthaber.com/haber/dunya/gazzede-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti-967343.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/gazzede-bu-yil-4-bebek-asiri-soguk-nedeniyle-hayatini-kaybetti-967270.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/gazzede-yogun-sel-ve-firtinalar-arasinda-menenjit-vakalari-dort-kat-artti-967572.html": 1798000246.5788875,
 "https://www.trthaber.com/haber/dunya/googlei-sarsan-ikinci-istifa-yapay-zeka-cok-hizli-ilerliyor-967279.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/gronland-abd-tarafindan-alikonulmasi-ihtimaline-karsi-plan-yapiyor-967407.html": 1797916835.9430797,
 "https://www.trthaber.com/haber/dunya/gronland-basbakani-abd-tarafindan-kacirilma-ihtimaline-karsi-hazirlik-yapmis-967396.html": 1797912634.959313,
@@ -3612,7 +3629,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 31,
+"sayi": 32,
 "tarih": "2026-12-23"
 },
 "hatalar": {

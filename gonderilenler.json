@@ -1835,6 +1835,20 @@
 "yardi"
 ],
 1798021502.212656
+],
+[
+[
+"eseri",
+"fotog",
+"gazze",
+"nde",
+"nin",
+"panel",
+"sergi",
+"sustu",
+"tanik"
+],
+1798022435.237812
 ]
 ],
 "gorulen": {
@@ -2027,6 +2041,7 @@
 "https://dogruhaber.com.tr/kirsal-kalkinmada-157-projeye-2-milyar-tl-hibe-destegi": 1798006834.8652053,
 "https://dogruhaber.com.tr/kisisel-verileri-panel-sistemi-uzerinden-ele-geciren-supheliler-gozaltina-alindi": 1797921063.1377728,
 "https://dogruhaber.com.tr/kofteci-dukkaninda-1-gun-arayla-iki-yangin": 1798003547.3023925,
+"https://dogruhaber.com.tr/komsu-ulkede-son-8-yilin-en-buyuk-grip-salgini-yasaniyor": 1798022435.237812,
 "https://dogruhaber.com.tr/kontrolden-cikan-tir-devrildi-1": 1797958862.078425,
 "https://dogruhaber.com.tr/konyada-5-katli-bina-coktu-arama-kurtarma-calismasi-basladi": 1797888022.2058766,
 "https://dogruhaber.com.tr/konyada-bina-coktu-aci-haber-geldi-6-kisi-gozaltina-alindi": 1797913231.6777344,
@@ -2065,6 +2080,7 @@
 "https://dogruhaber.com.tr/putin-duyurdu-rusyadan-tarihi-hamle": 1797917171.5093467,
 "https://dogruhaber.com.tr/rekabet-kurumu-bu-yil-ihlallere-23-milyar-lira-ceza-kesti": 1797849256.0348988,
 "https://dogruhaber.com.tr/restoran-ve-kafelerde-kredi-kartiyla-bahsis-sureci-basliyor-posa-bahsis-dugmeleri-geliyor": 1797943843.2980654,
+"https://dogruhaber.com.tr/rtuk-baskani-danis-zulum-degil-adalet-sessizlik-degil-hakikat-kazanacaktir": 1798022435.237812,
 "https://dogruhaber.com.tr/rusya-2-trilyon-metrekup-rezervli-gaz-sahasini-devreye-aldi": 1797888022.2058766,
 "https://dogruhaber.com.tr/rusya-ukraynanin-enerji-ve-ulasim-altyapisini-hedef-aldi": 1797954034.7698057,
 "https://dogruhaber.com.tr/rusya-zaporojyede-kopru-vurdu": 1797927055.594863,
@@ -2209,6 +2225,7 @@
 "https://www.aa.com.tr/tr/dunya/abnin-rusyadan-lng-ithalati-kasimda-yuzde-84-artti/4167356": 1797948056.1278672,
 "https://www.aa.com.tr/tr/dunya/alman-rheinmetall-isvicre-ordusuna-skyranger-35-hava-savunma-sistemi-tedarik-edecek/4167145": 1797937260.6811373,
 "https://www.aa.com.tr/tr/dunya/almanya-basbakani-merz-afd-nin-geri-goc-planlarini-etnik-temizlik-olarak-nitelendirdi/4167227": 1797939046.9772284,
+"https://www.aa.com.tr/tr/dunya/almanya-ekonomi-ve-enerji-bakani-reicheden-nukleer-enerjiden-cikis-kararini-gozden-gecirme-cagrisi/4168426": 1798022435.237812,
 "https://www.aa.com.tr/tr/dunya/almanyada-deutsche-telekomdan-yapay-zeka-gigafabrikasi-kurma-plani/4166192": 1797866203.8803167,
 "https://www.aa.com.tr/tr/dunya/almanyada-sahte-diplomali-milletvekili-partisinden-ihrac-edildi/4168192": 1798015834.9175167,
 "https://www.aa.com.tr/tr/dunya/almanyada-yaz-aylarindaki-kuraklik-ve-asiri-sicaklar-nedeniyle-elma-rekoltesi-dustu/4165696": 1797855254.6407743,
@@ -2375,6 +2392,7 @@
 "https://www.aa.com.tr/tr/dunya/yemenin-taiz-kentinde-husilerle-girilen-catismalarda-bir-ordu-komutani-ile-6-asker-yasamini-yitirdi/4168088": 1798012854.9906495,
 "https://www.aa.com.tr/tr/dunya/yunan-sagci-eski-milletvekilinin-apye-borcunun-oldugu-yillar-sonra-ortaya-cikti/4165638": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-ana-muhalefet-dinleme-skandali-nedeniyle-hukumet-hakkinda-gensoru-onergesi-verecek/4167066": 1797932436.7154896,
+"https://www.aa.com.tr/tr/dunya/yunanistanda-son-8-yilin-en-buyuk-grip-salgini-yasaniyor/4168437": 1798022435.237812,
 "https://www.aa.com.tr/tr/dunya/yunanistandaki-israil-baglantili-dinleme-skandalinda-mahkemeye-yeni-belgeler-sunuldu/4166235": 1797868896.246684,
 "https://www.aa.com.tr/tr/dunya/zelenskiy-ukraynanin-kendi-urettigi-balistik-fuzeyle-rusyaya-ilk-basarili-saldiriyi-duzenledigini-belirtti/4167093": 1797933674.4303546,
 "https://www.aa.com.tr/tr/ekonomi/5g-abone-sayisi-turkiye-nufusunun-yarisini-asti/4168079": 1798011898.759969,
@@ -2427,6 +2445,7 @@
 "https://www.aa.com.tr/tr/ekonomi/otobus-firmalarinda-yilbasi-tatili-yogunlugu-yasaniyor/4168131": 1798014033.1053135,
 "https://www.aa.com.tr/tr/ekonomi/pegasus-9-ayda-33-4-milyon-yolcu-tasiyarak-gelirini-2-8-milyar-avroya-cikardi/4166984": 1797929432.576498,
 "https://www.aa.com.tr/tr/ekonomi/rosatom-ukrayna-zaporijya-ngs-ve-cevresine-binden-fazla-saldiri-duzenledi/4166098": 1797863037.5988955,
+"https://www.aa.com.tr/tr/ekonomi/rusya-ocakta-benzin-ithalatini-surdurecek/4168431": 1798022435.237812,
 "https://www.aa.com.tr/tr/ekonomi/sakaryada-12-5-milyon-liralik-sahte-oto-yedek-parcalari-ele-gecirildi/4166076": 1797859660.1964889,
 "https://www.aa.com.tr/tr/ekonomi/sp-global-nvidianin-kredi-notunu-dusurdu/4167724": 1797963634.347243,
 "https://www.aa.com.tr/tr/ekonomi/su-kaynaklarindaki-olumlu-gorunum-tarimda-yeni-sezon-icin-umut-verdi/4168181": 1798015231.838123,
@@ -2462,6 +2481,7 @@
 "https://www.aa.com.tr/tr/gundem/35-tgc-aydin-dogan-genc-iletisimciler-yarismasinda-oduller-sahiplerini-buldu/4167373": 1797944457.9929552,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-21-aralik-2026/4166061": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-22-aralik-2026/4167452": 1797949234.6385026,
+"https://www.aa.com.tr/tr/gundem/aanin-tanik-eserindeki-fotograflar-gazzenin-susturulamayan-taniklari-panelinde-sergilendi/4168417": 1798022435.237812,
 "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-istanbul-13-agir-ceza-mahkemesinin-tayfun-kahraman-kararini-degerlendirdi/4168254": 1798019435.118395,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-terzioglu-sehit-aileleri-ve-gazilerle-bir-araya-geldi/4166519": 1797884433.8643003,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-teroru-gundemden-kaldirdigimizda-guclu-turkiyeyi-insa-etmek-mumkun-olacak/4165834": 1797921063.1377728,
@@ -3035,6 +3055,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-consul-three-iranians-dead-car-explosion-iraq": 1797882031.5717735,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-military-chief-warns-greater-risk-us-troops-if-war-resumes": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister": 1797849256.0348988,
+"https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks": 1798022435.237812,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members": 1797893430.4874372,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-denies-gaza-blockade-breached-after-french-foreign-minister": 1797855254.6407743,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-eisenkot-spoke-egypts-sisi-dismantling-hamas-capacities": 1797852121.7623222,
@@ -3128,6 +3149,7 @@
 "https://www.milatgazetesi.com/ankarada-ilac-kacakciligi-operasyonu-3-supheli-hakkinda-adli-islem-baslatildi": 1797918035.5928068,
 "https://www.milatgazetesi.com/arda-gulerden-ronaldoyu-geride-birakan-rekor": 1797849256.0348988,
 "https://www.milatgazetesi.com/asgari-ucret-aciklandi": 1797961835.047836,
+"https://www.milatgazetesi.com/asgari-ucret-firsatcilarina-siki-takip": 1798022435.237812,
 "https://www.milatgazetesi.com/asgari-ucretin-detaylari-belli-oldu": 1797972032.6123636,
 "https://www.milatgazetesi.com/asgari-ucrette-3-toplanti-basladi": 1797948056.1278672,
 "https://www.milatgazetesi.com/asgari-ucrette-3-toplanti-tarihi-belli-oldu": 1797935446.2333694,
@@ -3441,6 +3463,7 @@
 "https://www.trthaber.com/haber/dunya/zelenski-ukrayna-hava-saldirilari-altinda-967613.html": 1798017834.611294,
 "https://www.trthaber.com/haber/dunya/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-967551.html": 1797983432.248684,
 "https://www.trthaber.com/haber/egitim/1-donem-2-ortak-yazili-sinav-tarihleri-belli-oldu-967501.html": 1797947436.773767,
+"https://www.trthaber.com/haber/egitim/mebden-ozel-egitim-ihtiyaci-olan-bireylere-erken-telafi-egitimi-duzenlemesi-967623.html": 1798022435.237812,
 "https://www.trthaber.com/haber/egitim/mebin-maarif-modeline-uygun-hazirladigi-calisma-kitaplari-ebada-967473.html": 1797935446.2333694,
 "https://www.trthaber.com/haber/egitim/mebin-platformu-dilim-ile-yabanci-dil-ogrenimi-kolaylasiyor-967621.html": 1798021254.4770062,
 "https://www.trthaber.com/haber/egitim/mebin-yapay-zeka-uygulamalari-oecd-platformunda-ornek-gosterildi-967322.html": 1797849256.0348988,
@@ -3654,7 +3677,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 91,
+"sayi": 93,
 "tarih": "2026-12-23"
 },
 "hatalar": {

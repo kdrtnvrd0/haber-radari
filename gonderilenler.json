@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"araya",
-"basba",
-"eisen",
-"geldi",
-"ilk",
-"israi",
-"kez",
-"trump"
-],
-1797982831.153798
-],
-[
-[
 "abluk",
 "bayra",
 "calis",
@@ -2863,6 +2850,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and": 1798002056.7556908,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire": 1798039496.0536957,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal": 1798064115.9181623,
+"https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire": 1798069237.5955522,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side": 1797873633.5414019,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat": 1798047044.6428614,
 "https://www.haksozhaber.net/19-yasindaki-musluman-maryam-nasim-avustralya-nin-en-genc-milletvekili-oldu-1252258h.htm": 1797849256.0348988,
@@ -3825,7 +3813,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 12,
+"sayi": 13,
 "tarih": "2026-12-24"
 },
 "hatalar": {

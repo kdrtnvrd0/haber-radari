@@ -2,44 +2,6 @@
 "basliklar": [
 [
 [
-"bakan",
-"disi",
-"emir",
-"iran",
-"israi",
-"katil",
-"liber",
-"netan",
-"nun",
-"saldi",
-"savun",
-"soyle",
-"verdi",
-"yasa"
-],
-1797910253.151523
-],
-[
-[
-"abd",
-"ait",
-"aldik",
-"bulun",
-"devri",
-"hava",
-"hedef",
-"iran",
-"kuvey",
-"muhaf",
-"patri",
-"siste",
-"teki",
-"ussun"
-],
-1797910253.151523
-],
-[
-[
 "binan",
 "cikar",
 "coken",
@@ -2094,6 +2056,19 @@
 "topra"
 ],
 1797996649.2941082
+],
+[
+[
+"clint",
+"eastw",
+"hayat",
+"kaybe",
+"oyunc",
+"usta",
+"yasin",
+"yonet"
+],
+1797997234.9221716
 ]
 ],
 "gorulen": {
@@ -3419,6 +3394,7 @@
 "https://www.trthaber.com/haber/dunya/ukmto-hurmuz-bogazinda-bir-tanker-belirlenemeyen-bir-muhimmatla-vuruldu-967276.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/ukmto-irak-aciklarinda-bir-tankere-saldiri-duzenlendi-967559.html": 1797996033.571332,
 "https://www.trthaber.com/haber/dunya/uluslararasi-stratejik-arastirmalar-enstitusu-raporunda-turkiyenin-arabuluculuk-faaliyetlerine-vurgu-967293.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/usta-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti-967565.html": 1797997234.9221716,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor-967438.html": 1797925556.355242,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-kendisine-verilen-gorevi-birakip-dugun-yapti-967283.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-siber-saldirilari-korukluyor-kuresel-capta-rekor-artis-967400.html": 1797913847.1730719,
@@ -3587,6 +3563,7 @@
 "https://www.trthaber.com/haber/turkiye/ortak-gelecekte-biriz-calistayi-antalyada-gerceklestirildi-967517.html": 1797956437.4503813,
 "https://www.trthaber.com/haber/turkiye/sanliurfada-duzenlenen-operasyonlarda-cok-sayida-uzun-namlulu-silah-ele-gecirildi-967368.html": 1797874249.8951633,
 "https://www.trthaber.com/haber/turkiye/siber-suclarla-mucadele-196-supheli-tutuklandi-967323.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/turkiye/soluk-borusuna-yiyecek-kacan-ogrenci-heimlich-manevrasiyla-kurtuldu-967550.html": 1797997234.9221716,
 "https://www.trthaber.com/haber/turkiye/tekirdagin-16nci-tescilli-urunu-kinali-bamya-oldu-967366.html": 1797872461.8430467,
 "https://www.trthaber.com/haber/turkiye/trafik-sigortasinda-surus-aliskanliklari-donemi-967319.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi-967327.html": 1797849256.0348988,
@@ -3609,7 +3586,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 28,
+"sayi": 29,
 "tarih": "2026-12-23"
 },
 "hatalar": {

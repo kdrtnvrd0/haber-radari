@@ -2,28 +2,6 @@
 "basliklar": [
 [
 [
-"alarm",
-"cin",
-"hayat",
-"kaybe",
-"mers",
-"sonra",
-"virus",
-"yil"
-],
-1797915033.8489242
-],
-[
-[
-"binad",
-"coken",
-"konya",
-"kurta"
-],
-1797915655.7855008
-],
-[
-[
 "ajans",
 "alind",
 "ardin",
@@ -2282,6 +2260,7 @@
 "https://dogruhaber.com.tr/iran-duyurdu-abdye-ait-iha-dusuruldu": 1797863037.5988955,
 "https://dogruhaber.com.tr/iran-kuveytteki-abd-ussunu-vurdu": 1797912634.959313,
 "https://dogruhaber.com.tr/iran-yakinda-karmasik-bir-operasyonla-kusatmayi-kiracagiz": 1797930060.2870712,
+"https://dogruhaber.com.tr/irandan-abdye-irak-tehdidi-saldiriya-guclu-karsilik-verilecek": 1798002056.7556908,
 "https://dogruhaber.com.tr/irandan-aciklama-abdnin-deniz-ablukasini-yakinda-kiracagiz": 1797859660.1964889,
 "https://dogruhaber.com.tr/irandan-suikastlarin-intikami-alinacak-mesaji": 1797928247.3214903,
 "https://dogruhaber.com.tr/isgal-ordusu-gazzede-bir-cocugu-daha-katletti": 1797849256.0348988,
@@ -2356,6 +2335,7 @@
 "https://dogruhaber.com.tr/turk-is-36-bin-521-liralik-asgari-ucreti-yetersiz-buldu": 1797974083.924244,
 "https://dogruhaber.com.tr/turkiye-azerbaycan-ve-gurcistandan-parlamenterler-tifliste-bir-araya-geldi": 1797940235.0637443,
 "https://dogruhaber.com.tr/turkiyede-2026da-en-fazla-siparis-alan-yemegi-aciklandi-ilk-10da-uc-durum-yer-aldi": 1797943843.2980654,
+"https://dogruhaber.com.tr/turkiyede-hava-yeniden-soguyor-meteoroloji-ve-akomdan-pes-pese-uyarilar-saganak-firtina-ve-kar-geliyor": 1798002056.7556908,
 "https://dogruhaber.com.tr/turkiyeden-afganistana-yardim-malzemesi-tasiyacak-tren-yola-cikiyor": 1797874249.8951633,
 "https://dogruhaber.com.tr/turkiyenin-11-aylik-makine-ihracati-yukseldi": 1797849256.0348988,
 "https://dogruhaber.com.tr/turkiyenin-vergi-yuzsuzleri-tam-liste-borclarini-odemeyenler-duyuruldu": 1797859660.1964889,
@@ -2969,10 +2949,12 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch": 1797907833.2412674,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls": 1797917171.5093467,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste": 1797920432.790096,
+"https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director": 1798002056.7556908,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod": 1797993045.0784295,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump": 1797989466.55039,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas": 1797996649.2941082,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket": 1797988833.3021255,
+"https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and": 1798002056.7556908,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side": 1797873633.5414019,
 "https://www.haksozhaber.net/19-yasindaki-musluman-maryam-nasim-avustralya-nin-en-genc-milletvekili-oldu-1252258h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/2027-yili-butcesi-tbmm-genel-kurulu-nda-kabul-edildi-1252343h.htm": 1797849256.0348988,
@@ -3384,6 +3366,7 @@
 "https://www.trthaber.com/haber/dunya/abdnin-kubaya-yonelik-olasi-operasyon-planlarini-hizlandirdigi-iddia-edildi-967562.html": 1797996140.952353,
 "https://www.trthaber.com/haber/dunya/almanya-basbakani-merz-afdnin-geri-goc-planlarini-etnik-temizlik-olarak-nitelendirdi-967480.html": 1797939046.9772284,
 "https://www.trthaber.com/haber/dunya/anthropic-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-okullarda-degerlendirme-yonteminin-degistirilmesini-onerdi-967328.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/anthropic-yapay-zekayi-daha-iyi-denetlemek-icin-claudeun-kurallarini-guncelledi-967577.html": 1798002056.7556908,
 "https://www.trthaber.com/haber/dunya/anthropicin-engel-karariyla-gundem-olan-buyuk-dil-modelleri-insan-dilini-taklit-icin-egitiliyor-967321.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/anthropicin-yapay-zeka-ajanlari-sirketin-bildiginden-daha-fazla-yalan-soyledi-ve-hile-yapti-967569.html": 1797999633.0631118,
 "https://www.trthaber.com/haber/dunya/arap-koalisyonu-suudi-arabistanin-batisina-yonelik-fuze-ve-iha-saldirilari-engellendi-967553.html": 1797991254.2859588,
@@ -3465,6 +3448,7 @@
 "https://www.trthaber.com/haber/dunya/maradonanin-saglik-ekibinden-alti-kisi-taksirle-oldurmekten-suclu-bulundu-967567.html": 1797997831.441992,
 "https://www.trthaber.com/haber/dunya/microsoft-ceosu-yapay-zekanin-her-yerde-acik-buldugu-uyarisinda-bulundu-967412.html": 1797918634.3278403,
 "https://www.trthaber.com/haber/dunya/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi-967542.html": 1797972634.8333337,
+"https://www.trthaber.com/haber/dunya/openai-bazi-ortaklarina-halka-acik-olmayan-gelismis-yapay-zeka-modelleri-sunuyor-967576.html": 1798002056.7556908,
 "https://www.trthaber.com/haber/dunya/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti-967393.html": 1797911444.6098137,
 "https://www.trthaber.com/haber/dunya/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti-967347.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/pakistan-maden-sahasina-yonelik-saldirida-hindistan-ve-afganistanin-rolu-var-967424.html": 1797923455.923148,

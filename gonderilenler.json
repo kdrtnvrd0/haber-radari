@@ -2,34 +2,6 @@
 "basliklar": [
 [
 [
-"agir",
-"daki",
-"depre",
-"edild",
-"evde",
-"hasar",
-"tespi",
-"van"
-],
-1797947436.773767
-],
-[
-[
-"alind",
-"arabi",
-"daki",
-"gaz",
-"hedef",
-"liman",
-"petro",
-"suudi",
-"tesis",
-"yemen"
-],
-1797948056.1278672
-],
-[
-[
 "basba",
 "cumhu",
 "erdog",
@@ -1668,6 +1640,7 @@
 "https://dogruhaber.com.tr/bakan-isikhandan-sendikalara-asgari-ucret-ziyareti": 1797849256.0348988,
 "https://dogruhaber.com.tr/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir": 1797939046.9772284,
 "https://dogruhaber.com.tr/bakan-kurumdan-vandaki-depremler-sonrasi-hasar-tespit-aciklamasi": 1797863037.5988955,
+"https://dogruhaber.com.tr/bakan-tekin-bircok-ulke-tarafindan-yakindan-takip-edilen-bir-ulke-haline-geldik": 1798034473.0519593,
 "https://dogruhaber.com.tr/bakan-uraloglu-5g-abone-sayisi-48-milyona-ulasti": 1798019435.118395,
 "https://dogruhaber.com.tr/bakan-uraloglundan-3-sehre-mujde-iki-havalimani-daha-yapiliyor": 1797916233.6754105,
 "https://dogruhaber.com.tr/bakanligin-denetim-aciklamasi-icin-gec-kalindi": 1798028188.5322776,
@@ -2148,6 +2121,7 @@
 "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-deniz-guvenligi-olayi-meydana-geldi/4167903": 1797976855.7607806,
 "https://www.aa.com.tr/tr/dunya/ukrayna-rusyanin-kiev-ve-zaporijyaya-yonelik-saldirilarinda-9-kisi-hayatini-kaybetti/4168019": 1798009275.2951987,
 "https://www.aa.com.tr/tr/dunya/ukraynanin-londra-buyukelcisinin-zelenskiy-ile-gergin-iliskileri-nedeniyle-istifasini-sundugu-belirtildi/4165808": 1797855254.6407743,
+"https://www.aa.com.tr/tr/dunya/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu/4168798": 1798034473.0519593,
 "https://www.aa.com.tr/tr/dunya/washington-eyaletinde-kar-yagisi-yaklasik-400-bin-ev-ve-is-yerini-elektriksiz-birakti/4165659": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/wp-abd-yonetimi-kizilhac-merkezinin-trump-baskanlik-kutuphanesi-vakfina-satilmasi-icin-anlasti/4166840": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/wp-abdli-ebeveynler-cocuklarinin-egitimi-icin-rus-matematigine-yoneliyor/4167142": 1797936653.9767356,
@@ -2894,6 +2868,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/spain-announces-boycott-eurovision-2027": 1798024720.6920927,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tony-blair-and-netanyahu-backed-ellisonss-ambitions-dominate-us-media": 1797964847.6966224,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-democrats-gave-iran-hope-certificate": 1797872461.8430467,
+"https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-attacked-iraqs-basra-port": 1798034473.0519593,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says": 1797892247.1388147,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-condemns-houthi-attacks-taiz-governorate": 1797959432.9507463,
 "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-struck-projectile-north-omans-sohar": 1797859660.1964889,
@@ -3541,12 +3516,13 @@
 "https://www.trthaber.com/haber/turkiye/yurt-genelinde-sicakliklar-mevsim-normallerinin-uzerinde-seyredecek-967274.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/yasam/400-yillik-degirmenin-taslari-aile-emanetini-yasatmak-icin-donuyor-967475.html": 1797936653.9767356,
 "https://www.trthaber.com/haber/yasam/ac-kalan-geyik-yerlesim-yerine-indi-967607.html": 1798019435.118395,
+"https://www.trthaber.com/haber/yasam/alzheimera-ragmen-71-yasinda-universite-hayalini-gerceklestirdi-967656.html": 1798034473.0519593,
 "https://www.trthaber.com/haber/yasam/sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincana-ulasti-967451.html": 1797930635.984535,
 "https://www.trthaber.com/haber/yasam/turistik-dogu-ekspresi-karsta-coskuyla-karsilandi-967549.html": 1797978646.1892903,
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 120,
+"sayi": 121,
 "tarih": "2026-12-23"
 },
 "hatalar": {

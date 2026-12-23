@@ -2,61 +2,6 @@
 "basliklar": [
 [
 [
-"asgar",
-"belli",
-"oluyo",
-"ucret"
-],
-1797961235.683535
-],
-[
-[
-"alana",
-"cumhu",
-"dar",
-"erdog",
-"ismi",
-"sikis",
-"turk"
-],
-1797961235.683535
-],
-[
-[
-"acikl",
-"asgar",
-"ucret"
-],
-1797961235.683535
-],
-[
-[
-"atesk",
-"esir",
-"gorus",
-"takas",
-"trump",
-"zelen"
-],
-1797961235.683535
-],
-[
-[
-"gunde",
-"hakka",
-"huda",
-"mecli",
-"nin",
-"par",
-"raman",
-"sorun",
-"sozcu",
-"tasid"
-],
-1797961235.683535
-],
-[
-[
 "521",
 "asgar",
 "belir",
@@ -1705,6 +1650,19 @@
 "yunan"
 ],
 1798047634.647001
+],
+[
+[
+"atesk",
+"hukum",
+"ilani",
+"myanm",
+"noel",
+"saatl",
+"taraf",
+"tek"
+],
+1798048234.2407446
 ]
 ],
 "gorulen": {
@@ -1781,6 +1739,7 @@
 "https://dogruhaber.com.tr/aymde-gorev-degisimi": 1797869451.4949608,
 "https://dogruhaber.com.tr/bakan-ciftci-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek": 1797966057.6454697,
 "https://dogruhaber.com.tr/bakan-ciftciden-vandaki-depreme-iliskin-son-durum-aciklamasi": 1797870647.559329,
+"https://dogruhaber.com.tr/bakan-fidandan-buyukelciliklere-iliskin-yeni-gorev-tebligati": 1798048234.2407446,
 "https://dogruhaber.com.tr/bakan-goktas-15-yasini-doldurmamis-cocuklarimiz-sosyal-medyada-hesap-acamayacak": 1797960047.088666,
 "https://dogruhaber.com.tr/bakan-goktas-acikladi-cocuklari-koruyacak-duzenlemeye-youtube-direniyor": 1798006834.8652053,
 "https://dogruhaber.com.tr/bakan-goktastan-konyadaki-bina-cokmesine-iliskin-aciklama": 1797924032.8867896,
@@ -2125,6 +2084,7 @@
 "https://www.aa.com.tr/tr/dunya/abdden-suudi-arabistana-yaklasik-12-milyar-dolarlik-uydu-sistemi-satisina-onay/4166725": 1797921063.1377728,
 "https://www.aa.com.tr/tr/dunya/abdden-ukraynaya-guvenlik-garantisi-icin-avrupa-ile-rusyanin-anlasmasi-sarti/4167043": 1797931249.7324204,
 "https://www.aa.com.tr/tr/dunya/abdli-senatorden-ulkesinin-kubaya-olasi-operasyonunun-uzun-soluklu-isgale-donusebilecegi-uyarisi/4167087": 1797933034.638701,
+"https://www.aa.com.tr/tr/dunya/abdnin-bae-buyukelciliginden-orta-dogudaki-vatandaslarina-guvenlik-uyarisi/4169052": 1798048234.2407446,
 "https://www.aa.com.tr/tr/dunya/abdnin-bm-daimi-temsilcisi-waltz-irani-bolgeyi-onlarca-yildir-etkisi-altina-alan-kansere-benzetti/4166105": 1797863037.5988955,
 "https://www.aa.com.tr/tr/dunya/abdnin-ihracat-kisitlamalarindan-rahatsiz-olan-ab-washington-ile-uzlasma-arayisinda/4167340": 1797946703.2497122,
 "https://www.aa.com.tr/tr/dunya/abdnin-kubaya-yonelik-olasi-operasyon-planlarini-hizlandirdigi-iddia-edildi/4167816": 1797971448.7869852,
@@ -2661,6 +2621,7 @@
 "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse": 1797910253.151523,
 "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute": 1797968452.8104532,
 "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say": 1797994867.6451766,
+"https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment": 1798048234.2407446,
 "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay": 1797987035.2498026,
 "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars": 1797849256.0348988,
 "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning": 1797882657.1961024,
@@ -3383,6 +3344,7 @@
 "https://www.trthaber.com/haber/dunya/abd-senatosu-trumpin-farkli-gorevlere-aday-gosterdigi-103-kisiyi-onayladi-967298.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/abdde-cami-cemaatinden-kisiye-yonelik-saldirinin-nefret-sucu-kapsaminda-sorusturulmasi-istendi-967561.html": 1797996033.571332,
 "https://www.trthaber.com/haber/dunya/abdde-kar-firtinasi-binlerce-ucusu-aksatti-967532.html": 1797968452.8104532,
+"https://www.trthaber.com/haber/dunya/abdde-kar-ve-sel-baskinlarina-yol-acabilecek-firtina-yaklasik-300-milyon-kisiyi-etkileyebilir-967677.html": 1798048234.2407446,
 "https://www.trthaber.com/haber/dunya/abdde-kongre-uyeleri-katil-israile-7-milyar-dolarlik-saldiri-silahlari-satis-planina-karsi-cikiyor-967296.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/abdde-olum-ve-savas-uzerine-bahse-yasak-geliyor-967397.html": 1797912634.959313,
 "https://www.trthaber.com/haber/dunya/abdde-yuz-binlerce-kisi-elektriksiz-kaldi-kis-firtinasi-noel-seyahatlerini-tehdit-ediyor-967405.html": 1797916835.9430797,
@@ -3454,6 +3416,7 @@
 "https://www.trthaber.com/haber/dunya/husiler-yemende-kusatma-altinda-tuttuklari-taizde-saldirilariyla-binlerce-aileyi-goce-zorluyor-967453.html": 1797929432.576498,
 "https://www.trthaber.com/haber/dunya/ingilterede-12-yasindaki-cocuk-sahilde-700-bin-yillik-mamut-disi-buldu-967639.html": 1798029047.4824483,
 "https://www.trthaber.com/haber/dunya/ingilterede-gida-kitligi-ve-karne-uygulamasi-endisesi-967409.html": 1797917171.5093467,
+"https://www.trthaber.com/haber/dunya/ingilterede-grip-vakalarinda-artis-bekleniyor-967675.html": 1798048234.2407446,
 "https://www.trthaber.com/haber/dunya/iran-abdnin-iraktaki-saldirisina-guclu-sekilde-karsilik-verilecek-967540.html": 1797972032.6123636,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdnin-deniz-ablukasini-yakinda-kiracagiz-967349.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-kuveytteki-hava-ussunde-bulunan-abdye-ait-patriot-sistemini-hedef-aldik-967391.html": 1797910253.151523,
@@ -3502,6 +3465,7 @@
 "https://www.trthaber.com/haber/dunya/maradonanin-olumune-iliskin-davada-ozel-doktoru-dahil-6-saglik-calisanina-hapis-cezasi-967524.html": 1797963033.7760234,
 "https://www.trthaber.com/haber/dunya/maradonanin-saglik-ekibinden-alti-kisi-taksirle-oldurmekten-suclu-bulundu-967567.html": 1797997831.441992,
 "https://www.trthaber.com/haber/dunya/microsoft-ceosu-yapay-zekanin-her-yerde-acik-buldugu-uyarisinda-bulundu-967412.html": 1797918634.3278403,
+"https://www.trthaber.com/haber/dunya/myanmar-hukumetinden-noel-icin-36-saatlik-tek-tarafli-ateskes-ilani-967678.html": 1798048234.2407446,
 "https://www.trthaber.com/haber/dunya/nato-genel-sekreteri-rutte-biz-cok-daha-gucluyuz-ve-putin-bunu-biliyor-967629.html": 1798025468.0662065,
 "https://www.trthaber.com/haber/dunya/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi-967542.html": 1797972634.8333337,
 "https://www.trthaber.com/haber/dunya/openai-bazi-ortaklarina-halka-acik-olmayan-gelismis-yapay-zeka-modelleri-sunuyor-967576.html": 1798002056.7556908,
@@ -3727,6 +3691,7 @@
 "https://www.trthaber.com/haber/turkiye/futbolda-bahis-sorusturmasi-tahir-ediz-kiray-adliyede-967332.html": 1797852121.7623222,
 "https://www.trthaber.com/haber/turkiye/gaziantepte-yangin-biri-bebek-3-kisi-can-verdi-967492.html": 1797943843.2980654,
 "https://www.trthaber.com/haber/turkiye/gurbulak-gumruk-kapisinda-214-kilo-uyusturucu-ele-gecirildi-967350.html": 1797859660.1964889,
+"https://www.trthaber.com/haber/turkiye/guterres-isgal-altindaki-filistin-topraklari-buyuk-acilara-sahne-olmaya-devam-ediyor-967676.html": 1798048234.2407446,
 "https://www.trthaber.com/haber/turkiye/hakemler-dosyasi-sorusturmasi-6-zanli-adliyede-967304.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/hatayda-trafodan-kablo-calan-hirsizlar-16-mahalleyi-elektriksiz-birakti-967622.html": 1798021849.7957551,
 "https://www.trthaber.com/haber/turkiye/igdirda-yolcu-otobusu-devrildi-7-yarali-967294.html": 1797849256.0348988,
@@ -3783,7 +3748,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 160,
+"sayi": 161,
 "tarih": "2026-12-23"
 },
 "hatalar": {

@@ -1719,6 +1719,21 @@
 "sucla"
 ],
 1798053651.6887627
+],
+[
+[
+"basba",
+"irak",
+"izin",
+"komsu",
+"kulla",
+"saldi",
+"topra",
+"ulkel",
+"verme",
+"yonel"
+],
+1798054831.7850833
 ]
 ],
 "gorulen": {
@@ -2005,6 +2020,7 @@
 "https://dogruhaber.com.tr/schengen-vizesinde-yeni-donem-1": 1797880832.1801152,
 "https://dogruhaber.com.tr/siber-saldirinin-ardindan-siber-guvenlik-ajansinin-direktoru-gorevden-alindi": 1797918035.5928068,
 "https://dogruhaber.com.tr/sirbistandaki-fabrika-patlamalarina-avrupadan-uluslararasi-sorusturma": 1797852121.7623222,
+"https://dogruhaber.com.tr/sobadan-sizan-gaz-olume-yol-acti": 1798054831.7850833,
 "https://dogruhaber.com.tr/sogan-dogradiginizda-gozlerinizin-yasarmasinin-sebebi-nedir": 1797855254.6407743,
 "https://dogruhaber.com.tr/sozde-bakan-liberman-netanyahunun-irana-saldiri-icin-yasa-disi-emir-verdigini-soyledi": 1797913847.1730719,
 "https://dogruhaber.com.tr/suc-orgutune-yonelik-operasyon-6-supheli-yakalandi": 1798006834.8652053,
@@ -2228,6 +2244,7 @@
 "https://www.aa.com.tr/tr/dunya/ingilterede-isci-partisi-kaldirmaya-hazirlandigi-lordlar-kamarasina-ilk-darbeyi-1999da-indirdi/4166892": 1797930635.984535,
 "https://www.aa.com.tr/tr/dunya/irak-abdye-topraklarimizin-baska-ulkelere-saldiri-icin-kullanilmasina-izin-vermeyecegiz-mesaji-iletti/4167144": 1797937260.6811373,
 "https://www.aa.com.tr/tr/dunya/irak-basbakani-kalkinma-yolu-projesi-nin-yakin-zamanda-uygulanmaya-baslanmasi-hedefleniyor/4166108": 1797863037.5988955,
+"https://www.aa.com.tr/tr/dunya/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-kullanilmasina-izin-vermeyecegiz/4169144": 1798054831.7850833,
 "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek/4167943": 1797985254.7867389,
 "https://www.aa.com.tr/tr/dunya/irak-basini-basra-limaninda-bir-petrol-tankeri-kaynagi-belirsiz-bir-muhimmatla-hedef-alindi/4166950": 1797928247.3214903,
 "https://www.aa.com.tr/tr/dunya/irak-basini-basrada-bir-araca-duzenlenen-saldirida-4-kisi-oldu/4166398": 1797873034.150364,
@@ -2315,6 +2332,7 @@
 "https://www.aa.com.tr/tr/dunya/rusyanin-altin-maden-rezervlerinin-bu-yil-518-2-ton-arttigi-aciklandi/4165766": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/sap-fransiz-yapay-zeka-sirketi-pigmenti-satin-almayi-planliyor/4167312": 1797943232.615264,
 "https://www.aa.com.tr/tr/dunya/siber-saldiriya-ugrayan-avusturyali-enerji-sirketi-kelagda-musteri-verileri-ele-gecirildi/4169104": 1798051834.5111709,
+"https://www.aa.com.tr/tr/dunya/sirbistanda-hukumet-kurma-gorevi-akademisyen-soskice-verildi/4169139": 1798054831.7850833,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-20ye-yukseldi/4167172": 1797936653.9767356,
 "https://www.aa.com.tr/tr/dunya/suriye-ulusal-kayiplar-kurumu-suriyede-toplu-mezar-suphesi-bulunan-mezze-havalimaninda-deliller-korunacak/4166204": 1797866203.8803167,
 "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-dogu-bolgesinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4166633": 1797892247.1388147,
@@ -2574,6 +2592,7 @@
 "https://www.aa.com.tr/tr/gundem/rizede-heyelanin-meydana-geldigi-bolgede-riskli-kayalar-temizleniyor/4165890": 1797855254.6407743,
 "https://www.aa.com.tr/tr/gundem/rus-turistlerin-tatil-tercihlerinde-turkiye-liderligini-korudu/4168743": 1798033103.1618414,
 "https://www.aa.com.tr/tr/gundem/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak/4166664": 1797900033.5704305,
+"https://www.aa.com.tr/tr/gundem/sakaryada-duzenlenen-seminerde-dijital-diplomasi-ele-alindi/4169125": 1798054831.7850833,
 "https://www.aa.com.tr/tr/gundem/sapanca-golunde-su-samurlari-goruntulendi/4166983": 1797939046.9772284,
 "https://www.aa.com.tr/tr/gundem/sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincana-ulasti/4166877": 1797927632.9457364,
 "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816": 1797849256.0348988,
@@ -3376,6 +3395,7 @@
 "https://www.milatgazetesi.com/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti": 1797849256.0348988,
 "https://www.milatgazetesi.com/siber-saldiri-sonrasi-cekyada-kritik-gorevden-alma": 1797917443.3017192,
 "https://www.milatgazetesi.com/siber-suclulara-15-ilde-darbe-196-supheli-tutuklandi": 1797849256.0348988,
+"https://www.milatgazetesi.com/sirbistanda-hukumet-kurma-gorevi-soskice-verildi": 1798054831.7850833,
 "https://www.milatgazetesi.com/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-20ye-yukseldi": 1797937830.8939507,
 "https://www.milatgazetesi.com/ssb-adina-12-alanda-yurt-disi-yuksek-lisans-bursu-verilecek": 1797849256.0348988,
 "https://www.milatgazetesi.com/super-ligden-6-kulup-pfdkye-sevk-edildi": 1797962454.9559941,
@@ -3848,7 +3868,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 171,
+"sayi": 172,
 "tarih": "2026-12-23"
 },
 "hatalar": {

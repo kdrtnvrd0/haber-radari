@@ -1567,6 +1567,36 @@
 "van"
 ],
 1798145437.2818375
+],
+[
+[
+"belci",
+"buyuk",
+"nin",
+"saldi",
+"siber",
+"sirke",
+"telek",
+"ugrad"
+],
+1798146057.1499639
+],
+[
+[
+"baska",
+"daki",
+"dan",
+"duran",
+"hayat",
+"ileti",
+"kaybe",
+"mesaj",
+"pakis",
+"saldi",
+"taziy",
+"teror"
+],
+1798146057.1499639
 ]
 ],
 "gorulen": {
@@ -2178,6 +2208,7 @@
 "https://www.aa.com.tr/tr/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu/4165781": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi/4169933": 1798114680.363504,
 "https://www.aa.com.tr/tr/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi/4167291": 1797941858.3632174,
+"https://www.aa.com.tr/tr/dunya/belcikanin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi/4170470": 1798146057.1499639,
 "https://www.aa.com.tr/tr/dunya/berlin-de-filistin-e-destek-gosterisi-duzenlendi/4169171": 1798056632.4761086,
 "https://www.aa.com.tr/tr/dunya/beyrut-limani-patlamasi-iddianamesi-hazirlandi-eski-cumhurbaskani-avnin-dosyasi-meclise-sevk-edilecek/4166240": 1797868896.246684,
 "https://www.aa.com.tr/tr/dunya/bilim-insanlari-13-milyar-yildan-daha-uzun-suredir-var-oldugu-tahmin-edilen-bir-yildiz-kesfetti/4168265": 1798019435.118395,
@@ -2677,6 +2708,7 @@
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-klasik-yontemlerle-asamadiklari-iradeyi-organize-dezenformasyonla-yipratmaya-calisiyorlar/4167967": 1798006834.8652053,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-zihni-disaridan-sekillendirilen-bir-toplumun-sandigi-da-iradesi-de-bagimsiz-ve-ozgur-sayilmaz/4167360": 1797945046.0015469,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-kaanin-seri-uretime-esas-ilk-prototipinin-ucusuna-iliskin-paylasim/4170326": 1798135255.9536796,
+"https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-pakistandaki-teror-saldirisinda-hayatini-kaybedenler-icin-taziye-mesaji/4170463": 1798146057.1499639,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskanliginda-iletisimde-guc-anlamda-birlik-terminoloji-paneli-duzenlendi/4169979": 1798116634.4556167,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-eylemleri-anlatildi/4168180": 1798015231.838123,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-kamu-zararlari-aktarildi/4167596": 1797955262.055694,
@@ -3851,6 +3883,7 @@
 "https://www.milatgazetesi.com/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi": 1798021502.212656,
 "https://www.milatgazetesi.com/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilir": 1798029047.4824483,
 "https://www.milatgazetesi.com/trumptan-isgal-tehdidi-ve-turkiye-detayi": 1798047634.647001,
+"https://www.milatgazetesi.com/trumptan-kuba-aciklamasi": 1798146057.1499639,
 "https://www.milatgazetesi.com/turistik-dogu-ekspresine-bahar-mujdesi": 1797855254.6407743,
 "https://www.milatgazetesi.com/turk-savunma-sanayisinin-gucu-avrupa-yolunda": 1797888648.200635,
 "https://www.milatgazetesi.com/turkakimda-kritik-dava-sonuclandi": 1798057849.567695,
@@ -4457,8 +4490,8 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 184,
-"tarih": "2026-12-24"
+"sayi": 2,
+"tarih": "2026-12-25"
 },
 "hatalar": {
 "Milli Gazete": 1,

@@ -2,16 +2,6 @@
 "basliklar": [
 [
 [
-"iranl",
-"oldur",
-"sofor",
-"tekno",
-"uzman"
-],
-1798023659.8423154
-],
-[
-[
 "bekli",
 "faiz",
 "genel",
@@ -2419,6 +2409,7 @@
 "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4168926": 1798039496.0536957,
 "https://www.aa.com.tr/tr/ekonomi/bu-yil-kentsel-donusum-kaynagi-8-katina-cikti/4169478": 1798100434.001048,
 "https://www.aa.com.tr/tr/ekonomi/bundesbank-cin-rekabeti-alman-ihracatini-onemli-olcude-yavaslatiyor/4166075": 1797859660.1964889,
+"https://www.aa.com.tr/tr/ekonomi/daglioglu-made-in-eu-duzenlemesinin-turkiyenin-lehine-olacagi-konusunda-umutluyum/4169844": 1798110633.6570706,
 "https://www.aa.com.tr/tr/ekonomi/deik-baskani-olpak-made-in-europe-yaklasimi-turkiyeyi-de-kapsamali/4166762": 1797925833.7126124,
 "https://www.aa.com.tr/tr/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi/4167344": 1797943232.615264,
 "https://www.aa.com.tr/tr/ekonomi/devlet-memurlarina-odenecek-zam-ve-tazminatlara-iliskin-mevcut-duzenleme-2027de-de-uygulanacak/4169336": 1798093849.4315624,
@@ -2490,6 +2481,7 @@
 "https://www.aa.com.tr/tr/ekonomi/turibde-elektronik-cerceve-sozlesme-olusturma-sartlari-iki-yil-uzatildi/4169332": 1798095035.8122478,
 "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-birlesik-krallik-arasindaki-stada-elektrikli-arac-ve-pil-kurallari-guncellendi/4166997": 1797930060.2870712,
 "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-gurcistan-ekonomik-isbirligini-bolgesel-firsatlarla-guclendiriyor/4168162": 1798015231.838123,
+"https://www.aa.com.tr/tr/ekonomi/turkiye-ile-ozbekistan-arasinda-9-donem-kek-protokolu-imzalandi/4169857": 1798110633.6570706,
 "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-suudi-arabistan-savunma-sanayisinde-ortak-uretim-imkanlarini-ele-aldi/4167677": 1797960647.7866104,
 "https://www.aa.com.tr/tr/ekonomi/turkiyede-2025te-maddi-mallara-7-7-trilyon-liralik-yatirim-gerceklestirildi/4169432": 1798098322.4600646,
 "https://www.aa.com.tr/tr/ekonomi/turkiyede-gelir-dagilimi-rakamlari-aciklandi/4166808": 1797925232.9645345,
@@ -2737,6 +2729,7 @@
 "https://www.aa.com.tr/tr/spor/esenler-erokspor-fiba-erkekler-avrupa-kupasinda-yarin-sportinge-konuk-olacak/4167113": 1797935017.3534849,
 "https://www.aa.com.tr/tr/spor/etnospor-kultur-festivalinin-2027de-rusyada-duzenlenmesi-planlaniyor/4168809": 1798035035.5367525,
 "https://www.aa.com.tr/tr/spor/fenerbahce-baskan-vekili-gokturk-gorevinden-istifa-etti/4168655": 1798030235.8241649,
+"https://www.aa.com.tr/tr/spor/fenerbahce-kulubu-turk-futbolunda-koklu-reform-yapilmasi-cagrisinda-bulundu/4169865": 1798110633.6570706,
 "https://www.aa.com.tr/tr/spor/fenerbahce-kupada-farka-gitti/4167800": 1797969654.346316,
 "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-deplasmanda-besiktas-fuzulu-90-71-yendi/4167784": 1797967236.3568242,
 "https://www.aa.com.tr/tr/spor/fibanin-2027-hall-of-fame-listesi-belli-oldu/4166382": 1797872461.8430467,
@@ -3080,6 +3073,7 @@
 "https://www.haksozhaber.net/ab-nin-rusya-dan-lng-ithalati-kasimda-yuzde-84-artti-1252427h.htm": 1797963033.7760234,
 "https://www.haksozhaber.net/abd-5-bine-yakin-somalili-multeciyi-sinir-disi-edecek-1252262h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/abd-de-12-18-ay-icinde-yapay-zeka-kaynakli-11-eylul-yasanabilir-1252347h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/abd-de-binlerce-hemsire-yapay-zeka-kullanimina-karsi-greve-gitti-1252521h.htm": 1798110633.6570706,
 "https://www.haksozhaber.net/abd-de-cami-cemaatinden-kisiye-yonelik-saldirinin-nefret-sucu-kapsaminda-sorusturulmasi-istendi-1252467h.htm": 1798015231.838123,
 "https://www.haksozhaber.net/abd-de-camilere-yonelik-tehditler-artiyor-1252257h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/abd-de-firtina-sonrasi-275-bin-hane-elektriksiz-kaldi-binlerce-ucus-iptal-edildi-1252410h.htm": 1797932436.7154896,
@@ -3141,6 +3135,7 @@
 "https://www.haksozhaber.net/gazze-de-soguktan-olenlerin-sayisi-21-e-yukseldi-1252470h.htm": 1798016456.714202,
 "https://www.haksozhaber.net/gazze-de-yasam-hakkini-unutan-avrupa-nin-demokrasi-telasi-1252408h.htm": 1797943843.2980654,
 "https://www.haksozhaber.net/gazze-de-yogun-sel-ve-firtinalar-arasinda-menenjit-vakalari-dort-kat-artti-1252468h.htm": 1798015834.9175167,
+"https://www.haksozhaber.net/gazze-de-yuz-binlerce-filistinli-yeni-yila-bir-kez-daha-enkaz-uzerinde-giriyor-1252523h.htm": 1798110633.6570706,
 "https://www.haksozhaber.net/gazze-de-zaman-farkli-bir-sekilde-olculur-soykirimdan-once-ve-sonra-1252471h.htm": 1798016456.714202,
 "https://www.haksozhaber.net/gazze-den-sonra-sinema-bir-tercih-degil-zorunluluktur-1252514h.htm": 1798108246.0421107,
 "https://www.haksozhaber.net/gazze-soykirimi-ve-uluslararasi-insan-haklarinin-yok-olusu-1252396h.htm": 1797921651.944782,
@@ -3177,6 +3172,7 @@
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankeri-alev-aldi-1252440h.htm": 1797973834.1930344,
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-1252311h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-nin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi-1252264h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/iran-hurmuz-bogazi-yakinlarinda-abd-ye-ait-mq-9-tipi-iha-yi-dusurdu-1252522h.htm": 1798110633.6570706,
 "https://www.haksozhaber.net/iran-kuveyt-te-bulunan-abd-ye-ait-patriot-sistemini-hedef-aldik-1252403h.htm": 1797930635.984535,
 "https://www.haksozhaber.net/iran-ordusu-hurmuz-bogazi-nda-abd-ye-ait-mq-1-tipi-iha-dusuruldu-1252412h.htm": 1797936032.156891,
 "https://www.haksozhaber.net/iranli-teknoloji-uzmani-ve-soforu-olduruldu-1252475h.htm": 1798023659.8423154,
@@ -3638,6 +3634,7 @@
 "https://www.milatgazetesi.com/turkakimda-kritik-dava-sonuclandi": 1798057849.567695,
 "https://www.milatgazetesi.com/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi": 1797849256.0348988,
 "https://www.milatgazetesi.com/turkiye-gazzeli-9-aylik-emele-umut-oldu": 1797941858.3632174,
+"https://www.milatgazetesi.com/turkiye-ile-ozbekistan-arasinda-83-maddelik-yeni-eylem-plani": 1798110633.6570706,
 "https://www.milatgazetesi.com/turkiye-ile-turkmenistan-arasinda-isbirligi": 1797958234.0433946,
 "https://www.milatgazetesi.com/turkiye-kasim-ayinda-114-meteorolojik-afetle-karsi-karsiya-kaldi": 1798106454.1274478,
 "https://www.milatgazetesi.com/turkiyede-5g-abone-sayisi-nufusun-yarisini-asti": 1798016456.714202,
@@ -4055,6 +4052,7 @@
 "https://www.trthaber.com/haber/gundem/tugva-genel-baskani-ibrahim-besinciden-gazze-yuruyusune-davet-967346.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/gundem/turistik-dogu-ekspresine-bahar-mujdesi-967340.html": 1797855254.6407743,
 "https://www.trthaber.com/haber/gundem/turizm-ve-sinemaya-iliskin-duzenlemeleri-de-iceren-kanun-teklifi-komisyondan-gecti-967526.html": 1797965434.8627446,
+"https://www.trthaber.com/haber/gundem/turkiye-ile-ozbekistan-arasinda-83-maddelik-yeni-eylem-plani-967765.html": 1798110633.6570706,
 "https://www.trthaber.com/haber/gundem/turkiyeden-husilerin-saldirilarina-tepki-967467.html": 1797934835.1377354,
 "https://www.trthaber.com/haber/gundem/turkiyeden-peruya-taziye-mesaji-967685.html": 1798057849.567695,
 "https://www.trthaber.com/haber/gundem/turkiyeden-sudana-bassagligi-mesaji-967534.html": 1797969054.345189,

@@ -1673,6 +1673,35 @@
 "otel"
 ],
 1798113033.6418743
+],
+[
+[
+"bulun",
+"calis",
+"enkaz",
+"geome",
+"idlib",
+"ilind",
+"kaldi",
+"motif",
+"mozai",
+"nin",
+"siras",
+"suriy"
+],
+1798114233.323106
+],
+[
+[
+"aclik",
+"altin",
+"asgar",
+"kaldi",
+"sinir",
+"ucret",
+"yuzde"
+],
+1798114233.323106
 ]
 ],
 "gorulen": {
@@ -1749,6 +1778,7 @@
 "https://dogruhaber.com.tr/aralik-ayi-dogum-yardimi-odemeleri-hesaplara-yatirildi": 1798099254.461388,
 "https://dogruhaber.com.tr/asgari-ucret-aciklandi-en-dusuk-issizlik-maasi-belli-oldu": 1797963033.7760234,
 "https://dogruhaber.com.tr/asgari-ucret-aclik-sinirinin-altinda-kaldi": 1797980458.6453674,
+"https://dogruhaber.com.tr/asgari-ucret-aclik-sinirinin-yuzde-7-altinda-kaldi": 1798114233.323106,
 "https://dogruhaber.com.tr/asgari-ucret-artti-bakanliktan-fahis-fiyat-denetleniyor-uyarisi": 1798007016.5899577,
 "https://dogruhaber.com.tr/asgari-ucret-belli-oldu-denetimler-artti": 1798016456.714202,
 "https://dogruhaber.com.tr/asgari-ucrette-3-toplanti-bugun-yapilacak": 1797934835.1377354,
@@ -2408,6 +2438,7 @@
 "https://www.aa.com.tr/tr/dunya/soykirim-uzmani-israilin-gazzedeki-soykirimi-terorle-mucadele-soylemiyle-ortbas-etmeye-calistigini-yazdi/4169636": 1798104032.7857292,
 "https://www.aa.com.tr/tr/dunya/spacex-ukraynada-starlinkin-kotuye-kullanimini-onlemek-icin-hiz-siniri-uyguladigini-acikladi/4169199": 1798059034.199428,
 "https://www.aa.com.tr/tr/dunya/suriye-ulusal-kayiplar-kurumu-suriyede-toplu-mezar-suphesi-bulunan-mezze-havalimaninda-deliller-korunacak/4166204": 1797866203.8803167,
+"https://www.aa.com.tr/tr/dunya/suriyenin-idlib-ilinde-enkaz-kaldirma-calismalari-sirasinda-geometrik-motifli-mozaik-bulundu/4169907": 1798114233.323106,
 "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-dogu-bolgesinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4166633": 1797892247.1388147,
 "https://www.aa.com.tr/tr/dunya/suveyda-valisi-bekkur-sorunlarin-dis-mudahalelerle-degil-suriye-ici-dinamiklerle-cozulebilecegini-soyledi/4165800": 1797943843.2980654,
 "https://www.aa.com.tr/tr/dunya/tahranda-suikasta-ugrayan-bilim-insaninin-iranin-kimyasal-silah-projesini-yuruttugu-iddia-edildi/4166818": 1797934835.1377354,
@@ -2774,6 +2805,7 @@
 "https://www.aa.com.tr/tr/kultur/bati-karadenizin-7-ili-ortak-turizm-rotasinda-bulusacak/4169810": 1798109435.5963538,
 "https://www.aa.com.tr/tr/kultur/belaruslu-sarkici-max-korzh-3-temmuz-2027de-istanbulda-konser-verecek/4167751": 1798036836.6405904,
 "https://www.aa.com.tr/tr/kultur/devlet-korumasindaki-kizlar-dunyalarini-fotograf-karelerine-sigdirdi/4167072": 1797933034.638701,
+"https://www.aa.com.tr/tr/kultur/dil-edebiyat-ve-dusunce-ekseninde-mehmet-akif-ersoy-paneli-ankarada-duzenlendi/4169914": 1798114233.323106,
 "https://www.aa.com.tr/tr/kultur/disisleri-bakani-fidan-turk-diplomasi-tarihi-sergisini-ziyaret-etti/4169076": 1798049935.097826,
 "https://www.aa.com.tr/tr/kultur/diyarbakirdaki-ulu-caminin-taslarina-islenen-asirlik-kitabeler-tarihe-isik-tutuyor/4169648": 1798104032.7857292,
 "https://www.aa.com.tr/tr/kultur/dunyada-bu-hafta-bir-dizi-etkinlik-sanatseverlerle-bulusacak/4166399": 1797873633.5414019,
@@ -3063,6 +3095,7 @@
 "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives": 1798036836.6405904,
 "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison": 1798035035.5367525,
 "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match": 1798054245.8615026,
+"https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win": 1798114233.323106,
 "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status": 1798113671.4279258,
 "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith": 1798111847.5236268,
 "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international": 1797939046.9772284,
@@ -3150,6 +3183,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire": 1798069237.5955522,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya": 1798084243.624776,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader": 1798074053.2366028,
+"https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance": 1798114233.323106,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill": 1798096235.6873884,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria": 1798101633.6943614,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february": 1798110055.6166348,
@@ -3458,6 +3492,7 @@
 "https://www.middleeasteye.net/news/abu-dhabi-offloads-major-stake-trump-owned-crypto-firm-ahead-investigations-democrats": 1798051233.437634,
 "https://www.middleeasteye.net/news/anti-arab-violence-hits-israel-netanyahu-led-mobs-target-palestinian-workers": 1797855254.6407743,
 "https://www.middleeasteye.net/news/attacks-yemen-houthis-injure-civilians-taiz-clashes-continue-saudi-led-coalition": 1798110055.6166348,
+"https://www.middleeasteye.net/news/burnham-and-eisenkot-commit-more-constructive-collaborative-uk-israel-relationship": 1798114233.323106,
 "https://www.middleeasteye.net/news/conditions-gaza-are-hell-earth-says-former-world-food-programme-head": 1798059674.0141664,
 "https://www.middleeasteye.net/news/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza": 1798038633.785737,
 "https://www.middleeasteye.net/news/eisenkot-set-meet-trump-talks-iran-and-gaza": 1797945046.0015469,
@@ -4081,6 +4116,7 @@
 "https://www.trthaber.com/haber/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede-967713.html": 1798091437.1534634,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-beyanlarin-fiili-karsiligini-titizlikle-takip-edecegiz-967643.html": 1798029634.6804953,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek-967525.html": 1797965434.8627446,
+"https://www.trthaber.com/haber/gundem/bakan-ciftci-terorun-tasfiyesi-icin-kararlilikla-calismaya-devam-edecegiz-967771.html": 1798114233.323106,
 "https://www.trthaber.com/haber/gundem/bakan-ciftciden-suc-orgutu-elebasi-camgozun-turkiyeye-iadesine-iliskin-tesekkur-mesaji-967745.html": 1798100434.001048,
 "https://www.trthaber.com/haber/gundem/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti-967671.html": 1798047044.6428614,
 "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-algoritmalarin-insafina-birakmayacagiz-967657.html": 1798035035.5367525,
@@ -4291,7 +4327,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 106,
+"sayi": 109,
 "tarih": "2026-12-24"
 },
 "hatalar": {

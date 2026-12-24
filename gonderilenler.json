@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"cumhu",
-"degil",
-"erdog",
-"grubu",
-"proje",
-"teror",
-"turki"
-],
-1798021254.4770062
-],
-[
-[
 "diyan",
 "edece",
 "istih",
@@ -3200,6 +3188,7 @@
 "https://www.haksozhaber.net/yunanistan-daki-israil-baglantili-dinleme-skandalinda-mahkemeye-yeni-belgeler-sunuldu-1252371h.htm": 1797869184.341579,
 "https://www.haksozhaber.net/zebihullah-mucahid-savasimiz-bitmedi-medyada-suruyor-1252391v.htm": 1797886860.4432766,
 "https://www.haksozhaber.net/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-1252466h.htm": 1798014652.8220947,
+"https://www.middleeasteye.net/discover/butlerian-jihad-how-dune-explores-islam-ai-and-anti-imperialist-violence": 1798107807.489477,
 "https://www.middleeasteye.net/explainers/palestinian-christians-settlers-west-bank-gaza-israel": 1797955262.055694,
 "https://www.middleeasteye.net/live-blog/live-blog-update/baghdad-condemns-killing-iranian-citizens-iraq": 1797889233.3241105,
 "https://www.middleeasteye.net/live-blog/live-blog-update/conditions-gaza-are-hell-earth-says-former-world-food-programme-head": 1798061444.6047697,
@@ -3290,6 +3279,7 @@
 "https://www.middleeasteye.net/news/former-lebanese-prime-minister-and-president-indicted-over-2020-beirut-port-blast": 1797973834.1930344,
 "https://www.middleeasteye.net/news/fourth-infant-dies-severe-cold-gaza-4700-homes-risk-collapse": 1797859660.1964889,
 "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza": 1797849256.0348988,
+"https://www.middleeasteye.net/news/gaza-christmas-grief-christians": 1798107807.489477,
 "https://www.middleeasteye.net/news/gaza-rubble-looted-israel-and-shipped-italy-could-contain-human-remains-activists-warn": 1797948056.1278672,
 "https://www.middleeasteye.net/news/hamas-dismantling-not-discussion-eisenkot-tells-trump": 1798030859.6236987,
 "https://www.middleeasteye.net/news/hegseth-denies-he-lobbying-resumption-iran-war-pay-tennessee-compound": 1798057234.8387845,
@@ -3765,6 +3755,7 @@
 "https://www.trthaber.com/haber/dunya/openai-ceosu-altman-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi-967710.html": 1798087831.6089854,
 "https://www.trthaber.com/haber/dunya/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti-967393.html": 1797911444.6098137,
 "https://www.trthaber.com/haber/dunya/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti-967347.html": 1797859660.1964889,
+"https://www.trthaber.com/haber/dunya/orta-doguda-2026-savas-diplomatik-kirilmalar-ve-derinlesen-insani-krizlerle-gecti-967760.html": 1798107807.489477,
 "https://www.trthaber.com/haber/dunya/oturma-seklimiz-demans-riskini-azaltabilir-967706.html": 1798085435.2270586,
 "https://www.trthaber.com/haber/dunya/pakistan-maden-sahasina-yonelik-saldirida-hindistan-ve-afganistanin-rolu-var-967424.html": 1797923455.923148,
 "https://www.trthaber.com/haber/dunya/paraguayda-120-gun-iklim-felaketi-ilan-edildi-967689.html": 1798069851.2459717,
@@ -4094,7 +4085,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 81,
+"sayi": 82,
 "tarih": "2026-12-24"
 },
 "hatalar": {

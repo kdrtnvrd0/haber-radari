@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"asker",
-"birak",
-"deste",
-"eisen",
-"gorus",
-"hamas",
-"ilk",
-"mudah",
-"silah",
-"trump",
-"verir"
-],
-1798000851.0409422
-],
-[
-[
 "artik",
 "avust",
 "dan",
@@ -1574,6 +1558,7 @@
 "https://dogruhaber.com.tr/ak-partide-made-in-eu-mesaisi-bakan-bolat-sunum-yapacak": 1798017034.9902415,
 "https://dogruhaber.com.tr/aliyev-yonetiminin-hedefindeki-gazeteci-olu-bulundu": 1797939633.9931114,
 "https://dogruhaber.com.tr/almanyada-bir-havalimani-iflas-etti": 1797916233.6754105,
+"https://dogruhaber.com.tr/almanyada-grip-ve-kovid-19-vakalari-artti": 1798087831.6089854,
 "https://dogruhaber.com.tr/almanyada-yeni-dogan-bebeklere-en-cok-muhammed-ismi-verildi": 1797956788.2660012,
 "https://dogruhaber.com.tr/almanyanin-3-sehrinde-en-populer-isim-muhammed-oldu": 1797956437.4503813,
 "https://dogruhaber.com.tr/altin-6-bin-liranin-altina-geriledi": 1797922234.8024251,
@@ -1583,6 +1568,7 @@
 "https://dogruhaber.com.tr/altin-madeninde-cokme-30-olu-var": 1797869184.341579,
 "https://dogruhaber.com.tr/altin-yatirimi-otomobil-talebini-erteledi-2027de-nasil-olacak": 1798015834.9175167,
 "https://dogruhaber.com.tr/altinda-buyuk-dusus-alarmi-2013ten-bu-yana-en-kotu-yil-olabilir": 1798005034.7333586,
+"https://dogruhaber.com.tr/altmandan-kritik-uyari-modeller-bazi-acilardan-insandan-daha-akilli-yapay-zeka-icin-federal-kurum-sart": 1798087831.6089854,
 "https://dogruhaber.com.tr/ankarada-ilac-kacakciligi-operasyonu": 1797918634.3278403,
 "https://dogruhaber.com.tr/arac-sahipleri-dikkat-2027-yediemin-otopark-ucretleri-belli-oldu": 1798037436.89292,
 "https://dogruhaber.com.tr/arac-sahipleri-dikkat-bir-gun-bile-geciktirirseniz-22-bin-954-tl-odeyeceksiniz": 1798008041.54962,
@@ -2872,6 +2858,7 @@
 "https://www.haksozhaber.net/hayir-onlarin-kalpleri-bu-hususta-tam-bir-gaflet-icindedir-1252464h.htm": 1798006235.2471397,
 "https://www.haksozhaber.net/hedefli-bir-yasam-besmele-nin-anlami-1252342h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/hint-zulmune-karsi-asiye-andrabi-ile-dayanisma-cagrisi-1252254h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/hizbullah-milletvekili-musavi-hukumet-karsiti-gosterilerin-artarak-surecegini-soyledi-1252498h.htm": 1798087831.6089854,
 "https://www.haksozhaber.net/icisleri-bakani-ciftci-yeni-nesil-suc-cetelerinin-finans-kaynaklarini-kurutacagiz-1252310h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-kamu-zararlari-aktarildi-1252469h.htm": 1798015834.9175167,
 "https://www.haksozhaber.net/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-semasi-cikarildi-1252402h.htm": 1797926470.778462,
@@ -3463,6 +3450,7 @@
 "https://www.trthaber.com/haber/dunya/katil-israil-askerleri-isgal-altindaki-bati-seriaya-duzenledigi-baskinda-bir-cocugu-oldurdu-967533.html": 1797968452.8104532,
 "https://www.trthaber.com/haber/dunya/katil-israil-gazzede-bir-cocugu-daha-oldurdu-967326.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/katil-israil-lubnanin-guneyinde-bint-cubeyli-bombaladi-967554.html": 1797991254.2859588,
+"https://www.trthaber.com/haber/dunya/katil-israil-ordusunun-gazzede-bir-eve-duzenledigi-saldirida-filistinli-bir-cift-hayatini-kaybetti-967709.html": 1798087831.6089854,
 "https://www.trthaber.com/haber/dunya/katil-israil-ordusunun-gazzenin-merkezine-duzenledigi-saldirilarda-3-kisi-hayatini-kaybetti-967591.html": 1798011042.771169,
 "https://www.trthaber.com/haber/dunya/katil-israil-yapay-zeka-sistemleriyle-gazzedeki-katliamlarini-mesrulastirmaya-calisiyor-967471.html": 1797935017.3534849,
 "https://www.trthaber.com/haber/dunya/katil-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-3-filistinli-hayatini-kaybetti-967335.html": 1797852121.7623222,
@@ -3484,6 +3472,7 @@
 "https://www.trthaber.com/haber/dunya/nato-genel-sekreteri-rutte-biz-cok-daha-gucluyuz-ve-putin-bunu-biliyor-967629.html": 1798025468.0662065,
 "https://www.trthaber.com/haber/dunya/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi-967542.html": 1797972634.8333337,
 "https://www.trthaber.com/haber/dunya/openai-bazi-ortaklarina-halka-acik-olmayan-gelismis-yapay-zeka-modelleri-sunuyor-967576.html": 1798002056.7556908,
+"https://www.trthaber.com/haber/dunya/openai-ceosu-altman-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi-967710.html": 1798087831.6089854,
 "https://www.trthaber.com/haber/dunya/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti-967393.html": 1797911444.6098137,
 "https://www.trthaber.com/haber/dunya/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti-967347.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/oturma-seklimiz-demans-riskini-azaltabilir-967706.html": 1798085435.2270586,

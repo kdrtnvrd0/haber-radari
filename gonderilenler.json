@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"farkl",
-"gazze",
-"olcul",
-"once",
-"sekil",
-"sonra",
-"soyki",
-"zaman"
-],
-1798016456.714202
-],
-[
-[
 "gelis",
 "gunde",
 "guven",
@@ -1920,6 +1907,7 @@
 "https://dogruhaber.com.tr/moskovadaki-forumdan-gazze-ateskesi-ve-filistin-vurgusu-ateskesin-uygulanmasinda-kayda-deger-ilerleme-yok": 1798059674.0141664,
 "https://dogruhaber.com.tr/motorin-bazi-illerde-92-liraya-ulasti": 1797919255.9412968,
 "https://dogruhaber.com.tr/muradiye-ilcesinde-depremlerin-ardindan-hasar-tespit-calismalari-suruyor": 1798038633.785737,
+"https://dogruhaber.com.tr/muradiyede-813-bagimsiz-bolum-agir-hasarli": 1798102857.9183655,
 "https://dogruhaber.com.tr/musluman-kardeslerden-misirdaki-yoksullukla-mucadele-cagrisi": 1798098037.806075,
 "https://dogruhaber.com.tr/muslumanlar-geride-biraktiklari-yili-muhasebe-etmeli-bu-kutlama-bizim-degil": 1797883095.3096087,
 "https://dogruhaber.com.tr/okul-saldirgani-hakkinda-sicak-gelisme-yazismalar-ortaya-cikti": 1797930060.2870712,
@@ -2023,6 +2011,7 @@
 "https://dogruhaber.com.tr/zelenskiy-ile-trump-esir-takasi-ve-ateskesi-gorustu": 1797961235.683535,
 "https://dogruhaber.com.tr/zeytinlige-savrulan-otomobildeki-1-kisi-oldu-2-kisi-yaralandi": 1797934250.5227268,
 "https://www.aa.com.tr/tr/analiz/abnin-butce-ikilemi-ve-anlasmazliklar/4168488": 1798025468.0662065,
+"https://www.aa.com.tr/tr/analiz/eisenkot-trump-gorusmesi-yeni-bir-donemin-baslangici-mi/4169604": 1798102857.9183655,
 "https://www.aa.com.tr/tr/analiz/havada-kurallar-degisti-kizilelmanin-donusturucu-etkisi/4169522": 1798100434.001048,
 "https://www.aa.com.tr/tr/analiz/hurmuzde-kolonyal-gecmisi-hatirlamak/4165794": 1797849256.0348988,
 "https://www.aa.com.tr/tr/analiz/insanin-modern-divani-terapiye-gitmek-neden-populer/4168107": 1798013433.4054615,
@@ -2419,6 +2408,7 @@
 "https://www.aa.com.tr/tr/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti/4167214": 1797938434.4548833,
 "https://www.aa.com.tr/tr/ekonomi/kayseri-seker-2025-2026-kampanya-doneminde-507-bin-ton-seker-uretti/4167067": 1797932436.7154896,
 "https://www.aa.com.tr/tr/ekonomi/kitlerin-2027-yili-personel-alim-usulleri-belirlendi/4168026": 1798009833.514458,
+"https://www.aa.com.tr/tr/ekonomi/kobiler-2025te-ihracatin-yuzde-33-8ini-ithalatin-yuzde-18-8ini-yapti/4169601": 1798102857.9183655,
 "https://www.aa.com.tr/tr/ekonomi/kozmetik-ihracatinda-hedef-uzak-pazarlarda-da-buyumek/4167070": 1797932436.7154896,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-ham-celik-uretimi-kasimda-yuzde-2-4-azaldi/4167151": 1797936653.9767356,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-hava-kargo-tasimaciliginda-talep-artisi-yavaslarken-fiyatlar-yuzde-32-yukseldi/4169521": 1798100434.001048,
@@ -2453,6 +2443,7 @@
 "https://www.aa.com.tr/tr/ekonomi/tobb-baskani-hisarciklioglundan-von-der-leyene-made-in-eu-tepkisi/4167022": 1797930635.984535,
 "https://www.aa.com.tr/tr/ekonomi/toplam-sanayi-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-7-yillik-yuzde-29-03-artti/4166196": 1797866203.8803167,
 "https://www.aa.com.tr/tr/ekonomi/toyota-2027de-kuresel-uretimini-10-milyon-araca-cikarmayi-hedefliyor/4168273": 1798018832.5856223,
+"https://www.aa.com.tr/tr/ekonomi/trendyol-2027de-avrupa-azerbaycan-ve-korfezde-konumunu-guclendirmeyi-hedefliyor/4169560": 1798102857.9183655,
 "https://www.aa.com.tr/tr/ekonomi/trilyon-dolarlik-yapay-zeka-yarisinda-yukselen-tahvil-faizleri-ve-gelir-endiseleri-sektoru-zorluyor/4169528": 1798102234.8315496,
 "https://www.aa.com.tr/tr/ekonomi/tuik-turkiye-genclik-endeksi-verilerini-ilk-kez-acikladi/4166862": 1797926470.778462,
 "https://www.aa.com.tr/tr/ekonomi/turibde-elektronik-cerceve-sozlesme-olusturma-sartlari-iki-yil-uzatildi/4169332": 1798095035.8122478,
@@ -2539,6 +2530,7 @@
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-kabinesi-toplandi/4166119": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/dijital-cagda-demokrasinin-guvenligi-panelinde-dijitallesmenin-siyasal-davranislara-etkisi-ele-alindi/4167264": 1797943232.615264,
 "https://www.aa.com.tr/tr/gundem/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak/4168830": 1798035635.7200093,
+"https://www.aa.com.tr/tr/gundem/dinleme-izleme-ve-konusma-sinavlarina-yonelik-uygulama-kilavuzlari-ve-ornek-videolar-yayimlandi/4169619": 1798102857.9183655,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti/4169012": 1798045832.6382203,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-eski-kktc-basbakani-ustel-ile-ankarada-bir-araya-geldi/4168591": 1798029047.4824483,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-husilerin-suudi-arabistan-ve-yemendeki-saldirilarini-en-guclu-sekilde-kinadi/4167102": 1797934250.5227268,
@@ -2678,6 +2670,7 @@
 "https://www.aa.com.tr/tr/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu/4169078": 1798055433.1001782,
 "https://www.aa.com.tr/tr/spor/ankara-keciorengucu-ziraat-turkiye-kupasinda-yarin-kocaelisporu-agirlayacak/4167981": 1798006235.2471397,
 "https://www.aa.com.tr/tr/spor/arca-corum-fk-super-ligde-ciktigi-son-6-macini-kaybetti/4165764": 1797849256.0348988,
+"https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-sezonun-ilk-yarisi-tamamlandi/4169616": 1798102857.9183655,
 "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-13-haftanin-perdesi-yarin-acilacak/4169430": 1798098634.869824,
 "https://www.aa.com.tr/tr/spor/besiktas-basin-sozcusu-mete-durenden-hapoel-beer-sheva-macina-iliskin-aciklama/4166464": 1797879657.5404887,
 "https://www.aa.com.tr/tr/spor/besiktas-turkiye-kupasinda-yarin-eskisehirsporu-konuk-edecek/4167991": 1798006834.8652053,

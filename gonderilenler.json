@@ -2,16 +2,6 @@
 "basliklar": [
 [
 [
-"cumhu",
-"dan",
-"erdog",
-"mesaj",
-"taziy"
-],
-1798003231.0878983
-],
-[
-[
 "akary",
 "artis",
 "bekle",
@@ -1457,6 +1447,16 @@
 "zeydi"
 ],
 1798086524.910304
+],
+[
+[
+"cifti",
+"gazze",
+"israi",
+"katil",
+"katle"
+],
+1798089632.457675
 ]
 ],
 "gorulen": {
@@ -1733,6 +1733,7 @@
 "https://dogruhaber.com.tr/mebden-ozel-egitim-yonetmeliginde-degisiklik-ders-suresi-kisaldi": 1798008041.54962,
 "https://dogruhaber.com.tr/meksika-devlet-baskani-sheinbaum-abdnin-kubaya-mudahalesine-karsiyiz": 1798055433.1001782,
 "https://dogruhaber.com.tr/menenjit-alarmi-hastalarin-yuzde-73u-bebek": 1798014033.1053135,
+"https://dogruhaber.com.tr/meteoroloji-uyardi-saganak-geri-donuyor": 1798089632.457675,
 "https://dogruhaber.com.tr/meteorolojiden-bircok-il-icin-uyari": 1797919255.9412968,
 "https://dogruhaber.com.tr/meteorolojiden-cuma-gunune-dikkat-uyarisi-soguklar-ve-yagis-geri-mi-geliyor": 1798011650.5234988,
 "https://dogruhaber.com.tr/mgmden-olumsuzluklara-karsi-tedbir-cagrisi": 1797938434.4548833,
@@ -2774,7 +2775,9 @@
 "https://www.haksozhaber.net/beyrut-ta-hukumet-karsiti-gosteri-sonrasi-kola-bolgesinde-acilan-ateste-1-kisi-hayatini-kaybetti-1252304h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/bir-teror-operasyonu-fiyaskosu-daha-1252423h.htm": 1797954656.8764737,
 "https://www.haksozhaber.net/biz-hic-kimseye-gucunun-yettiginden-fazlasini-yuklemeyiz-1252393h.htm": 1797919255.9412968,
+"https://www.haksozhaber.net/bm-bati-seria-da-bu-yil-icinde-gecen-haftaya-kadar-2-bin-650-den-fazla-saldiri-gerceklesti-1252502h.htm": 1798089632.457675,
 "https://www.haksozhaber.net/bm-den-guney-sudan-in-3-bolgesinde-mart-2027-ye-kadar-kitlik-beklendigi-uyarisi-1252372h.htm": 1797872023.6614423,
+"https://www.haksozhaber.net/bm-genel-kurulu-gecici-genel-sekreter-olarak-catherine-pollard-i-atadi-1252503h.htm": 1798089632.457675,
 "https://www.haksozhaber.net/bm-hurmuz-bogazi-mekanizmasina-iliskin-gorusmelerde-acik-ilerleme-kaydedildi-1252431h.htm": 1797970235.574746,
 "https://www.haksozhaber.net/bm-sudan-da-ocak-ekim-doneminde-2-bin-230-dan-fazla-sivil-olduruldu-1252374h.htm": 1797876900.663473,
 "https://www.haksozhaber.net/bugun-feryad-etmeyin-zira-siz-bizim-tarafimizdan-hic-yardim-gormeyeceksiniz-1252497h.htm": 1798085435.2270586,
@@ -2783,6 +2786,7 @@
 "https://www.haksozhaber.net/cin-den-abd-ye-cip-ihracati-kisitlamalarina-sert-tepki-1252355h.htm": 1797852121.7623222,
 "https://www.haksozhaber.net/cok-insancil-olan-trump-in-yuregine-olum-korkusu-dusmus-1252305yy.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/dar-alana-sikistirilan-turk-kimligi-yoksa-geri-kalan-tum-kimlikler-mi-1252495h.htm": 1798062033.3275592,
+"https://www.haksozhaber.net/dar-alana-sikistirilan-turk-kimliginden-yoksa-geri-kalan-tum-kimlikler-mi-1252495h.htm": 1798089632.457675,
 "https://www.haksozhaber.net/davet-platformu-sokaklarda-islam-in-mesajini-genclere-ulastiriyor-1252261h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/dunyevilesme-ve-tamahkarlik-gecici-olana-gonul-baglamak-1252404h.htm": 1797930635.984535,
 "https://www.haksozhaber.net/eisenkot-doneminde-bati-seria-da-10-gunde-600-den-fazla-gozalti-1252411h.htm": 1797933034.638701,
@@ -3159,10 +3163,12 @@
 "https://www.milatgazetesi.com/gunesli-gunlerin-yeni-bolum-tanitimi-yayinlandi": 1797935017.3534849,
 "https://www.milatgazetesi.com/gurbulak-gumruk-kapisinda-214-kilo-uyusturucu-ele-gecirildi": 1797863037.5988955,
 "https://www.milatgazetesi.com/guvensiz-urunlere-goz-actirilmiyor-2-bin-7-firmaya-301-milyon-liralik-ceza": 1798011042.771169,
+"https://www.milatgazetesi.com/hafta-sonu-hava-nasil-olacak-53": 1798089632.457675,
 "https://www.milatgazetesi.com/hakemler-dosyasi-sorusturmasi-6-zanli-adliyede": 1797849256.0348988,
 "https://www.milatgazetesi.com/hamasta-avrupaya-israil-tepkisi": 1798061444.6047697,
 "https://www.milatgazetesi.com/hatayda-soba-faciasi-1-kisi-oldu": 1798056054.3837926,
 "https://www.milatgazetesi.com/hegseth-iran-konusunda-ifade-verecek": 1797954656.8764737,
+"https://www.milatgazetesi.com/hes-kanalina-dusen-traktor-surucusunu-arama-calismasi-baslatildi": 1798089632.457675,
 "https://www.milatgazetesi.com/hurmuzde-2-petrol-tankerinde-patlama-meydana-geldi": 1798014033.1053135,
 "https://www.milatgazetesi.com/hurmuzde-bir-tanker-daha-patladi": 1797886860.4432766,
 "https://www.milatgazetesi.com/iletisim-baskanligi-turkiye-marka-izleme-sistemi-verilerini-paylasti": 1798020054.9559588,
@@ -3190,6 +3196,7 @@
 "https://www.milatgazetesi.com/japonya-fukusima-santralinin-devreden-cikarilmasi-takvimini-2027de-revize-edecek": 1797946703.2497122,
 "https://www.milatgazetesi.com/kanadada-halka-72-saatlik-nakit-bulundurma-cagrisi": 1797943843.2980654,
 "https://www.milatgazetesi.com/katil-israil-gazzede-3-kisiyi-daha-katletti-5": 1798011042.771169,
+"https://www.milatgazetesi.com/katil-israil-gazzede-bir-cifti-katletti": 1798089632.457675,
 "https://www.milatgazetesi.com/katil-israil-gazzede-bir-cocugu-daha-oldurdu": 1797849256.0348988,
 "https://www.milatgazetesi.com/kayan-kamyonunu-durdurmak-isteyen-sofor-oldu": 1797958862.078425,
 "https://www.milatgazetesi.com/kilicdaroglundan-ahmet-turke-ziyaret": 1797855254.6407743,
@@ -3728,7 +3735,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 21,
+"sayi": 22,
 "tarih": "2026-12-24"
 },
 "hatalar": {

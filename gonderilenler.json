@@ -1457,6 +1457,29 @@
 "katle"
 ],
 1798089632.457675
+],
+[
+[
+"abd",
+"atesk",
+"cin",
+"surey",
+"ticar",
+"uzatt"
+],
+1798090048.5634007
+],
+[
+[
+"2027",
+"dan",
+"eurov",
+"ispan",
+"israi",
+"resti",
+"yok"
+],
+1798090048.5634007
 ]
 ],
 "gorulen": {
@@ -1484,6 +1507,7 @@
 "https://dogruhaber.com.tr/7-faili-mechul-cinayet-dosyasi-yeniden-acildi-cok-sayida-tutuklama-ve-gozalti-var": 1797866203.8803167,
 "https://dogruhaber.com.tr/ab-made-in-eu-icin-yine-uzlasamadi": 1797849256.0348988,
 "https://dogruhaber.com.tr/abd-ile-belcika-arasinda-f-35-gerilimi": 1797960047.088666,
+"https://dogruhaber.com.tr/abd-ile-cin-ticari-ateskeste-sureyi-uzatti": 1798090048.5634007,
 "https://dogruhaber.com.tr/abd-kongresinden-dogu-akdeniz-tasarisina-onay": 1797966057.6454697,
 "https://dogruhaber.com.tr/abd-kuba-yakinlarinda-tatbikatlar-yurutuyor": 1797927055.594863,
 "https://dogruhaber.com.tr/abd-savas-bakani-iran-konusunda-ifade-vermeye-cagrildi": 1797957636.5482373,
@@ -1763,6 +1787,7 @@
 "https://dogruhaber.com.tr/sanliurfada-operasyon-uzun-namlulu-silahlar-ele-gecirildi": 1797878433.9343202,
 "https://dogruhaber.com.tr/sarp-gumruk-kapisinda-gecislerin-hizlandirilmasi-icin-degerlendirme": 1798060234.4826565,
 "https://dogruhaber.com.tr/schengen-vizesinde-yeni-donem-1": 1797880832.1801152,
+"https://dogruhaber.com.tr/sednaydaki-iskenceci-general-icin-idam-karari": 1798090048.5634007,
 "https://dogruhaber.com.tr/siber-saldirinin-ardindan-siber-guvenlik-ajansinin-direktoru-gorevden-alindi": 1797918035.5928068,
 "https://dogruhaber.com.tr/sirbistandaki-fabrika-patlamalarina-avrupadan-uluslararasi-sorusturma": 1797852121.7623222,
 "https://dogruhaber.com.tr/sobadan-sizan-gaz-olume-yol-acti": 1798054831.7850833,
@@ -2619,6 +2644,7 @@
 "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation": 1798085435.2270586,
 "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead": 1798071036.3490443,
 "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites": 1798088457.3064272,
+"https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government": 1798090048.5634007,
 "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use": 1798079445.414625,
 "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees": 1798075845.586045,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
@@ -2848,6 +2874,7 @@
 "https://www.haksozhaber.net/isgalci-israil-unrwa-nin-dogu-kudus-te-el-konulan-genel-merkezini-askeri-tesise-donusturuyor-1252435h.htm": 1797970756.9610755,
 "https://www.haksozhaber.net/isgalci-israilliler-bir-aileyi-77-gundur-evine-hapsetti-1252346h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/islam-karsitliginin-gorunurluk-hevesine-donusmesi-1252290h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/ispanya-israil-in-katilimi-nedeniyle-2027-eurovision-sarki-yarismasi-na-katilmayacak-1252505h.htm": 1798090048.5634007,
 "https://www.haksozhaber.net/ispanyol-aktor-javier-bardem-netanyahu-nun-insanliga-karsi-suclardan-yargilanmasi-cagrisinda-bulundu-1252392h.htm": 1797890452.868014,
 "https://www.haksozhaber.net/israil-baglantili-dinleme-skandalinda-micotakis-in-yegenine-gozalti-karari-1252501h.htm": 1798089033.8736203,
 "https://www.haksozhaber.net/israil-basini-fransa-ve-israil-iran-a-karsi-ortak-gorev-gucu-kurulmasi-konusunda-mutabik-kaldi-1252365h.htm": 1797859660.1964889,
@@ -2902,6 +2929,7 @@
 "https://www.haksozhaber.net/siyonistlerin-yardim-girisini-kisitladigi-gazze-de-bir-bebek-daha-soguktan-can-verdi-1252303h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/sorun-esiniz-degil-ikinizin-birlikte-cozeceginiz-problemin-kendisidir-1252349h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/soykirimci-israil-ateskesin-golgesinde-tek-gunde-11-gazzeliyi-katletti-1252386h.htm": 1797883095.3096087,
+"https://www.haksozhaber.net/soykirimci-israil-de-gosterilerde-katil-netanyahu-destekcisi-14-kisi-gozaltina-alindi-1252504h.htm": 1798090048.5634007,
 "https://www.haksozhaber.net/soykirimci-israil-de-ic-savas-manzaralari-1252306h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/soykirimci-israil-gazze-de-saglik-calisanlarina-saldirdi-1252432h.htm": 1797970235.574746,
 "https://www.haksozhaber.net/su-kaynaklari-isgalci-israil-in-suriye-istahini-kabartiyor-1252449v.htm": 1797976233.4189014,
@@ -3183,6 +3211,7 @@
 "https://www.milatgazetesi.com/irandan-abdye-saldiri-tehdidi": 1797976855.7607806,
 "https://www.milatgazetesi.com/irandan-suikastlarin-intikami-alinacak-mesaji": 1797924667.3254128,
 "https://www.milatgazetesi.com/isgalci-israil-evini-yikti-gazzeli-annenin-tek-istegi-bir-cadir": 1798014033.1053135,
+"https://www.milatgazetesi.com/ispanyadan-eurovisiona-israil-resti-2027de-de-yok": 1798090048.5634007,
 "https://www.milatgazetesi.com/israil-bati-seria-isgali-icin-onay-verdi": 1798043115.5054905,
 "https://www.milatgazetesi.com/israil-fasa-ilk-buyukelcisini-atadi": 1797855254.6407743,
 "https://www.milatgazetesi.com/israil-genelkurmay-baskani-savas-henuz-sona-ermedi": 1797937830.8939507,
@@ -3735,7 +3764,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 22,
+"sayi": 24,
 "tarih": "2026-12-24"
 },
 "hatalar": {

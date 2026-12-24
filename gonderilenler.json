@@ -2,57 +2,6 @@
 "basliklar": [
 [
 [
-"anlas",
-"bulun",
-"dair",
-"devle",
-"edild",
-"ilisk",
-"kabul",
-"kanun",
-"onayl",
-"tbmm",
-"tekli",
-"teski",
-"turk",
-"uygun"
-],
-1798046433.7136445
-],
-[
-[
-"anlas",
-"atesk",
-"degis",
-"deki",
-"durma",
-"gazze",
-"hamas",
-"hukum",
-"israi",
-"ragme",
-"soyki"
-],
-1798046433.7136445
-],
-[
-[
-"dolar",
-"ekono",
-"gelir",
-"iran",
-"iranl",
-"kayip",
-"macid",
-"milya",
-"petro",
-"savas",
-"yasan"
-],
-1798046433.7136445
-],
-[
-[
 "300",
 "abd",
 "acabi",
@@ -3456,6 +3405,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-attack-wounds-six-palestinians-gaza-city": 1798126257.8715818,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-set-explosives-southern-lebanon": 1798044636.0720787,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-government-approves-framework-establishing-ultra-orthodox-army": 1797849256.0348988,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-announces-arresting-120-people-west-bank-last-week": 1798132834.6032655,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-kills-child-during-raid-tubas": 1797972032.6123636,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-rabbi-proposes-horrific-massacre-french-people-drive-islam-out": 1798119068.41631,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-shells-hit-un-warehouse-gaza-killing-three": 1797855254.6407743,
@@ -4390,7 +4340,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 151,
+"sayi": 152,
 "tarih": "2026-12-24"
 },
 "hatalar": {

@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"artti",
-"asgar",
-"bakan",
-"denet",
-"fahis",
-"fiyat",
-"ucret",
-"uyari"
-],
-1798007016.5899577
-],
-[
-[
 "abd",
 "alan",
 "ciple",
@@ -1518,6 +1505,17 @@
 "tehdi"
 ],
 1798092635.1696699
+],
+[
+[
+"otobu",
+"saram",
+"van",
+"yaral",
+"yolcu",
+"yuvar"
+],
+1798093459.501988
 ]
 ],
 "gorulen": {
@@ -1605,6 +1603,7 @@
 "https://dogruhaber.com.tr/bakan-fidandan-buyukelciliklere-iliskin-yeni-gorev-tebligati": 1798048234.2407446,
 "https://dogruhaber.com.tr/bakan-goktas-15-yasini-doldurmamis-cocuklarimiz-sosyal-medyada-hesap-acamayacak": 1797960047.088666,
 "https://dogruhaber.com.tr/bakan-goktas-acikladi-cocuklari-koruyacak-duzenlemeye-youtube-direniyor": 1798006834.8652053,
+"https://dogruhaber.com.tr/bakan-goktas-duyurdu-ikinci-cocuk-icin-dogum-yardimi-yukseltildi": 1798093459.501988,
 "https://dogruhaber.com.tr/bakan-goktastan-konyadaki-bina-cokmesine-iliskin-aciklama": 1797924032.8867896,
 "https://dogruhaber.com.tr/bakan-gurlekten-13-yargi-paketine-iliskin-yeni-aciklama": 1798038633.785737,
 "https://dogruhaber.com.tr/bakan-gurlekten-vanda-hayatini-kaybeden-cocuga-iliskin-aciklama": 1798017034.9902415,
@@ -3466,6 +3465,7 @@
 "https://www.trthaber.com/haber/dunya/hizbullah-milletvekili-musavi-hukumet-karsiti-gosterilerin-artarak-surecegini-soyledi-967640.html": 1798030859.6236987,
 "https://www.trthaber.com/haber/dunya/hollywooddan-silikon-vadisine-yapay-zekayi-dizginleme-cagrilari-yukseliyor-967571.html": 1798000078.612392,
 "https://www.trthaber.com/haber/dunya/husiler-yemende-kusatma-altinda-tuttuklari-taizde-saldirilariyla-binlerce-aileyi-goce-zorluyor-967453.html": 1797929432.576498,
+"https://www.trthaber.com/haber/dunya/influenza-ve-covid-19-avrupadan-asyaya-amerikadan-afrikaya-kadar-bircok-ulkede-artis-gosteriyor-967717.html": 1798093459.501988,
 "https://www.trthaber.com/haber/dunya/ingilterede-12-yasindaki-cocuk-sahilde-700-bin-yillik-mamut-disi-buldu-967639.html": 1798029047.4824483,
 "https://www.trthaber.com/haber/dunya/ingilterede-gida-kitligi-ve-karne-uygulamasi-endisesi-967409.html": 1797917171.5093467,
 "https://www.trthaber.com/haber/dunya/ingilterede-grip-vakalarinda-artis-bekleniyor-967675.html": 1798048234.2407446,
@@ -3808,6 +3808,7 @@
 "https://www.trthaber.com/haber/turkiye/usak-hashasi-tescillendi-967466.html": 1797933674.4303546,
 "https://www.trthaber.com/haber/turkiye/vanda-54-buyuklugunde-deprem-967348.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/turkiye/vanda-deprem-bolgesine-konteyner-sevkiyati-basladi-967356.html": 1797863037.5988955,
+"https://www.trthaber.com/haber/turkiye/vanda-yolcu-otobusu-sarampole-yuvarlandi-12-yarali-967716.html": 1798093459.501988,
 "https://www.trthaber.com/haber/turkiye/vandaki-depremler-deprem-firtinasi-olarak-degerlendirildi-967357.html": 1797863037.5988955,
 "https://www.trthaber.com/haber/turkiye/vandaki-depremlerde-46-evde-agir-hasar-tespit-edildi-967503.html": 1797947436.773767,
 "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-hafta-sonuna-kadar-tatil-edildi-967359.html": 1797866203.8803167,
@@ -3827,7 +3828,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 30,
+"sayi": 31,
 "tarih": "2026-12-24"
 },
 "hatalar": {

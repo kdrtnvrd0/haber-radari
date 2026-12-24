@@ -2,28 +2,6 @@
 "basliklar": [
 [
 [
-"bekle",
-"enfla",
-"sekto",
-"tcmb",
-"yayim"
-],
-1798010435.3184056
-],
-[
-[
-"altya",
-"barin",
-"calis",
-"depre",
-"etkil",
-"suruy",
-"van"
-],
-1798011042.771169
-],
-[
-[
 "abd",
 "devri",
 "irak",
@@ -1575,6 +1553,40 @@
 "tepki"
 ],
 1798096832.27152
+],
+[
+[
+"bakan",
+"imzal",
+"irak",
+"kalki",
+"muham",
+"mutab",
+"proje",
+"selma",
+"ulast",
+"uralo",
+"veheb",
+"yolu",
+"zapti"
+],
+1798097446.5590692
+],
+[
+[
+"abd",
+"belir",
+"calis",
+"dolar",
+"engel",
+"israi",
+"milya",
+"sande",
+"satis",
+"senat",
+"silah"
+],
+1798097446.5590692
 ]
 ],
 "gorulen": {
@@ -1976,6 +1988,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/abd-ordusunu-hedef-alan-iran-ihalarinda-nvidia-ciplerinin-kullanildigi-iddia-edildi/4168014": 1798008653.333086,
 "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-mahkeme-tiktokun-texasin-ebeveyn-kontrolu-yasasi-scopeu-ihlal-ettigine-karar-verdi/4169344": 1798094437.838394,
 "https://www.aa.com.tr/tr/bilim-teknoloji/almanyadan-tiktoka-avrupa-ortakligi-icin-gorusme-cagrisi/4168454": 1798023659.8423154,
+"https://www.aa.com.tr/tr/bilim-teknoloji/amazon-avustralyada-yapay-zeka-destekli-bazi-oyuncaklari-satistan-kaldirmaya-basladi/4169394": 1798097446.5590692,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anket-abdde-z-kusaginin-yarisindan-fazlasi-yapay-zekadan-yararlanilan-icerikleri-tuketmek-istemiyor/4168528": 1798026634.012089,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claude-opus-ve-sonnet-modellerinin-yeni-surumlerini-kullanima-sundu/4166663": 1797900033.5704305,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-guncellenen-guvenlik-kurallariyla-claudeun-insan-denetimi-disinda-calismasini-onlemeyi-hedefliyor/4168425": 1798021849.7957551,
@@ -2296,6 +2309,7 @@
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-sanayisinin-gelecegini-baskalarinin-alacagi-kararlara-teslim-etmeyecektir/4169064": 1798049451.9215274,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiyede-elektrikli-arac-donusumunu-hizlandiracagiz/4169003": 1798046433.7136445,
 "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek/4167221": 1797939046.9772284,
+"https://www.aa.com.tr/tr/ekonomi/bakan-uraloglu-kalkinma-yolu-projesi-mutabakat-zaptini-irak-ulastirma-bakani-veheb-selman-muhammed-ile-imzaladik/4169401": 1798097446.5590692,
 "https://www.aa.com.tr/tr/ekonomi/bitmine-ethereumun-gelecegi-icin-kuantum-sonrasi-ittifakin-kuruldugunu-duyurdu/4167526": 1797952236.2741535,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4166770": 1797922861.111707,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4168023": 1798009833.514458,
@@ -2406,6 +2420,7 @@
 "https://www.aa.com.tr/tr/gundem/aym-baskani-kadir-ozkaya-gorevini-muhterem-inceye-devretti/4166245": 1797870032.6833937,
 "https://www.aa.com.tr/tr/gundem/bagcilarda-goztepe-millet-bahcesi-hizmete-acildi/4166970": 1797937830.8939507,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-sanliurfada-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek/4167764": 1797966057.6454697,
+"https://www.aa.com.tr/tr/gundem/bakan-ciftciden-suc-orgutu-elebasi-camgozun-turkiyeye-iadesine-iliskin-tesekkur-mesaji/4169402": 1798097446.5590692,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama/4167628": 1797957636.5482373,
 "https://www.aa.com.tr/tr/gundem/bakan-fidan-17-buyukelciler-konferansi-cercevesinde-bolgesel-ve-tematik-oturumlara-katildi/4166428": 1797879657.5404887,
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-ikinci-cocuk-icin-dogum-yardimini-2-bin-lira-yapiyoruz/4168038": 1798011042.771169,
@@ -3488,12 +3503,14 @@
 "https://www.trthaber.com/haber/dunya/abdli-kongre-uyesi-filistinin-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-967718.html": 1798093849.4315624,
 "https://www.trthaber.com/haber/dunya/abdli-kongre-uyesi-filistinin-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-967726.html": 1798095035.8122478,
 "https://www.trthaber.com/haber/dunya/abdli-senator-fbidan-nvidia-ceosunun-cihazlarina-el-konulmasini-istedi-967563.html": 1797996140.952353,
+"https://www.trthaber.com/haber/dunya/abdli-senator-sanders-israile-28-milyar-dolarlik-silah-satisini-engellemek-icin-calisacagini-belirtti-967738.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/dunya/abdli-z-kusagi-yapay-zeka-iceriklerini-tuketmek-istemiyor-967635.html": 1798027836.6880875,
 "https://www.trthaber.com/haber/dunya/abdnin-kizamigin-ortadan-kaldirildigi-ulke-statusune-kavusmasi-3-ila-7-yil-surebilir-967523.html": 1797963033.7760234,
 "https://www.trthaber.com/haber/dunya/abdnin-kubaya-yonelik-olasi-operasyon-planlarini-hizlandirdigi-iddia-edildi-967562.html": 1797996140.952353,
 "https://www.trthaber.com/haber/dunya/almanya-basbakani-merz-afdnin-geri-goc-planlarini-etnik-temizlik-olarak-nitelendirdi-967480.html": 1797939046.9772284,
 "https://www.trthaber.com/haber/dunya/almanyada-grip-ve-covid-19-vakalari-artti-967690.html": 1798070462.1897721,
 "https://www.trthaber.com/haber/dunya/almanyadan-tiktoka-avrupa-ortakligi-icin-gorusme-cagrisi-967612.html": 1798017632.5325184,
+"https://www.trthaber.com/haber/dunya/amazon-avustralyada-yapay-zeka-destekli-bazi-oyuncaklari-satistan-kaldirmaya-basladi-967735.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/dunya/anne-karni-sanildigi-gibi-karanlik-degil-967590.html": 1798009833.514458,
 "https://www.trthaber.com/haber/dunya/anthropic-yapay-zekanin-dusunmeyi-zayiflatma-riskine-karsi-okullarda-degerlendirme-yonteminin-degistirilmesini-onerdi-967328.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/anthropic-yapay-zekayi-daha-iyi-denetlemek-icin-claudeun-kurallarini-guncelledi-967577.html": 1798002056.7556908,
@@ -3658,6 +3675,7 @@
 "https://www.trthaber.com/haber/dunya/ukrayna-ile-rusya-arasinda-iki-gunluk-noel-ateskesi-basladi-967700.html": 1798083634.0705066,
 "https://www.trthaber.com/haber/dunya/uluslararasi-stratejik-arastirmalar-enstitusu-raporunda-turkiyenin-arabuluculuk-faaliyetlerine-vurgu-967293.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/usta-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti-967565.html": 1797997234.9221716,
+"https://www.trthaber.com/haber/dunya/uzayli-ararken-45-araci-bicti-967727.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/dunya/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu-967652.html": 1798033103.1618414,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor-967438.html": 1797925556.355242,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-kendisine-verilen-gorevi-birakip-dugun-yapti-967283.html": 1797849256.0348988,
@@ -3718,6 +3736,7 @@
 "https://www.trthaber.com/haber/ekonomi/memurlarin-zam-ve-tazminatlarina-iliskin-mevcut-duzenleme-2027de-de-uygulanacak-967721.html": 1798093849.4315624,
 "https://www.trthaber.com/haber/ekonomi/olcu-aletlerinin-2027-yili-muayene-ve-damgalama-bedelleri-belirlendi-967720.html": 1798093849.4315624,
 "https://www.trthaber.com/haber/ekonomi/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri-967317.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/ekonomi/planli-alanlar-imar-yonetmeliginde-duzenlemeler-yapildi-967736.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/ekonomi/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti-967310.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-967386.html": 1797897035.4211862,
 "https://www.trthaber.com/haber/ekonomi/serbest-bolgelerden-yilin-11-ayinda-12-milyar-dolarlik-ihracat-967288.html": 1797849256.0348988,
@@ -3803,6 +3822,8 @@
 "https://www.trthaber.com/haber/gundem/imamoglu-davasinin-mutalaasinda-istanbul-senin-ve-ibb-hanem-uygulamalariyla-secmenin-profillendigi-belirtildi-967483.html": 1797940235.0637443,
 "https://www.trthaber.com/haber/gundem/imamoglu-davasinin-mutalaasinda-orgut-yoneticilerine-iliskin-degerlendirmeler-yer-aldi-967420.html": 1797922234.8024251,
 "https://www.trthaber.com/haber/gundem/imamoglu-davasinin-mutalaasinda-orgutun-ibb-doneminde-genisletildigi-degerlendirmesi-967443.html": 1797927632.9457364,
+"https://www.trthaber.com/haber/gundem/imamoglu-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-hakim-karsisina-cikacak-967737.html": 1798097446.5590692,
+"https://www.trthaber.com/haber/gundem/kalkinma-yolunda-tarihi-imza-967733.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/gundem/msb-dondurucu-soguga-karsi-yureklerindeki-vatan-sevgisiyle-yuruyen-kahramanlarimizi-unutmadik-unutmayacagiz-967474.html": 1797936653.9767356,
 "https://www.trthaber.com/haber/gundem/msb-rum-teror-orgutu-eokanin-katlettigi-kibris-turklerini-andi-967307.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/ozgur-ozel-ve-3-milletvekiline-ait-dokunulmazlik-dosyalari-mecliste-967508.html": 1797949234.6385026,
@@ -3877,6 +3898,7 @@
 "https://www.trthaber.com/haber/turkiye/hatayda-sobadan-sizan-gaz-can-aldi-967682.html": 1798053651.6887627,
 "https://www.trthaber.com/haber/turkiye/hatayda-trafodan-kablo-calan-hirsizlar-16-mahalleyi-elektriksiz-birakti-967622.html": 1798021849.7957551,
 "https://www.trthaber.com/haber/turkiye/hes-kanalina-dusen-traktor-surucusunu-arama-calismasi-baslatildi-967711.html": 1798089033.8736203,
+"https://www.trthaber.com/haber/turkiye/hijyen-kurallarina-aykiri-tasinan-1-ton-sakatat-imha-edildi-967734.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/turkiye/igdirda-yolcu-otobusu-devrildi-7-yarali-967294.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-bina-tahliye-edildi-967383.html": 1797897035.4211862,
 "https://www.trthaber.com/haber/turkiye/istanbulda-goztepe-millet-bahcesi-hizmete-acildi-967455.html": 1797934835.1377354,
@@ -3935,7 +3957,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 43,
+"sayi": 45,
 "tarih": "2026-12-24"
 },
 "hatalar": {

@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"aliko",
-"ciftc",
-"ilind",
-"israi",
-"kuney",
-"nin",
-"ordus",
-"suren",
-"suriy",
-"tarla"
-],
-1798035035.5367525
-],
-[
-[
 "ardin",
 "calis",
 "depre",
@@ -1658,6 +1643,15 @@
 "yunan"
 ],
 1798119468.2920187
+],
+[
+[
+"ankar",
+"gozal",
+"opera",
+"uyust"
+],
+1798121444.1368122
 ]
 ],
 "gorulen": {
@@ -2393,6 +2387,7 @@
 "https://www.aa.com.tr/tr/dunya/rus-bankasi-sber-kripto-para-islemlerine-basladi/4169456": 1798099254.461388,
 "https://www.aa.com.tr/tr/dunya/rus-ekonomisi-2027ye-dusuk-buyume-ve-yuksek-enflasyonla-giriyor/4169512": 1798101633.6943614,
 "https://www.aa.com.tr/tr/dunya/rus-is-dunyasini-2026da-en-cok-yuksek-faiz-ve-iha-saldirilari-etkiledi/4169464": 1798099254.461388,
+"https://www.aa.com.tr/tr/dunya/rusya-ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirdi/4170104": 1798121444.1368122,
 "https://www.aa.com.tr/tr/dunya/rusya-arktikte-2-trilyon-metrekup-rezervli-gaz-sahasini-devreye-aldi/4166516": 1797884433.8643003,
 "https://www.aa.com.tr/tr/dunya/rusya-devlet-baskani-putin-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu/4169700": 1798106454.1274478,
 "https://www.aa.com.tr/tr/dunya/rusya-dost-olmayan-ulkelerden-seker-pancari-tohumu-kotasini-sifirladi/4165746": 1797849256.0348988,
@@ -2460,6 +2455,7 @@
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-21-aralik-2026/4166159": 1797863037.5988955,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-22-aralik-2026/4167451": 1797949234.6385026,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-23-aralik-2026/4168674": 1798035035.5367525,
+"https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-24-aralik-2026/4170016": 1798121444.1368122,
 "https://www.aa.com.tr/tr/ekonomi/ab-rus-lngsine-alternatif-ararken-moskova-yeni-pazarlara-yoneliyor/4166934": 1797928247.3214903,
 "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi/4169261": 1798070923.5188816,
 "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-bu-yilin-ucuncu-ceyreginde-yuzde-4-3-buyudu/4168757": 1798033103.1618414,
@@ -2596,6 +2592,7 @@
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-21-aralik-2026/4166061": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-22-aralik-2026/4167452": 1797949234.6385026,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-23-aralik-2026/4168677": 1798035035.5367525,
+"https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-24-aralik-2026/4170018": 1798121444.1368122,
 "https://www.aa.com.tr/tr/gundem/aanin-tanik-eserindeki-fotograflar-gazzenin-susturulamayan-taniklari-panelinde-sergilendi/4168417": 1798022435.237812,
 "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-13-yargi-paketini-adalet-komisyonuna-gonderecegiz/4168722": 1798032648.0390012,
 "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-istanbul-13-agir-ceza-mahkemesinin-tayfun-kahraman-kararini-degerlendirdi/4168254": 1798019435.118395,
@@ -2910,6 +2907,7 @@
 "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm": 1797859660.1964889,
 "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone": 1797942649.503498,
 "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right": 1798006834.8652053,
+"https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq": 1798121444.1368122,
 "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china": 1797936653.9767356,
 "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza": 1797869451.4949608,
 "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty": 1797859660.1964889,
@@ -3195,6 +3193,7 @@
 "https://www.haksozhaber.net/abd-de-cami-cemaatinden-kisiye-yonelik-saldirinin-nefret-sucu-kapsaminda-sorusturulmasi-istendi-1252467h.htm": 1798015231.838123,
 "https://www.haksozhaber.net/abd-de-camilere-yonelik-tehditler-artiyor-1252257h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/abd-de-firtina-sonrasi-275-bin-hane-elektriksiz-kaldi-binlerce-ucus-iptal-edildi-1252410h.htm": 1797932436.7154896,
+"https://www.haksozhaber.net/abd-de-secmenlerin-yuzde-40-i-yapay-zeka-kullanmadigini-belirten-baskan-adayini-tercih-ediyor-1252531h.htm": 1798121444.1368122,
 "https://www.haksozhaber.net/abd-federal-ticaret-komisyonu-cocuk-guvenligi-ve-gizlilik-ihlali-iddiasiyla-roblox-a-dava-acti-1252429h.htm": 1797963033.7760234,
 "https://www.haksozhaber.net/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi-1252406h.htm": 1797931409.8725407,
 "https://www.haksozhaber.net/abd-kongre-uyesi-massie-israil-lobisinin-kendisine-karsi-30-milyon-dolar-harcadigini-soyledi-1252294h.htm": 1797849256.0348988,
@@ -3358,6 +3357,7 @@
 "https://www.haksozhaber.net/pakistan-da-cenaze-toreninde-intihar-saldirisi-en-az-13-olu-1252511h.htm": 1798099837.136683,
 "https://www.haksozhaber.net/piramitlerin-altindaki-karanlik-tuzak-keops-cikmazi-1252340yy.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/rubio-orta-dogu-da-diplomatik-cozum-arayislarinin-surdugunu-belirtti-1252297h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/rusya-ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirdi-1252530h.htm": 1798121444.1368122,
 "https://www.haksozhaber.net/sanders-israil-e-2-8-milyar-dolarlik-silah-satisini-engellemek-icin-calisacagini-belirtti-1252515h.htm": 1798104644.5875,
 "https://www.haksozhaber.net/seyyid-kutub-un-cagrisi-ve-modern-cahiliye-1252407h.htm": 1797936032.156891,
 "https://www.haksozhaber.net/siber-saldiri-dalgasi-buyuyor-bankalar-marketler-ve-kamu-kurumlari-hedefte-1252255h.htm": 1797849256.0348988,
@@ -3854,6 +3854,7 @@
 "https://www.trthaber.com/haber/dunya/abdde-kongre-uyeleri-katil-israile-7-milyar-dolarlik-saldiri-silahlari-satis-planina-karsi-cikiyor-967296.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/abdde-mahkeme-tiktokun-texasin-ebeveyn-kontrolu-yasasi-scopeu-ihlal-ettigine-karar-verdi-967722.html": 1798094437.838394,
 "https://www.trthaber.com/haber/dunya/abdde-olum-ve-savas-uzerine-bahse-yasak-geliyor-967397.html": 1797912634.959313,
+"https://www.trthaber.com/haber/dunya/abdde-secmenlerin-yuzde-40i-yapay-zekasiz-aday-istiyor-967782.html": 1798121444.1368122,
 "https://www.trthaber.com/haber/dunya/abdde-yuz-binlerce-kisi-elektriksiz-kaldi-kis-firtinasi-noel-seyahatlerini-tehdit-ediyor-967405.html": 1797916835.9430797,
 "https://www.trthaber.com/haber/dunya/abdli-kongre-uyesi-filistinin-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-967718.html": 1798093849.4315624,
 "https://www.trthaber.com/haber/dunya/abdli-kongre-uyesi-filistinin-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-967726.html": 1798095035.8122478,
@@ -4091,6 +4092,7 @@
 "https://www.trthaber.com/haber/ekonomi/borsa-gune-1101646-puandan-basladi-967731.html": 1798096235.6873884,
 "https://www.trthaber.com/haber/ekonomi/borsa-gunu-1109800-puandan-kapatti-967362.html": 1797868896.246684,
 "https://www.trthaber.com/haber/ekonomi/borsa-gunu-dususle-tamamladi-967516.html": 1797955838.7308626,
+"https://www.trthaber.com/haber/ekonomi/bu-yil-1-milyon-346-bin-gida-denetimi-gerceklestirildi-967786.html": 1798121444.1368122,
 "https://www.trthaber.com/haber/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi-967491.html": 1797943843.2980654,
 "https://www.trthaber.com/haber/ekonomi/dogum-yardimi-odemeleri-hesaplara-yatirildi-967725.html": 1798095035.8122478,
 "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html": 1798009275.2951987,
@@ -4261,6 +4263,7 @@
 "https://www.trthaber.com/haber/turkiye/ankarada-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi-967442.html": 1797927055.594863,
 "https://www.trthaber.com/haber/turkiye/ankarada-faturasiz-ve-yetkisiz-ilac-sevkiyatina-3-gozalti-967447.html": 1797928247.3214903,
 "https://www.trthaber.com/haber/turkiye/ankarada-ilac-kacakciligi-operasyonu-3-supheli-hakkinda-adli-islem-baslatildi-967411.html": 1797917443.3017192,
+"https://www.trthaber.com/haber/turkiye/ankarada-uyusturucu-operasyonu-4-gozalti-967783.html": 1798121444.1368122,
 "https://www.trthaber.com/haber/turkiye/antalyada-kamyonla-servis-minibusu-carpisti-3-yarali-967461.html": 1797931409.8725407,
 "https://www.trthaber.com/haber/turkiye/ardahan-buz-kesti-sicaklik-eksi-30-dereceye-dustu-967305.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/artvinde-otel-insaatinda-iskele-coktu-2-olu-967769.html": 1798113033.6418743,
@@ -4352,7 +4355,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 124,
+"sayi": 126,
 "tarih": "2026-12-24"
 },
 "hatalar": {

@@ -2,115 +2,6 @@
 "basliklar": [
 [
 [
-"altin",
-"erise",
-"giday",
-"halk",
-"husil",
-"ilaca",
-"kusat",
-"suya",
-"taiz",
-"yemen"
-],
-1798020054.9559588
-],
-[
-[
-"basba",
-"dan",
-"deste",
-"fitne",
-"hizbu",
-"lubna",
-"prote",
-"selam",
-"uyari"
-],
-1798020632.0114346
-],
-[
-[
-"ailel",
-"edile",
-"hayat",
-"kalma",
-"kusat",
-"mucad",
-"sonuc",
-"taiz",
-"veriy",
-"yemen",
-"yerle"
-],
-1798020632.0114346
-],
-[
-[
-"cadir",
-"evini",
-"gazze",
-"israi",
-"isted",
-"kadin",
-"kaybe",
-"sadec",
-"saldi"
-],
-1798020632.0114346
-],
-[
-[
-"cadir",
-"camil",
-"edilm",
-"filis",
-"gazze",
-"imar",
-"istiy",
-"saf",
-"soyki",
-"tutan",
-"yilin"
-],
-1798020632.0114346
-],
-[
-[
-"baris",
-"cumhu",
-"erdog",
-"mucad",
-"turki",
-"veriy"
-],
-1798020632.0114346
-],
-[
-[
-"dayan",
-"duzen",
-"festi",
-"gazze",
-"italy",
-"ulusl"
-],
-1798020632.0114346
-],
-[
-[
-"hakka",
-"ihale",
-"ilde",
-"merke",
-"opera",
-"rusve",
-"yolsu"
-],
-1798020632.0114346
-],
-[
-[
 "cumhu",
 "degil",
 "erdog",
@@ -1610,6 +1501,21 @@
 "varli"
 ],
 1798105855.6281538
+],
+[
+[
+"abd",
+"cagri",
+"eisen",
+"gazze",
+"hasta",
+"kaldi",
+"senat",
+"tahli",
+"yasag",
+"yonel"
+],
+1798107051.007287
 ]
 ],
 "gorulen": {
@@ -2108,6 +2014,7 @@
 "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyesi-filistinin-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-/4169338": 1798095657.8554194,
 "https://www.aa.com.tr/tr/dunya/abdli-senator-sanders-israile-2-8-milyar-dolarlik-silah-satisini-engellemek-icin-calisacagini-belirtti/4169423": 1798098634.869824,
 "https://www.aa.com.tr/tr/dunya/abdli-senatorden-ulkesinin-kubaya-olasi-operasyonunun-uzun-soluklu-isgale-donusebilecegi-uyarisi/4167087": 1797933034.638701,
+"https://www.aa.com.tr/tr/dunya/abdli-senatorlerden-eisenkota-gazzeli-hastalarin-tahliyesine-yonelik-yasagi-kaldirma-cagrisi/4169747": 1798107051.007287,
 "https://www.aa.com.tr/tr/dunya/abdnin-bae-buyukelciliginden-orta-dogudaki-vatandaslarina-guvenlik-uyarisi/4169052": 1798048234.2407446,
 "https://www.aa.com.tr/tr/dunya/abdnin-bazi-eyaletlerinde-siddetli-kar-ve-yagmur-etkili-oluyor/4169449": 1798099254.461388,
 "https://www.aa.com.tr/tr/dunya/abdnin-bm-daimi-temsilcisi-waltz-irani-bolgeyi-onlarca-yildir-etkisi-altina-alan-kansere-benzetti/4166105": 1797863037.5988955,
@@ -2385,6 +2292,7 @@
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir/4167065": 1797934250.5227268,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-sanayisinin-gelecegini-baskalarinin-alacagi-kararlara-teslim-etmeyecektir/4169064": 1798049451.9215274,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiyede-elektrikli-arac-donusumunu-hizlandiracagiz/4169003": 1798046433.7136445,
+"https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiyenin-otomotiv-sektorunun-made-in-euya-hazir-oldugunu-bildirdi/4169702": 1798107051.007287,
 "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek/4167221": 1797939046.9772284,
 "https://www.aa.com.tr/tr/ekonomi/bakan-uraloglu-kalkinma-yolu-projesi-mutabakat-zaptini-irak-ulastirma-bakani-veheb-selman-muhammed-ile-imzaladik/4169401": 1798097446.5590692,
 "https://www.aa.com.tr/tr/ekonomi/balikci-gemilerindeki-bagisi-yenileme-calismalari-yil-sonunda-bitiyor/4169595": 1798102234.8315496,
@@ -2902,6 +2810,7 @@
 "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568": 1798104032.7857292,
 "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation": 1798085435.2270586,
 "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children": 1798095035.8122478,
+"https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us": 1798107051.007287,
 "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling": 1798098037.806075,
 "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row": 1798098037.806075,
 "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead": 1798071036.3490443,
@@ -4013,6 +3922,7 @@
 "https://www.trthaber.com/haber/gundem/yok-uyeliklerine-4-yeni-isim-secildi-967545.html": 1797973834.1930344,
 "https://www.trthaber.com/haber/kultur-sanat/abdde-muzayedeye-cikarilan-iznik-cinileri-ana-vatanina-donuyor-967628.html": 1798023659.8423154,
 "https://www.trthaber.com/haber/kultur-sanat/cumhurbaskanligi-millet-kutuphanesi-dunya-siralamasinda-ucuncu-oldu-967318.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/kultur-sanat/eski-istanbul-sokaklarina-dijital-yolculuk-967744.html": 1798107051.007287,
 "https://www.trthaber.com/haber/kultur-sanat/trt-dinle-2-milyon-indirmeyi-asti-967511.html": 1797950432.6950903,
 "https://www.trthaber.com/haber/kultur-sanat/turk-diplomasi-tarihi-sergisi-millet-kutuphenesinde-acildi-967583.html": 1798010435.3184056,
 "https://www.trthaber.com/haber/saglik/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi-967334.html": 1797852121.7623222,
@@ -4133,7 +4043,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 77,
+"sayi": 78,
 "tarih": "2026-12-24"
 },
 "hatalar": {

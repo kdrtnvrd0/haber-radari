@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"atand",
-"baska",
-"israi",
-"komis",
-"lider",
-"liste",
-"mecli",
-"nin",
-"ortak",
-"sagli",
-"tiybi"
-],
-1798057234.8387845
-],
-[
-[
 "atesk",
 "daki",
 "deger",
@@ -1543,6 +1527,23 @@
 "mucad"
 ],
 1798143634.825809
+],
+[
+[
+"200",
+"abd",
+"divan",
+"dolar",
+"fazla",
+"iran",
+"irana",
+"mahku",
+"milyo",
+"odeme",
+"tahki",
+"tazmi"
+],
+1798144245.6086993
 ]
 ],
 "gorulen": {
@@ -1958,6 +1959,7 @@
 "https://dogruhaber.com.tr/turkiyede-2026da-en-fazla-siparis-alan-yemegi-aciklandi-ilk-10da-uc-durum-yer-aldi": 1797943843.2980654,
 "https://dogruhaber.com.tr/turkiyede-hava-yeniden-soguyor-meteoroloji-ve-akomdan-pes-pese-uyarilar-saganak-firtina-ve-kar-geliyor": 1798002056.7556908,
 "https://dogruhaber.com.tr/turkiyeden-afganistana-yardim-malzemesi-tasiyacak-tren-yola-cikiyor": 1797874249.8951633,
+"https://dogruhaber.com.tr/turkiyeden-pakistandaki-saldiriya-kinama-4": 1798144245.6086993,
 "https://dogruhaber.com.tr/turkiyeden-peruya-taziye-mesaji": 1798059674.0141664,
 "https://dogruhaber.com.tr/turkiyenin-11-aylik-makine-ihracati-yukseldi": 1797849256.0348988,
 "https://dogruhaber.com.tr/turkiyenin-nufusu-alarm-veriyor-bakan-goktas-acikladi-2100-yili-icin-25-milyonluk-kritik-senaryo": 1798008653.333086,
@@ -2665,6 +2667,7 @@
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-uygulamalara-secmenin-profillendigi-belirtildi/4167232": 1797939633.9931114,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-supheli-gozaltina-alindi/4166721": 1797919834.4029703,
 "https://www.aa.com.tr/tr/gundem/iran-ordusu-hurmuz-bogazinda-deniz-mayinlarina-carpan-4-petrol-tankeri-alev-aldi-/4169310": 1798091437.1534634,
+"https://www.aa.com.tr/tr/gundem/isim-benzerligi-nedeniyle-bulgaristanda-3-ay-tutuklu-kalan-gurbetci-turkiyeye-getirildi/4170438": 1798144245.6086993,
 "https://www.aa.com.tr/tr/gundem/ispartada-yilki-atlari-kis-aylarinda-suruler-halinde-goruntulendi/4168736": 1798032648.0390012,
 "https://www.aa.com.tr/tr/gundem/istanbulda-kasim-ayinda-yagislar-onceki-yila-gore-yuzde-136-artti/4166896": 1797927632.9457364,
 "https://www.aa.com.tr/tr/gundem/istanbulda-kasimda-ortalama-sicaklik-gecen-yila-gore-yaklasik-yuzde-16-azaldi/4169561": 1798101047.588521,
@@ -3994,6 +3997,7 @@
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-oldu-967390.html": 1797907235.3573947,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi-967378.html": 1797885553.869869,
 "https://www.trthaber.com/haber/dunya/iran-irakta-3-vatandasinin-oldugu-saldiridan-abdyi-sorumlu-tuttu-967469.html": 1797937830.8939507,
+"https://www.trthaber.com/haber/dunya/iran-iran-abd-tahkim-divani-abdyi-200-milyon-dolardan-fazla-tazminat-odemeye-mahkum-etti-967809.html": 1798144245.6086993,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-abdye-ait-mq-1-tipi-iha-dusuruldu-967437.html": 1797925232.9645345,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-deniz-mayinlarina-carpan-4-petrol-tankeri-alev-aldi-967715.html": 1798092635.1696699,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemide-mayina-carpma-sonucu-patlama-meydana-geldi-967661.html": 1798036836.6405904,
@@ -4417,7 +4421,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 176,
+"sayi": 177,
 "tarih": "2026-12-24"
 },
 "hatalar": {

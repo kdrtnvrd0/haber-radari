@@ -2,35 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"devri",
-"irak",
-"muhaf",
-"ndan",
-"nin",
-"sert",
-"suika",
-"taki",
-"tepki"
-],
-1798011650.5234988
-],
-[
-[
-"bogaz",
-"carpa",
-"hurmu",
-"iran",
-"mayin",
-"nda",
-"patla",
-"petro",
-"tanke"
-],
-1798011898.759969
-],
-[
-[
 "actig",
 "asiri",
 "avust",
@@ -1600,6 +1571,22 @@
 "yoksu"
 ],
 1798098037.806075
+],
+[
+[
+"altma",
+"basin",
+"ceo",
+"edece",
+"ilk",
+"israi",
+"kapsa",
+"kez",
+"ocakt",
+"opena",
+"ziyar"
+],
+1798098322.4600646
 ]
 ],
 "gorulen": {
@@ -1698,6 +1685,7 @@
 "https://dogruhaber.com.tr/bakan-kurumdan-vandaki-depremler-sonrasi-hasar-tespit-aciklamasi": 1797863037.5988955,
 "https://dogruhaber.com.tr/bakan-tekin-bircok-ulke-tarafindan-yakindan-takip-edilen-bir-ulke-haline-geldik": 1798034473.0519593,
 "https://dogruhaber.com.tr/bakan-uraloglu-5g-abone-sayisi-48-milyona-ulasti": 1798019435.118395,
+"https://dogruhaber.com.tr/bakan-uraloglu-duyurdu-irak-ile-kalkinma-yolu-projesi-mutabakat-zapti-imzalandi": 1798098322.4600646,
 "https://dogruhaber.com.tr/bakan-uraloglundan-3-sehre-mujde-iki-havalimani-daha-yapiliyor": 1797916233.6754105,
 "https://dogruhaber.com.tr/bakanligin-denetim-aciklamasi-icin-gec-kalindi": 1798028188.5322776,
 "https://dogruhaber.com.tr/bakanlik-8-bin-939-surekli-isci-alacak-basvurular-basladi": 1797913607.9556866,
@@ -1716,6 +1704,7 @@
 "https://dogruhaber.com.tr/bizim-icin-buyuk-ikramiye-allah-rizasini-kazanmaktir": 1798015231.838123,
 "https://dogruhaber.com.tr/bmye-gore-2027de-yemende-yerinden-edilenlerin-sayisi-800-bini-asabilir": 1798030235.8241649,
 "https://dogruhaber.com.tr/brent-petrolun-varili-9050-dolara-geriledi": 1798011898.759969,
+"https://dogruhaber.com.tr/brent-petrolun-varili-ne-kadar-27": 1798098322.4600646,
 "https://dogruhaber.com.tr/cadirlarda-namaz-kilan-gazzeliler-camilerine-kavusmak-istiyor": 1798031433.311632,
 "https://dogruhaber.com.tr/camasir-makinesinin-gostergesindeki-kalan-son-1-dakika-neden-uzayip-gidiyor": 1797945634.816649,
 "https://dogruhaber.com.tr/cay-nedeniyle-cikan-tartismada-bir-kisiyi-olduren-zanli-tutuklandi": 1797849256.0348988,
@@ -2193,6 +2182,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-turkiye-ile-iliskilerin-yeniden-ele-alinmasi-gerektigini-soyledi/4168160": 1798014652.8220947,
 "https://www.aa.com.tr/tr/dunya/israil-basini-fransa-ve-israil-irana-karsi-ortak-gorev-gucu-kurulmasi-konusunda-mutabik-kaldi/4165811": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/israil-basini-genelkurmay-baskani-netanyahunun-irana-saldiri-hazirligi-talimatina-karsi-cikti-/4166777": 1797924032.8867896,
+"https://www.aa.com.tr/tr/dunya/israil-basini-openai-ceosu-altman-ocakta-is-ziyareti-kapsaminda-ilk-kez-israili-ziyaret-edecek/4169422": 1798098322.4600646,
 "https://www.aa.com.tr/tr/dunya/israil-fasa-ilk-buyukelcisini-atadi/4165921": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/israil-genelkurmay-baskani-zamir-savas-henuz-sona-ermedi/4167186": 1797937260.6811373,
 "https://www.aa.com.tr/tr/dunya/israil-iki-haftada-bati-seriada-yaklasik-900-gozalti-ve-saha-sorgusu-gerceklestirdi/4168974": 1798042832.394164,
@@ -2394,6 +2384,7 @@
 "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-birlesik-krallik-arasindaki-stada-elektrikli-arac-ve-pil-kurallari-guncellendi/4166997": 1797930060.2870712,
 "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-gurcistan-ekonomik-isbirligini-bolgesel-firsatlarla-guclendiriyor/4168162": 1798015231.838123,
 "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-suudi-arabistan-savunma-sanayisinde-ortak-uretim-imkanlarini-ele-aldi/4167677": 1797960647.7866104,
+"https://www.aa.com.tr/tr/ekonomi/turkiyede-2025te-maddi-mallara-7-7-trilyon-liralik-yatirim-gerceklestirildi/4169432": 1798098322.4600646,
 "https://www.aa.com.tr/tr/ekonomi/turkiyede-gelir-dagilimi-rakamlari-aciklandi/4166808": 1797925232.9645345,
 "https://www.aa.com.tr/tr/ekonomi/turkiyeden-yilbasi-icin-15-milyon-dolarlik-cicek-ihracati/4166887": 1797927055.594863,
 "https://www.aa.com.tr/tr/ekonomi/turkiyenin-11-aylik-makine-ihracati-26-milyar-dolara-yukseldi/4165762": 1797849256.0348988,
@@ -3980,7 +3971,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 47,
+"sayi": 48,
 "tarih": "2026-12-24"
 },
 "hatalar": {

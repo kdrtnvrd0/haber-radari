@@ -1643,6 +1643,22 @@
 "tehdi"
 ],
 1798117835.1651382
+],
+[
+[
+"ele",
+"gecir",
+"kisin",
+"kurul",
+"milyo",
+"sagli",
+"saldi",
+"siber",
+"singa",
+"siste",
+"veril"
+],
+1798118445.96803
 ]
 ],
 "gorulen": {
@@ -1830,6 +1846,7 @@
 "https://dogruhaber.com.tr/gazzede-ateskese-ragmen-387-cocuk-sehit-oldu": 1798095035.8122478,
 "https://dogruhaber.com.tr/gazzeye-uluslararasi-guc-subat-ayinda-konuslandirilacak": 1798099254.461388,
 "https://dogruhaber.com.tr/gelir-dagiliminda-makas-en-zengin-kesimin-payi-476ya-cikti": 1797924032.8867896,
+"https://dogruhaber.com.tr/gida-denetimlerinde-2-milyar-370-milyon-lira-ceza-uygulandi": 1798118445.96803,
 "https://dogruhaber.com.tr/goruntuleri-yurekleri-daglamisti-gazzeli-emel-bebekten-sevindiren-haber": 1798017632.5325184,
 "https://dogruhaber.com.tr/gozu-donmus-gvirin-timsahli-hendek-plani-iptal-edildi": 1797855254.6407743,
 "https://dogruhaber.com.tr/guney-kore-gencleri-evlenmeye-tesvik-etmek-icin-nakit-yardimlarini-artiriyor": 1797955262.055694,
@@ -2383,6 +2400,7 @@
 "https://www.aa.com.tr/tr/dunya/rusyanin-altin-maden-rezervlerinin-bu-yil-518-2-ton-arttigi-aciklandi/4165766": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/sap-fransiz-yapay-zeka-sirketi-pigmenti-satin-almayi-planliyor/4167312": 1797943232.615264,
 "https://www.aa.com.tr/tr/dunya/siber-saldiriya-ugrayan-avusturyali-enerji-sirketi-kelagda-musteri-verileri-ele-gecirildi/4169104": 1798051834.5111709,
+"https://www.aa.com.tr/tr/dunya/singapurda-saglik-kurulusunun-sistemine-siber-saldirida-1-1-milyon-kisinin-verileri-ele-gecirildi/4170060": 1798118445.96803,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-hukumet-kurma-gorevi-akademisyen-soskice-verildi/4169139": 1798054831.7850833,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-20ye-yukseldi/4167172": 1797936653.9767356,
 "https://www.aa.com.tr/tr/dunya/soykirim-uzmani-israilin-gazzedeki-soykirimi-terorle-mucadele-soylemiyle-ortbas-etmeye-calistigini-yazdi/4169636": 1798104032.7857292,
@@ -3660,6 +3678,7 @@
 "https://www.milatgazetesi.com/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-para-kuleleri-detayi": 1797947436.773767,
 "https://www.milatgazetesi.com/imamoglu-cikar-amacli-suc-orgutu-davasinda-milyonluk-kamu-zarari": 1798006235.2471397,
 "https://www.milatgazetesi.com/imamoglu-davasi-mutalaasinda-beylikduzundeki-rusvet-eylemleri-anlatildi": 1797936032.156891,
+"https://www.milatgazetesi.com/imamoglu-davasinin-mutalaasinda-orgutun-sisli-belediyesindeki-yapilanmasi-anlatildi": 1798118445.96803,
 "https://www.milatgazetesi.com/imamoglu-hakkinda-istenilen-ceza-belli-oldu": 1797885052.7340677,
 "https://www.milatgazetesi.com/imamoglu-sorusturmasinda-yeni-operasyon-26-kisi-gozaltinda": 1797921063.1377728,
 "https://www.milatgazetesi.com/irakin-basra-aciklarindaki-petrol-tankeri-hedef-alindi": 1797930635.984535,
@@ -3721,6 +3740,7 @@
 "https://www.milatgazetesi.com/ozgur-ozel-ve-3-milletvekiline-ait-dokunulmazlik-dosyalari-mecliste": 1797952236.2741535,
 "https://www.milatgazetesi.com/pakistan-maden-saldirisinin-arkasinda-hindistan-ve-afganistan-var": 1797923455.923148,
 "https://www.milatgazetesi.com/palantirin-gazzedeki-rolunu-itiraf-etti-islami-tehdit-gordugumuz-icin-kurduk": 1798092635.1696699,
+"https://www.milatgazetesi.com/pezeskiyan-macron-ile-bolgesel-gelismeleri-gorustu": 1798118445.96803,
 "https://www.milatgazetesi.com/pitbull-dehsetinde-kopek-sahiplerine-hapis-cezasi": 1797927055.594863,
 "https://www.milatgazetesi.com/planli-alanlar-imar-yonetmeliginde-duzenlemeler-yapildi": 1798099837.136683,
 "https://www.milatgazetesi.com/polonyada-kovid-vakalarinda-artis": 1798041657.781509,
@@ -4309,7 +4329,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 117,
+"sayi": 118,
 "tarih": "2026-12-24"
 },
 "hatalar": {

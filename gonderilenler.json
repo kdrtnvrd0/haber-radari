@@ -1673,6 +1673,18 @@
 "oynad"
 ],
 1798119068.41631
+],
+[
+[
+"grip",
+"hafta",
+"hayat",
+"kaybe",
+"kovid",
+"neden",
+"yunan"
+],
+1798119468.2920187
 ]
 ],
 "gorulen": {
@@ -4051,6 +4063,7 @@
 "https://www.trthaber.com/haber/dunya/yapay-zeka-siber-saldirilari-korukluyor-kuresel-capta-rekor-artis-967400.html": 1797913847.1730719,
 "https://www.trthaber.com/haber/dunya/yapay-zekayla-artan-siber-saldirilar-avrupanin-guvenligini-tehdit-ediyor-967616.html": 1798018267.3301659,
 "https://www.trthaber.com/haber/dunya/yapay-zekayla-hiz-kazanan-siber-saldirilar-2026da-egitimden-istihbarata-bircok-alani-hedef-aldi-967600.html": 1798014033.1053135,
+"https://www.trthaber.com/haber/dunya/yunanistanda-bir-haftada-kovid-19-ve-grip-nedeniyle-33-kisi-hayatini-kaybetti-967778.html": 1798119468.2920187,
 "https://www.trthaber.com/haber/dunya/yunanistanda-muhalefet-israil-baglantili-dinleme-skandalinda-basbakan-micotakisi-sorumlu-tutuyor-967496.html": 1797945046.0015469,
 "https://www.trthaber.com/haber/dunya/yunanistanda-son-8-yilin-en-buyuk-grip-salgini-yasaniyor-967627.html": 1798023035.2562752,
 "https://www.trthaber.com/haber/dunya/zelenski-ukrayna-hava-saldirilari-altinda-967613.html": 1798017834.611294,
@@ -4300,6 +4313,7 @@
 "https://www.trthaber.com/haber/turkiye/istanbulun-yesil-istilacilari-ev-sahibi-oldu-967633.html": 1798027259.4053419,
 "https://www.trthaber.com/haber/turkiye/kayan-kamyonunu-durdurmak-isteyen-sofor-yasamini-yitirdi-967520.html": 1797958862.078425,
 "https://www.trthaber.com/haber/turkiye/kazada-parmaklarini-kaybeden-gence-ayagindan-parmak-nakli-yapildi-967519.html": 1797958234.0433946,
+"https://www.trthaber.com/haber/turkiye/kerem-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi-967779.html": 1798119468.2920187,
 "https://www.trthaber.com/haber/turkiye/kisisel-gelisim-ve-istihdam-saglayan-halk-egitim-merkezlerine-ilgi-yogun-967755.html": 1798102234.8315496,
 "https://www.trthaber.com/haber/turkiye/kisisel-verileri-panel-sistemiyle-ele-gecirdigi-belirlenen-20-supheli-yakalandi-967415.html": 1797920432.790096,
 "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-genel-mudurlugu-12-daimi-isci-alacak-967287.html": 1797849256.0348988,
@@ -4351,7 +4365,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 121,
+"sayi": 122,
 "tarih": "2026-12-24"
 },
 "hatalar": {

@@ -2,33 +2,6 @@
 "basliklar": [
 [
 [
-"bekli",
-"faiz",
-"genel",
-"iyile",
-"marji",
-"mudur",
-"net",
-"qnb",
-"surme",
-"tan",
-"turki"
-],
-1798027259.4053419
-],
-[
-[
-"cumhu",
-"erdog",
-"kisa",
-"suriy",
-"zaman",
-"ziyar"
-],
-1798027259.4053419
-],
-[
-[
 "degil",
 "gudum",
 "iliml",
@@ -1786,6 +1759,7 @@
 "https://dogruhaber.com.tr/avrasya-ekonomik-birliginde-ermenistan-dugumu": 1797966057.6454697,
 "https://dogruhaber.com.tr/avrupa-ulkesinde-vatandaslara-dikkat-ceken-cagri-yakit-depolarini-doldurun-nakit-para-bulundurun": 1798086036.1534574,
 "https://dogruhaber.com.tr/avrupada-dogal-gaz-fiyatlari-4-ayin-dibine-indi": 1798110055.6166348,
+"https://dogruhaber.com.tr/aydin-ve-denizlide-fahis-fiyat-denetimi-yapildi": 1798113671.4279258,
 "https://dogruhaber.com.tr/aymde-gorev-degisimi": 1797869451.4949608,
 "https://dogruhaber.com.tr/bakan-ciftci-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek": 1797966057.6454697,
 "https://dogruhaber.com.tr/bakan-ciftci-yurt-disina-kacanlar-adalet-onunde-hesap-verecek": 1798093232.2381406,
@@ -3051,6 +3025,7 @@
 "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government": 1798090048.5634007,
 "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment": 1798100434.001048,
 "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use": 1798079445.414625,
+"https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems": 1798113671.4279258,
 "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees": 1798075845.586045,
 "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile": 1798101633.6943614,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
@@ -3088,8 +3063,10 @@
 "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives": 1798036836.6405904,
 "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison": 1798035035.5367525,
 "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match": 1798054245.8615026,
+"https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status": 1798113671.4279258,
 "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith": 1798111847.5236268,
 "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international": 1797939046.9772284,
+"https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international": 1798113671.4279258,
 "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance": 1798100434.001048,
 "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback": 1797880248.8637545,
 "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict": 1797969654.346316,
@@ -3566,6 +3543,7 @@
 "https://www.milatgazetesi.com/ankarada-ilac-kacakciligi-operasyonu-3-supheli-hakkinda-adli-islem-baslatildi": 1797918035.5928068,
 "https://www.milatgazetesi.com/arac-sahipleri-dikkat-benzine-zam-geldi-3": 1798094437.838394,
 "https://www.milatgazetesi.com/arda-gulerden-ronaldoyu-geride-birakan-rekor": 1797849256.0348988,
+"https://www.milatgazetesi.com/artvinde-otel-insaatinda-iskele-coktu-2-olu": 1798113671.4279258,
 "https://www.milatgazetesi.com/asgari-ucret-aciklandi": 1797961835.047836,
 "https://www.milatgazetesi.com/asgari-ucret-firsatcilarina-siki-takip": 1798022435.237812,
 "https://www.milatgazetesi.com/asgari-ucretin-detaylari-belli-oldu": 1797972032.6123636,
@@ -3714,6 +3692,7 @@
 "https://www.milatgazetesi.com/maaslara-zam-gelmeden-eridi": 1797946250.485013,
 "https://www.milatgazetesi.com/mebin-yapay-zeka-uygulamalari-oecd-platformunda-ornek-gosterildi": 1797849256.0348988,
 "https://www.milatgazetesi.com/memur-zam-ve-tazminatlarinda-mevcut-duzenleme-surecek": 1798094437.838394,
+"https://www.milatgazetesi.com/merkez-bankasi-rezervleri-belli-oldu-23": 1798113671.4279258,
 "https://www.milatgazetesi.com/meteoroloji-acikladi-ankara-istanbul-ve-izmirde-kis-nasil-gececek": 1797929432.576498,
 "https://www.milatgazetesi.com/meteorolojiden-pes-pese-uyarilar-saganak-ve-firtina-geliyor": 1798008653.333086,
 "https://www.milatgazetesi.com/microsoft-ceosundan-yapay-zeka-uyarisi-her-yerde-acik-buluyor": 1797919255.9412968,
@@ -3857,6 +3836,7 @@
 "https://www.trthaber.com/haber/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi-967379.html": 1797886256.0392919,
 "https://www.trthaber.com/haber/dunya/bavulun-icinde-2-bin-yildan-daha-eski-antik-bir-iblis-basi-bulundu-967703.html": 1798084243.624776,
 "https://www.trthaber.com/haber/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu-967325.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi-967770.html": 1798113671.4279258,
 "https://www.trthaber.com/haber/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi-967486.html": 1797941858.3632174,
 "https://www.trthaber.com/haber/dunya/beyin-taramalari-otizmli-cocuklarin-ihtiyaclarinin-erken-yasta-belirlenmesine-yardimci-olabilir-967595.html": 1798015231.838123,
 "https://www.trthaber.com/haber/dunya/beyrut-limani-patlamasi-sorusturmasinda-eski-ordu-komutani-dahil-10-kisi-hakkinda-tutuklama-karari-967339.html": 1797855254.6407743,

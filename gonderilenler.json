@@ -2,36 +2,6 @@
 "basliklar": [
 [
 [
-"basba",
-"degis",
-"eisen",
-"hava",
-"iran",
-"israi",
-"mumku",
-"olmad",
-"saldi",
-"soyle",
-"yonet"
-],
-1798019435.118395
-],
-[
-[
-"altin",
-"artis",
-"asgar",
-"cevir",
-"firsa",
-"islet",
-"istey",
-"merce",
-"ucret"
-],
-1798019435.118395
-],
-[
-[
 "altin",
 "erise",
 "giday",
@@ -1610,6 +1580,36 @@
 "vurgu"
 ],
 1798105234.8040485
+],
+[
+[
+"acikl",
+"ardin",
+"asgar",
+"bakan",
+"denet",
+"ekipl",
+"surdu",
+"ticar",
+"ucret"
+],
+1798105855.6281538
+],
+[
+[
+"aldi",
+"askin",
+"barin",
+"cuzda",
+"dijit",
+"dolar",
+"israi",
+"karar",
+"koyma",
+"milyo",
+"varli"
+],
+1798105855.6281538
 ]
 ],
 "gorulen": {
@@ -1893,6 +1893,7 @@
 "https://dogruhaber.com.tr/litvanyadan-rusya-ve-belarus-vatandaslarina-kisitlama-karari": 1798053038.5806248,
 "https://dogruhaber.com.tr/lubnanda-eski-genelkurmay-baskani-ve-istihbarat-muduru-gozaltina-alindi": 1797849256.0348988,
 "https://dogruhaber.com.tr/macron-ve-avn-beyruttta-bir-araya-geldi": 1797958862.078425,
+"https://dogruhaber.com.tr/maduro-gitti-abdnin-golgesindeki-yonetim-kaldi": 1798105855.6281538,
 "https://dogruhaber.com.tr/madurodan-sonra-sirada-kubada-1": 1797934835.1377354,
 "https://dogruhaber.com.tr/mazlumder-gannusi-ve-tunuslu-muhaliflere-verilen-siyasi-cezalar-kabul-edilemez": 1798027259.4053419,
 "https://dogruhaber.com.tr/mazlumderden-tepki-verilen-siyasi-cezalar-kabul-edilemez": 1798035035.5367525,
@@ -2227,6 +2228,7 @@
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi/4166806": 1797925232.9645345,
 "https://www.aa.com.tr/tr/dunya/iranda-2026-yili-savas-liderlik-degisimi-hurmuz-bogazi-krizi-ve-ekonomik-sorunlarla-gecti/4169501": 1798100434.001048,
 "https://www.aa.com.tr/tr/dunya/ispanyol-aktor-javier-bardem-netanyahunun-insanliga-karsi-suclardan-yargilanmasi-cagrisinda-bulundu/4166576": 1797886860.4432766,
+"https://www.aa.com.tr/tr/dunya/israil-6-milyon-dolari-askin-varlik-barindiran-53-dijital-cuzdana-el-koyma-karari-aldi/4169706": 1798105855.6281538,
 "https://www.aa.com.tr/tr/dunya/israil-askerleri-isgal-altindaki-bati-seriaya-duzenledigi-baskinda-bir-cocugu-oldurdu/4167874": 1797976855.7607806,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-abd-baskani-trump-ile-gorusmek-uzere-floridaya-gitti/4166761": 1797922861.111707,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-hava-saldirilariyla-iranda-yonetim-degisikliginin-mumkun-olmadigini-soyledi/4168272": 1798019435.118395,
@@ -2448,6 +2450,7 @@
 "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-kuzey-makedonya-disisleri-ve-dis-ticaret-bakani-mucunski-ile-gorustu/4167200": 1797937830.8939507,
 "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolattan-balkan-ulkelerine-ortak-bir-ekonomik-gelecek-insa-etme-cagrisi/4167208": 1797938434.4548833,
 "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-11-ayda-1-4-milyonun-uzerinde-urun-denetledi/4168035": 1798010435.3184056,
+"https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-ekipleri-asgari-ucretin-aciklanmasinin-ardindan-denetimlerini-surduruyor/4169711": 1798105855.6281538,
 "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-ekipleri-yeni-asgari-ucretin-aciklanmasinin-ardindan-fiyat-denetimlerini-siklastirdi/4168202": 1798016456.714202,
 "https://www.aa.com.tr/tr/ekonomi/tim-baskani-gultepe-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4167351": 1797943843.2980654,
 "https://www.aa.com.tr/tr/ekonomi/tmb-baskani-erenden-abye-made-in-eu-duzenlemesine-iliskin-uyari/4168439": 1798023035.2562752,
@@ -3590,6 +3593,7 @@
 "https://www.milatgazetesi.com/turkiyenin-ilk-proton-tedavi-cihazi-2027de-hizmet-verecek": 1797849256.0348988,
 "https://www.milatgazetesi.com/turkiyenin-savunma-teknolojileri-saglik-alaninda-da-kullaniliyor": 1798016456.714202,
 "https://www.milatgazetesi.com/umraniyede-alisveris-merkezinde-yangin": 1798051233.437634,
+"https://www.milatgazetesi.com/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu": 1798105855.6281538,
 "https://www.milatgazetesi.com/usak-hashasi-tescillendi": 1797935446.2333694,
 "https://www.milatgazetesi.com/vali-gul-ayrintilari-acikladi-istanbulda-fiyatlara-ramazan-indirimi": 1798024720.6920927,
 "https://www.milatgazetesi.com/vanda-54-buyuklugunde-deprem-1": 1797859660.1964889,
@@ -4121,7 +4125,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 74,
+"sayi": 76,
 "tarih": "2026-12-24"
 },
 "hatalar": {

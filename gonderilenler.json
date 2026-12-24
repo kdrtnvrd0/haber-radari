@@ -1480,6 +1480,18 @@
 "yok"
 ],
 1798090048.5634007
+],
+[
+[
+"alma",
+"atama",
+"bazi",
+"gazet",
+"gorev",
+"karar",
+"resmi"
+],
+1798090834.1949246
 ]
 ],
 "gorulen": {
@@ -2299,6 +2311,7 @@
 "https://www.aa.com.tr/tr/gundem/bakan-uraloglu-antalyada-acilisi-yapilan-kavsaklarla-1-milyar-880-milyon-lira-tasarruf-edecegiz/4167196": 1797937830.8939507,
 "https://www.aa.com.tr/tr/gundem/bakan-uraloglu-havaciligi-turkiyenin-stratejik-unsurlarindan-biri-olarak-goruyoruz/4167327": 1797948635.5036683,
 "https://www.aa.com.tr/tr/gundem/bakan-uraloglu-kalkinma-yolu-projesinde-calismalara-gelecek-yilin-ilk-aylarinda-baslamayi-hedefliyoruz/4168898": 1798042234.737374,
+"https://www.aa.com.tr/tr/gundem/bazi-atama-ve-gorevden-alma-kararlari-resmi-gazetede/4169307": 1798090834.1949246,
 "https://www.aa.com.tr/tr/gundem/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak/4167868": 1797977452.2388468,
 "https://www.aa.com.tr/tr/gundem/besiktasta-ust-gecidin-merdiveni-coktu/4166819": 1797926470.778462,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4166067": 1797870647.559329,
@@ -2847,6 +2860,7 @@
 "https://www.haksozhaber.net/hint-zulmune-karsi-asiye-andrabi-ile-dayanisma-cagrisi-1252254h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/hizbullah-milletvekili-musavi-hukumet-karsiti-gosterilerin-artarak-surecegini-soyledi-1252498h.htm": 1798087831.6089854,
 "https://www.haksozhaber.net/icisleri-bakani-ciftci-yeni-nesil-suc-cetelerinin-finans-kaynaklarini-kurutacagiz-1252310h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/ilham-degil-isyan-1252507yy.htm": 1798090834.1949246,
 "https://www.haksozhaber.net/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-kamu-zararlari-aktarildi-1252469h.htm": 1798015834.9175167,
 "https://www.haksozhaber.net/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-semasi-cikarildi-1252402h.htm": 1797926470.778462,
 "https://www.haksozhaber.net/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-yeni-gozalti-1252401h.htm": 1797925833.7126124,
@@ -3766,7 +3780,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 24,
+"sayi": 25,
 "tarih": "2026-12-24"
 },
 "hatalar": {

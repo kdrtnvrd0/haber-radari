@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"basba",
-"irak",
-"izin",
-"komsu",
-"kulla",
-"saldi",
-"topra",
-"ulkel",
-"verme",
-"yonel"
-],
-1798054831.7850833
-],
-[
-[
 "ciftc",
 "evler",
 "filis",
@@ -1531,6 +1516,18 @@
 "yardi"
 ],
 1798140660.9372349
+],
+[
+[
+"duzen",
+"geril",
+"hava",
+"saldi",
+"sinir",
+"turki",
+"yakin"
+],
+1798141233.9460392
 ]
 ],
 "gorulen": {
@@ -1938,6 +1935,7 @@
 "https://dogruhaber.com.tr/turkiye-ile-gurcistan-gumruk-gecisleri-icin-yeni-imza-atti-iste-ayrintilar": 1798008653.333086,
 "https://dogruhaber.com.tr/turkiye-ile-ozbekistan-arasinda-83-maddelik-yeni-anlasma-imzalandi": 1798120857.0446966,
 "https://dogruhaber.com.tr/turkiye-saglik-vadisi-icin-kritik-karar-ankara-kizilcahamam-secildi": 1798092635.1696699,
+"https://dogruhaber.com.tr/turkiye-sinirinin-yakininda-gerilim-hava-saldirisi-duzenlendi": 1798141233.9460392,
 "https://dogruhaber.com.tr/turkiyede-2026da-en-fazla-siparis-alan-yemegi-aciklandi-ilk-10da-uc-durum-yer-aldi": 1797943843.2980654,
 "https://dogruhaber.com.tr/turkiyede-hava-yeniden-soguyor-meteoroloji-ve-akomdan-pes-pese-uyarilar-saganak-firtina-ve-kar-geliyor": 1798002056.7556908,
 "https://dogruhaber.com.tr/turkiyeden-afganistana-yardim-malzemesi-tasiyacak-tren-yola-cikiyor": 1797874249.8951633,
@@ -2089,6 +2087,7 @@
 "https://www.aa.com.tr/tr/dunya/abdden-ukraynaya-guvenlik-garantisi-icin-avrupa-ile-rusyanin-anlasmasi-sarti/4167043": 1797931249.7324204,
 "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyelerinden-trump-yonetimine-suriyede-yatirima-izin-verilmesi-cagrisi/4169330": 1798093849.4315624,
 "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyesi-filistinin-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-/4169338": 1798095657.8554194,
+"https://www.aa.com.tr/tr/dunya/abdli-kongre-uyesi-greenden-sinirlari-muzakere-edilecek-sekilde-filistin-devletinin-taninmasi-cagrisi/4170406": 1798141233.9460392,
 "https://www.aa.com.tr/tr/dunya/abdli-senator-sanders-israile-2-8-milyar-dolarlik-silah-satisini-engellemek-icin-calisacagini-belirtti/4169423": 1798098634.869824,
 "https://www.aa.com.tr/tr/dunya/abdli-senatorden-ulkesinin-kubaya-olasi-operasyonunun-uzun-soluklu-isgale-donusebilecegi-uyarisi/4167087": 1797933034.638701,
 "https://www.aa.com.tr/tr/dunya/abdli-senatorlerden-eisenkota-gazzeli-hastalarin-tahliyesine-yonelik-yasagi-kaldirma-cagrisi/4169747": 1798107051.007287,
@@ -4160,6 +4159,7 @@
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-beyanlarin-fiili-karsiligini-titizlikle-takip-edecegiz-967643.html": 1798029634.6804953,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek-967525.html": 1797965434.8627446,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-terorun-tasfiyesi-icin-kararlilikla-calismaya-devam-edecegiz-967771.html": 1798114233.323106,
+"https://www.trthaber.com/haber/gundem/bakan-ciftci-vanin-muradiye-ilcesine-230-yasam-konteyneri-sevk-edildi-967806.html": 1798141233.9460392,
 "https://www.trthaber.com/haber/gundem/bakan-ciftciden-suc-orgutu-elebasi-camgozun-turkiyeye-iadesine-iliskin-tesekkur-mesaji-967745.html": 1798100434.001048,
 "https://www.trthaber.com/haber/gundem/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti-967671.html": 1798047044.6428614,
 "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-algoritmalarin-insafina-birakmayacagiz-967657.html": 1798035035.5367525,
@@ -4384,7 +4384,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 170,
+"sayi": 171,
 "tarih": "2026-12-24"
 },
 "hatalar": {

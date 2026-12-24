@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"adayi",
-"banka",
-"basba",
-"baska",
-"eski",
-"merke",
-"secil",
-"sirbi"
-],
-1798032648.0390012
-],
-[
-[
 "283",
 "anild",
 "ankar",
@@ -1659,6 +1646,33 @@
 "veril"
 ],
 1798118445.96803
+],
+[
+[
+"abd",
+"adels",
+"bakan",
+"esini",
+"hegse",
+"ilisk",
+"israi",
+"milya",
+"savun",
+"tepki"
+],
+1798119068.41631
+],
+[
+[
+"aktur",
+"cocuk",
+"fener",
+"futbo",
+"gazze",
+"misir",
+"oynad"
+],
+1798119068.41631
 ]
 ],
 "gorulen": {
@@ -1794,6 +1808,7 @@
 "https://dogruhaber.com.tr/cinde-olumcul-mers-virusu-alarmi": 1797962454.9559941,
 "https://dogruhaber.com.tr/cinden-japon-sirketlere-yaptirim-karari": 1798039850.8860526,
 "https://dogruhaber.com.tr/cukurova-belediyesine-yolsuzluk-sorusturmasinda-sicak-gelisme": 1797883844.8223848,
+"https://dogruhaber.com.tr/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-4": 1798119068.41631,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-darbe-anayasasindan-kurtulmak-rustunu-ispat-sinavidir": 1797863037.5988955,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-bir-metin-olmali": 1797890452.868014,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogandan-avrupaya-made-in-eu-uyarisi": 1797872461.8430467,
@@ -2161,6 +2176,7 @@
 "https://www.aa.com.tr/tr/dunya/abd-ordusu-kuba-civarinda-askeri-tatbikat-yapti/4166974": 1797929432.576498,
 "https://www.aa.com.tr/tr/dunya/abd-ordusunu-hedef-alan-iran-ihalarinda-nvidia-ciplerinin-kullanildigi-iddia-edildi/4168014": 1798009833.514458,
 "https://www.aa.com.tr/tr/dunya/abd-rusya-ve-cinin-etkili-oldugu-orta-asyada-ekonomik-varligini-guclendirmeyi-hedefliyor/4165628": 1797849256.0348988,
+"https://www.aa.com.tr/tr/dunya/abd-savunma-bakani-hegseth-esinin-israilli-milyarder-adelson-ile-iliskilendirilmesine-tepkili/4170043": 1798119068.41631,
 "https://www.aa.com.tr/tr/dunya/abd-savunma-bakani-senatoda-iran-konusunda-ifade-vermeye-cagrildi/4167556": 1797952834.2365382,
 "https://www.aa.com.tr/tr/dunya/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661": 1797899446.313675,
 "https://www.aa.com.tr/tr/dunya/abdde-binlerce-hemsire-yapay-zeka-kullanimina-karsi-greve-gitti/4169424": 1798098037.806075,
@@ -2830,6 +2846,7 @@
 "https://www.aa.com.tr/tr/spor/fenerbahce-kulubu-turk-futbolunda-koklu-reform-yapilmasi-cagrisinda-bulundu/4169865": 1798110633.6570706,
 "https://www.aa.com.tr/tr/spor/fenerbahce-kupada-farka-gitti/4167800": 1797969654.346316,
 "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-deplasmanda-besiktas-fuzulu-90-71-yendi/4167784": 1797967236.3568242,
+"https://www.aa.com.tr/tr/spor/fenerbahceli-futbolcu-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi/4170066": 1798119068.41631,
 "https://www.aa.com.tr/tr/spor/fibanin-2027-hall-of-fame-listesi-belli-oldu/4166382": 1797872461.8430467,
 "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoringde-basantrenor-frederic-dusart-ile-yollar-ayrildi/4168447": 1798029634.6804953,
 "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoringin-basantrenorluk-gorevine-ekrem-memnun-getirildi/4168771": 1798033836.4001095,
@@ -3168,6 +3185,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance": 1798114233.323106,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill": 1798096235.6873884,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria": 1798101633.6943614,
+"https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town": 1798119068.41631,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february": 1798110055.6166348,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan": 1798103431.9171627,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law": 1798085435.2270586,
@@ -3440,6 +3458,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-set-explosives-southern-lebanon": 1798044636.0720787,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-government-approves-framework-establishing-ultra-orthodox-army": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-kills-child-during-raid-tubas": 1797972032.6123636,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-rabbi-proposes-horrific-massacre-french-people-drive-islam-out": 1798119068.41631,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-shells-hit-un-warehouse-gaza-killing-three": 1797855254.6407743,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-kill-two-palestinians-khan-younis-rafah": 1798053651.6887627,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-tanks-advance-area-deir-al-balah-containing-displaced": 1797849256.0348988,
@@ -3772,6 +3791,7 @@
 "https://www.milatgazetesi.com/turkiye-kasim-ayinda-114-meteorolojik-afetle-karsi-karsiya-kaldi": 1798106454.1274478,
 "https://www.milatgazetesi.com/turkiyede-5g-abone-sayisi-nufusun-yarisini-asti": 1798016456.714202,
 "https://www.milatgazetesi.com/turkiyede-nufusun-225i-genclerden-olusuyor": 1797926470.778462,
+"https://www.milatgazetesi.com/turkiyede-salgin-var-mi-saglik-bakanligindan-ilk-aciklama": 1798119068.41631,
 "https://www.milatgazetesi.com/turkiyeden-husilerin-saldirilarina-tepki": 1797935446.2333694,
 "https://www.milatgazetesi.com/turkiyeden-peruya-taziye-mesaji": 1798059674.0141664,
 "https://www.milatgazetesi.com/turkiyeden-sudana-bassagligi-mesaji": 1797973254.9504426,
@@ -4037,6 +4057,7 @@
 "https://www.trthaber.com/haber/dunya/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-967551.html": 1797983432.248684,
 "https://www.trthaber.com/haber/egitim/1-donem-2-ortak-yazili-sinav-tarihleri-belli-oldu-967501.html": 1797947436.773767,
 "https://www.trthaber.com/haber/egitim/bakan-tekin-bize-ornek-gosterilen-ulkeler-simdi-bizden-randevu-istiyor-967655.html": 1798033836.4001095,
+"https://www.trthaber.com/haber/egitim/dinlemeizleme-ve-konusma-sinavlarina-yonelik-uygulama-kilavuzlari-yayimlandi-967777.html": 1798119068.41631,
 "https://www.trthaber.com/haber/egitim/mebden-ozel-egitim-ihtiyaci-olan-bireylere-erken-telafi-egitimi-duzenlemesi-967623.html": 1798022435.237812,
 "https://www.trthaber.com/haber/egitim/mebin-maarif-modeline-uygun-hazirladigi-calisma-kitaplari-ebada-967473.html": 1797935446.2333694,
 "https://www.trthaber.com/haber/egitim/mebin-platformu-dilim-ile-yabanci-dil-ogrenimi-kolaylasiyor-967621.html": 1798021254.4770062,
@@ -4091,6 +4112,7 @@
 "https://www.trthaber.com/haber/ekonomi/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-967386.html": 1797897035.4211862,
 "https://www.trthaber.com/haber/ekonomi/serbest-bolgelerden-yilin-11-ayinda-12-milyar-dolarlik-ihracat-967288.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/taksi-isletmecilerinin-kdv-orani-yuzde-15-oldu-967714.html": 1798092635.1696699,
+"https://www.trthaber.com/haber/ekonomi/tanap-1811-kilometrelik-dogal-gaz-boru-hattinin-dijital-ikizini-olusturdu-967776.html": 1798119068.41631,
 "https://www.trthaber.com/haber/ekonomi/tcdd-isletmesi-genel-mudurlugu-77-isci-alacak-967329.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/tmsf-bir-sirketi-satisa-cikardi-967292.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yeni-sezonun-ilk-seferine-cikiyor-967277.html": 1797849256.0348988,
@@ -4329,7 +4351,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 118,
+"sayi": 121,
 "tarih": "2026-12-24"
 },
 "hatalar": {

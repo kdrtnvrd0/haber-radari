@@ -2,56 +2,6 @@
 "basliklar": [
 [
 [
-"baska",
-"fener",
-"goktu",
-"gorev",
-"istif",
-"vekil"
-],
-1798030235.8241649
-],
-[
-[
-"guzel",
-"influ",
-"israi",
-"larla",
-"medya",
-"siyon",
-"somur",
-"sosya",
-"uzeri"
-],
-1798030235.8241649
-],
-[
-[
-"2027",
-"800",
-"asabi",
-"bini",
-"edile",
-"gore",
-"sayis",
-"yemen",
-"yerin"
-],
-1798030235.8241649
-],
-[
-[
-"cikan",
-"hayat",
-"huzur",
-"italy",
-"kaybe",
-"yangi"
-],
-1798030235.8241649
-],
-[
-[
 "cadir",
 "camil",
 "gazze",
@@ -1666,6 +1616,32 @@
 "yuzde"
 ],
 1798114233.323106
+],
+[
+[
+"bakan",
+"bilis",
+"frans",
+"icisl",
+"saldi",
+"siber",
+"siste",
+"ugrad"
+],
+1798117259.029678
+],
+[
+[
+"cift",
+"evli",
+"han",
+"israi",
+"saldi",
+"sehit",
+"siyon",
+"yunus"
+],
+1798117259.029678
 ]
 ],
 "gorulen": {
@@ -2141,6 +2117,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/teknoloji-milyarderleri-kuresel-istikrarsizlik-ortaminda-kiyamet-siginaklarina-yoneliyor/4168125": 1798013433.4054615,
 "https://www.aa.com.tr/tr/bilim-teknoloji/tiktok-turkiye-etkisi-ekonomik-ve-sosyal-etki-raporu-yayimlandi/4167130": 1797936032.156891,
 "https://www.aa.com.tr/tr/bilim-teknoloji/turk-savunma-sanayisinin-teknoloji-birikimi-hayat-kurtaran-urunlere-donusuyor/4168138": 1798015231.838123,
+"https://www.aa.com.tr/tr/bilim-teknoloji/turkiyenin-ilk-bilgisayari-ibm-650-samsunda-sergileniyor/4170027": 1798117259.029678,
 "https://www.aa.com.tr/tr/bilim-teknoloji/uzmanlar-yapay-zekanin-yayginlasmasiyla-sinav-sistemlerinde-reform-oneriyor/4168168": 1798014652.8220947,
 "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ajanlari-kendi-aralarinda-sosyallesiyor-birbirlerini-ise-aliyor-ve-para-ariyor/4169504": 1798100434.001048,
 "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor/4166836": 1797925556.355242,
@@ -2249,6 +2226,7 @@
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-duzenledikleri-saldirilarla-4-filistinliyi-yaraladi/4167220": 1797939046.9772284,
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-el-halilde-ciftcilere-ve-evlere-saldirdi-/4169161": 1798056054.3837926,
 "https://www.aa.com.tr/tr/dunya/fransa-cumhurbaskani-macron-beyrutta-lubnanli-mevkidasi-avn-ile-bir-araya-geldi/4167337": 1797946703.2497122,
+"https://www.aa.com.tr/tr/dunya/fransa-da-icisleri-bakanliginin-bilisim-sistemi-siber-saldiriya-ugradi/4170006": 1798117259.029678,
 "https://www.aa.com.tr/tr/dunya/fransa-disisleri-bakani-barrot-onceligimiz-ukrayna-hava-sahasini-korumak/4168441": 1798023035.2562752,
 "https://www.aa.com.tr/tr/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-11-ve-25-nisan-olarak-belirlendi/4168940": 1798041035.1884303,
 "https://www.aa.com.tr/tr/dunya/fransada-hayat-pahaliligina-karsi-gosterilerde-448-kisi-gozaltina-alindi/4113752": 1797937830.8939507,
@@ -2272,6 +2250,7 @@
 "https://www.aa.com.tr/tr/dunya/hizbullahtan-lubnandaki-hukumet-karsiti-gosterilerine-noel-arasi/4169491": 1798099837.136683,
 "https://www.aa.com.tr/tr/dunya/hollanda-abdnin-match-yasasinin-uygulanmasina-ab-ortaklariyla-karsi-cikacak/4166728": 1797921063.1377728,
 "https://www.aa.com.tr/tr/dunya/hollandada-inanclilarin-orani-azalirken-kilise-ve-camiye-duzenli-gidenlerinki-artti/4169869": 1798111231.7148974,
+"https://www.aa.com.tr/tr/dunya/hollandada-metanin-akilli-gozlugunun-satisi-yasaklandi/4170014": 1798117259.029678,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-dogusunda-saudi-aramcoya-ait-shedgum-gaz-tesisini-hedef-aldik/4169746": 1798108246.0421107,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-28-sivil-hayatini-kaybetti/4166546": 1797885052.7340677,
 "https://www.aa.com.tr/tr/dunya/husiler-yemende-kusatma-altinda-tuttuklari-taizde-saldirilariyla-binlerce-aileyi-goce-zorluyor/4166972": 1797934250.5227268,
@@ -3223,6 +3202,7 @@
 "https://www.haksozhaber.net/dar-alana-sikistirilan-turk-kimligi-yoksa-geri-kalan-tum-kimlikler-mi-1252495h.htm": 1798062033.3275592,
 "https://www.haksozhaber.net/dar-alana-sikistirilan-turk-kimliginden-yoksa-geri-kalan-tum-kimlikler-mi-1252495h.htm": 1798089632.457675,
 "https://www.haksozhaber.net/davet-platformu-sokaklarda-islam-in-mesajini-genclere-ulastiriyor-1252261h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/denetciler-konferansi-unrwa-nin-dagitilmasini-reddetti-1252528h.htm": 1798117259.029678,
 "https://www.haksozhaber.net/dunyevilesme-ve-tamahkarlik-gecici-olana-gonul-baglamak-1252404h.htm": 1797930635.984535,
 "https://www.haksozhaber.net/eisenkot-doneminde-bati-seria-da-10-gunde-600-den-fazla-gozalti-1252411h.htm": 1797933034.638701,
 "https://www.haksozhaber.net/epstein-dosyasi-acildikca-trump-in-acmazi-buyuyor-1252289h.htm": 1797849256.0348988,
@@ -3233,6 +3213,7 @@
 "https://www.haksozhaber.net/filistin-destekcileri-londra-da-israil-e-destek-verdigi-belirtilen-isletmelere-karsi-boykot-eylemleri-yapti-1252316h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/filistin-israil-in-vergi-gelirlerini-alikoydugu-filistin-in-kamu-borcu-17-milyar-dolara-ulasti-1252409h.htm": 1797932436.7154896,
 "https://www.haksozhaber.net/filistin-le-yarim-asirlik-dayanisma-adalet-ne-zaman-gelecek-1252395h.htm": 1797921063.1377728,
+"https://www.haksozhaber.net/fransa-da-siber-saldiri-tehdidine-karsi-20-uygulama-devre-disi-birakilacak-1252526h.htm": 1798117259.029678,
 "https://www.haksozhaber.net/gannusi-ye-verilen-ceza-yargi-kiliginda-intikam-1252260h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/gazze-de-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti-1252368h.htm": 1797866203.8803167,
 "https://www.haksozhaber.net/gazze-de-sigindigi-cadir-israil-bombardimaninda-yanan-filistinli-anne-sozunu-ettikleri-baris-nerede-1252315h.htm": 1797849256.0348988,
@@ -3345,6 +3326,7 @@
 "https://www.haksozhaber.net/seyyid-kutub-un-cagrisi-ve-modern-cahiliye-1252407h.htm": 1797936032.156891,
 "https://www.haksozhaber.net/siber-saldiri-dalgasi-buyuyor-bankalar-marketler-ve-kamu-kurumlari-hedefte-1252255h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/siyonist-influencer-larla-israil-somurgeciligini-sosyal-medya-uzerinden-guzellestirme-1252478h.htm": 1798030235.8241649,
+"https://www.haksozhaber.net/siyonist-israil-in-han-yunus-a-saldirisinda-evli-bir-cift-sehit-oldu-1252527h.htm": 1798117259.029678,
 "https://www.haksozhaber.net/siyonist-yerlesimciler-el-halil-de-ciftcilere-ve-evlere-saldirdi-1252492h.htm": 1798061444.6047697,
 "https://www.haksozhaber.net/siyonistlerin-saldirisina-ugrayan-filistinli-kadin-dehset-gecesini-anlatti-1252405h.htm": 1797931249.7324204,
 "https://www.haksozhaber.net/siyonistlerin-yardim-girisini-kisitladigi-gazze-de-bir-bebek-daha-soguktan-can-verdi-1252303h.htm": 1797849256.0348988,
@@ -3736,6 +3718,8 @@
 "https://www.milatgazetesi.com/polonyada-kovid-vakalarinda-artis": 1798041657.781509,
 "https://www.milatgazetesi.com/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti": 1797849256.0348988,
 "https://www.milatgazetesi.com/rusya-ile-ukrayna-arasinda-ateskes-basladi-1": 1798063254.7310038,
+"https://www.milatgazetesi.com/rusyanin-kirmizi-bultenle-aradigi-3-kisi-yakalandi": 1798117259.029678,
+"https://www.milatgazetesi.com/selahaddin-ussaki-fatihte-anilacak": 1798117259.029678,
 "https://www.milatgazetesi.com/siber-saldiri-sonrasi-cekyada-kritik-gorevden-alma": 1797917443.3017192,
 "https://www.milatgazetesi.com/siber-suclulara-15-ilde-darbe-196-supheli-tutuklandi": 1797849256.0348988,
 "https://www.milatgazetesi.com/sinopta-tedbir-amacli-tahliye-edilen-ev-sayisi-20ye-yukseldi": 1798108852.3626225,
@@ -4185,6 +4169,7 @@
 "https://www.trthaber.com/haber/gundem/turkiyeden-peruya-taziye-mesaji-967685.html": 1798057849.567695,
 "https://www.trthaber.com/haber/gundem/turkiyeden-sudana-bassagligi-mesaji-967534.html": 1797969054.345189,
 "https://www.trthaber.com/haber/gundem/turkiyenin-kara-yolu-verileri-milli-yazilima-emanet-967598.html": 1798017834.611294,
+"https://www.trthaber.com/haber/gundem/uluslararasi-seviyede-aranan-3-sahis-antalyada-yakalandi-967774.html": 1798117259.029678,
 "https://www.trthaber.com/haber/gundem/vanda-okul-servisine-isabet-eden-mermiyle-ilgili-2-supheli-tutuklandi-967611.html": 1798017632.5325184,
 "https://www.trthaber.com/haber/gundem/yerin-derinliklerinden-gelen-numuneler-tpao-laboratuvarlarinda-ekonomik-degere-donusuyor-967624.html": 1798023035.2562752,
 "https://www.trthaber.com/haber/gundem/yok-uyeliklerine-4-yeni-isim-secildi-967545.html": 1797973834.1930344,
@@ -4315,7 +4300,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 112,
+"sayi": 114,
 "tarih": "2026-12-24"
 },
 "hatalar": {

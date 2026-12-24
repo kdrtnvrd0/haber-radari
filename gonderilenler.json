@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"akary",
-"artis",
-"bekle",
-"benzi",
-"fiyat",
-"geliy",
-"zam"
-],
-1798005034.7333586
-],
-[
-[
 "alind",
 "baska",
 "beled",
@@ -1492,6 +1480,28 @@
 "resmi"
 ],
 1798090834.1949246
+],
+[
+[
+"akary",
+"benzi",
+"fiyat",
+"geldi",
+"gunce",
+"iste",
+"zam"
+],
+1798091437.1534634
+],
+[
+[
+"abluk",
+"bebeg",
+"israi",
+"oldur",
+"soyki"
+],
+1798091437.1534634
 ]
 ],
 "gorulen": {
@@ -1599,6 +1609,7 @@
 "https://dogruhaber.com.tr/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak": 1797976233.4189014,
 "https://dogruhaber.com.tr/belcikada-erken-secim-icin-anayasal-surec-basladi": 1797876632.6021574,
 "https://dogruhaber.com.tr/belgrad-belediye-baskani-gozaltina-alindi": 1798006235.2471397,
+"https://dogruhaber.com.tr/benzine-zam-geldi-iste-guncel-akaryakit-fiyatlari-1": 1798091437.1534634,
 "https://dogruhaber.com.tr/benzine-zam-geliyor-akaryakit-fiyatlarinda-yeni-artis-beklentisi": 1798005034.7333586,
 "https://dogruhaber.com.tr/beyrut-limani-patlamasinda-9-eski-guvenlik-ve-askeri-yetkili-tutuklandi": 1797939046.9772284,
 "https://dogruhaber.com.tr/bilal-erdogandan-1-ocak-cagrisi-galata-koprusunde-gazze-icin-bulusalim": 1797849256.0348988,
@@ -2362,6 +2373,7 @@
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-oteldeki-toplantilarda-jammer-kullanimi-anlatildi/4167468": 1797949234.6385026,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-uygulamalara-secmenin-profillendigi-belirtildi/4167232": 1797939633.9931114,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-supheli-gozaltina-alindi/4166721": 1797919834.4029703,
+"https://www.aa.com.tr/tr/gundem/iran-ordusu-hurmuz-bogazinda-deniz-mayinlarina-carpan-4-petrol-tankeri-alev-aldi-/4169310": 1798091437.1534634,
 "https://www.aa.com.tr/tr/gundem/ispartada-yilki-atlari-kis-aylarinda-suruler-halinde-goruntulendi/4168736": 1798032648.0390012,
 "https://www.aa.com.tr/tr/gundem/istanbulda-kasim-ayinda-yagislar-onceki-yila-gore-yuzde-136-artti/4166896": 1797927632.9457364,
 "https://www.aa.com.tr/tr/gundem/istanbulda-ramazan-ayi-hazirlik-ve-koordinasyon-toplantisi-duzenlendi/4168186": 1798017632.5325184,
@@ -3152,6 +3164,7 @@
 "https://www.milatgazetesi.com/brent-petrolun-varili-9050-dolar": 1798008041.54962,
 "https://www.milatgazetesi.com/bursada-kofteci-dukkaninda-1-gun-arayla-ikinci-yangin": 1798003845.7601845,
 "https://www.milatgazetesi.com/cadirlarda-namaz-kilan-gazzeliler-camilerine-kavusmak-istiyor": 1798030859.6236987,
+"https://www.milatgazetesi.com/canakkale-bogazinda-suruklenen-teknedeki-2-kisi-kurtarildi": 1798091437.1534634,
 "https://www.milatgazetesi.com/ceza-muhakemesindeki-taniklara-170-ila-260-lira-ucret-odenecek": 1798008041.54962,
 "https://www.milatgazetesi.com/cezadan-gazzeye-destek-cagrisi": 1797849256.0348988,
 "https://www.milatgazetesi.com/cocuk-istismari-riski-ortadayken-sosyal-medya-devleri-neyi-bekliyor": 1798029634.6804953,
@@ -3313,6 +3326,7 @@
 "https://www.milatgazetesi.com/video/erdogan-trumpi-kuruyemis-yiyerek-dinledi": 1797849256.0348988,
 "https://www.milatgazetesi.com/video/isgalci-teroristlerden-17-yasindaki-filistinli-gence-insanlik-disi-muamele": 1797849256.0348988,
 "https://www.milatgazetesi.com/video/okan-buruktan-gazze-mesaji-insan-olarak-utanmaliyiz": 1797849256.0348988,
+"https://www.milatgazetesi.com/video/soykirimci-israilin-ablukasi-bir-bebegi-daha-oldurdu": 1798091437.1534634,
 "https://www.milatgazetesi.com/video/trumptan-erdogan-yorumu-natodakiler-ondan-korkuyor": 1797849256.0348988,
 "https://www.milatgazetesi.com/video/trumptan-modiye-efsane-asagilama": 1797849256.0348988,
 "https://www.milatgazetesi.com/video/turk-savas-ucaklari-kibris-adasinin-guneyine-indi": 1797849256.0348988,
@@ -3590,6 +3604,7 @@
 "https://www.trthaber.com/haber/gundem/ak-partinin-81-il-ve-973-ilce-teskilati-cevrim-ici-toplantida-bulusacak-967374.html": 1797880248.8637545,
 "https://www.trthaber.com/haber/gundem/alihan-kuris-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari-967408.html": 1797916835.9430797,
 "https://www.trthaber.com/haber/gundem/anayasa-mahkemesi-baskanliginda-gorev-degisimi-967363.html": 1797869451.4949608,
+"https://www.trthaber.com/haber/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede-967713.html": 1798091437.1534634,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-beyanlarin-fiili-karsiligini-titizlikle-takip-edecegiz-967643.html": 1798029634.6804953,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek-967525.html": 1797965434.8627446,
 "https://www.trthaber.com/haber/gundem/bakan-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti-967671.html": 1798047044.6428614,
@@ -3780,7 +3795,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 25,
+"sayi": 27,
 "tarih": "2026-12-24"
 },
 "hatalar": {

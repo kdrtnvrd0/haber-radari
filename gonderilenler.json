@@ -2,17 +2,6 @@
 "basliklar": [
 [
 [
-"duyur",
-"hapis",
-"isyan",
-"oldug",
-"olu",
-"yaral"
-],
-1798048856.969462
-],
-[
-[
 "alisv",
 "merke",
 "umran",
@@ -1561,6 +1550,23 @@
 "yapil"
 ],
 1798135255.9536796
+],
+[
+[
+"bogaz",
+"carpa",
+"geldi",
+"hurmu",
+"iran",
+"mayin",
+"meyda",
+"nda",
+"ordus",
+"patla",
+"petro",
+"tanke"
+],
+1798135834.559025
 ]
 ],
 "gorulen": {
@@ -2243,6 +2249,7 @@
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi/4166485": 1797885052.7340677,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-yakinlarinda-abdye-ait-mq-9-tipi-ihayi-dusurdugunu-duyurdu/4169371": 1798096235.6873884,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-patladi/4168075": 1798011898.759969,
+"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi/4170340": 1798135834.559025,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abd-ye-ait-mq-1-tipi-iha-dusuruldu/4166485": 1797881446.6856976,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemi-mayina-carparak-alev-aldi/4168841": 1798036836.6405904,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemide-mayina-carpma-sonucu-patlama-meydana-geldi/4168841": 1798036246.062133,
@@ -2851,6 +2858,7 @@
 "https://www.aa.com.tr/tr/spor/trabzonspor-kulubu-eski-baskani-ozkan-sumer-vefatinin-6-yilinda-mezari-basinda-anildi/4167229": 1797945046.0015469,
 "https://www.aa.com.tr/tr/spor/trabzonspor-super-ligde-218-gun-sonra-sahasinda-kaybetti/4166928": 1797927632.9457364,
 "https://www.aa.com.tr/tr/spor/trabzonspor-turkiye-kupasinda-sebatspor-ile-karsilasacak/4168112": 1798014033.1053135,
+"https://www.aa.com.tr/tr/spor/trabzonspor-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170343": 1798135834.559025,
 "https://www.aa.com.tr/tr/spor/trabzonsporda-ernest-muci-kocaelispor-maci-kadrosunda-yer-almayacak/4165933": 1797855254.6407743,
 "https://www.aa.com.tr/tr/spor/trabzonsporda-puan-kayiplari-surdu/4166501": 1797882657.1961024,
 "https://www.aa.com.tr/tr/spor/trabzonspordan-gecen-sezona-benzer-grafik/4168120": 1798014033.1053135,
@@ -4262,6 +4270,7 @@
 "https://www.trthaber.com/haber/savunma/envanterdeki-kizilelma-sayisi-5e-ulasti-967528.html": 1797966636.9154356,
 "https://www.trthaber.com/haber/savunma/gok-vatanda-milli-gurur-kaan-1-ilk-ucusunu-basariyla-gerceklestirdi-967787.html": 1798122665.4121287,
 "https://www.trthaber.com/haber/savunma/milgem-firkateynlerinin-kalbi-ve-beyni-havelsana-emanet-967732.html": 1798096832.27152,
+"https://www.trthaber.com/haber/savunma/savunma-sanayii-baskani-gorgun-kaan-15-dakika-suren-ucusunda-10-bin-feet-irtifaya-ulasti-967801.html": 1798135834.559025,
 "https://www.trthaber.com/haber/savunma/slovakya-turkiyeden-40-hava-savunma-sistemi-almayi-planliyor-967380.html": 1797886860.4432766,
 "https://www.trthaber.com/haber/savunma/ssb-adina-12-alanda-yurt-disi-yuksek-lisans-bursu-verilecek-967320.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/savunma/turkiye-ve-suudi-arabistan-savunmada-is-birligini-guclendiriyor-967513.html": 1797952834.2365382,
@@ -4379,7 +4388,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 159,
+"sayi": 160,
 "tarih": "2026-12-24"
 },
 "hatalar": {

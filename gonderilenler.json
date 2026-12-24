@@ -1553,6 +1553,20 @@
 "netan"
 ],
 1798144831.8712046
+],
+[
+[
+"bolge",
+"depre",
+"durum",
+"ilces",
+"kac",
+"konte",
+"kurul",
+"murad",
+"van"
+],
+1798145437.2818375
 ]
 ],
 "gorulen": {
@@ -1986,6 +2000,7 @@
 "https://dogruhaber.com.tr/van-korkutan-deprem": 1797859660.1964889,
 "https://dogruhaber.com.tr/van-valisi-duyurdu-7-mahalleye-konteyner-kent-kurulacak": 1798051233.437634,
 "https://dogruhaber.com.tr/vanin-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak": 1798041657.781509,
+"https://dogruhaber.com.tr/vanin-muradiye-ilcesinde-son-durum-deprem-bolgesine-kac-konteyner-kuruldu": 1798145437.2818375,
 "https://dogruhaber.com.tr/vanli-depremzedeler-seslerini-duyurmaya-calisiyor-barinacak-yer-istiyoruz": 1798101047.588521,
 "https://dogruhaber.com.tr/video/besiktas-sheva-macinda-filistin-krizi": 1797849256.0348988,
 "https://dogruhaber.com.tr/video/bir-kisi-londra-buyukelciliginin-catisina-cikarak-filistin-bayragi-acti": 1797849256.0348988,
@@ -3466,6 +3481,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks": 1798022435.237812,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members": 1797893430.4874372,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-oil-exports-continue-despite-tanker-attacks-oil-ministry-says": 1798059034.199428,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israel-attacks-target-industrial-facility-and-residential-building-gaza": 1798145437.2818375,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-denies-gaza-blockade-breached-after-french-foreign-minister": 1797855254.6407743,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-eisenkot-spoke-egypts-sisi-dismantling-hamas-capacities": 1797852121.7623222,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-six-more-palestinians-gaza-death-toll-reaches-74968": 1798115456.871501,
@@ -3504,6 +3520,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-offers-host-talks-two-state-solution": 1798039850.8860526,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi": 1797970235.574746,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh": 1797893430.4874372,
+"https://www.middleeasteye.net/live-blog/live-blog-update/sources-close-kataeb-hezbollah-report-drone-strikes-inside-iraqi": 1798145437.2818375,
 "https://www.middleeasteye.net/live-blog/live-blog-update/sources-close-pro-iran-armed-group-report-drone-strikes-inside-iraqi": 1798144831.8712046,
 "https://www.middleeasteye.net/live-blog/live-blog-update/spain-announces-boycott-eurovision-2027": 1798024720.6920927,
 "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people": 1798054072.3998234,
@@ -3935,6 +3952,7 @@
 "https://www.trthaber.com/haber/dunya/arap-koalisyonu-suudi-arabistanin-batisina-yonelik-fuze-ve-iha-saldirilari-engellendi-967553.html": 1797991254.2859588,
 "https://www.trthaber.com/haber/dunya/avengers-doomsday-kotu-elestirilere-ragmen-gise-rekoru-kirdi-967282.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/avrupa-piyasalari-2027ye-siyasi-ve-ekonomik-belirsizliklerin-golgesinde-giriyor-967599.html": 1798014033.1053135,
+"https://www.trthaber.com/haber/dunya/avrupa-ve-kanadada-72-saatlik-siber-kriz-alarmi-967811.html": 1798145437.2818375,
 "https://www.trthaber.com/haber/dunya/avrupada-elektrikli-arac-satislari-patladi-967458.html": 1797932436.7154896,
 "https://www.trthaber.com/haber/dunya/avrupanin-hizli-tren-isletmecisi-eurostarin-yolcularina-sahte-rezervasyon-iptal-e-postalari-gonderildi-967799.html": 1798132249.8975983,
 "https://www.trthaber.com/haber/dunya/avustralya-asiri-sicaklarin-yol-actigi-orman-yanginlariyla-mucadele-ediyor-967594.html": 1798012250.5507867,
@@ -4439,7 +4457,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 181,
+"sayi": 184,
 "tarih": "2026-12-24"
 },
 "hatalar": {

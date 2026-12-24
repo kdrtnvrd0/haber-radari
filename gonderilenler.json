@@ -2,15 +2,6 @@
 "basliklar": [
 [
 [
-"gazze",
-"hesap",
-"katil",
-"saldi"
-],
-1798066857.698691
-],
-[
-[
 "arabi",
 "devre",
 "erken",
@@ -2240,6 +2231,7 @@
 "https://www.aa.com.tr/tr/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi/4166504": 1797882657.1961024,
 "https://www.aa.com.tr/tr/dunya/bangladeste-hakkinda-idam-karari-bulunan-eski-basbakan-hasinadan-geri-donus-icin-yeni-tarih/4166821": 1797926470.778462,
 "https://www.aa.com.tr/tr/dunya/basra-limani-aciklarinda-2-petrol-tankerinin-saldiriya-ugradigi-bildirildi/4168780": 1798033836.4001095,
+"https://www.aa.com.tr/tr/dunya/bati-seriada-filistin-topraklarini-gasbeden-israilliler-filistinli-bir-ailenin-aracini-kundakladi/4170519": 1798153834.30297,
 "https://www.aa.com.tr/tr/dunya/bayramov-azerbaycan-ile-turkiye-arasindaki-kardeslik-ve-muttefiklik-2027de-de-gelisecek/4170127": 1798122037.0875597,
 "https://www.aa.com.tr/tr/dunya/belcika-10-f-16-savas-ucaginin-ukraynaya-devredilmesini-ongoren-anlasmayi-imzaladi/4170252": 1798131655.094083,
 "https://www.aa.com.tr/tr/dunya/belcika-2027de-izlandaya-6-f35-savas-ucagi-konuslandiracak/4168467": 1798030235.8241649,
@@ -3603,6 +3595,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/photos-christian-palestinians-mark-christmas-eve-amid-israeli-attacks": 1798142453.2641633,
 "https://www.middleeasteye.net/live-blog/live-blog-update/projectile-hits-tanker-oman-causing-several-casualties": 1798105234.8040485,
 "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-tanker": 1798053651.6887627,
+"https://www.middleeasteye.net/live-blog/live-blog-update/report-israeli-military-data-shows-it-choked-aid-gaza-breach-trump-plan": 1798153834.30297,
 "https://www.middleeasteye.net/live-blog/live-blog-update/revolutionary-guards-iraq-militia-commander-killed-iraq-attack-regional": 1797942649.503498,
 "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus": 1798140033.8683414,
@@ -4555,7 +4548,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 11,
+"sayi": 12,
 "tarih": "2026-12-25"
 },
 "hatalar": {

@@ -2,60 +2,6 @@
 "basliklar": [
 [
 [
-"aldi",
-"askiy",
-"avust",
-"karsi",
-"kiyme",
-"komis",
-"menku",
-"saldi",
-"siber",
-"siste",
-"yatir"
-],
-1798018267.3301659
-],
-[
-[
-"artan",
-"avrup",
-"ediyo",
-"guven",
-"nin",
-"saldi",
-"siber",
-"tehdi",
-"yapay",
-"zekay"
-],
-1798018267.3301659
-],
-[
-[
-"abdul",
-"gazze",
-"gerce",
-"gunde",
-"ilk",
-"lapid",
-"temas"
-],
-1798018267.3301659
-],
-[
-[
-"arsiv",
-"ceza",
-"cikti",
-"deste",
-"filis",
-"gun"
-],
-1798018832.5856223
-],
-[
-[
 "basba",
 "degis",
 "eisen",
@@ -1649,6 +1595,21 @@
 "yikim"
 ],
 1798104644.5875
+],
+[
+[
+"amedi",
+"bolge",
+"cumhu",
+"diplo",
+"irak",
+"katar",
+"konul",
+"koord",
+"onemi",
+"vurgu"
+],
+1798105234.8040485
 ]
 ],
 "gorulen": {
@@ -1917,6 +1878,7 @@
 "https://dogruhaber.com.tr/konyada-coken-binada-can-kaybi-artti": 1798014033.1053135,
 "https://dogruhaber.com.tr/konyada-coken-binada-kurtarilanlarin-sayisi-11e-yukseldi": 1797919834.4029703,
 "https://dogruhaber.com.tr/konyada-coken-binadan-bir-aci-haber-daha": 1797940859.5589273,
+"https://dogruhaber.com.tr/konyada-kismen-coken-6-katli-binanin-yikimina-baslandi": 1798105234.8040485,
 "https://dogruhaber.com.tr/konyadaki-binanin-cokmeden-onceki-hali-ortaya-cikti": 1797922234.8024251,
 "https://dogruhaber.com.tr/korkutan-depremlerin-ardindan-okullar-4-gun-tatil-edildi": 1797866203.8803167,
 "https://dogruhaber.com.tr/kuba-adina-casusluk-yapan-eski-abd-buyukelcisi-vatandasliktan-cikmayi-kabul-etti": 1797937830.8939507,
@@ -2244,6 +2206,7 @@
 "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek/4167943": 1797985254.7867389,
 "https://www.aa.com.tr/tr/dunya/irak-basini-basra-limaninda-bir-petrol-tankeri-kaynagi-belirsiz-bir-muhimmatla-hedef-alindi/4166950": 1797928247.3214903,
 "https://www.aa.com.tr/tr/dunya/irak-basini-basrada-bir-araca-duzenlenen-saldirida-4-kisi-oldu/4166398": 1797873034.150364,
+"https://www.aa.com.tr/tr/dunya/irak-cumhurbaskani-amedi-katar-ile-bolgesel-konularda-diplomatik-koordinasyonun-onemini-vurguladi/4169701": 1798105234.8040485,
 "https://www.aa.com.tr/tr/dunya/irak-kara-sularinda-bir-petrol-tankerine-iha-saldirisi-duzenlendi/4167309": 1797942649.503498,
 "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-bir-petrol-tankeri-kaynagi-belirsiz-bir-muhimmatla-hedef-alindi/4166950": 1797929432.576498,
 "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi/4168780": 1798035635.7200093,
@@ -2505,6 +2468,7 @@
 "https://www.aa.com.tr/tr/ekonomi/turkiyenin-11-aylik-makine-ihracati-26-milyar-dolara-yukseldi/4165762": 1797849256.0348988,
 "https://www.aa.com.tr/tr/ekonomi/turkiyenin-aricilik-ve-hayvancilik-deneyimi-turk-cumhuriyetlerine-ve-dogu-avrupaya-tasindi/4166968": 1797936653.9767356,
 "https://www.aa.com.tr/tr/ekonomi/turkiyenin-elektrik-kurulu-gucunde-ruzgar-ve-gunesin-payi-yuzde-35i-asti/4167074": 1797933034.638701,
+"https://www.aa.com.tr/tr/ekonomi/tusiad-baskani-direnden-turkiyenin-made-in-eu-kapsamina-alinmasi-cagrisi/4169689": 1798105234.8040485,
 "https://www.aa.com.tr/tr/ekonomi/tutun-mamulleri-ve-alkollu-icki-satis-belgelerinin-2027-yili-bedelleri-belirlendi/4168001": 1798008041.54962,
 "https://www.aa.com.tr/tr/ekonomi/vodafonedan-20-yilda-turkiye-ekonomisine-3-5-trilyon-liralik-katki/4165862": 1797855254.6407743,
 "https://www.aa.com.tr/tr/ekonomi/volkswagende-ocak-ayinda-grev-yolu-acildi/4166215": 1797866203.8803167,
@@ -3323,6 +3287,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/no-situation-where-hamas-will-remain-gaza-eisenkot-tells-trump": 1798043115.5054905,
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker": 1798069851.2459717,
+"https://www.middleeasteye.net/live-blog/live-blog-update/projectile-hits-tanker-oman-causing-several-casualties": 1798105234.8040485,
 "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-tanker": 1798053651.6887627,
 "https://www.middleeasteye.net/live-blog/live-blog-update/revolutionary-guards-iraq-militia-commander-killed-iraq-attack-regional": 1797942649.503498,
 "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues": 1797849256.0348988,
@@ -4129,6 +4094,7 @@
 "https://www.trthaber.com/haber/turkiye/tekirdagin-16nci-tescilli-urunu-kinali-bamya-oldu-967366.html": 1797872461.8430467,
 "https://www.trthaber.com/haber/turkiye/trafik-sigortasinda-surus-aliskanliklari-donemi-967319.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/turkiye-ekim-ve-kasimda-son-37-yilin-en-yuksek-yagisini-aldi-967327.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/turkiye/turkiye-kasim-ayinda-114-meteorolojik-afetle-karsi-karsiya-kaldi-967759.html": 1798105234.8040485,
 "https://www.trthaber.com/haber/turkiye/umraniyede-alisveris-merkezinde-yangin-967679.html": 1798049451.9215274,
 "https://www.trthaber.com/haber/turkiye/usak-hashasi-tescillendi-967466.html": 1797933674.4303546,
 "https://www.trthaber.com/haber/turkiye/vanda-54-buyuklugunde-deprem-967348.html": 1797859660.1964889,
@@ -4155,7 +4121,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 73,
+"sayi": 74,
 "tarih": "2026-12-24"
 },
 "hatalar": {

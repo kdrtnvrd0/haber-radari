@@ -2,52 +2,6 @@
 "basliklar": [
 [
 [
-"bakan",
-"bati",
-"daki",
-"disi",
-"dolar",
-"guven",
-"israi",
-"maliy",
-"milyo",
-"odene",
-"onayl",
-"seria",
-"yasa",
-"yerle"
-],
-1798042234.737374
-],
-[
-[
-"900",
-"bati",
-"gerce",
-"gozal",
-"hafta",
-"iki",
-"israi",
-"saha",
-"seria",
-"sorgu",
-"yakla"
-],
-1798042832.394164
-],
-[
-[
-"bulun",
-"istan",
-"karav",
-"korku",
-"olay",
-"olu"
-],
-1798042832.394164
-],
-[
-[
 "basra",
 "deniz",
 "duzen",
@@ -1642,6 +1596,13 @@
 "yakit"
 ],
 1798128057.0927596
+],
+[
+[
+"gazze",
+"katle"
+],
+1798129247.2980719
 ]
 ],
 "gorulen": {
@@ -1668,6 +1629,7 @@
 "https://dogruhaber.com.tr/5-6-7-9-10-ve-11-siniflar-icin-ortak-yazili-sinav-takvimi-duyuruldu": 1798000851.0409422,
 "https://dogruhaber.com.tr/7-faili-mechul-cinayet-dosyasi-yeniden-acildi-cok-sayida-tutuklama-ve-gozalti-var": 1797866203.8803167,
 "https://dogruhaber.com.tr/ab-made-in-eu-icin-yine-uzlasamadi": 1797849256.0348988,
+"https://dogruhaber.com.tr/ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirildi": 1798129247.2980719,
 "https://dogruhaber.com.tr/abd-ile-belcika-arasinda-f-35-gerilimi": 1797960047.088666,
 "https://dogruhaber.com.tr/abd-ile-cin-ticari-ateskeste-sureyi-uzatti": 1798090048.5634007,
 "https://dogruhaber.com.tr/abd-kongresinden-dogu-akdeniz-tasarisina-onay": 1797966057.6454697,
@@ -1795,6 +1757,7 @@
 "https://dogruhaber.com.tr/deprem-bolgesine-10-milyon-liralik-kaynak": 1797855254.6407743,
 "https://dogruhaber.com.tr/deprem-bolgesine-konteyner-sevkiyati-basladi": 1797866203.8803167,
 "https://dogruhaber.com.tr/depremzedeler-eksi-20-derecede-hayatta-kalma-mucadelesi-veriyor-huda-par-van-il-baskani-saygin-mudahalede-gec-kalindi": 1798122037.0875597,
+"https://dogruhaber.com.tr/dereye-dusen-10-yasindaki-murattan-aci-haber": 1798129247.2980719,
 "https://dogruhaber.com.tr/devrim-muhafizlarindan-abdnin-iraktaki-suikastlarina-sert-tepki": 1798011650.5234988,
 "https://dogruhaber.com.tr/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak": 1798039235.9488642,
 "https://dogruhaber.com.tr/diyarbakirli-cocuklar-gazze-icin-seferber-oldular": 1797939046.9772284,
@@ -1995,6 +1958,7 @@
 "https://dogruhaber.com.tr/rusya-ukraynanin-enerji-ve-ulasim-altyapisini-hedef-aldi": 1797954034.7698057,
 "https://dogruhaber.com.tr/rusya-zaporojyede-kopru-vurdu": 1797927055.594863,
 "https://dogruhaber.com.tr/rutte-biz-cok-daha-gucluyuz-ve-putin-bunu-biliyor": 1798023659.8423154,
+"https://dogruhaber.com.tr/samda-patlama-3-olu-7-yarali-var": 1798129247.2980719,
 "https://dogruhaber.com.tr/sanliurfada-operasyon-uzun-namlulu-silahlar-ele-gecirildi": 1797878433.9343202,
 "https://dogruhaber.com.tr/sarp-gumruk-kapisinda-gecislerin-hizlandirilmasi-icin-degerlendirme": 1798060234.4826565,
 "https://dogruhaber.com.tr/schengen-vizesinde-yeni-donem-1": 1797880832.1801152,
@@ -2350,6 +2314,7 @@
 "https://www.aa.com.tr/tr/dunya/israilin-gazze-seridine-saldirilarinda-hayatini-kaybedenlerin-sayisi-8e-yukseldi-/4169085": 1798050645.4763699,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirida-bir-hemsire-hayatini-kaybetti-4-saglik-calisani-yaralandi/4167726": 1797964245.7855742,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-yonelik-saldirilarinda-3-filistinli-hayatini-kaybetti/4170213": 1798126257.8715818,
+"https://www.aa.com.tr/tr/dunya/israilin-yakit-girisini-engelledigi-gazzedeki-rantisi-hastanesinde-12-cocuk-olum-riskiyle-karsi-karsiya/4170226": 1798129247.2980719,
 "https://www.aa.com.tr/tr/dunya/israilin-yardim-girisini-kisitladigi-gazzede-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti/4165973": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/israilin-yiktigi-gazzede-enkazdaki-metalleri-avrupaya-sattigi-suphesiyle-uluslararasi-sorusturma-talebi/4167254": 1797940859.5589273,
 "https://www.aa.com.tr/tr/dunya/israilli-komutan-filistin-topraklarini-gasbeden-israillilerin-saldirilarini-onleyemediklerini-itiraf-etti/4169884": 1798111847.5236268,
@@ -3497,6 +3462,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/massacre-them-all-french-pupils-jewish-schools-sent-help-israeli-army": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/monday-afternoon-recap": 1797852121.7623222,
 "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182": 1797849256.0348988,
+"https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-led-protests-reignite-israels-dilemma-jewish-or-democratic": 1798129247.2980719,
 "https://www.middleeasteye.net/live-blog/live-blog-update/no-situation-where-hamas-will-remain-gaza-eisenkot-tells-trump": 1798043115.5054905,
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker": 1798069851.2459717,
 "https://www.middleeasteye.net/live-blog/live-blog-update/projectile-hits-tanker-oman-causing-several-casualties": 1798105234.8040485,
@@ -3706,6 +3672,7 @@
 "https://www.milatgazetesi.com/gaziantepte-yangin-biri-bebek-3-kisi-can-verdi": 1797944457.9929552,
 "https://www.milatgazetesi.com/gazzede-11-kisi-daha-katledildi": 1797882031.5717735,
 "https://www.milatgazetesi.com/gazzede-12-gunluk-bir-kiz-bebek-donarak-oldu": 1797855254.6407743,
+"https://www.milatgazetesi.com/gazzede-3-kisi-daha-katledildi": 1798129247.2980719,
 "https://www.milatgazetesi.com/gazzede-menenjit-vakalari-dort-kat-artti": 1798004434.183604,
 "https://www.milatgazetesi.com/gazzede-soguktan-olenlerin-sayisi-21e-yukseldi": 1798014652.8220947,
 "https://www.milatgazetesi.com/gazzede-son-24-saatte-9-filistinli-katledildi": 1797932436.7154896,
@@ -4406,7 +4373,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 142,
+"sayi": 144,
 "tarih": "2026-12-24"
 },
 "hatalar": {

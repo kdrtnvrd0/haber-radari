@@ -1575,6 +1575,21 @@
 "mahke"
 ],
 1798131655.094083
+],
+[
+[
+"devre",
+"girdi",
+"hava",
+"iha",
+"kuvey",
+"neden",
+"ordus",
+"saldi",
+"savun",
+"siste"
+],
+1798132728.0616434
 ]
 ],
 "gorulen": {
@@ -2186,6 +2201,7 @@
 "https://www.aa.com.tr/tr/dunya/dosya-dunyada-el-nino-etkisi/4166961": 1797928832.9539974,
 "https://www.aa.com.tr/tr/dunya/dunyada-2026-boyle-gecti/4168101": 1798017632.5325184,
 "https://www.aa.com.tr/tr/dunya/eisenkot-gorev-tesliminde-netanyahunun-kendisini-irana-saldiri-planina-iliskin-bilgilendirmedigini-soyledi/4166760": 1797923455.923148,
+"https://www.aa.com.tr/tr/dunya/eisenkot-trump-ile-yaptigi-gorusmenin-detaylari-hakkinda-netanyahuyu-bilgilendirecek/4170269": 1798132728.0616434,
 "https://www.aa.com.tr/tr/dunya/ekvadorda-el-nino-kaynakli-yagislarin-vurdugu-kasabada-olu-sayisi-19a-cikti/4165709": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/elon-musktan-abddeki-cocuklara-yonelik-9-milyondan-fazla-trump-hesaplarina-hisse-bagisi/4166662": 1797900033.5704305,
 "https://www.aa.com.tr/tr/dunya/eski-israil-savunma-bakani-yaalondan-netanyahunun-kiskirticilik-suclamasiyla-tutuklanmasi-cagrisi/4165830": 1797855254.6407743,
@@ -2310,6 +2326,7 @@
 "https://www.aa.com.tr/tr/dunya/kktcde-basbakan-ustel-hukumetin-istifasini-cumhurbaskani-erhurman-a-sundu/4165879": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/kuveyt-iranin-saldirilari-bolgesel-guvenligi-tehdit-ediyor/4166891": 1797930635.984535,
 "https://www.aa.com.tr/tr/dunya/kuveyt-ordusu-fuze-ve-iha-saldirilarini-onlemeye-calistigini-duyurdu/4166634": 1797892834.9056337,
+"https://www.aa.com.tr/tr/dunya/kuveyt-ordusu-iha-saldirilari-nedeniyle-hava-savunma-sistemlerimiz-devreye-girdi/4170276": 1798132728.0616434,
 "https://www.aa.com.tr/tr/dunya/kuzey-kutbunda-kayitlara-gecen-en-sicak-altinci-yil-2026-oldu/4169637": 1798104032.7857292,
 "https://www.aa.com.tr/tr/dunya/lavrov-orta-dogu-ve-kuzey-afrikada-catismalarin-ancak-diplomasiyle-cozulecegini-belirtti/4168466": 1798030235.8241649,
 "https://www.aa.com.tr/tr/dunya/lubnan-basbakani-selamdan-hizbullah-destekcilerinin-protestolarina-fitne-uyarisi/4168358": 1798020632.0114346,
@@ -3002,6 +3019,7 @@
 "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan": 1798098634.869824,
 "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split": 1798080637.0352087,
 "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568": 1798104032.7857292,
+"https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears": 1798132728.0616434,
 "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know": 1798117835.1651382,
 "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation": 1798085435.2270586,
 "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children": 1798095035.8122478,
@@ -3025,6 +3043,7 @@
 "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast": 1798128634.6476643,
 "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees": 1798075845.586045,
 "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile": 1798101633.6943614,
+"https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects": 1798132728.0616434,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm": 1797970235.574746,
 "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response": 1797984633.1327808,
@@ -3624,6 +3643,7 @@
 "https://www.milatgazetesi.com/cumhurbaskani-erdogandan-taziye-mesaji": 1798003845.7601845,
 "https://www.milatgazetesi.com/deikten-abye-turkiye-cagrisi-stratejik-ortaklik-bekliyoruz": 1797944457.9929552,
 "https://www.milatgazetesi.com/deprem-bolgesine-10-milyon-liralik-kaynak": 1797855254.6407743,
+"https://www.milatgazetesi.com/dereye-dusen-10-yasindaki-murattan-aci-haber": 1798132728.0616434,
 "https://www.milatgazetesi.com/dogum-yardimi-2-bin-lira-oluyor": 1798012250.5507867,
 "https://www.milatgazetesi.com/dogum-yardimi-odemeleri-hesaplara-yatirildi-8": 1798095657.8554194,
 "https://www.milatgazetesi.com/dort-buyukler-gazze-icin-tek-yurek": 1797855254.6407743,
@@ -4370,7 +4390,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 149,
+"sayi": 151,
 "tarih": "2026-12-24"
 },
 "hatalar": {

@@ -1528,6 +1528,18 @@
 "yakin"
 ],
 1798141233.9460392
+],
+[
+[
+"basba",
+"eisen",
+"guven",
+"israi",
+"kabin",
+"lider",
+"topla"
+],
+1798142453.2641633
 ]
 ],
 "gorulen": {
@@ -1907,6 +1919,7 @@
 "https://dogruhaber.com.tr/sogan-dogradiginizda-gozlerinizin-yasarmasinin-sebebi-nedir": 1797855254.6407743,
 "https://dogruhaber.com.tr/son-gunesli-gun-meteoroloji-yetkilileri-istanbullulari-bilgilendirdi-4-derece-birden-dusuyor": 1798098634.869824,
 "https://dogruhaber.com.tr/soykirimci-israil-yakit-girisini-engelledi-rantisi-hastanesinde-12-cocuk-olum-riskiyle-karsi-karsiya": 1798128057.0927596,
+"https://dogruhaber.com.tr/soykirimci-netanyahudan-turkiye-aciklamasi": 1798142453.2641633,
 "https://dogruhaber.com.tr/sozde-bakan-liberman-netanyahunun-irana-saldiri-icin-yasa-disi-emir-verdigini-soyledi": 1797913847.1730719,
 "https://dogruhaber.com.tr/suc-orgutune-yonelik-operasyon-6-supheli-yakalandi": 1798006834.8652053,
 "https://dogruhaber.com.tr/sudanda-altin-madeninde-cokme": 1797881446.6856976,
@@ -2240,6 +2253,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-devlet-televizyonuna-gore-israil-ordusu-isgal-ettigi-gazze-seridinde-birliklerini-azaltmayi-planliyor/4170130": 1798122037.0875597,
 "https://www.aa.com.tr/tr/dunya/israil-fasa-ilk-buyukelcisini-atadi/4165921": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/israil-genelkurmay-baskani-zamir-savas-henuz-sona-ermedi/4167186": 1797937260.6811373,
+"https://www.aa.com.tr/tr/dunya/israil-guvenlik-kabinesi-basbakan-eisenkot-liderliginde-toplandi/4170426": 1798142453.2641633,
 "https://www.aa.com.tr/tr/dunya/israil-iki-haftada-bati-seriada-yaklasik-900-gozalti-ve-saha-sorgusu-gerceklestirdi/4168974": 1798042832.394164,
 "https://www.aa.com.tr/tr/dunya/israil-ile-fransa-arasinda-gazze-ablukasi-tartismasi/4166068": 1797863037.5988955,
 "https://www.aa.com.tr/tr/dunya/israil-lubnanin-guneyinde-bint-cubeyli-bombaladi-nebatiyede-2-evi-ihalarla-hedef-aldi/4167882": 1797976233.4189014,
@@ -3258,6 +3272,7 @@
 "https://www.haksozhaber.net/ingiltere-de-gida-kitligi-ve-karne-uygulamasi-endisesi-1252399h.htm": 1797925232.9645345,
 "https://www.haksozhaber.net/irak-basbakani-sinirlarin-korunmasi-yalnizca-federal-hukumetin-yetki-ve-sorumlulugunda-1252516h.htm": 1798104644.5875,
 "https://www.haksozhaber.net/irak-basini-basra-da-bir-araca-duzenlenen-saldirida-4-kisi-oldu-1252375h.htm": 1797876900.663473,
+"https://www.haksozhaber.net/irak-basini-curf-es-sahar-da-ketaib-hizbullah-a-ait-araclara-hava-saldirisi-duzenlendi-1252540h.htm": 1798142453.2641633,
 "https://www.haksozhaber.net/irak-in-basra-limani-nda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi-1252481h.htm": 1798037436.89292,
 "https://www.haksozhaber.net/irak-kara-sularinda-petrol-tankerine-iha-saldirisi-1252308h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/iran-hava-durumu-nedeniyle-hurmuz-bogazi-ni-gemi-trafigine-kapatti-1252252h.htm": 1797849256.0348988,
@@ -3452,6 +3467,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-led-protests-reignite-israels-dilemma-jewish-or-democratic": 1798129247.2980719,
 "https://www.middleeasteye.net/live-blog/live-blog-update/no-situation-where-hamas-will-remain-gaza-eisenkot-tells-trump": 1798043115.5054905,
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker": 1798069851.2459717,
+"https://www.middleeasteye.net/live-blog/live-blog-update/photos-christian-palestinians-mark-christmas-eve-amid-israeli-attacks": 1798142453.2641633,
 "https://www.middleeasteye.net/live-blog/live-blog-update/projectile-hits-tanker-oman-causing-several-casualties": 1798105234.8040485,
 "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-tanker": 1798053651.6887627,
 "https://www.middleeasteye.net/live-blog/live-blog-update/revolutionary-guards-iraq-militia-commander-killed-iraq-attack-regional": 1797942649.503498,
@@ -4388,7 +4404,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 171,
+"sayi": 173,
 "tarih": "2026-12-24"
 },
 "hatalar": {

@@ -1534,6 +1534,21 @@
 "saldi"
 ],
 1798066857.698691
+],
+[
+[
+"arabi",
+"devre",
+"erken",
+"girdi",
+"karsi",
+"saldi",
+"siste",
+"suudi",
+"tehdi",
+"uyari"
+],
+1798074635.3677955
 ]
 ],
 "gorulen": {
@@ -3332,6 +3347,7 @@
 "https://www.trthaber.com/haber/dunya/ab-ulkelerinden-yemendeki-husilerin-taiz-kentini-kusatmasina-kinama-967556.html": 1797992437.7867367,
 "https://www.trthaber.com/haber/dunya/abd-9-kisinin-vizesini-cin-ile-isbirligi-yaptigi-gerekcesiyle-iptal-etti-967387.html": 1797900033.5704305,
 "https://www.trthaber.com/haber/dunya/abd-basini-sam-altman-kiyamet-siginagi-iceren-30-milyon-dolarlik-yerleske-insa-ediyor-967463.html": 1797932436.7154896,
+"https://www.trthaber.com/haber/dunya/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi-967688.html": 1798074635.3677955,
 "https://www.trthaber.com/haber/dunya/abd-federal-ticaret-komisyonu-cocuk-guvenligi-ve-gizlilik-ihlali-iddiasiyla-robloxa-dava-acti-967518.html": 1797956788.2660012,
 "https://www.trthaber.com/haber/dunya/abd-ile-kuba-arasindaki-gerilim-neden-tirmaniyor-967566.html": 1797997831.441992,
 "https://www.trthaber.com/haber/dunya/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi-967431.html": 1797925232.9645345,
@@ -3491,6 +3507,7 @@
 "https://www.trthaber.com/haber/dunya/spacex-firlatma-rampasindaki-ariza-nedeniyle-starship-test-ucusunu-erteledi-967281.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi-967560.html": 1797996033.571332,
 "https://www.trthaber.com/haber/dunya/sudanin-dogusundaki-altin-madeninde-meydana-gelen-gocukte-35-kisi-oldu-967364.html": 1797870032.6833937,
+"https://www.trthaber.com/haber/dunya/suudi-arabistanda-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi-967691.html": 1798074635.3677955,
 "https://www.trthaber.com/haber/dunya/terorist-israil-iki-haftada-bati-seriada-yaklasik-900-gozalti-ve-saha-sorgusu-gerceklestirdi-967670.html": 1798045832.6382203,
 "https://www.trthaber.com/haber/dunya/trump-cumhurbaskani-erdogana-buyuk-saygi-duyuyorum-o-benim-dostum-967552.html": 1797990212.659349,
 "https://www.trthaber.com/haber/dunya/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilir-967638.html": 1798028188.5322776,
@@ -3758,7 +3775,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 15,
+"sayi": 16,
 "tarih": "2026-12-24"
 },
 "hatalar": {

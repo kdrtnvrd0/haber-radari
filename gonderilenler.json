@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"afgan",
-"arasi",
-"asker",
-"geril",
-"hindi",
-"mudah",
-"olabi",
-"pakis"
-],
-1797999033.9242854
-],
-[
-[
 "2027",
 "adale",
 "bakan",
@@ -1511,6 +1498,19 @@
 "soyki"
 ],
 1798082738.0187116
+],
+[
+[
+"2027",
+"eurov",
+"ispan",
+"israi",
+"katil",
+"neden",
+"sarki",
+"yaris"
+],
+1798085435.2270586
 ]
 ],
 "gorulen": {
@@ -1531,6 +1531,7 @@
 "https://dogruhaber.com.tr/24-25-aralik-12-noktada-elektrik-kesintisi-iste-ilce-ilce-mahalle-mahalle-tam-liste": 1798011650.5234988,
 "https://dogruhaber.com.tr/250-kiloya-ulasan-ramazan-izgi-15-ayda-57-kilo-vererek-yeniden-yurumeye-basladi": 1797852121.7623222,
 "https://dogruhaber.com.tr/26-yildir-vatandasligi-bulunmayan-mehmet-ozgezer-her-seyden-mahrum-kaldim": 1797948635.5036683,
+"https://dogruhaber.com.tr/28-ulkeye-yeni-buyukelci-atamasi-yapildi": 1798085435.2270586,
 "https://dogruhaber.com.tr/4-bin-400-elektrikli-aracin-bulundugu-limanda-yangin-cikti": 1797849256.0348988,
 "https://dogruhaber.com.tr/4-milletvekilinin-dokunulmazlik-dosyasi-meclise-sunuldu": 1797954034.7698057,
 "https://dogruhaber.com.tr/5-6-7-9-10-ve-11-siniflar-icin-ortak-yazili-sinav-takvimi-duyuruldu": 1798000851.0409422,
@@ -1703,6 +1704,7 @@
 "https://dogruhaber.com.tr/imamoglu-icin-377-yil-9-aya-kadar-hapis-cezasi-talep-edildi": 1797913231.6777344,
 "https://dogruhaber.com.tr/imamoglu-sorusturmasi-gelisme-cok-sayida-gozalti-karari": 1797920624.9803462,
 "https://dogruhaber.com.tr/imamoglu-ve-yavas-aday-olamazsa-ne-olacak-ozgur-ozelden-aciklama": 1797866203.8803167,
+"https://dogruhaber.com.tr/imar-yonetmeligi-degisti-cam-balkon-pencere-ve-ic-mekan-tadilatlarinda-ruhsat-sartlari-yeniden-belirlendi": 1798085435.2270586,
 "https://dogruhaber.com.tr/insanlik-sinifta-kaldi-soykirimin-golgesindeki-gazzede-sehit-sayisi-yukseldi": 1797936653.9767356,
 "https://dogruhaber.com.tr/irak-basbakani-topraklarimizin-kullanilmasina-izin-vermeyecegiz": 1798056054.3837926,
 "https://dogruhaber.com.tr/irakta-araca-iha-saldirisi-protestolar-basladi": 1797886256.0392919,
@@ -1745,6 +1747,7 @@
 "https://dogruhaber.com.tr/kaygiyi-azaltmanin-yollari": 1797924667.3254128,
 "https://dogruhaber.com.tr/kayseride-boykot-90-haftasinda": 1797937830.8939507,
 "https://dogruhaber.com.tr/kirsal-kalkinmada-157-projeye-2-milyar-tl-hibe-destegi": 1798006834.8652053,
+"https://dogruhaber.com.tr/kis-virusleri-avrupayi-vurdu-grip-ve-covid-19-ayni-anda-yukseliste": 1798085435.2270586,
 "https://dogruhaber.com.tr/kisisel-verileri-panel-sistemi-uzerinden-ele-geciren-supheliler-gozaltina-alindi": 1797921063.1377728,
 "https://dogruhaber.com.tr/kofteci-dukkaninda-1-gun-arayla-iki-yangin": 1798003547.3023925,
 "https://dogruhaber.com.tr/komsu-ulkede-grip-salgini-nedeniyle-uzaktan-egitime-gecildi": 1798033836.4001095,
@@ -2655,6 +2658,7 @@
 "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash": 1798027836.6880875,
 "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026": 1798052470.7749474,
 "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split": 1798080637.0352087,
+"https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation": 1798085435.2270586,
 "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead": 1798071036.3490443,
 "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use": 1798079445.414625,
 "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees": 1798075845.586045,
@@ -2774,6 +2778,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire": 1798069237.5955522,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya": 1798084243.624776,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader": 1798074053.2366028,
+"https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law": 1798085435.2270586,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side": 1797873633.5414019,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat": 1798047044.6428614,
 "https://www.haksozhaber.net/19-yasindaki-musluman-maryam-nasim-avustralya-nin-en-genc-milletvekili-oldu-1252258h.htm": 1797849256.0348988,
@@ -2814,6 +2819,7 @@
 "https://www.haksozhaber.net/bm-den-guney-sudan-in-3-bolgesinde-mart-2027-ye-kadar-kitlik-beklendigi-uyarisi-1252372h.htm": 1797872023.6614423,
 "https://www.haksozhaber.net/bm-hurmuz-bogazi-mekanizmasina-iliskin-gorusmelerde-acik-ilerleme-kaydedildi-1252431h.htm": 1797970235.574746,
 "https://www.haksozhaber.net/bm-sudan-da-ocak-ekim-doneminde-2-bin-230-dan-fazla-sivil-olduruldu-1252374h.htm": 1797876900.663473,
+"https://www.haksozhaber.net/bugun-feryad-etmeyin-zira-siz-bizim-tarafimizdan-hic-yardim-gormeyeceksiniz-1252497h.htm": 1798085435.2270586,
 "https://www.haksozhaber.net/cin-den-abd-ye-cip-ihracati-kisitlamalarina-sert-tepki-1252355h.htm": 1797852121.7623222,
 "https://www.haksozhaber.net/cok-insancil-olan-trump-in-yuregine-olum-korkusu-dusmus-1252305yy.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/dar-alana-sikistirilan-turk-kimligi-yoksa-geri-kalan-tum-kimlikler-mi-1252495h.htm": 1798062033.3275592,
@@ -3419,6 +3425,7 @@
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-967544.html": 1797973254.9504426,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi-967436.html": 1797925232.9645345,
 "https://www.trthaber.com/haber/dunya/irandan-suikastlarin-intikami-alinacak-mesaji-967430.html": 1797924667.3254128,
+"https://www.trthaber.com/haber/dunya/ispanya-israilin-katilimi-nedeniyle-2027-eurovision-sarki-yarismasina-katilmayacak-967705.html": 1798085435.2270586,
 "https://www.trthaber.com/haber/dunya/ispanyada-helikopter-dustu-3-kisi-oldu-967651.html": 1798032648.0390012,
 "https://www.trthaber.com/haber/dunya/israil-baglantili-dinleme-skandalinda-yunanistan-basbakani-micotakisin-yegenine-gozalti-karari-967673.html": 1798047634.647001,
 "https://www.trthaber.com/haber/dunya/israil-genelkurmay-baskani-savas-henuz-sona-ermedi-967477.html": 1797937830.8939507,
@@ -3461,6 +3468,7 @@
 "https://www.trthaber.com/haber/dunya/openai-bazi-ortaklarina-halka-acik-olmayan-gelismis-yapay-zeka-modelleri-sunuyor-967576.html": 1798002056.7556908,
 "https://www.trthaber.com/haber/dunya/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti-967393.html": 1797911444.6098137,
 "https://www.trthaber.com/haber/dunya/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti-967347.html": 1797859660.1964889,
+"https://www.trthaber.com/haber/dunya/oturma-seklimiz-demans-riskini-azaltabilir-967706.html": 1798085435.2270586,
 "https://www.trthaber.com/haber/dunya/pakistan-maden-sahasina-yonelik-saldirida-hindistan-ve-afganistanin-rolu-var-967424.html": 1797923455.923148,
 "https://www.trthaber.com/haber/dunya/paraguayda-120-gun-iklim-felaketi-ilan-edildi-967689.html": 1798069851.2459717,
 "https://www.trthaber.com/haber/dunya/peruda-toprak-kaymasi-sonucu-23-kisi-hayatini-kaybetti-967558.html": 1797996649.2941082,
@@ -3754,7 +3762,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 17,
+"sayi": 18,
 "tarih": "2026-12-24"
 },
 "hatalar": {

@@ -2,68 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"alan",
-"ciple",
-"edild",
-"hedef",
-"iddia",
-"iha",
-"iran",
-"kulla",
-"larin",
-"nvidi",
-"ordus"
-],
-1798008653.333086
-],
-[
-[
-"bolge",
-"deste",
-"farkl",
-"goste",
-"gunun",
-"hizbu",
-"kapat",
-"lubna",
-"trafi",
-"ulken",
-"yolla"
-],
-1798008653.333086
-],
-[
-[
-"hakka",
-"ihale",
-"ildek",
-"merke",
-"opera",
-"suphe",
-"tutuk",
-"usuls",
-"yakal"
-],
-1798008653.333086
-],
-[
-[
-"acikl",
-"basba",
-"diyal",
-"eisen",
-"ettik",
-"israi",
-"kabul",
-"konus",
-"kurma",
-"suriy"
-],
-1798008653.333086
-],
-[
-[
 "hayat",
 "kaybe",
 "kiev",
@@ -1626,6 +1564,18 @@
 "sehit"
 ],
 1798095035.8122478
+],
+[
+[
+"artis",
+"asgar",
+"birco",
+"etkil",
+"kalem",
+"odeme",
+"ucret"
+],
+1798095657.8554194
 ]
 ],
 "gorulen": {
@@ -2096,6 +2046,7 @@
 "https://www.aa.com.tr/tr/dunya/abdden-suudi-arabistana-yaklasik-12-milyar-dolarlik-uydu-sistemi-satisina-onay/4166725": 1797921063.1377728,
 "https://www.aa.com.tr/tr/dunya/abdden-ukraynaya-guvenlik-garantisi-icin-avrupa-ile-rusyanin-anlasmasi-sarti/4167043": 1797931249.7324204,
 "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyelerinden-trump-yonetimine-suriyede-yatirima-izin-verilmesi-cagrisi/4169330": 1798093849.4315624,
+"https://www.aa.com.tr/tr/dunya/abdli-kongre-uyesi-filistinin-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-/4169338": 1798095657.8554194,
 "https://www.aa.com.tr/tr/dunya/abdli-senatorden-ulkesinin-kubaya-olasi-operasyonunun-uzun-soluklu-isgale-donusebilecegi-uyarisi/4167087": 1797933034.638701,
 "https://www.aa.com.tr/tr/dunya/abdnin-bae-buyukelciliginden-orta-dogudaki-vatandaslarina-guvenlik-uyarisi/4169052": 1798048234.2407446,
 "https://www.aa.com.tr/tr/dunya/abdnin-bm-daimi-temsilcisi-waltz-irani-bolgeyi-onlarca-yildir-etkisi-altina-alan-kansere-benzetti/4166105": 1797863037.5988955,
@@ -2284,6 +2235,7 @@
 "https://www.aa.com.tr/tr/dunya/tahranda-suikasta-ugrayan-bilim-insaninin-iranin-kimyasal-silah-projesini-yuruttugu-iddia-edildi/4166818": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/trump-beyaz-saray-iletisim-direktorlugune-jarrod-ageni-atadi/4167812": 1797970756.9610755,
 "https://www.aa.com.tr/tr/dunya/trump-demokratlarin-2027-ulusal-savunma-yetkilendirme-yasasini-engelleyerek-irana-umut-verdigini-savundu/4166233": 1797868896.246684,
+"https://www.aa.com.tr/tr/dunya/trump-hurmuz-bogazindan-iranla-savasin-oncesine-kiyasla-daha-cok-petrol-elde-ettiklerini-savundu-/4169353": 1798095657.8554194,
 "https://www.aa.com.tr/tr/dunya/trump-israil-in-yeni-basbakani-eisenkot-ile-ilk-kez-bir-araya-geldi/4167936": 1797982831.153798,
 "https://www.aa.com.tr/tr/dunya/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilecegini-soyledi/4168678": 1798031433.311632,
 "https://www.aa.com.tr/tr/dunya/trumpa-gore-netanyahu-eisenkot-hukumetini-sabote-etmeye-calisiyor-/4167875": 1797976855.7607806,
@@ -2447,6 +2399,7 @@
 "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ucuncu-toplantisini-yapti/4167454": 1797961235.683535,
 "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonunun-ucuncu-toplantisi-basladi/4167454": 1797958862.078425,
 "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonunun-ucuncu-toplantisi-bugun-yapilacak/4167122": 1797935446.2333694,
+"https://www.aa.com.tr/tr/gundem/asgari-ucretteki-artis-bircok-odeme-kalemini-etkileyecek/4169358": 1798095657.8554194,
 "https://www.aa.com.tr/tr/gundem/aym-baskani-kadir-ozkaya-gorevini-muhterem-inceye-devretti/4166245": 1797870032.6833937,
 "https://www.aa.com.tr/tr/gundem/bagcilarda-goztepe-millet-bahcesi-hizmete-acildi/4166970": 1797937830.8939507,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-sanliurfada-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek/4167764": 1797966057.6454697,
@@ -3293,6 +3246,7 @@
 "https://www.milatgazetesi.com/asgari-ucretin-detaylari-belli-oldu": 1797972032.6123636,
 "https://www.milatgazetesi.com/asgari-ucrette-3-toplanti-basladi": 1797948056.1278672,
 "https://www.milatgazetesi.com/asgari-ucrette-3-toplanti-tarihi-belli-oldu": 1797935446.2333694,
+"https://www.milatgazetesi.com/asgari-ucretteki-artis-bircok-odeme-kalemini-degistirecek": 1798095657.8554194,
 "https://www.milatgazetesi.com/atama-ve-gorevden-alma-kararlari-resmi-gazetede-16": 1798092059.0927584,
 "https://www.milatgazetesi.com/avustralya-asiri-sicaklarin-yol-actigi-orman-yanginlariyla-mucadele-ediyor": 1798013433.4054615,
 "https://www.milatgazetesi.com/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi": 1797855254.6407743,
@@ -3327,6 +3281,7 @@
 "https://www.milatgazetesi.com/deikten-abye-turkiye-cagrisi-stratejik-ortaklik-bekliyoruz": 1797944457.9929552,
 "https://www.milatgazetesi.com/deprem-bolgesine-10-milyon-liralik-kaynak": 1797855254.6407743,
 "https://www.milatgazetesi.com/dogum-yardimi-2-bin-lira-oluyor": 1798012250.5507867,
+"https://www.milatgazetesi.com/dogum-yardimi-odemeleri-hesaplara-yatirildi-8": 1798095657.8554194,
 "https://www.milatgazetesi.com/dort-buyukler-gazze-icin-tek-yurek": 1797855254.6407743,
 "https://www.milatgazetesi.com/edirnede-isci-servisi-devrildi-14-yarali": 1798045832.6382203,
 "https://www.milatgazetesi.com/ege-denizinde-deprem-izmirde-de-hissedildi": 1798003845.7601845,
@@ -3968,7 +3923,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 40,
+"sayi": 41,
 "tarih": "2026-12-24"
 },
 "hatalar": {

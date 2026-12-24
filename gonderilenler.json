@@ -1517,6 +1517,32 @@
 "topla"
 ],
 1798142453.2641633
+],
+[
+[
+"arali",
+"ardin",
+"bakan",
+"bolge",
+"calis",
+"ciftc",
+"daki",
+"depre",
+"iyile",
+"mudah",
+"suruy",
+"van"
+],
+1798143634.825809
+],
+[
+[
+"bagim",
+"gunum",
+"libya",
+"mucad"
+],
+1798143634.825809
 ]
 ],
 "gorulen": {
@@ -1611,6 +1637,7 @@
 "https://dogruhaber.com.tr/avrupada-dogal-gaz-fiyatlari-4-ayin-dibine-indi": 1798110055.6166348,
 "https://dogruhaber.com.tr/aydin-ve-denizlide-fahis-fiyat-denetimi-yapildi": 1798113671.4279258,
 "https://dogruhaber.com.tr/aymde-gorev-degisimi": 1797869451.4949608,
+"https://dogruhaber.com.tr/bagimsizlik-mucadelesinden-gunumuze-libya": 1798143634.825809,
 "https://dogruhaber.com.tr/bakan-ciftci-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek": 1797966057.6454697,
 "https://dogruhaber.com.tr/bakan-ciftci-yurt-disina-kacanlar-adalet-onunde-hesap-verecek": 1798093232.2381406,
 "https://dogruhaber.com.tr/bakan-ciftciden-vandaki-depreme-iliskin-son-durum-aciklamasi": 1797870647.559329,
@@ -2555,6 +2582,7 @@
 "https://www.aa.com.tr/tr/gundem/bagcilarda-goztepe-millet-bahcesi-hizmete-acildi/4166970": 1797937830.8939507,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-sanliurfada-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek/4167764": 1797966057.6454697,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-terorsuz-turkiyeyi-konusabildigimiz-noktaya-gelmissek-bunda-kahraman-jandarmamizin-fedakarliklari-var/4169753": 1798107633.2589145,
+"https://www.aa.com.tr/tr/gundem/bakan-ciftci-vandaki-depremlerin-ardindan-bolgede-mudahale-ve-iyilestirme-calismalari-araliksiz-suruyor/4170433": 1798143634.825809,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-suc-orgutu-elebasi-camgozun-turkiyeye-iadesine-iliskin-tesekkur-mesaji/4169402": 1798097446.5590692,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama/4167628": 1797957636.5482373,
 "https://www.aa.com.tr/tr/gundem/bakan-fidan-17-buyukelciler-konferansi-cercevesinde-bolgesel-ve-tematik-oturumlara-katildi/4166428": 1797879657.5404887,
@@ -3608,6 +3636,7 @@
 "https://www.milatgazetesi.com/baskan-erdogan-son-iki-anayasa-darbelerin-urunu": 1797855254.6407743,
 "https://www.milatgazetesi.com/basortulu-hakimleri-hedef-alan-avukatin-beraatine-itiraz": 1797849256.0348988,
 "https://www.milatgazetesi.com/bayraktardan-dogalgazin-kalitesi-dusuk-isitmiyor-iddialarina-cevap": 1797940859.5589273,
+"https://www.milatgazetesi.com/bddkdan-kredi-karti-limitlerine-yeni-duzenleme": 1798143634.825809,
 "https://www.milatgazetesi.com/benzine-zam-geliyor-9": 1798006834.8652053,
 "https://www.milatgazetesi.com/besiktas-eskisehirspora-gol-olup-yagdi": 1798141834.5470755,
 "https://www.milatgazetesi.com/besiktasta-ust-gecidin-merdiveni-coktu": 1797927055.594863,
@@ -4388,7 +4417,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 174,
+"sayi": 176,
 "tarih": "2026-12-24"
 },
 "hatalar": {

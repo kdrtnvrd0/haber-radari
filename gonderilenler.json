@@ -1581,6 +1581,31 @@
 "sloga"
 ],
 1798147846.6397374
+],
+[
+[
+"alarm",
+"basla",
+"belad",
+"kriz",
+"saatl",
+"saldi",
+"siber"
+],
+1798149653.139434
+],
+[
+[
+"basi",
+"belci",
+"dertt",
+"duyur",
+"nin",
+"resme",
+"saldi",
+"siber"
+],
+1798149653.139434
 ]
 ],
 "gorulen": {
@@ -1957,6 +1982,7 @@
 "https://dogruhaber.com.tr/sarp-gumruk-kapisinda-gecislerin-hizlandirilmasi-icin-degerlendirme": 1798060234.4826565,
 "https://dogruhaber.com.tr/schengen-vizesinde-yeni-donem-1": 1797880832.1801152,
 "https://dogruhaber.com.tr/sednaydaki-iskenceci-general-icin-idam-karari": 1798090048.5634007,
+"https://dogruhaber.com.tr/siber-saldirilarla-baslari-belada-72-saatlik-siber-kriz-alarmi": 1798149653.139434,
 "https://dogruhaber.com.tr/siber-saldirinin-ardindan-siber-guvenlik-ajansinin-direktoru-gorevden-alindi": 1797918035.5928068,
 "https://dogruhaber.com.tr/sirbistandaki-fabrika-patlamalarina-avrupadan-uluslararasi-sorusturma": 1797852121.7623222,
 "https://dogruhaber.com.tr/sobadan-sizan-gaz-olume-yol-acti": 1798054831.7850833,
@@ -3699,6 +3725,7 @@
 "https://www.milatgazetesi.com/basortulu-hakimleri-hedef-alan-avukatin-beraatine-itiraz": 1797849256.0348988,
 "https://www.milatgazetesi.com/bayraktardan-dogalgazin-kalitesi-dusuk-isitmiyor-iddialarina-cevap": 1797940859.5589273,
 "https://www.milatgazetesi.com/bddkdan-kredi-karti-limitlerine-yeni-duzenleme": 1798143634.825809,
+"https://www.milatgazetesi.com/belcikanin-basi-dertte-siber-saldiri-resmen-duyuruldu": 1798149653.139434,
 "https://www.milatgazetesi.com/benzine-zam-geliyor-9": 1798006834.8652053,
 "https://www.milatgazetesi.com/besiktas-eskisehirspora-gol-olup-yagdi": 1798141834.5470755,
 "https://www.milatgazetesi.com/besiktasta-ust-gecidin-merdiveni-coktu": 1797927055.594863,
@@ -4487,7 +4514,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 6,
+"sayi": 8,
 "tarih": "2026-12-25"
 },
 "hatalar": {

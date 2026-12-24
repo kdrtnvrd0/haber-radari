@@ -1520,6 +1520,21 @@
 "uyari"
 ],
 1798074635.3677955
+],
+[
+[
+"alind",
+"deste",
+"goste",
+"gozal",
+"hukum",
+"israi",
+"karsi",
+"katil",
+"netan",
+"soyki"
+],
+1798082738.0187116
 ]
 ],
 "gorulen": {
@@ -3359,6 +3374,7 @@
 "https://www.trthaber.com/haber/dunya/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi-967337.html": 1797855254.6407743,
 "https://www.trthaber.com/haber/dunya/avustralyadan-siber-saldiri-uyarisi-taktikler-artik-daha-karmasik-967575.html": 1798001433.4291399,
 "https://www.trthaber.com/haber/dunya/axios-yapay-zeka-alanindaki-yeni-gelismeler-kriptografi-sistemlerinin-omrunu-kisaltiyor-967644.html": 1798030235.8241649,
+"https://www.trthaber.com/haber/dunya/bahreyn-icisleri-bakanligindan-vatandaslara-en-yakin-guvenli-yere-gidin-cagrisi-967695.html": 1798082738.0187116,
 "https://www.trthaber.com/haber/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi-967379.html": 1797886256.0392919,
 "https://www.trthaber.com/haber/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu-967325.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/belcikadaki-siber-saldiri-dalgasinda-bu-kez-egitim-teknolojileri-sirketi-signpost-hedef-alindi-967486.html": 1797941858.3632174,
@@ -3479,6 +3495,7 @@
 "https://www.trthaber.com/haber/dunya/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-20ye-yukseldi-967476.html": 1797937830.8939507,
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-saldirisinda-evini-kaybeden-gazzeli-kadin-sadece-bir-cadir-istedi-967601.html": 1798014652.8220947,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilde-catisma-cikti-967275.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/soykirimci-israilde-hukumet-karsiti-gosterilerde-katil-netanyahu-destekcisi-14-kisi-gozaltina-alindi-967696.html": 1798082738.0187116,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilin-basbakani-eisenkot-gazze-baris-kurulunun-uyeleriyle-gorustu-967351.html": 1797863037.5988955,
 "https://www.trthaber.com/haber/dunya/spacex-firlatma-rampasindaki-ariza-nedeniyle-starship-test-ucusunu-erteledi-967281.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi-967560.html": 1797996033.571332,
@@ -3752,7 +3769,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 16,
+"sayi": 17,
 "tarih": "2026-12-24"
 },
 "hatalar": {

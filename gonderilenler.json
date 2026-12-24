@@ -1606,6 +1606,20 @@
 "siber"
 ],
 1798149653.139434
+],
+[
+[
+"aldi",
+"calis",
+"etmek",
+"finan",
+"gozal",
+"hamas",
+"ispan",
+"stk",
+"sucla"
+],
+1798150435.1456976
 ]
 ],
 "gorulen": {
@@ -1880,6 +1894,7 @@
 "https://dogruhaber.com.tr/isgalciler-suriye-kirsalina-sizarak-5-kisiyi-kacirdi": 1798036836.6405904,
 "https://dogruhaber.com.tr/isgalcilerin-gazze-saldirilarinda-8-kisi-sehit-oldu": 1797855254.6407743,
 "https://dogruhaber.com.tr/isim-degisti-isgal-politakasi-degismedi": 1797948635.5036683,
+"https://dogruhaber.com.tr/ispanya-hamasi-finanse-etmekle-suclanan-4-stk-calisanini-gozaltina-aldi": 1798150435.1456976,
 "https://dogruhaber.com.tr/ispanyada-helikopter-dustu-3-kisi-oldu": 1798032648.0390012,
 "https://dogruhaber.com.tr/istanbul-104-kilo-800-gram-skunk-ele-gecirildi": 1797927055.594863,
 "https://dogruhaber.com.tr/istanbulda-korkunc-olay-2-kisi-karavanda-olu-bulundu": 1798042832.394164,
@@ -4515,7 +4530,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 8,
+"sayi": 9,
 "tarih": "2026-12-25"
 },
 "hatalar": {

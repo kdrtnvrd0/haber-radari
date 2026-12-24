@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"ardin",
-"calis",
-"depre",
-"hasar",
-"ilces",
-"murad",
-"suruy",
-"tespi",
-"van"
-],
-1798036246.062133
-],
-[
-[
 "isgal",
 "kacir",
 "kirsa",
@@ -2009,6 +1995,7 @@
 "https://dogruhaber.com.tr/openai-dugun-duzenleyen-yapay-zeka-modelini-kapatti": 1797915033.8489242,
 "https://dogruhaber.com.tr/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri": 1797849256.0348988,
 "https://dogruhaber.com.tr/otel-insaatinda-iskele-coktu-2-olu": 1798116032.599319,
+"https://dogruhaber.com.tr/otomobil-carptigi-polis-aracinin-uzerine-cikti": 1798122665.4121287,
 "https://dogruhaber.com.tr/ozel-egitimde-erken-telafi-egitimi-donemi-basliyor": 1798023659.8423154,
 "https://dogruhaber.com.tr/pakistan-ile-hindistan-afganistan-arasinda-gerilim-askeri-mudahale-olabilir": 1797999033.9242854,
 "https://dogruhaber.com.tr/pakistanda-bir-binanin-catisi-coktu": 1797879050.3105593,
@@ -2203,6 +2190,7 @@
 "https://www.aa.com.tr/tr/dunya/abdde-kar-ve-sel-baskinlarina-yol-acabilecek-firtina-yaklasik-300-milyon-kisiyi-etkileyebilir/4169027": 1798047044.6428614,
 "https://www.aa.com.tr/tr/dunya/abdde-kizamik-vakalari-artarken-new-york-eyaletinde-2-kisi-hayatini-kaybetti/4169340": 1798095035.8122478,
 "https://www.aa.com.tr/tr/dunya/abdde-kuba-icin-casusluk-yapan-eski-buyukelci-vatandasliktan-cikarilmayi-kabul-etti/4166975": 1797932436.7154896,
+"https://www.aa.com.tr/tr/dunya/abdde-secmenlerin-yuzde-40i-yapay-zeka-kullanmadigini-belirten-baskan-adayini-tercih-ediyor/4170085": 1798122665.4121287,
 "https://www.aa.com.tr/tr/dunya/abdde-veri-merkezi-insaat-harcamalari-son-5-yilda-yaklasik-11-katina-cikti/4166945": 1797931845.8670046,
 "https://www.aa.com.tr/tr/dunya/abddeki-plaka-tanima-kameralarinin-siyahilerin-yasadigi-bolgelerde-daha-yogun-oldugu-belirlendi/4169459": 1798099254.461388,
 "https://www.aa.com.tr/tr/dunya/abdden-orta-dogudaki-vatandaslarina-guvenlik-ve-seyahat-uyarisi-/4167756": 1797965434.8627446,
@@ -2638,6 +2626,7 @@
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-terzioglu-sehit-aileleri-ve-gazilerle-bir-araya-geldi/4166519": 1797884433.8643003,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-teroru-gundemden-kaldirdigimizda-guclu-turkiyeyi-insa-etmek-mumkun-olacak/4165834": 1797921063.1377728,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-azerbaycan-cumhurbaskani-aliyevin-dogum-gununu-kutladi/4169704": 1798111231.7148974,
+"https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-bizim-ailemiz-turk-dunyasi-programinda-konustu/4170109": 1798122665.4121287,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-made-in-turkic-states-adli-calismayi-tamamladik/4168483": 1798025468.0662065,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-tdt-sivil-koruma-mekanizmasi-anlasmasina-iliskin-aciklama/4169117": 1798053038.5806248,
 "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celik-suudi-arabistan-ve-yemene-yonelik-saldirilari-kinadi/4167193": 1797937830.8939507,
@@ -3213,6 +3202,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance": 1798114233.323106,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill": 1798096235.6873884,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria": 1798101633.6943614,
+"https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc": 1798122665.4121287,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town": 1798119068.41631,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february": 1798110055.6166348,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan": 1798103431.9171627,
@@ -3563,6 +3553,7 @@
 "https://www.middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation": 1797887432.996279,
 "https://www.middleeasteye.net/news/lieberman-says-ex-pm-wants-civil-war-israel-blood-streets": 1797938434.4548833,
 "https://www.middleeasteye.net/news/milwaukee-mosque-attendance-numbers-fall-after-deadly-attack": 1797866203.8803167,
+"https://www.middleeasteye.net/news/netanyahu-led-protests-reignite-israels-dilemma-jewish-or-democratic": 1798122665.4121287,
 "https://www.middleeasteye.net/news/netanyahus-strategy-returning-power-chaos": 1797940859.5589273,
 "https://www.middleeasteye.net/news/oman-threatens-deport-former-guantanamo-bay-detainees-yemen": 1797949234.6385026,
 "https://www.middleeasteye.net/news/palantir-was-created-gain-unfair-leverage-over-islam-co-founder-says": 1797871236.2816405,
@@ -4279,6 +4270,7 @@
 "https://www.trthaber.com/haber/savunma/aselsan-gokbagi-projesiyle-198-uyduluk-haberlesme-sistemi-kuracak-967625.html": 1798023035.2562752,
 "https://www.trthaber.com/haber/savunma/en-uzun-geceyi-goksur-aydinlatti-967418.html": 1797922234.8024251,
 "https://www.trthaber.com/haber/savunma/envanterdeki-kizilelma-sayisi-5e-ulasti-967528.html": 1797966636.9154356,
+"https://www.trthaber.com/haber/savunma/gok-vatanda-milli-gurur-kaan-1-ilk-ucusunu-basariyla-gerceklestirdi-967787.html": 1798122665.4121287,
 "https://www.trthaber.com/haber/savunma/milgem-firkateynlerinin-kalbi-ve-beyni-havelsana-emanet-967732.html": 1798096832.27152,
 "https://www.trthaber.com/haber/savunma/slovakya-turkiyeden-40-hava-savunma-sistemi-almayi-planliyor-967380.html": 1797886860.4432766,
 "https://www.trthaber.com/haber/savunma/ssb-adina-12-alanda-yurt-disi-yuksek-lisans-bursu-verilecek-967320.html": 1797849256.0348988,
@@ -4395,7 +4387,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 129,
+"sayi": 130,
 "tarih": "2026-12-24"
 },
 "hatalar": {

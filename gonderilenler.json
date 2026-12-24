@@ -1558,6 +1558,22 @@
 "tanke"
 ],
 1798135834.559025
+],
+[
+[
+"abd",
+"ait",
+"elekt",
+"etkis",
+"getir",
+"hale",
+"harp",
+"iha",
+"iran",
+"opera",
+"reape"
+],
+1798136432.672924
 ]
 ],
 "gorulen": {
@@ -2049,6 +2065,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/hidrojenli-yerli-kamyonda-hedef-tek-dolumla-800-kilometre/4165630": 1797866203.8803167,
 "https://www.aa.com.tr/tr/bilim-teknoloji/ifo-almanya-dijitallesmede-geride-kaliyor/4167262": 1797940859.5589273,
 "https://www.aa.com.tr/tr/bilim-teknoloji/israil-hollanda-merkezli-yapay-zeka-sirketi-nebius-ile-778-milyon-dolarlik-anlasma-imzaladi/4167523": 1797951662.098911,
+"https://www.aa.com.tr/tr/bilim-teknoloji/kaanin-seri-uretime-esas-ilk-prototipi-ilk-ucusunda-10-bin-feet-irtifaya-ve-230-knot-surate-ulasti/4170348": 1798136432.672924,
 "https://www.aa.com.tr/tr/bilim-teknoloji/kendi-kendini-gelistiren-yapay-zeka-yarisi-sektordeki-guvenlik-istifalarini-yeniden-gundeme-tasidi/4168232": 1798017632.5325184,
 "https://www.aa.com.tr/tr/bilim-teknoloji/mebin-yapay-zeka-uygulamalari-etik-beyan-sistemi-oecd-platformunda-ornek-gosterildi/4165748": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/milli-fuze-sungura-avrupa-yolu-gorundu-/4166570": 1797886860.4432766,
@@ -2232,6 +2249,7 @@
 "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi/4168780": 1798035635.7200093,
 "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi/4168823": 1798035035.5367525,
 "https://www.aa.com.tr/tr/dunya/irakta-yerinden-edilen-ailelerin-curf-es-sahara-donusleri-basladi/4165783": 1797855254.6407743,
+"https://www.aa.com.tr/tr/dunya/iran-abdye-ait-mq-9-reaper-ihasi-elektronik-harp-operasyonuyla-etkisiz-hale-getirildi/4170352": 1798136432.672924,
 "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-abdnin-deniz-ablukasini-yakinda-kiracagiz/4166035": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-geceden-bu-yana-4-petrol-tankerinde-patlama-meydana-geldi/4167471": 1797948635.5036683,
 "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-ordusu-hurmuz-bogaziinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4166485": 1797892247.1388147,
@@ -2999,6 +3017,7 @@
 "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split": 1798080637.0352087,
 "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568": 1798104032.7857292,
 "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears": 1798132728.0616434,
+"https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border": 1798136432.672924,
 "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know": 1798117835.1651382,
 "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation": 1798085435.2270586,
 "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children": 1798095035.8122478,
@@ -3060,6 +3079,7 @@
 "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison": 1798035035.5367525,
 "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match": 1798054245.8615026,
 "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win": 1798114233.323106,
+"https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0": 1798136432.672924,
 "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status": 1798113671.4279258,
 "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026": 1798125044.2401009,
 "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith": 1798111847.5236268,
@@ -4379,7 +4399,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 160,
+"sayi": 162,
 "tarih": "2026-12-24"
 },
 "hatalar": {

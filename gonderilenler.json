@@ -1603,6 +1603,18 @@
 "katle"
 ],
 1798129247.2980719
+],
+[
+[
+"depre",
+"esini",
+"kahra",
+"kaybe",
+"van",
+"yasad",
+"yenid"
+],
+1798130434.3024955
 ]
 ],
 "gorulen": {
@@ -1876,6 +1888,7 @@
 "https://dogruhaber.com.tr/kabine-toplantisi-sona-erdi-cumhurbaskani-erdogandan-aciklamalar": 1797870647.559329,
 "https://dogruhaber.com.tr/kabus-geri-dondu-tehlike-buyuyor-yogun-bakimlar-yuzde-100-dolu": 1798024236.6551478,
 "https://dogruhaber.com.tr/kacis-yolu-kalmadi-cocuklarin-sosyal-medya-hesaplari-icin-geri-sayim-basladi": 1798011042.771169,
+"https://dogruhaber.com.tr/kahramanmaras-depremlerinde-esini-kaybetti-vanda-yeniden-depremi-yasadi": 1798130434.3024955,
 "https://dogruhaber.com.tr/kampusler-doldu-tasti-turkiyede-kac-milyon-universite-ogrencisi-var": 1798126257.8715818,
 "https://dogruhaber.com.tr/kamyon-ile-otobus-carpisti-12-olu-31-yarali": 1797859660.1964889,
 "https://dogruhaber.com.tr/kan-testi-neden-tokken-degil-acken-yapilir": 1798110055.6166348,
@@ -3371,6 +3384,7 @@
 "https://www.haksozhaber.net/soykirimci-israil-de-gosterilerde-katil-netanyahu-destekcisi-14-kisi-gozaltina-alindi-1252504h.htm": 1798090048.5634007,
 "https://www.haksozhaber.net/soykirimci-israil-de-ic-savas-manzaralari-1252306h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/soykirimci-israil-gazze-de-saglik-calisanlarina-saldirdi-1252432h.htm": 1797970235.574746,
+"https://www.haksozhaber.net/soykirimci-israil-uc-gazzeliyi-daha-katletti-1252534h.htm": 1798130434.3024955,
 "https://www.haksozhaber.net/su-kaynaklari-isgalci-israil-in-suriye-istahini-kabartiyor-1252449v.htm": 1797976233.4189014,
 "https://www.haksozhaber.net/suriye-de-toplu-mezar-suphesi-bulunan-mezze-havalimani-nda-deliller-korunacak-1252370h.htm": 1797869184.341579,
 "https://www.haksozhaber.net/suriye-ve-polonya-diplomatik-iliskileri-buyukelcilik-duzeyine-yukseltti-1252295h.htm": 1797849256.0348988,
@@ -3382,6 +3396,7 @@
 "https://www.haksozhaber.net/trump-hurmuz-bogazi-ndan-savasin-oncesine-kiyasla-daha-cok-petrol-elde-ettiklerini-savundu-1252517h.htm": 1798104644.5875,
 "https://www.haksozhaber.net/trump-in-keyfi-isim-degisikligi-yargi-onunde-dava-acildi-1252367h.htm": 1797863037.5988955,
 "https://www.haksozhaber.net/trump-in-siyasi-nufuzu-epstein-engeline-takildi-1252417h.htm": 1797948635.5036683,
+"https://www.haksozhaber.net/turkiye-de-universite-ogrencisi-sayisi-6-milyon-823-bin-773-e-ulasti-1252533h.htm": 1798130434.3024955,
 "https://www.haksozhaber.net/turkiye-den-afganistan-a-yardim-malzemesi-tasiyacak-26-iyilik-treni-yarin-yola-cikiyor-1252376h.htm": 1797879657.5404887,
 "https://www.haksozhaber.net/ukmto-umman-aciklarinda-bir-petrol-tankeri-vuruldu-olu-ve-yaralilar-var-1252519h.htm": 1798107633.2589145,
 "https://www.haksozhaber.net/ukmto-umman-aciklarinda-bir-tanker-bilinmeyen-bir-muhimmatla-vuruldu-1252364h.htm": 1797859660.1964889,
@@ -4377,7 +4392,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 144,
+"sayi": 145,
 "tarih": "2026-12-24"
 },
 "hatalar": {

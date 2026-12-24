@@ -1516,6 +1516,21 @@
 "saldi"
 ],
 1798139435.306264
+],
+[
+[
+"araya",
+"baska",
+"cocuk",
+"gazze",
+"geldi",
+"genel",
+"misir",
+"parti",
+"yalci",
+"yardi"
+],
+1798140660.9372349
 ]
 ],
 "gorulen": {
@@ -2523,6 +2538,7 @@
 "https://www.aa.com.tr/tr/gundem/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor/4169086": 1798051233.437634,
 "https://www.aa.com.tr/tr/gundem/aile-ve-sosyal-hizmetler-bakanligi-ile-kultur-ve-turizm-bakanligi-arasinda-isbirligi-protokolleri-imzalandi/4169677": 1798109435.5963538,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-terzioglu-sehit-aileleri-ve-gazilerle-bir-araya-geldi/4166519": 1797884433.8643003,
+"https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-gazzeli-cocuklarla-bir-araya-geldi/4170401": 1798140660.9372349,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-teroru-gundemden-kaldirdigimizda-guclu-turkiyeyi-insa-etmek-mumkun-olacak/4165834": 1797921063.1377728,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-azerbaycan-cumhurbaskani-aliyevin-dogum-gununu-kutladi/4169704": 1798111231.7148974,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-bizim-ailemiz-turk-dunyasi-programinda-konustu/4170109": 1798122665.4121287,
@@ -2761,6 +2777,7 @@
 "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-13-haftanin-perdesi-yarin-acilacak/4169430": 1798098634.869824,
 "https://www.aa.com.tr/tr/spor/besiktas-basin-sozcusu-mete-durenden-hapoel-beer-sheva-macina-iliskin-aciklama/4166464": 1797879657.5404887,
 "https://www.aa.com.tr/tr/spor/besiktas-turkiye-kupasinda-yarin-eskisehirsporu-konuk-edecek/4167991": 1798006834.8652053,
+"https://www.aa.com.tr/tr/spor/besiktas-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170404": 1798140660.9372349,
 "https://www.aa.com.tr/tr/spor/chobani-yonetim-kurulu-baskani-hamdi-ulukaya-fenerbahceye-desteginin-surecegini-belirtti/4168201": 1798017034.9902415,
 "https://www.aa.com.tr/tr/spor/corum-fk-ziraat-turkiye-kupasinin-5-turunda-yarin-goztepe-ile-karsilasacak/4167990": 1798006834.8652053,
 "https://www.aa.com.tr/tr/spor/diego-maradonanin-olumuyle-ilgili-davada-karar-cikti/4167753": 1797964847.6966224,
@@ -3593,6 +3610,7 @@
 "https://www.milatgazetesi.com/bayraktardan-dogalgazin-kalitesi-dusuk-isitmiyor-iddialarina-cevap": 1797940859.5589273,
 "https://www.milatgazetesi.com/benzine-zam-geliyor-9": 1798006834.8652053,
 "https://www.milatgazetesi.com/besiktasta-ust-gecidin-merdiveni-coktu": 1797927055.594863,
+"https://www.milatgazetesi.com/beyaz-yakalilar-abdyi-terk-ediyor-trumptan-flas-karar": 1798140660.9372349,
 "https://www.milatgazetesi.com/bmden-israile-gazze-tepkisi-degisen-hicbir-sey-yok": 1797939633.9931114,
 "https://www.milatgazetesi.com/borsa-gunu-dususle-tamamladi-25": 1797956437.4503813,
 "https://www.milatgazetesi.com/brent-petrolun-varili-8951-dolar": 1798095035.8122478,
@@ -4366,7 +4384,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 169,
+"sayi": 170,
 "tarih": "2026-12-24"
 },
 "hatalar": {

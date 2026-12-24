@@ -1502,6 +1502,18 @@
 "soyki"
 ],
 1798091437.1534634
+],
+[
+[
+"abd",
+"avrup",
+"bitec",
+"buyuy",
+"israi",
+"subat",
+"tepki"
+],
+1798092059.0927584
 ]
 ],
 "gorulen": {
@@ -3124,6 +3136,7 @@
 "https://www.milatgazetesi.com/ab-made-in-eu-icin-yine-uzlasamadi": 1797849256.0348988,
 "https://www.milatgazetesi.com/abd-ordusu-kuba-civarinda-askeri-tatbikat-yapti": 1797928832.9539974,
 "https://www.milatgazetesi.com/abd-senatosu-trumpin-farkli-gorevlere-aday-gosterdigi-103-kisiyi-onayladi": 1797849256.0348988,
+"https://www.milatgazetesi.com/abd-ve-avrupada-israile-tepki-buyuyor-28-subat-gibi-israil-de-bitecek": 1798092059.0927584,
 "https://www.milatgazetesi.com/abdde-kar-firtinasi-1": 1797969054.345189,
 "https://www.milatgazetesi.com/ajet-4-ucagi-daha-filosuna-katti": 1797925833.7126124,
 "https://www.milatgazetesi.com/akifin-izinde-uluslararasi-kultur-projesi-istanbulda-basladi": 1797870032.6833937,
@@ -3142,6 +3155,7 @@
 "https://www.milatgazetesi.com/asgari-ucretin-detaylari-belli-oldu": 1797972032.6123636,
 "https://www.milatgazetesi.com/asgari-ucrette-3-toplanti-basladi": 1797948056.1278672,
 "https://www.milatgazetesi.com/asgari-ucrette-3-toplanti-tarihi-belli-oldu": 1797935446.2333694,
+"https://www.milatgazetesi.com/atama-ve-gorevden-alma-kararlari-resmi-gazetede-16": 1798092059.0927584,
 "https://www.milatgazetesi.com/avustralya-asiri-sicaklarin-yol-actigi-orman-yanginlariyla-mucadele-ediyor": 1798013433.4054615,
 "https://www.milatgazetesi.com/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi": 1797855254.6407743,
 "https://www.milatgazetesi.com/aymde-gorev-degisimi": 1797870647.559329,
@@ -3795,7 +3809,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 27,
+"sayi": 28,
 "tarih": "2026-12-24"
 },
 "hatalar": {

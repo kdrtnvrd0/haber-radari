@@ -2,35 +2,6 @@
 "basliklar": [
 [
 [
-"avust",
-"ele",
-"enerj",
-"gecir",
-"kelag",
-"muste",
-"saldi",
-"siber",
-"sirke",
-"ugray",
-"veril"
-],
-1798051834.5111709
-],
-[
-[
-"festi",
-"filis",
-"filml",
-"konuk",
-"omar",
-"saleh",
-"ulusl",
-"yonet"
-],
-1798051834.5111709
-],
-[
-[
 "650",
 "bati",
 "bin",
@@ -2400,6 +2371,7 @@
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-24-aralik-2026/4170016": 1798121444.1368122,
 "https://www.aa.com.tr/tr/ekonomi/ab-rus-lngsine-alternatif-ararken-moskova-yeni-pazarlara-yoneliyor/4166934": 1797928247.3214903,
 "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi/4169261": 1798070923.5188816,
+"https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-beyaz-yakali-islerin-yurt-disina-kaydirilmasina-karsi-onlem-alinmasini-istedi/4170375": 1798138855.0242255,
 "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-bu-yilin-ucuncu-ceyreginde-yuzde-4-3-buyudu/4168757": 1798033103.1618414,
 "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-ucuncu-ceyrekte-yuzde-4-3-buyudu/4168757": 1798035635.7200093,
 "https://www.aa.com.tr/tr/ekonomi/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661": 1797913231.6777344,
@@ -2428,6 +2400,7 @@
 "https://www.aa.com.tr/tr/ekonomi/balikci-gemilerindeki-bagisi-yenileme-calismalari-yil-sonunda-bitiyor/4169595": 1798102234.8315496,
 "https://www.aa.com.tr/tr/ekonomi/bankacilik-sektorunun-kredi-hacmi-29-trilyon-841-1-milyar-lira-oldu/4169900": 1798112434.2055151,
 "https://www.aa.com.tr/tr/ekonomi/bazi-sadakat-ve-kredi-kartlarindaki-para-puanlari-icin-son-haftaya-giriliyor/4169507": 1798101047.588521,
+"https://www.aa.com.tr/tr/ekonomi/bddk-kredi-kartlarinin-kullanilmayan-limitlerinin-azaltilmasina-iliskin-hukumleri-yururlukten-kaldirdi/4170374": 1798138855.0242255,
 "https://www.aa.com.tr/tr/ekonomi/bitmine-ethereumun-gelecegi-icin-kuantum-sonrasi-ittifakin-kuruldugunu-duyurdu/4167526": 1797952236.2741535,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4166770": 1797922861.111707,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4168023": 1798009833.514458,
@@ -2768,6 +2741,7 @@
 "https://www.aa.com.tr/tr/kultur/sarikaya-roma-hamaminin-tarihine-dijital-teknolojiyle-isik-tutuluyor/4168030": 1798009833.514458,
 "https://www.aa.com.tr/tr/kultur/sezai-karakocun-siirleri-yilin-en-uzun-gecesinde-seslendirildi/4166755": 1797924667.3254128,
 "https://www.aa.com.tr/tr/kultur/sultan-2-selimin-muhru-edirnede-ziyaretcilerle-bulusuyor/4166992": 1797930060.2870712,
+"https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-ankarada-yapildi/4170373": 1798138855.0242255,
 "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850": 1797973254.9504426,
 "https://www.aa.com.tr/tr/kultur/turk-yapimi-filmler-56-uluslararasi-rotterdam-film-festivaline-secildi/4170030": 1798117835.1651382,
 "https://www.aa.com.tr/tr/kultur/yapay-zeka-kitap-sektorunde-yeni-bir-donemin-kapisini-araliyor/4167008": 1797930635.984535,
@@ -3644,6 +3618,7 @@
 "https://www.milatgazetesi.com/epdkdan-lisanssiz-elektrik-uretimine-yeni-duzenleme": 1798009275.2951987,
 "https://www.milatgazetesi.com/erciste-deprem-nedeniyle-egitime-bir-gun-ara": 1797873034.150364,
 "https://www.milatgazetesi.com/erdogan-aliyev-ile-gorustu-2": 1798108852.3626225,
+"https://www.milatgazetesi.com/erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek": 1798138855.0242255,
 "https://www.milatgazetesi.com/erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz": 1797872461.8430467,
 "https://www.milatgazetesi.com/erdogandan-asgari-ucrete-ilk-aciklama": 1798018832.5856223,
 "https://www.milatgazetesi.com/fenerbahce-kupada-tarihi-farkla-turladi": 1797967729.4674442,

@@ -2,34 +2,6 @@
 "basliklar": [
 [
 [
-"bagla",
-"basba",
-"dinle",
-"gozal",
-"israi",
-"karar",
-"micot",
-"skand",
-"yegen",
-"yunan"
-],
-1798047634.647001
-],
-[
-[
-"atesk",
-"hukum",
-"ilani",
-"myanm",
-"noel",
-"saatl",
-"taraf",
-"tek"
-],
-1798048234.2407446
-],
-[
-[
 "duyur",
 "hapis",
 "isyan",
@@ -1563,6 +1535,16 @@
 "yana"
 ],
 1798133448.611709
+],
+[
+[
+"acikl",
+"bakan",
+"enfla",
+"simse",
+"ten"
+],
+1798134635.3712964
 ]
 ],
 "gorulen": {
@@ -1672,6 +1654,7 @@
 "https://dogruhaber.com.tr/bakan-kacirdan-made-in-eu-kararina-tepki-yasaya-karsi-elimiz-bos-degil": 1798054072.3998234,
 "https://dogruhaber.com.tr/bakan-kurumdan-vandaki-depreme-iliskin-aciklama": 1798107633.2589145,
 "https://dogruhaber.com.tr/bakan-kurumdan-vandaki-depremler-sonrasi-hasar-tespit-aciklamasi": 1797863037.5988955,
+"https://dogruhaber.com.tr/bakan-simsekten-son-dakika-enflasyon-aciklamasi": 1798134635.3712964,
 "https://dogruhaber.com.tr/bakan-tekin-bircok-ulke-tarafindan-yakindan-takip-edilen-bir-ulke-haline-geldik": 1798034473.0519593,
 "https://dogruhaber.com.tr/bakan-uraloglu-5g-abone-sayisi-48-milyona-ulasti": 1798019435.118395,
 "https://dogruhaber.com.tr/bakan-uraloglu-duyurdu-irak-ile-kalkinma-yolu-projesi-mutabakat-zapti-imzalandi": 1798098322.4600646,
@@ -3234,6 +3217,7 @@
 "https://www.haksozhaber.net/gazze-de-yogun-sel-ve-firtinalar-arasinda-menenjit-vakalari-dort-kat-artti-1252468h.htm": 1798015834.9175167,
 "https://www.haksozhaber.net/gazze-de-yuz-binlerce-filistinli-yeni-yila-bir-kez-daha-enkaz-uzerinde-giriyor-1252523h.htm": 1798110633.6570706,
 "https://www.haksozhaber.net/gazze-de-zaman-farkli-bir-sekilde-olculur-soykirimdan-once-ve-sonra-1252471h.htm": 1798016456.714202,
+"https://www.haksozhaber.net/gazze-deki-rantisi-hastanesi-nde-cocuklar-yakit-krizi-nedeniyle-olum-riskiyle-karsi-karsiya-1252536h.htm": 1798134635.3712964,
 "https://www.haksozhaber.net/gazze-den-sonra-sinema-bir-tercih-degil-zorunluluktur-1252514h.htm": 1798108246.0421107,
 "https://www.haksozhaber.net/gazze-soykirimi-ve-uluslararasi-insan-haklarinin-yok-olusu-1252396h.htm": 1797921651.944782,
 "https://www.haksozhaber.net/gercekten-rablerine-olan-hasyetlerinden-dolayi-saygiyla-korkanlar-1252283h.htm": 1797849256.0348988,
@@ -3817,6 +3801,7 @@
 "https://www.milatgazetesi.com/video/trumptan-erdogan-yorumu-natodakiler-ondan-korkuyor": 1797849256.0348988,
 "https://www.milatgazetesi.com/video/trumptan-modiye-efsane-asagilama": 1797849256.0348988,
 "https://www.milatgazetesi.com/video/turk-savas-ucaklari-kibris-adasinin-guneyine-indi": 1797849256.0348988,
+"https://www.milatgazetesi.com/video/tusastan-kaan-elestirilerine-tokat-gibi-tanitim": 1798134635.3712964,
 "https://www.milatgazetesi.com/video/vatandastan-sirri-sakika-veto": 1797849256.0348988,
 "https://www.milatgazetesi.com/vietnamda-emniyet-teskilati-yapay-zeka-destekli-robotu-polis-olarak-gorevlendirdi": 1798099837.136683,
 "https://www.milatgazetesi.com/yapay-zeka-ajanlari-birbirlerini-ise-alip-para-aramaya-basladi": 1798100434.001048,
@@ -4373,11 +4358,10 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 155,
+"sayi": 156,
 "tarih": "2026-12-24"
 },
 "hatalar": {
-"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

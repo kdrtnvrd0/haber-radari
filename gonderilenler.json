@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"dan",
-"guclu",
-"irak",
-"iran",
-"karsi",
-"tehdi",
-"veril"
-],
-1798038058.1001058
-],
-[
-[
 "carpm",
 "dogal",
 "duyur",
@@ -1685,6 +1672,33 @@
 "van"
 ],
 1798123833.8872657
+],
+[
+[
+"alani",
+"ankar",
+"bakan",
+"baska",
+"disis",
+"fidan",
+"ilisk",
+"irak",
+"isbir",
+"topla",
+"yapti"
+],
+1798124460.3001833
+],
+[
+[
+"binay",
+"coken",
+"durum",
+"ilisk",
+"kisme",
+"konya"
+],
+1798124460.3001833
 ]
 ],
 "gorulen": {
@@ -1736,6 +1750,7 @@
 "https://dogruhaber.com.tr/ahira-giren-ac-kurt-surusu-15-keciyi-telef-etti": 1797952236.2741535,
 "https://dogruhaber.com.tr/aile-ve-genclik-fonu-ile-bu-ay-ne-kadar-odeme-yapildi": 1797849256.0348988,
 "https://dogruhaber.com.tr/ailede-huzurun-anahtari-kuran-ve-sunnetin-rehberliginde-sakli": 1798025468.0662065,
+"https://dogruhaber.com.tr/ak-parti-sozcusu-celikten-kilicdarogluna-iftira-atmasi-kabul-edilemez": 1798124460.3001833,
 "https://dogruhaber.com.tr/ak-partide-made-in-eu-mesaisi-bakan-bolat-sunum-yapacak": 1798017034.9902415,
 "https://dogruhaber.com.tr/aliyev-yonetiminin-hedefindeki-gazeteci-olu-bulundu": 1797939633.9931114,
 "https://dogruhaber.com.tr/almanyada-bir-havalimani-iflas-etti": 1797916233.6754105,
@@ -1970,6 +1985,7 @@
 "https://dogruhaber.com.tr/konyada-coken-binada-kurtarilanlarin-sayisi-11e-yukseldi": 1797919834.4029703,
 "https://dogruhaber.com.tr/konyada-coken-binadan-bir-aci-haber-daha": 1797940859.5589273,
 "https://dogruhaber.com.tr/konyada-kismen-coken-6-katli-binanin-yikimina-baslandi": 1798105234.8040485,
+"https://dogruhaber.com.tr/konyada-kismen-coken-binaya-iliskin-son-durum": 1798124460.3001833,
 "https://dogruhaber.com.tr/konyadaki-binanin-cokmeden-onceki-hali-ortaya-cikti": 1797922234.8024251,
 "https://dogruhaber.com.tr/korkutan-depremlerin-ardindan-okullar-4-gun-tatil-edildi": 1797866203.8803167,
 "https://dogruhaber.com.tr/kuba-adina-casusluk-yapan-eski-abd-buyukelcisi-vatandasliktan-cikmayi-kabul-etti": 1797937830.8939507,
@@ -2702,6 +2718,7 @@
 "https://www.aa.com.tr/tr/gundem/dijital-cagda-demokrasinin-guvenligi-panelinde-dijitallesmenin-siyasal-davranislara-etkisi-ele-alindi/4167264": 1797943232.615264,
 "https://www.aa.com.tr/tr/gundem/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak/4168830": 1798035635.7200093,
 "https://www.aa.com.tr/tr/gundem/dinleme-izleme-ve-konusma-sinavlarina-yonelik-uygulama-kilavuzlari-ve-ornek-videolar-yayimlandi/4169619": 1798102857.9183655,
+"https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-ankarada-irak-ile-su-alanindaki-isbirligine-iliskin-toplantiya-baskanlik-yapti/4170169": 1798124460.3001833,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti/4169012": 1798045832.6382203,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-eski-kktc-basbakani-ustel-ile-ankarada-bir-araya-geldi/4168591": 1798029047.4824483,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-husilerin-suudi-arabistan-ve-yemendeki-saldirilarini-en-guclu-sekilde-kinadi/4167102": 1797934250.5227268,
@@ -3092,6 +3109,7 @@
 "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment": 1798100434.001048,
 "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use": 1798079445.414625,
 "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems": 1798113671.4279258,
+"https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market": 1798124460.3001833,
 "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees": 1798075845.586045,
 "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile": 1798101633.6943614,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
@@ -4409,7 +4427,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 133,
+"sayi": 135,
 "tarih": "2026-12-24"
 },
 "hatalar": {

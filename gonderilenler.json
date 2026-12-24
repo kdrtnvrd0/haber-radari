@@ -1511,6 +1511,33 @@
 "yaris"
 ],
 1798085435.2270586
+],
+[
+[
+"atama",
+"bakan",
+"duzey",
+"gazet",
+"hazin",
+"maliy",
+"resmi",
+"ust"
+],
+1798086036.1534574
+],
+[
+[
+"bagim",
+"devle",
+"durzi",
+"hazir",
+"kurma",
+"lider",
+"skand",
+"suriy",
+"talep"
+],
+1798086036.1534574
 ]
 ],
 "gorulen": {
@@ -1587,6 +1614,7 @@
 "https://dogruhaber.com.tr/asgari-ucrette-beklenti-yuksek-halkin-onceligi-fiyat-artislarinin-onlenmesi": 1797849256.0348988,
 "https://dogruhaber.com.tr/asgari-ucrette-kritik-hafta-1": 1797876632.6021574,
 "https://dogruhaber.com.tr/avrasya-ekonomik-birliginde-ermenistan-dugumu": 1797966057.6454697,
+"https://dogruhaber.com.tr/avrupa-ulkesinde-vatandaslara-dikkat-ceken-cagri-yakit-depolarini-doldurun-nakit-para-bulundurun": 1798086036.1534574,
 "https://dogruhaber.com.tr/aymde-gorev-degisimi": 1797869451.4949608,
 "https://dogruhaber.com.tr/bakan-ciftci-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek": 1797966057.6454697,
 "https://dogruhaber.com.tr/bakan-ciftciden-vandaki-depreme-iliskin-son-durum-aciklamasi": 1797870647.559329,
@@ -1645,6 +1673,7 @@
 "https://dogruhaber.com.tr/dsoden-beklenen-covid-19-uyarisi-geldi": 1798062033.3275592,
 "https://dogruhaber.com.tr/dunden-bu-yana-cok-sayida-gazzeli-sehit-edildi": 1798015231.838123,
 "https://dogruhaber.com.tr/dunyayi-kavuracak-el-nino-alarmi-76-yilin-en-siddetlisi-geliyor": 1798020054.9559588,
+"https://dogruhaber.com.tr/durzi-liderden-skandal-talep-suriyede-bagimsiz-devlet-kurma-hazirligi": 1798086036.1534574,
 "https://dogruhaber.com.tr/ege-denizinde-deprem-izmirde-de-hissedildi": 1798001433.4291399,
 "https://dogruhaber.com.tr/eisenkot-ile-ilk-gorusme-trump-hamas-silah-birakmazsa-askeri-mudahaleye-destek-veririz": 1798000851.0409422,
 "https://dogruhaber.com.tr/emekliler-icin-60-30-10-hesaplamasi-uzman-ozgur-erdursun-detayli-sekilde-hesapladi-en-dusuk-emekli-maasi-ne-kadar-tutacak": 1797931845.8670046,
@@ -1688,6 +1717,7 @@
 "https://dogruhaber.com.tr/hangi-ateskes-gazze-saldiri-altinda": 1797914431.9485917,
 "https://dogruhaber.com.tr/hapishanede-isyan-1-olu-32-yarali-oldugunu-duyurdular": 1798048856.969462,
 "https://dogruhaber.com.tr/haydut-abd-basbakan-kacirilma-ihtimaline-karsi-hazirlik-yapmis": 1797914431.9485917,
+"https://dogruhaber.com.tr/hazine-ve-maliye-bakanliginda-ust-duzey-atamalar-resmi-gazetede": 1798086036.1534574,
 "https://dogruhaber.com.tr/huda-par-milletvekili-dincin-destek-verdigi-mera-mucadelesi-sonuc-verdi-ges-projesi-iptal-edildi": 1797929432.576498,
 "https://dogruhaber.com.tr/huda-par-milletvekili-dincin-diyarbakirda-destek-verdigi-mera-mucadelesi-sonuc-verdi": 1797943843.2980654,
 "https://dogruhaber.com.tr/huda-par-sozcusu-ramanli-hakkarinin-sorunlarini-meclis-gundemine-tasidi": 1797961235.683535,
@@ -3703,6 +3733,7 @@
 "https://www.trthaber.com/haber/turkiye/gaziantepte-yangin-biri-bebek-3-kisi-can-verdi-967492.html": 1797943843.2980654,
 "https://www.trthaber.com/haber/turkiye/gurbulak-gumruk-kapisinda-214-kilo-uyusturucu-ele-gecirildi-967350.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/turkiye/guterres-isgal-altindaki-filistin-topraklari-buyuk-acilara-sahne-olmaya-devam-ediyor-967676.html": 1798048234.2407446,
+"https://www.trthaber.com/haber/turkiye/hafta-sonu-yagisli-gececek-iste-bolge-bolge-hava-durumu-967707.html": 1798086036.1534574,
 "https://www.trthaber.com/haber/turkiye/hakemler-dosyasi-sorusturmasi-6-zanli-adliyede-967304.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/hatayda-sobadan-sizan-gaz-can-aldi-967682.html": 1798053651.6887627,
 "https://www.trthaber.com/haber/turkiye/hatayda-trafodan-kablo-calan-hirsizlar-16-mahalleyi-elektriksiz-birakti-967622.html": 1798021849.7957551,
@@ -3762,7 +3793,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 18,
+"sayi": 20,
 "tarih": "2026-12-24"
 },
 "hatalar": {

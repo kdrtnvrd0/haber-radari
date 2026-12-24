@@ -2,36 +2,6 @@
 "basliklar": [
 [
 [
-"gazze",
-"hayat",
-"israi",
-"kaybe",
-"saldi",
-"sayis",
-"serid",
-"yukse"
-],
-1798050645.4763699
-],
-[
-[
-"baska",
-"depre",
-"derec",
-"eksi",
-"hayat",
-"huda",
-"kalma",
-"mucad",
-"par",
-"saygi",
-"van",
-"veriy"
-],
-1798050645.4763699
-],
-[
-[
 "1601",
 "afad",
 "ardin",
@@ -1808,6 +1778,7 @@
 "https://dogruhaber.com.tr/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklanmisti-uc-asamali-hedef-degerlendirmesi": 1797933034.638701,
 "https://dogruhaber.com.tr/iki-otizmli-ogrenciyi-yaralayan-cocuk-gelisimcisine-saka-gini-ceza": 1798135255.9536796,
 "https://dogruhaber.com.tr/iki-ulke-arasinda-83-maddelik-eylem-plani-imzalandi": 1798125634.4849517,
+"https://dogruhaber.com.tr/iki-ulke-askerlerin-cenazesini-takas-etti": 1798137047.89185,
 "https://dogruhaber.com.tr/iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi": 1797859660.1964889,
 "https://dogruhaber.com.tr/ilac-fiyatlandirmasinda-yeni-donem-en-dusuk-5-ulkenin-ortalamasi-esas-alinacak": 1798000078.612392,
 "https://dogruhaber.com.tr/imamoglu-davasinda-chp-istanbul-il-baskanligi-binasinin-musaderesi-istendi": 1798038633.785737,
@@ -3454,6 +3425,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-including-child-gaza": 1797870647.559329,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-launches-strikes-lebanon-amid-hezbollah-protests": 1798024236.6551478,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost": 1797975649.6022286,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strikes-injure-six-palestinians-across-gaza-strip": 1798137047.89185,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-airstrike-kills-two-wounds-several-others-gaza": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-ambassador-denies-gaza-blockade-ever-existed-rebuke-french": 1798044636.0720787,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-three-palestinians-gaza-wound-11": 1798120232.779083,
@@ -4399,7 +4371,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 162,
+"sayi": 163,
 "tarih": "2026-12-24"
 },
 "hatalar": {

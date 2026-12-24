@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"eseri",
-"fotog",
-"gazze",
-"nde",
-"nin",
-"panel",
-"sergi",
-"sustu",
-"tanik"
-],
-1798022435.237812
-],
-[
-[
 "iranl",
 "oldur",
 "sofor",
@@ -1561,6 +1547,34 @@
 "zorun"
 ],
 1798108246.0421107
+],
+[
+[
+"aliye",
+"azerb",
+"cumhu",
+"erdog",
+"gorus",
+"telef"
+],
+1798108852.3626225
+],
+[
+[
+"avust",
+"bin",
+"calin",
+"firma",
+"hizme",
+"istih",
+"kisin",
+"saldi",
+"siber",
+"sunan",
+"veris",
+"yonel"
+],
+1798108852.3626225
 ]
 ],
 "gorulen": {
@@ -2089,6 +2103,7 @@
 "https://www.aa.com.tr/tr/dunya/avustralya-menkul-kiymetler-ve-yatirim-komisyonu-siber-saldirilara-karsi-sistemlerini-askiya-aldi/4168249": 1798018267.3301659,
 "https://www.aa.com.tr/tr/dunya/avustralya-siber-saldirilar-konusunda-yabanci-devletlerden-degil-suc-sebekelerinden-supheleniyor/4167000": 1797932436.7154896,
 "https://www.aa.com.tr/tr/dunya/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi/4165906": 1797855254.6407743,
+"https://www.aa.com.tr/tr/dunya/avustralyada-istihdam-hizmeti-sunan-firmaya-yonelik-siber-saldirida-25-bin-kisinin-verisi-calindi/4169815": 1798108852.3626225,
 "https://www.aa.com.tr/tr/dunya/avusturyali-siyasetci-yuksek-ulkede-musluman-karsitliginin-koruklendigini-soyledi/4169500": 1798100434.001048,
 "https://www.aa.com.tr/tr/dunya/bahreyn-icisleri-bakanligindan-vatandaslara-en-yakin-guvenli-yere-gidin-cagrisi/4169278": 1798074053.2366028,
 "https://www.aa.com.tr/tr/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi/4166504": 1797882657.1961024,
@@ -2248,6 +2263,7 @@
 "https://www.aa.com.tr/tr/dunya/pakistan-basbakani-serif-nukleer-guc-olmalarinin-en-onemli-basarilarindan-biri-oldugunu-soyledi/4167147": 1797937260.6811373,
 "https://www.aa.com.tr/tr/dunya/pakistan-maden-sahasina-yonelik-saldirida-hindistan-ve-afganistanin-rolu-var/4166758": 1797934835.1377354,
 "https://www.aa.com.tr/tr/dunya/pakistanda-cenaze-toreninde-duzenlenen-intihar-saldirisinda-13-kisi-yasamini-yitirdi/4169427": 1798099254.461388,
+"https://www.aa.com.tr/tr/dunya/palantirin-kurucu-ortagi-lonsdale-tibbi-arastirmalar-icin-maymun-yetistirilmesini-savundu/4169816": 1798108852.3626225,
 "https://www.aa.com.tr/tr/dunya/papa-kabinesini-cinsel-istismar-hadiselerine-karsi-kararli-adimlar-atmaya-cagirdi/4166013": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/paraguayda-el-nino-nedeniyle-120-gun-sureyle-iklim-felaketi-ilan-edildi/4169248": 1798064433.8623705,
 "https://www.aa.com.tr/tr/dunya/peruda-toprak-kaymasi-sonucu-olenlerin-sayisi-54e-yukseldi/4169186": 1798057849.567695,
@@ -2371,6 +2387,7 @@
 "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-enerji-isbirliklerinin-guven-odakli-olacagini-belirtti/4168657": 1798030235.8241649,
 "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-kuresel-enerji-sektorunde-siber-guvenligin-one-cikacagini-belirtti/4166024": 1797859660.1964889,
 "https://www.aa.com.tr/tr/ekonomi/ikv-ve-ksodan-turkiyenin-made-in-europe-kapsamina-alinmasi-cagrisi/4166832": 1797925232.9645345,
+"https://www.aa.com.tr/tr/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-5-puanlik-prim-indiriminin-suresi-uzatildi/4169797": 1798108852.3626225,
 "https://www.aa.com.tr/tr/ekonomi/imf-dijital-finansin-dusuk-gelirli-ulkelerde-finansal-hizmetlere-erisimi-artirdigina-isaret-etti/4166427": 1797875435.1980116,
 "https://www.aa.com.tr/tr/ekonomi/ipard-iii-programi-kapsaminda-kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-verilecek/4167972": 1798004434.183604,
 "https://www.aa.com.tr/tr/ekonomi/iranli-ekonomist-macidi-savas-sonrasi-iranin-petrol-gelirlerinde-24-milyar-dolarlik-kayip-yasandi/4169018": 1798046433.7136445,
@@ -2498,6 +2515,7 @@
 "https://www.aa.com.tr/tr/gundem/cevreyi-kirletenlere-2027de-verilecek-cezalar-belli-oldu/4168036": 1798010435.3184056,
 "https://www.aa.com.tr/tr/gundem/ceza-muhakemesindeki-taniklara-170-ila-260-lira-ucret-odenecek/4168009": 1798008653.333086,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-15-temmuz-sehidi-omer-halisdemirin-kizi-ile-damadini-kabul-etti/4166157": 1797870647.559329,
+"https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu/4169814": 1798108852.3626225,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-bu-topraklarda-yetisen-binlerce-sanatciyla-insanligin-ortak-defterine-imza-atmis-bir-milletiz/4167509": 1797960047.088666,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-eski-aym-baskani-ozkayayi-kabul-etti/4166146": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-eski-kktc-basbakani-unal-usteli-kabul-etti/4167492": 1797949234.6385026,
@@ -2651,6 +2669,7 @@
 "https://www.aa.com.tr/tr/kultur/yilin-son-haftasinda-rafadan-tayfa-gordion-vizyonda-izleyiciyle-bulusuyor/4169617": 1798103431.9171627,
 "https://www.aa.com.tr/tr/kurumsal-haberler/aa-ekonomi-finans-haberleri-direktorlugu-2027-hedeflerini-belirledi/4165848": 1797855254.6407743,
 "https://www.aa.com.tr/tr/kurumsal-haberler/cukurova-gazeteciler-cemiyetinden-aaya-3-odul/4169681": 1798104644.5875,
+"https://www.aa.com.tr/tr/spor/91-buyuk-ataturk-kosusu-27-aralikta-gerceklestirilecek/4169795": 1798108852.3626225,
 "https://www.aa.com.tr/tr/spor/a-milli-satranc-takiminda-antrenorluge-gm-ramesh-getirildi/4169151": 1798055433.1001782,
 "https://www.aa.com.tr/tr/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu/4169078": 1798055433.1001782,
 "https://www.aa.com.tr/tr/spor/ankara-keciorengucu-ziraat-turkiye-kupasinda-yarin-kocaelisporu-agirlayacak/4167981": 1798006235.2471397,
@@ -3430,6 +3449,7 @@
 "https://www.milatgazetesi.com/en-uzun-gece-karakoc-siirleriyle-taclandi": 1797948635.5036683,
 "https://www.milatgazetesi.com/epdkdan-lisanssiz-elektrik-uretimine-yeni-duzenleme": 1798009275.2951987,
 "https://www.milatgazetesi.com/erciste-deprem-nedeniyle-egitime-bir-gun-ara": 1797873034.150364,
+"https://www.milatgazetesi.com/erdogan-aliyev-ile-gorustu-2": 1798108852.3626225,
 "https://www.milatgazetesi.com/erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz": 1797872461.8430467,
 "https://www.milatgazetesi.com/erdogandan-asgari-ucrete-ilk-aciklama": 1798018832.5856223,
 "https://www.milatgazetesi.com/fenerbahce-kupada-tarihi-farkla-turladi": 1797967729.4674442,
@@ -3543,6 +3563,7 @@
 "https://www.milatgazetesi.com/rusya-ile-ukrayna-arasinda-ateskes-basladi-1": 1798063254.7310038,
 "https://www.milatgazetesi.com/siber-saldiri-sonrasi-cekyada-kritik-gorevden-alma": 1797917443.3017192,
 "https://www.milatgazetesi.com/siber-suclulara-15-ilde-darbe-196-supheli-tutuklandi": 1797849256.0348988,
+"https://www.milatgazetesi.com/sinopta-tedbir-amacli-tahliye-edilen-ev-sayisi-20ye-yukseldi": 1798108852.3626225,
 "https://www.milatgazetesi.com/sirbistanda-hukumet-kurma-gorevi-soskice-verildi": 1798054831.7850833,
 "https://www.milatgazetesi.com/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-20ye-yukseldi": 1797937830.8939507,
 "https://www.milatgazetesi.com/ssb-adina-12-alanda-yurt-disi-yuksek-lisans-bursu-verilecek": 1797849256.0348988,
@@ -4074,6 +4095,7 @@
 "https://www.trthaber.com/haber/turkiye/patikayi-yol-sanan-alkollu-surucu-5-metrelik-kanala-dustu-967702.html": 1798084243.624776,
 "https://www.trthaber.com/haber/turkiye/sanliurfada-duzenlenen-operasyonlarda-cok-sayida-uzun-namlulu-silah-ele-gecirildi-967368.html": 1797874249.8951633,
 "https://www.trthaber.com/haber/turkiye/siber-suclarla-mucadele-196-supheli-tutuklandi-967323.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/turkiye/sinopta-tedbir-amacli-tahliye-edilen-ev-sayisi-20ye-yukseldi-967762.html": 1798108852.3626225,
 "https://www.trthaber.com/haber/turkiye/soluk-borusuna-yiyecek-kacan-ogrenci-heimlich-manevrasiyla-kurtuldu-967550.html": 1797997234.9221716,
 "https://www.trthaber.com/haber/turkiye/tekirdagin-16nci-tescilli-urunu-kinali-bamya-oldu-967366.html": 1797872461.8430467,
 "https://www.trthaber.com/haber/turkiye/trafik-sigortasinda-surus-aliskanliklari-donemi-967319.html": 1797849256.0348988,
@@ -4105,7 +4127,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 85,
+"sayi": 87,
 "tarih": "2026-12-24"
 },
 "hatalar": {

@@ -2,32 +2,6 @@
 "basliklar": [
 [
 [
-"devri",
-"edirn",
-"isci",
-"servi",
-"yaral"
-],
-1798045262.2448163
-],
-[
-[
-"acikl",
-"bakan",
-"engel",
-"icisl",
-"kriti",
-"kuvey",
-"plani",
-"saldi",
-"tesis",
-"ulked",
-"yonel"
-],
-1798045832.6382203
-],
-[
-[
 "anlas",
 "bulun",
 "dair",
@@ -1744,6 +1718,7 @@
 "https://dogruhaber.com.tr/cinde-olumcul-mers-virusu-alarmi": 1797962454.9559941,
 "https://dogruhaber.com.tr/cinden-japon-sirketlere-yaptirim-karari": 1798039850.8860526,
 "https://dogruhaber.com.tr/cukurova-belediyesine-yolsuzluk-sorusturmasinda-sicak-gelisme": 1797883844.8223848,
+"https://dogruhaber.com.tr/cumhurbaskani-erdogan-anayasa-mahkemesi-baskani-inceyi-kabul-etti": 1798132249.8975983,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-4": 1798119068.41631,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-darbe-anayasasindan-kurtulmak-rustunu-ispat-sinavidir": 1797863037.5988955,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-bir-metin-olmali": 1797890452.868014,
@@ -1986,6 +1961,7 @@
 "https://dogruhaber.com.tr/tff-tahkim-kurulundan-bahis-kararlari": 1797999633.0631118,
 "https://dogruhaber.com.tr/ticaret-bakani-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-vermeyecegiz": 1797972032.6123636,
 "https://dogruhaber.com.tr/ticaret-bakanligi-denetledi-milyonlarca-lira-ceza-kesildi": 1798009275.2951987,
+"https://dogruhaber.com.tr/ticaret-bakanligindan-made-in-eu-aciklamasi": 1798132249.8975983,
 "https://dogruhaber.com.tr/tokyoda-yolcu-treni-raydan-cikti": 1798032031.0871887,
 "https://dogruhaber.com.tr/tomruk-cektigi-sirada-kopan-celik-halatin-carptigi-orman-iscisi-oldu": 1797951662.098911,
 "https://dogruhaber.com.tr/traktor-surucusu-hes-kanalina-dustu-arama-calismasi-baslatildi": 1798088457.3064272,
@@ -2638,6 +2614,7 @@
 "https://www.aa.com.tr/tr/gundem/cevreyi-kirletenlere-2027de-verilecek-cezalar-belli-oldu/4168036": 1798010435.3184056,
 "https://www.aa.com.tr/tr/gundem/ceza-muhakemesindeki-taniklara-170-ila-260-lira-ucret-odenecek/4168009": 1798008653.333086,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-15-temmuz-sehidi-omer-halisdemirin-kizi-ile-damadini-kabul-etti/4166157": 1797870647.559329,
+"https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-anayasa-mahkemesi-baskani-inceyi-kabul-etti/4170260": 1798132249.8975983,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu/4169814": 1798108852.3626225,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-bu-topraklarda-yetisen-binlerce-sanatciyla-insanligin-ortak-defterine-imza-atmis-bir-milletiz/4167509": 1797960047.088666,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-eski-aym-baskani-ozkayayi-kabul-etti/4166146": 1797863037.5988955,
@@ -3357,6 +3334,7 @@
 "https://www.haksozhaber.net/ozgur-der-beykoz-subesi-baskani-ali-ihsan-kayagil-kardesimiz-vefat-etti-1252338h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/ozgur-der-gencligi-modern-barbarligin-enkazinda-kitabini-degerlendirdi-1252299h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/ozgur-der-gencligi-yahudi-ile-savasimiz-kitabini-degerlendirdi-1252300h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/pakistan-da-cenaze-namazina-bombali-saldiri-en-az-27-olu-1252537h.htm": 1798132249.8975983,
 "https://www.haksozhaber.net/pakistan-da-cenaze-toreninde-intihar-saldirisi-en-az-13-olu-1252511h.htm": 1798099837.136683,
 "https://www.haksozhaber.net/piramitlerin-altindaki-karanlik-tuzak-keops-cikmazi-1252340yy.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/rubio-orta-dogu-da-diplomatik-cozum-arayislarinin-surdugunu-belirtti-1252297h.htm": 1797849256.0348988,
@@ -3900,6 +3878,7 @@
 "https://www.trthaber.com/haber/dunya/avengers-doomsday-kotu-elestirilere-ragmen-gise-rekoru-kirdi-967282.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/avrupa-piyasalari-2027ye-siyasi-ve-ekonomik-belirsizliklerin-golgesinde-giriyor-967599.html": 1798014033.1053135,
 "https://www.trthaber.com/haber/dunya/avrupada-elektrikli-arac-satislari-patladi-967458.html": 1797932436.7154896,
+"https://www.trthaber.com/haber/dunya/avrupanin-hizli-tren-isletmecisi-eurostarin-yolcularina-sahte-rezervasyon-iptal-e-postalari-gonderildi-967799.html": 1798132249.8975983,
 "https://www.trthaber.com/haber/dunya/avustralya-asiri-sicaklarin-yol-actigi-orman-yanginlariyla-mucadele-ediyor-967594.html": 1798012250.5507867,
 "https://www.trthaber.com/haber/dunya/avustralya-siber-saldirilar-konusunda-yabanci-devletlerden-degil-suc-sebekelerinden-supheleniyor-967456.html": 1797930060.2870712,
 "https://www.trthaber.com/haber/dunya/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi-967337.html": 1797855254.6407743,

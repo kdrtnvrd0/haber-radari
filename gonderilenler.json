@@ -1637,6 +1637,18 @@
 "yuklu"
 ],
 1798104223.098619
+],
+[
+[
+"basla",
+"binan",
+"coken",
+"katli",
+"kisme",
+"konya",
+"yikim"
+],
+1798104644.5875
 ]
 ],
 "gorulen": {
@@ -2351,6 +2363,7 @@
 "https://www.aa.com.tr/tr/dunya/turk-firmasi-tarafindan-isletilen-mogadisu-limaninin-geliri-2025te-yuzde-35-artti/4168296": 1798029634.6804953,
 "https://www.aa.com.tr/tr/dunya/turkiye-gurcistan-ve-azerbaycan-parlamentolari-11-dis-iliskiler-komiteleri-uclu-toplantisi-duzenlendi-/4167379": 1797946250.485013,
 "https://www.aa.com.tr/tr/dunya/ukmto-irakin-guneyindeki-el-fav-kenti-aciklarinda-bir-petrol-tankeri-vuruldu-/4166744": 1797922234.8024251,
+"https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-bir-petrol-tankeri-vuruldu-can-kaybi-ve-yaralanmalar-var/4169687": 1798104644.5875,
 "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-bir-tanker-bilinmeyen-bir-muhimmatla-vuruldu/4166003": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-deniz-guvenligi-olayi-meydana-geldi/4167903": 1797976855.7607806,
 "https://www.aa.com.tr/tr/dunya/ukrayna-rusyanin-kiev-ve-zaporijyaya-yonelik-saldirilarinda-9-kisi-hayatini-kaybetti/4168019": 1798009275.2951987,
@@ -2617,6 +2630,7 @@
 "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu-/4166588": 1797888022.2058766,
 "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588": 1797889834.223738,
 "https://www.aa.com.tr/tr/gundem/konyada-binanin-kismen-cokmesine-tanik-olan-kisi-olay-anini-anlatti/4166920": 1797927632.9457364,
+"https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-6-katli-binanin-yikimina-baslandi/4169632": 1798104644.5875,
 "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-bina-enkazindan-kurtarilan-cocuk-gorevlilerce-teselli-edildi-/4167001": 1797931249.7324204,
 "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binada-can-kaybi-3e-yukseldi/4168182": 1798015231.838123,
 "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binadan-cikarilan-depremzedenin-akli-enkaz-altindaki-esinde/4167209": 1797938244.1065006,
@@ -2705,6 +2719,7 @@
 "https://www.aa.com.tr/tr/kultur/yapimci-selman-ecirli-yapay-zekanin-sinema-sektorundeki-donusumunu-degerlendirdi/4168137": 1798017034.9902415,
 "https://www.aa.com.tr/tr/kultur/yilin-son-haftasinda-rafadan-tayfa-gordion-vizyonda-izleyiciyle-bulusuyor/4169617": 1798103431.9171627,
 "https://www.aa.com.tr/tr/kurumsal-haberler/aa-ekonomi-finans-haberleri-direktorlugu-2027-hedeflerini-belirledi/4165848": 1797855254.6407743,
+"https://www.aa.com.tr/tr/kurumsal-haberler/cukurova-gazeteciler-cemiyetinden-aaya-3-odul/4169681": 1798104644.5875,
 "https://www.aa.com.tr/tr/spor/a-milli-satranc-takiminda-antrenorluge-gm-ramesh-getirildi/4169151": 1798055433.1001782,
 "https://www.aa.com.tr/tr/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu/4169078": 1798055433.1001782,
 "https://www.aa.com.tr/tr/spor/ankara-keciorengucu-ziraat-turkiye-kupasinda-yarin-kocaelisporu-agirlayacak/4167981": 1798006235.2471397,
@@ -2753,6 +2768,7 @@
 "https://www.aa.com.tr/tr/spor/senegalde-koy-meydanlarindan-profesyonel-arenalara-uzanan-gures-tutkusu/4167138": 1797936653.9767356,
 "https://www.aa.com.tr/tr/spor/sivasspor-kupada-samsunsporu-konuk-edecek-/4166787": 1797924032.8867896,
 "https://www.aa.com.tr/tr/spor/sporda-2026-boyle-gecti/4166889": 1797930060.2870712,
+"https://www.aa.com.tr/tr/spor/suleyman-sebanin-hatiralari-besiktaslilarla-bulusuyor/4169477": 1798104644.5875,
 "https://www.aa.com.tr/tr/spor/super-ligde-altin-yedeklerden-79-gol/4168153": 1798015834.9175167,
 "https://www.aa.com.tr/tr/spor/super-ligden-6-kulup-pfdkye-sevk-edildi/4167680": 1797960647.7866104,
 "https://www.aa.com.tr/tr/spor/super-ligin-en-genci-17-en-tecrubelisi-39-yasinda/4169578": 1798102234.8315496,
@@ -3074,6 +3090,7 @@
 "https://www.haksozhaber.net/arakci-iran-yaptirimlara-ve-ekonomik-kusatmaya-teslim-olmayacak-1252356h.htm": 1797852121.7623222,
 "https://www.haksozhaber.net/arap-koalisyonu-hudeyde-deki-ras-isa-limani-nda-husilere-ait-hayati-kaynaklari-hedef-aldik-1252293h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/arjantin-de-ilk-ulusal-kur-an-ve-sunnet-yarismasi-sona-erdi-1252351h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/avrupali-liderlerden-ukrayna-da-8-ocak-a-kadar-kesintisiz-ateskes-cagrisi-1252518h.htm": 1798104644.5875,
 "https://www.haksozhaber.net/bae-somaliland-a-temsilci-atadi-siyonist-rejim-vize-kapisini-acti-1252292h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/bakan-gurlek-faili-mechul-7-sorusturma-dosyasinin-yeniden-acildigini-duyurdu-1252373h.htm": 1797874541.9681919,
 "https://www.haksozhaber.net/banglades-te-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi-1252390h.htm": 1797885553.869869,
@@ -3140,6 +3157,7 @@
 "https://www.haksozhaber.net/independent-trump-evanjeliklerden-bir-donem-aldigi-buyuk-destegi-kaybediyor-1252363h.htm": 1797859660.1964889,
 "https://www.haksozhaber.net/influenza-ve-kovid-19-avrupa-dan-asya-ya-amerika-dan-afrika-ya-kadar-bircok-ulkede-artis-gosteriyor-1252490h.htm": 1798052470.7749474,
 "https://www.haksozhaber.net/ingiltere-de-gida-kitligi-ve-karne-uygulamasi-endisesi-1252399h.htm": 1797925232.9645345,
+"https://www.haksozhaber.net/irak-basbakani-sinirlarin-korunmasi-yalnizca-federal-hukumetin-yetki-ve-sorumlulugunda-1252516h.htm": 1798104644.5875,
 "https://www.haksozhaber.net/irak-basini-basra-da-bir-araca-duzenlenen-saldirida-4-kisi-oldu-1252375h.htm": 1797876900.663473,
 "https://www.haksozhaber.net/irak-in-basra-limani-nda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi-1252481h.htm": 1798037436.89292,
 "https://www.haksozhaber.net/irak-kara-sularinda-petrol-tankerine-iha-saldirisi-1252308h.htm": 1797849256.0348988,
@@ -3212,6 +3230,7 @@
 "https://www.haksozhaber.net/pakistan-da-cenaze-toreninde-intihar-saldirisi-en-az-13-olu-1252511h.htm": 1798099837.136683,
 "https://www.haksozhaber.net/piramitlerin-altindaki-karanlik-tuzak-keops-cikmazi-1252340yy.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/rubio-orta-dogu-da-diplomatik-cozum-arayislarinin-surdugunu-belirtti-1252297h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/sanders-israil-e-2-8-milyar-dolarlik-silah-satisini-engellemek-icin-calisacagini-belirtti-1252515h.htm": 1798104644.5875,
 "https://www.haksozhaber.net/seyyid-kutub-un-cagrisi-ve-modern-cahiliye-1252407h.htm": 1797936032.156891,
 "https://www.haksozhaber.net/siber-saldiri-dalgasi-buyuyor-bankalar-marketler-ve-kamu-kurumlari-hedefte-1252255h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/siyonist-influencer-larla-israil-somurgeciligini-sosyal-medya-uzerinden-guzellestirme-1252478h.htm": 1798030235.8241649,
@@ -3231,6 +3250,7 @@
 "https://www.haksozhaber.net/tesetturu-anlattigi-icin-asirilikla-suclanan-misirli-ogrenci-serbest-birakildi-1252362h.htm": 1797863037.5988955,
 "https://www.haksozhaber.net/tesetturu-anlattigi-icin-asirilikla-suclanan-misirli-ogretmen-serbest-birakildi-1252362h.htm": 1797924032.8867896,
 "https://www.haksozhaber.net/trump-a-gore-netanyahu-eisenkot-hukumetini-sabote-etmeye-calisiyor-1252465h.htm": 1798014652.8220947,
+"https://www.haksozhaber.net/trump-hurmuz-bogazi-ndan-savasin-oncesine-kiyasla-daha-cok-petrol-elde-ettiklerini-savundu-1252517h.htm": 1798104644.5875,
 "https://www.haksozhaber.net/trump-in-keyfi-isim-degisikligi-yargi-onunde-dava-acildi-1252367h.htm": 1797863037.5988955,
 "https://www.haksozhaber.net/trump-in-siyasi-nufuzu-epstein-engeline-takildi-1252417h.htm": 1797948635.5036683,
 "https://www.haksozhaber.net/turkiye-den-afganistan-a-yardim-malzemesi-tasiyacak-26-iyilik-treni-yarin-yola-cikiyor-1252376h.htm": 1797879657.5404887,
@@ -3253,6 +3273,7 @@
 "https://www.middleeasteye.net/explainers/palestinian-christians-settlers-west-bank-gaza-israel": 1797955262.055694,
 "https://www.middleeasteye.net/live-blog/live-blog-update/baghdad-condemns-killing-iranian-citizens-iraq": 1797889233.3241105,
 "https://www.middleeasteye.net/live-blog/live-blog-update/conditions-gaza-are-hell-earth-says-former-world-food-programme-head": 1798061444.6047697,
+"https://www.middleeasteye.net/live-blog/live-blog-update/conditions-gaza-are-hell-earth-says-former-world-food-programme-head-0": 1798104644.5875,
 "https://www.middleeasteye.net/live-blog/live-blog-update/dozens-palestinians-detained-israeli-forces-during-west-bank-raids": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza": 1798043115.5054905,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-praises-trumps-unwavering-support-israel-us-partnership": 1798048856.969462,
@@ -3839,6 +3860,7 @@
 "https://www.trthaber.com/haber/dunya/ucakta-koltugunu-yatiran-yolcuya-yumruk-atan-kisiye-hapis-cezasi-967704.html": 1798084243.624776,
 "https://www.trthaber.com/haber/dunya/ukmto-hurmuz-bogazinda-bir-tanker-belirlenemeyen-bir-muhimmatla-vuruldu-967276.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/ukmto-irak-aciklarinda-bir-tankere-saldiri-duzenlendi-967559.html": 1797996033.571332,
+"https://www.trthaber.com/haber/dunya/ukmto-umman-aciklarinda-bir-petrol-tankeri-vuruldu-can-kaybi-ve-yaralanmalar-var-967758.html": 1798104644.5875,
 "https://www.trthaber.com/haber/dunya/ukrayna-ile-rusya-arasinda-iki-gunluk-noel-ateskesi-basladi-967700.html": 1798083634.0705066,
 "https://www.trthaber.com/haber/dunya/uluslararasi-stratejik-arastirmalar-enstitusu-raporunda-turkiyenin-arabuluculuk-faaliyetlerine-vurgu-967293.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/usta-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti-967565.html": 1797997234.9221716,
@@ -4133,7 +4155,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 71,
+"sayi": 73,
 "tarih": "2026-12-24"
 },
 "hatalar": {

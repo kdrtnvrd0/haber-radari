@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"arasi",
-"atesk",
-"basla",
-"edile",
-"gecic",
-"ilan",
-"neden",
-"noel",
-"rusya",
-"ukray"
-],
-1798061444.6047697
-],
-[
-[
 "gazze",
 "hesap",
 "katil",
@@ -1580,6 +1565,22 @@
 "teror"
 ],
 1798146057.1499639
+],
+[
+[
+"arapl",
+"atti",
+"cesit",
+"duzen",
+"goste",
+"hukum",
+"israi",
+"karsi",
+"kentl",
+"olum",
+"sloga"
+],
+1798147846.6397374
 ]
 ],
 "gorulen": {
@@ -2316,6 +2317,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-suriyenin-dera-ili-kirsalinda-askeri-tahkimat-yapiyor/4167746": 1797964245.7855742,
 "https://www.aa.com.tr/tr/dunya/israil-unrwanin-dogu-kuduste-el-konulan-genel-merkezini-askeri-tesise-donusturuyor/4167747": 1797964847.6966224,
 "https://www.aa.com.tr/tr/dunya/israil-yapay-zeka-sistemleriyle-gazzedeki-katliamlarini-mesrulastirmaya-calisiyor/4167006": 1797933674.4303546,
+"https://www.aa.com.tr/tr/dunya/israilde-cesitli-kentlerde-gosteriler-duzenleyen-hukumet-karsitlari-araplara-olum-sloganlari-atti/4170478": 1798147846.6397374,
 "https://www.aa.com.tr/tr/dunya/israilde-irana-saldirilarla-baslayan-2026-netanyahunun-iktidari-kaybetmesiyle-son-buldu/4169517": 1798102234.8315496,
 "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-6-filistinli-hayatini-kaybetti/4169822": 1798109435.5963538,
 "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-saldirilarinda-1-filistinli-hayatini-kaybetti/4166741": 1797921651.944782,
@@ -3262,6 +3264,7 @@
 "https://www.haksozhaber.net/banglades-te-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi-1252390h.htm": 1797885553.869869,
 "https://www.haksozhaber.net/banglades-teki-arakanli-musluman-cocuklar-egitim-hakkindan-mahrum-kaliyor-1252358h.htm": 1797855254.6407743,
 "https://www.haksozhaber.net/bati-seria-da-bir-haftada-230-dan-fazla-filistinli-alikonuldu-1252266h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/belcika-nin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi-1252553h.htm": 1798147846.6397374,
 "https://www.haksozhaber.net/berlin-de-filistin-e-destek-gosterisi-duzenlendi-1252263h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/berlin-de-filistin-e-destek-gosterisi-duzenlendi-2-1252493h.htm": 1798063832.204901,
 "https://www.haksozhaber.net/beyrut-limani-patlamasi-sorusturmasinda-eski-ordu-komutani-hakkinda-tutuklama-karari-1252357h.htm": 1797855254.6407743,
@@ -3558,6 +3561,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-congressman-joins-democrats-opposing-7bn-israel-arms-sale": 1797849256.0348988,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-defense-secretary-hegseth-called-testify-iran-january": 1797949853.1670697,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-kills-iranian-officials-iraq-axios-reports": 1797876056.691861,
+"https://www.middleeasteye.net/live-blog/live-blog-update/us-senators-urge-eisenkot-open-medical-evacuations-gaza-report": 1798147846.6397374,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait": 1797966057.6454697,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-foreign-ministry-condemns-attack-qatari-tanker": 1798131032.5917606,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-13-killed-saudi-strike-sanaa-outskirts": 1797941433.5712268,
@@ -3682,6 +3686,7 @@
 "https://www.milatgazetesi.com/bakan-gurlekten-tayfun-kahraman-degerlendirmesi": 1798024720.6920927,
 "https://www.milatgazetesi.com/bakan-isikhandan-emekliye-refah-payi-aciklamasi": 1797849256.0348988,
 "https://www.milatgazetesi.com/bakan-kacir-turkiyenin-otomotiv-sektoru-made-in-euya-hazir": 1798107633.2589145,
+"https://www.milatgazetesi.com/bakan-kacirdan-kaan-paylasimi": 1798147846.6397374,
 "https://www.milatgazetesi.com/bakan-kurum-vanda-41-bagimsiz-bolumun-yikildigini-tespit-ettik": 1798109435.5963538,
 "https://www.milatgazetesi.com/bakanliktan-made-in-eu-aciklamasi": 1798133448.611709,
 "https://www.milatgazetesi.com/bangladeste-bankalara-siber-saldiri": 1797890452.868014,
@@ -4130,6 +4135,7 @@
 "https://www.trthaber.com/haber/dunya/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi-967560.html": 1797996033.571332,
 "https://www.trthaber.com/haber/dunya/sudanin-dogusundaki-altin-madeninde-meydana-gelen-gocukte-35-kisi-oldu-967364.html": 1797870032.6833937,
 "https://www.trthaber.com/haber/dunya/suudi-arabistanda-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi-967691.html": 1798074635.3677955,
+"https://www.trthaber.com/haber/dunya/tarihi-arsivlere-yapay-zeka-ablukasi-ingilterede-muze-ve-kutuphane-siteleri-cokuyor-967812.html": 1798147846.6397374,
 "https://www.trthaber.com/haber/dunya/terorist-israil-iki-haftada-bati-seriada-yaklasik-900-gozalti-ve-saha-sorgusu-gerceklestirdi-967670.html": 1798045832.6382203,
 "https://www.trthaber.com/haber/dunya/trump-cumhurbaskani-erdogana-buyuk-saygi-duyuyorum-o-benim-dostum-967552.html": 1797990212.659349,
 "https://www.trthaber.com/haber/dunya/trump-hurmuz-bogazindan-iranla-savasin-oncesine-kiyasla-daha-cok-petrol-elde-ettiklerini-savundu-967723.html": 1798094437.838394,
@@ -4148,6 +4154,7 @@
 "https://www.trthaber.com/haber/dunya/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu-967652.html": 1798033103.1618414,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-ajanlari-birbirlerini-ise-alip-para-aramaya-basladi-967746.html": 1798100434.001048,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor-967438.html": 1797925556.355242,
+"https://www.trthaber.com/haber/dunya/yapay-zeka-hastalar-israr-edince-hayati-tibbi-tavsiyelerden-vazgeciyor-967813.html": 1798147846.6397374,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-kendisine-verilen-gorevi-birakip-dugun-yapti-967283.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-siber-saldirilari-korukluyor-kuresel-capta-rekor-artis-967400.html": 1797913847.1730719,
 "https://www.trthaber.com/haber/dunya/yapay-zekayla-artan-siber-saldirilar-avrupanin-guvenligini-tehdit-ediyor-967616.html": 1798018267.3301659,
@@ -4475,10 +4482,11 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 2,
+"sayi": 4,
 "tarih": "2026-12-25"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

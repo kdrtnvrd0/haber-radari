@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"2027",
-"adale",
-"bakan",
-"duyur",
-"gazet",
-"resmi",
-"tanik",
-"tarif",
-"ucret"
-],
-1798000078.612392
-],
-[
-[
 "arasi",
 "artti",
 "dort",
@@ -1538,6 +1524,19 @@
 "talep"
 ],
 1798086036.1534574
+],
+[
+[
+"basba",
+"den",
+"irak",
+"izin",
+"mesaj",
+"oneml",
+"verme",
+"zeydi"
+],
+1798086524.910304
 ]
 ],
 "gorulen": {
@@ -1737,6 +1736,7 @@
 "https://dogruhaber.com.tr/imar-yonetmeligi-degisti-cam-balkon-pencere-ve-ic-mekan-tadilatlarinda-ruhsat-sartlari-yeniden-belirlendi": 1798085435.2270586,
 "https://dogruhaber.com.tr/insanlik-sinifta-kaldi-soykirimin-golgesindeki-gazzede-sehit-sayisi-yukseldi": 1797936653.9767356,
 "https://dogruhaber.com.tr/irak-basbakani-topraklarimizin-kullanilmasina-izin-vermeyecegiz": 1798056054.3837926,
+"https://dogruhaber.com.tr/irak-basbakani-zeydiden-onemli-mesaj-izin-vermeyecegiz": 1798086524.910304,
 "https://dogruhaber.com.tr/irakta-araca-iha-saldirisi-protestolar-basladi": 1797886256.0392919,
 "https://dogruhaber.com.tr/irakta-bir-petrol-tankerine-saldiri-duzenlendi": 1797934835.1377354,
 "https://dogruhaber.com.tr/iran-devrim-muhafizlari-yakinda-karmasik-bir-operasyonla-kusatmayi-kiracagiz": 1797868896.246684,
@@ -3793,7 +3793,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 20,
+"sayi": 21,
 "tarih": "2026-12-24"
 },
 "hatalar": {

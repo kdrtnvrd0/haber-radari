@@ -1619,6 +1619,53 @@
 "zanli"
 ],
 1798111231.7148974
+],
+[
+[
+"birak",
+"devre",
+"disi",
+"frans",
+"karsi",
+"saldi",
+"siber",
+"tehdi",
+"uygul"
+],
+1798111847.5236268
+],
+[
+[
+"bulun",
+"den",
+"halka",
+"isvic",
+"karsi",
+"nakit",
+"riski",
+"saldi",
+"siber",
+"tavsi"
+],
+1798111847.5236268
+],
+[
+[
+"bati",
+"donuy",
+"edile",
+"filis",
+"gasbe",
+"geri",
+"israi",
+"kacak",
+"rapor",
+"seria",
+"tahli",
+"topra",
+"yerle"
+],
+1798111847.5236268
 ]
 ],
 "gorulen": {
@@ -1792,6 +1839,7 @@
 "https://dogruhaber.com.tr/foto-galeri/uc-aylarin-baslangici-hangi-gune-denk-geliyor": 1797849256.0348988,
 "https://dogruhaber.com.tr/fransada-on-binlerce-gazetecinin-kisisel-verileri-calindi": 1797971448.7869852,
 "https://dogruhaber.com.tr/fransada-on-binlerce-gazetecinin-verileri-sizdirildi": 1797930635.984535,
+"https://dogruhaber.com.tr/fransada-siber-saldiri-alarmi-20-uygulama-devre-disi-birakiliyor": 1798111847.5236268,
 "https://dogruhaber.com.tr/futbolda-bahis-sorusturmasi-tahir-ediz-kiray-adliyede": 1797855254.6407743,
 "https://dogruhaber.com.tr/gaziantepte-facia-biri-bebek-3-kisi-can-verdi": 1797946250.485013,
 "https://dogruhaber.com.tr/gaziantepte-facia-fizyoterapi-merkezinde-yangin-cikti-biri-cocuk-3-kisi-hayatini-kaybetti": 1797943843.2980654,
@@ -2196,6 +2244,7 @@
 "https://www.aa.com.tr/tr/dunya/fransada-hayat-pahaliligina-karsi-gosterilerde-448-kisi-gozaltina-alindi/4113752": 1797937830.8939507,
 "https://www.aa.com.tr/tr/dunya/fransada-on-binlerce-gazetecinin-verilerinin-calindigi-siber-saldiriyla-ilgili-bir-supheli-yakalandi/4169577": 1798103431.9171627,
 "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi/4166999": 1797931409.8725407,
+"https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-tehdidine-karsi-20-uygulama-devre-disi-birakilacak/4169896": 1798111847.5236268,
 "https://www.aa.com.tr/tr/dunya/gagauz-ozerk-yeri-kurulusunun-32-yilini-kutluyor/4168146": 1798014652.8220947,
 "https://www.aa.com.tr/tr/dunya/gazzede-beyninde-sivi-biriken-3-aylik-bebek-tedavi-icin-yurt-disina-tahliye-edilmeyi-bekliyor/4167924": 1797984073.5852647,
 "https://www.aa.com.tr/tr/dunya/gazzede-cadirlarda-saf-tutan-filistinliler-soykirimin-4-yilinda-camilerin-imar-edilmesini-istiyor/4168145": 1798020632.0114346,
@@ -2285,7 +2334,9 @@
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirida-bir-hemsire-hayatini-kaybetti-4-saglik-calisani-yaralandi/4167726": 1797964245.7855742,
 "https://www.aa.com.tr/tr/dunya/israilin-yardim-girisini-kisitladigi-gazzede-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti/4165973": 1797859660.1964889,
 "https://www.aa.com.tr/tr/dunya/israilin-yiktigi-gazzede-enkazdaki-metalleri-avrupaya-sattigi-suphesiyle-uluslararasi-sorusturma-talebi/4167254": 1797940859.5589273,
+"https://www.aa.com.tr/tr/dunya/israilli-komutan-filistin-topraklarini-gasbeden-israillilerin-saldirilarini-onleyemediklerini-itiraf-etti/4169884": 1798111847.5236268,
 "https://www.aa.com.tr/tr/dunya/israillilerin-saldirisinda-esinin-kafatasi-kirilan-filistinli-kadin-dehset-gecesini-anlatti/4166115": 1797863037.5988955,
+"https://www.aa.com.tr/tr/dunya/isvicreden-siber-saldiri-riskine-karsi-halka-nakit-bulundurma-tavsiyesi/4169892": 1798111847.5236268,
 "https://www.aa.com.tr/tr/dunya/japonya-fukusima-santralinin-devreden-cikarilmasi-takvimini-2027de-revize-edecek/4167432": 1797948056.1278672,
 "https://www.aa.com.tr/tr/dunya/japonya-guney-korenin-dogu-denizindeki-tartismali-adaciklarin-yakinindaki-tatbikatina-tepki-gosterdi/4169506": 1798101047.588521,
 "https://www.aa.com.tr/tr/dunya/kanadada-halka-72-saatlik-temel-ihtiyaclar-icin-ellerinde-nakit-para-bulundurmalari-cagrisi/4167348": 1797947436.773767,
@@ -2324,6 +2375,7 @@
 "https://www.aa.com.tr/tr/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi/4168946": 1798041657.781509,
 "https://www.aa.com.tr/tr/dunya/putin-aebnin-cok-kutuplu-dunyanin-merkezlerinden-biri-haline-geldigini-soyledi/4167374": 1797948056.1278672,
 "https://www.aa.com.tr/tr/dunya/putin-bdt-ulkeleri-arasindaki-isbirliginin-guclendirilmesi-cagrisinda-bulundu/4166673": 1797903635.4940891,
+"https://www.aa.com.tr/tr/dunya/rapor-filistin-topraklarini-gasbeden-israilliler-bati-seriada-tahliye-edilen-kacak-yerlesimlere-geri-donuyor/4169890": 1798111847.5236268,
 "https://www.aa.com.tr/tr/dunya/rapor-guney-korede-buyuk-firmalara-yonelik-siber-saldirilar-yaklasik-10-katina-cikti-/4165657": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/rus-bankasi-sber-kripto-para-islemlerine-basladi/4169456": 1798099254.461388,
 "https://www.aa.com.tr/tr/dunya/rus-ekonomisi-2027ye-dusuk-buyume-ve-yuksek-enflasyonla-giriyor/4169512": 1798101633.6943614,
@@ -2465,6 +2517,7 @@
 "https://www.aa.com.tr/tr/ekonomi/kuresel-ruzgar-enerjisi-sektorunde-2030a-kadar-682-bin-teknisyene-ihtiyac-olacak/4169513": 1798100434.001048,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-veri-merkezi-sogutma-pazarinda-2033-buyume-ongorusu-37-62-milyar-dolar/4168141": 1798030859.6236987,
 "https://www.aa.com.tr/tr/ekonomi/olcu-aletlerinin-2027-yili-muayene-ve-damgalama-bedelleri-belirlendi/4169333": 1798093232.2381406,
+"https://www.aa.com.tr/tr/ekonomi/osman-gazide-ilk-gaz-yilbasindan-once-yakilacak/4169894": 1798111847.5236268,
 "https://www.aa.com.tr/tr/ekonomi/otobus-firmalarinda-yilbasi-tatili-yogunlugu-yasaniyor/4168131": 1798014033.1053135,
 "https://www.aa.com.tr/tr/ekonomi/pegasus-9-ayda-33-4-milyon-yolcu-tasiyarak-gelirini-2-8-milyar-avroya-cikardi/4166984": 1797929432.576498,
 "https://www.aa.com.tr/tr/ekonomi/qnb-turkiye-genel-muduru-tan-net-faiz-marjinda-iyilesmenin-surmesini-bekliyor/4168535": 1798027259.4053419,
@@ -2994,6 +3047,7 @@
 "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives": 1798036836.6405904,
 "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison": 1798035035.5367525,
 "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match": 1798054245.8615026,
+"https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith": 1798111847.5236268,
 "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international": 1797939046.9772284,
 "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance": 1798100434.001048,
 "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback": 1797880248.8637545,
@@ -3462,6 +3516,7 @@
 "https://www.milatgazetesi.com/altinda-dusus-suruyor-gram-5-bin-950-liranin-altinda": 1798008653.333086,
 "https://www.milatgazetesi.com/altinda-dusus-suruyor-iste-son-fiyatlar": 1797921651.944782,
 "https://www.milatgazetesi.com/amazon-yapay-zeka-destekli-bazi-oyuncaklari-satistan-kaldirmaya-basladi": 1798098037.806075,
+"https://www.milatgazetesi.com/anadolu-otoyolunda-serit-daraltilacak": 1798111847.5236268,
 "https://www.milatgazetesi.com/ankara-merkezli-bahis-sorusturmasinda-7-gozalti": 1797924032.8867896,
 "https://www.milatgazetesi.com/ankarada-ilac-kacakciligi-operasyonu-3-supheli-hakkinda-adli-islem-baslatildi": 1797918035.5928068,
 "https://www.milatgazetesi.com/arac-sahipleri-dikkat-benzine-zam-geldi-3": 1798094437.838394,
@@ -4151,6 +4206,7 @@
 "https://www.trthaber.com/haber/turkiye/istanbulda-park-halindeki-hafif-ticari-aracta-patlama-967384.html": 1797889834.223738,
 "https://www.trthaber.com/haber/turkiye/istanbulda-ramazana-ozel-indirim-kampanyalari-duzenlenecek-967626.html": 1798023035.2562752,
 "https://www.trthaber.com/haber/turkiye/istanbulda-teror-orgutu-dhkpcye-yonelik-operasyonda-16-kisi-yakalandi-967500.html": 1797946703.2497122,
+"https://www.trthaber.com/haber/turkiye/istanbulda-yeni-nesil-suc-orgutlerine-karsi-kesintisiz-mucadele-161-tutuklama-967742.html": 1798111847.5236268,
 "https://www.trthaber.com/haber/turkiye/istanbulun-yesil-istilacilari-ev-sahibi-oldu-967633.html": 1798027259.4053419,
 "https://www.trthaber.com/haber/turkiye/kayan-kamyonunu-durdurmak-isteyen-sofor-yasamini-yitirdi-967520.html": 1797958862.078425,
 "https://www.trthaber.com/haber/turkiye/kazada-parmaklarini-kaybeden-gence-ayagindan-parmak-nakli-yapildi-967519.html": 1797958234.0433946,
@@ -4205,7 +4261,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 97,
+"sayi": 101,
 "tarih": "2026-12-24"
 },
 "hatalar": {

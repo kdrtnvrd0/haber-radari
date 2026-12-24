@@ -2,38 +2,6 @@
 "basliklar": [
 [
 [
-"asker",
-"catis",
-"giril",
-"husil",
-"kenti",
-"komut",
-"ordu",
-"taiz",
-"yasam",
-"yemen",
-"yitir"
-],
-1798012854.9906495
-],
-[
-[
-"avust",
-"cin",
-"deger",
-"deste",
-"kulla",
-"mense",
-"saldi",
-"siber",
-"yapay",
-"yazil",
-"zeka"
-],
-1798013433.4054615
-],
-[
-[
 "2026",
 "alani",
 "aldi",
@@ -1608,6 +1576,35 @@
 "ulusl"
 ],
 1798099254.461388
+],
+[
+[
+"arasi",
+"daki",
+"goste",
+"hizbu",
+"hukum",
+"karsi",
+"lubna",
+"noel",
+"tan"
+],
+1798099837.136683
+],
+[
+[
+"basba",
+"feder",
+"hukum",
+"irak",
+"korun",
+"sinir",
+"sorum",
+"yalni",
+"yetki",
+"zeydi"
+],
+1798099837.136683
 ]
 ],
 "gorulen": {
@@ -2169,6 +2166,7 @@
 "https://www.aa.com.tr/tr/dunya/hamas-ateskes-anlasmasina-ve-israildeki-hukumet-degisikligine-ragmen-gazzedeki-soykirim-durmadi/4169020": 1798046433.7136445,
 "https://www.aa.com.tr/tr/dunya/hamas-avrupanin-israille-iliskilerini-normallestirmesi-israilin-suclarini-odullendirmek-anlamina-gelir/4169126": 1798053651.6887627,
 "https://www.aa.com.tr/tr/dunya/hamas-yemende-catisan-taraflara-diyalog-ve-ulusal-cikarlarin-oncelenmesi-cagrisinda-bulundu/4167045": 1797933674.4303546,
+"https://www.aa.com.tr/tr/dunya/hizbullahtan-lubnandaki-hukumet-karsiti-gosterilerine-noel-arasi/4169491": 1798099837.136683,
 "https://www.aa.com.tr/tr/dunya/hollanda-abdnin-match-yasasinin-uygulanmasina-ab-ortaklariyla-karsi-cikacak/4166728": 1797921063.1377728,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-28-sivil-hayatini-kaybetti/4166546": 1797885052.7340677,
 "https://www.aa.com.tr/tr/dunya/husiler-yemende-kusatma-altinda-tuttuklari-taizde-saldirilariyla-binlerce-aileyi-goce-zorluyor/4166972": 1797934250.5227268,
@@ -2182,6 +2180,7 @@
 "https://www.aa.com.tr/tr/dunya/irak-abdye-topraklarimizin-baska-ulkelere-saldiri-icin-kullanilmasina-izin-vermeyecegiz-mesaji-iletti/4167144": 1797937260.6811373,
 "https://www.aa.com.tr/tr/dunya/irak-basbakani-kalkinma-yolu-projesi-nin-yakin-zamanda-uygulanmaya-baslanmasi-hedefleniyor/4166108": 1797863037.5988955,
 "https://www.aa.com.tr/tr/dunya/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-kullanilmasina-izin-vermeyecegiz/4169144": 1798054831.7850833,
+"https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-sinirlarin-korunmasi-yalnizca-federal-hukumetin-yetki-ve-sorumlulugunda/4169471": 1798099837.136683,
 "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek/4167943": 1797985254.7867389,
 "https://www.aa.com.tr/tr/dunya/irak-basini-basra-limaninda-bir-petrol-tankeri-kaynagi-belirsiz-bir-muhimmatla-hedef-alindi/4166950": 1797928247.3214903,
 "https://www.aa.com.tr/tr/dunya/irak-basini-basrada-bir-araca-duzenlenen-saldirida-4-kisi-oldu/4166398": 1797873034.150364,
@@ -2366,6 +2365,7 @@
 "https://www.aa.com.tr/tr/ekonomi/gelecek-yil-turkiyede-enerji-depolama-sektorunde-3-5-milyar-dolarlik-yeni-yatirim-ongoruluyor/4168150": 1798017034.9902415,
 "https://www.aa.com.tr/tr/ekonomi/guney-korede-yapay-zekayla-kopya-vakalari-sinav-sisteminin-guvenilirligini-sorgulatiyor/4168157": 1798014652.8220947,
 "https://www.aa.com.tr/tr/ekonomi/guven-endeksi-aralikta-insaat-ve-hizmet-sektorunde-artti-perakende-ticarette-azaldi/4168057": 1798011650.5234988,
+"https://www.aa.com.tr/tr/ekonomi/halkbank-genel-muduru-ozdil-dezenflasyon-surecinde-hizlanma-bekliyor/4169503": 1798099837.136683,
 "https://www.aa.com.tr/tr/ekonomi/hidrojen-sektoru-2027de-mevzuat-duzenlemeleri-ve-yatirim-ortaminin-gelistirilmesini-bekliyor/4168115": 1798013433.4054615,
 "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-enerji-isbirliklerinin-guven-odakli-olacagini-belirtti/4168657": 1798030235.8241649,
 "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-kuresel-enerji-sektorunde-siber-guvenligin-one-cikacagini-belirtti/4166024": 1797859660.1964889,
@@ -3114,6 +3114,7 @@
 "https://www.haksozhaber.net/ozgur-der-beykoz-subesi-baskani-ali-ihsan-kayagil-kardesimiz-vefat-etti-1252338h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/ozgur-der-gencligi-modern-barbarligin-enkazinda-kitabini-degerlendirdi-1252299h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/ozgur-der-gencligi-yahudi-ile-savasimiz-kitabini-degerlendirdi-1252300h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/pakistan-da-cenaze-toreninde-intihar-saldirisi-en-az-13-olu-1252511h.htm": 1798099837.136683,
 "https://www.haksozhaber.net/piramitlerin-altindaki-karanlik-tuzak-keops-cikmazi-1252340yy.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/rubio-orta-dogu-da-diplomatik-cozum-arayislarinin-surdugunu-belirtti-1252297h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/seyyid-kutub-un-cagrisi-ve-modern-cahiliye-1252407h.htm": 1797936032.156891,
@@ -3295,6 +3296,7 @@
 "https://www.milatgazetesi.com/abd-ordusu-kuba-civarinda-askeri-tatbikat-yapti": 1797928832.9539974,
 "https://www.milatgazetesi.com/abd-senatosu-trumpin-farkli-gorevlere-aday-gosterdigi-103-kisiyi-onayladi": 1797849256.0348988,
 "https://www.milatgazetesi.com/abd-ve-avrupada-israile-tepki-buyuyor-28-subat-gibi-israil-de-bitecek": 1798092059.0927584,
+"https://www.milatgazetesi.com/abdde-binlerce-hemsire-yapay-zeka-kullanimina-karsi-greve-gitti": 1798099837.136683,
 "https://www.milatgazetesi.com/abdde-kar-firtinasi-1": 1797969054.345189,
 "https://www.milatgazetesi.com/abdnin-ticari-ham-petrol-stoklari-800-bin-varil-artti": 1798093232.2381406,
 "https://www.milatgazetesi.com/ajet-4-ucagi-daha-filosuna-katti": 1797925833.7126124,
@@ -3470,6 +3472,7 @@
 "https://www.milatgazetesi.com/pakistan-maden-saldirisinin-arkasinda-hindistan-ve-afganistan-var": 1797923455.923148,
 "https://www.milatgazetesi.com/palantirin-gazzedeki-rolunu-itiraf-etti-islami-tehdit-gordugumuz-icin-kurduk": 1798092635.1696699,
 "https://www.milatgazetesi.com/pitbull-dehsetinde-kopek-sahiplerine-hapis-cezasi": 1797927055.594863,
+"https://www.milatgazetesi.com/planli-alanlar-imar-yonetmeliginde-duzenlemeler-yapildi": 1798099837.136683,
 "https://www.milatgazetesi.com/polonyada-kovid-vakalarinda-artis": 1798041657.781509,
 "https://www.milatgazetesi.com/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti": 1797849256.0348988,
 "https://www.milatgazetesi.com/rusya-ile-ukrayna-arasinda-ateskes-basladi-1": 1798063254.7310038,
@@ -3520,6 +3523,7 @@
 "https://www.milatgazetesi.com/video/trumptan-modiye-efsane-asagilama": 1797849256.0348988,
 "https://www.milatgazetesi.com/video/turk-savas-ucaklari-kibris-adasinin-guneyine-indi": 1797849256.0348988,
 "https://www.milatgazetesi.com/video/vatandastan-sirri-sakika-veto": 1797849256.0348988,
+"https://www.milatgazetesi.com/vietnamda-emniyet-teskilati-yapay-zeka-destekli-robotu-polis-olarak-gorevlendirdi": 1798099837.136683,
 "https://www.milatgazetesi.com/yasa-disi-bahis-operasyonunda-83-tutuklama": 1798015231.838123,
 "https://www.milatgazetesi.com/yemende-biri-cocuk-3-kisi-katledildi": 1797876632.6021574,
 "https://www.milatgazetesi.com/yeniden-refah-partisinde-istifa-1": 1798053038.5806248,
@@ -3731,6 +3735,7 @@
 "https://www.trthaber.com/haber/dunya/uluslararasi-stratejik-arastirmalar-enstitusu-raporunda-turkiyenin-arabuluculuk-faaliyetlerine-vurgu-967293.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/usta-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti-967565.html": 1797997234.9221716,
 "https://www.trthaber.com/haber/dunya/uzayli-ararken-45-araci-bicti-967727.html": 1798097446.5590692,
+"https://www.trthaber.com/haber/dunya/vietnamda-emniyet-teskilati-yapay-zeka-destekli-robotu-polis-olarak-gorevlendirdi-967743.html": 1798099837.136683,
 "https://www.trthaber.com/haber/dunya/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu-967652.html": 1798033103.1618414,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor-967438.html": 1797925556.355242,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-kendisine-verilen-gorevi-birakip-dugun-yapti-967283.html": 1797849256.0348988,
@@ -4013,7 +4018,7 @@
 "https://www.trthaber.com/haber/yasam/turkiyede-deprem-hareketliligi-artti-mi-967331.html": 1797859660.1964889
 },
 "gunluk": {
-"sayi": 52,
+"sayi": 54,
 "tarih": "2026-12-24"
 },
 "hatalar": {

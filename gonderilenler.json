@@ -1528,6 +1528,24 @@
 "reape"
 ],
 1798136432.672924
+],
+[
+[
+"barba",
+"darbe",
+"filis",
+"fotog",
+"israi",
+"kadin",
+"medya",
+"ovune",
+"payla",
+"polis",
+"sonra",
+"sosya",
+"yasli"
+],
+1798138234.1918914
 ]
 ],
 "gorulen": {
@@ -1563,6 +1581,7 @@
 "https://dogruhaber.com.tr/abd-savunma-bakani-senatoda-iran-konusunda-ifade-vermeye-cagrildi": 1797954656.8764737,
 "https://dogruhaber.com.tr/abd-ve-abden-turkiyeye-uclu-kiskac-1": 1798056632.4761086,
 "https://dogruhaber.com.tr/abd-yapay-zeka-ciplerinin-ihracatini-kisitladi": 1797915655.7855008,
+"https://dogruhaber.com.tr/abdde-200den-fazla-ucus-iptal-edildi": 1798138234.1918914,
 "https://dogruhaber.com.tr/abdde-carpici-anket-genclerin-cogu-yapay-zeka-iceriklerini-istemiyor": 1798026634.012089,
 "https://dogruhaber.com.tr/abdde-firtina-felaketi-275-bin-hane-karanliga-gomuldu-binlerce-ucus-iptal-edildi": 1797954034.7698057,
 "https://dogruhaber.com.tr/abdde-kar-firtinasi-binlerce-ucusu-aksatti": 1797968452.8104532,
@@ -1637,6 +1656,7 @@
 "https://dogruhaber.com.tr/bakan-kacirdan-made-in-eu-kararina-tepki-yasaya-karsi-elimiz-bos-degil": 1798054072.3998234,
 "https://dogruhaber.com.tr/bakan-kurumdan-vandaki-depreme-iliskin-aciklama": 1798107633.2589145,
 "https://dogruhaber.com.tr/bakan-kurumdan-vandaki-depremler-sonrasi-hasar-tespit-aciklamasi": 1797863037.5988955,
+"https://dogruhaber.com.tr/bakan-simsekten-emeklilere-2027-mesaji-imkanlari-buyuk-oranda-seferber-edecegiz": 1798138234.1918914,
 "https://dogruhaber.com.tr/bakan-simsekten-son-dakika-enflasyon-aciklamasi": 1798134635.3712964,
 "https://dogruhaber.com.tr/bakan-tekin-bircok-ulke-tarafindan-yakindan-takip-edilen-bir-ulke-haline-geldik": 1798034473.0519593,
 "https://dogruhaber.com.tr/bakan-uraloglu-5g-abone-sayisi-48-milyona-ulasti": 1798019435.118395,
@@ -2977,6 +2997,7 @@
 "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know": 1798117835.1651382,
 "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation": 1798085435.2270586,
 "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children": 1798095035.8122478,
+"https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters": 1798138234.1918914,
 "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us": 1798107051.007287,
 "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions": 1798117835.1651382,
 "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations": 1798120232.779083,
@@ -3871,6 +3892,7 @@
 "https://www.trthaber.com/haber/dunya/axios-yapay-zeka-alanindaki-yeni-gelismeler-kriptografi-sistemlerinin-omrunu-kisaltiyor-967644.html": 1798030235.8241649,
 "https://www.trthaber.com/haber/dunya/bahreyn-icisleri-bakanligindan-vatandaslara-en-yakin-guvenli-yere-gidin-cagrisi-967695.html": 1798082738.0187116,
 "https://www.trthaber.com/haber/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi-967379.html": 1797886256.0392919,
+"https://www.trthaber.com/haber/dunya/barbar-israilli-polis-filistinli-yasli-kadini-darbettikten-sonra-fotografini-ovunerek-sosyal-medyada-paylasti-967803.html": 1798138234.1918914,
 "https://www.trthaber.com/haber/dunya/bavulun-icinde-2-bin-yildan-daha-eski-antik-bir-iblis-basi-bulundu-967703.html": 1798084243.624776,
 "https://www.trthaber.com/haber/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu-967325.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi-967770.html": 1798113671.4279258,
@@ -4357,7 +4379,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 163,
+"sayi": 165,
 "tarih": "2026-12-24"
 },
 "hatalar": {

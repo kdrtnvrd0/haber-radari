@@ -2346,6 +2346,7 @@
 "https://www.aa.com.tr/tr/dunya/rusyada-googlea-7-6-milyon-ruble-para-cezasi-verildi/4167381": 1797945046.0015469,
 "https://www.aa.com.tr/tr/dunya/rusyanin-altin-maden-rezervlerinin-bu-yil-518-2-ton-arttigi-aciklandi/4165766": 1797849256.0348988,
 "https://www.aa.com.tr/tr/dunya/samda-bir-aracta-meydana-gelen-patlama-sonucu-2-kisi-oldu/4170201": 1798125634.4849517,
+"https://www.aa.com.tr/tr/dunya/samda-bir-aracta-meydana-gelen-patlama-sonucu-3-kisi-hayatini-kaybetti/4170201": 1798134031.423386,
 "https://www.aa.com.tr/tr/dunya/sap-fransiz-yapay-zeka-sirketi-pigmenti-satin-almayi-planliyor/4167312": 1797943232.615264,
 "https://www.aa.com.tr/tr/dunya/siber-saldiriya-ugrayan-avusturyali-enerji-sirketi-kelagda-musteri-verileri-ele-gecirildi/4169104": 1798051834.5111709,
 "https://www.aa.com.tr/tr/dunya/singapurda-saglik-kurulusunun-sistemine-siber-saldirida-1-1-milyon-kisinin-verileri-ele-gecirildi/4170060": 1798118445.96803,
@@ -4376,6 +4377,7 @@
 "tarih": "2026-12-24"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

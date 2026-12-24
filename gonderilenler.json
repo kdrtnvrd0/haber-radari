@@ -1623,6 +1623,20 @@
 "tazmi"
 ],
 1798104032.7857292
+],
+[
+[
+"canli",
+"hamas",
+"israi",
+"kalka",
+"kendi",
+"masal",
+"nasil",
+"sucun",
+"yuklu"
+],
+1798104223.098619
 ]
 ],
 "gorulen": {
@@ -3151,6 +3165,7 @@
 "https://www.haksozhaber.net/ispanyol-aktor-javier-bardem-netanyahu-nun-insanliga-karsi-suclardan-yargilanmasi-cagrisinda-bulundu-1252392h.htm": 1797890452.868014,
 "https://www.haksozhaber.net/israil-baglantili-dinleme-skandalinda-micotakis-in-yegenine-gozalti-karari-1252501h.htm": 1798089033.8736203,
 "https://www.haksozhaber.net/israil-basini-fransa-ve-israil-iran-a-karsi-ortak-gorev-gucu-kurulmasi-konusunda-mutabik-kaldi-1252365h.htm": 1797859660.1964889,
+"https://www.haksozhaber.net/israil-canli-kalkan-masaliyla-kendi-sucunu-hamas-a-nasil-yukluyor-1252513h.htm": 1798104223.098619,
 "https://www.haksozhaber.net/israil-cevre-bakani-filistinlilerin-tutuldugu-cezaevlerine-timsahli-hendekler-kurulmasi-kararini-iptal-etti-1252348h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/israil-deki-hukumet-karsiti-protestolarda-45-gosterici-gozaltina-alindi-43-polis-yaralandi-1252298h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/israil-imajini-kurtarmak-icin-teolojisini-feda-eder-mi-1252284h.htm": 1797849256.0348988,
@@ -4118,7 +4133,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 70,
+"sayi": 71,
 "tarih": "2026-12-24"
 },
 "hatalar": {

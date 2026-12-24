@@ -2,23 +2,6 @@
 "basliklar": [
 [
 [
-"300",
-"abd",
-"acabi",
-"baski",
-"etkil",
-"firti",
-"kar",
-"kisiy",
-"milyo",
-"sel",
-"yakla",
-"yol"
-],
-1798047044.6428614
-],
-[
-[
 "bagla",
 "basba",
 "dinle",
@@ -1539,6 +1522,47 @@
 "siste"
 ],
 1798132728.0616434
+],
+[
+[
+"cumhu",
+"erdog",
+"esas",
+"gerce",
+"ilk",
+"kaan",
+"milli",
+"muhar",
+"proto",
+"seri",
+"ucak",
+"ucusu",
+"ureti"
+],
+1798133448.611709
+],
+[
+[
+"cumhu",
+"erdog",
+"kaani",
+"kanat",
+"surdu",
+"turki",
+"yukse",
+"yuzyi"
+],
+1798133448.611709
+],
+[
+[
+"edild",
+"gazze",
+"sabah",
+"sehit",
+"yana"
+],
+1798133448.611709
 ]
 ],
 "gorulen": {
@@ -1667,6 +1691,7 @@
 "https://dogruhaber.com.tr/benzine-zam-geldi-guncel-akaryakit-fiyatlari-2": 1798128634.6476643,
 "https://dogruhaber.com.tr/benzine-zam-geldi-iste-guncel-akaryakit-fiyatlari-1": 1798091437.1534634,
 "https://dogruhaber.com.tr/benzine-zam-geliyor-akaryakit-fiyatlarinda-yeni-artis-beklentisi": 1798005034.7333586,
+"https://dogruhaber.com.tr/besiktas-eskisehirspor-karsilasmasinda-ilk-11ler-belli-oldu": 1798133448.611709,
 "https://dogruhaber.com.tr/beyrut-limani-patlamasinda-9-eski-guvenlik-ve-askeri-yetkili-tutuklandi": 1797939046.9772284,
 "https://dogruhaber.com.tr/bilal-erdogandan-1-ocak-cagrisi-galata-koprusunde-gazze-icin-bulusalim": 1797849256.0348988,
 "https://dogruhaber.com.tr/bizim-icin-buyuk-ikramiye-allah-rizasini-kazanmaktir": 1798015231.838123,
@@ -1677,6 +1702,7 @@
 "https://dogruhaber.com.tr/cadirlarda-namaz-kilan-gazzeliler-camilerine-kavusmak-istiyor": 1798031433.311632,
 "https://dogruhaber.com.tr/camasir-makinesinin-gostergesindeki-kalan-son-1-dakika-neden-uzayip-gidiyor": 1797945634.816649,
 "https://dogruhaber.com.tr/cay-nedeniyle-cikan-tartismada-bir-kisiyi-olduren-zanli-tutuklandi": 1797849256.0348988,
+"https://dogruhaber.com.tr/cekmekoyde-cuma-mescidi-bulunmayan-okul-kalmadi": 1798133448.611709,
 "https://dogruhaber.com.tr/cem-kucuk-ve-tahir-sarikaya-tahliye-edildi": 1797931409.8725407,
 "https://dogruhaber.com.tr/cin-yeni-bir-internet-uydu-grubunu-uzaya-gonderdi-1": 1797885553.869869,
 "https://dogruhaber.com.tr/cinde-olumcul-mers-virusu-alarmi": 1797962454.9559941,
@@ -1737,6 +1763,7 @@
 "https://dogruhaber.com.tr/gazprom-2027-butcesini-enerji-fiyatlarinin-dusecegi-varsayimiyla-hazirladi": 1797963634.347243,
 "https://dogruhaber.com.tr/gazze-panelinde-isgalin-tarihi-ve-filistinlilerin-yasadiklari-anlatildi": 1798009833.514458,
 "https://dogruhaber.com.tr/gazzede-ateskese-ragmen-387-cocuk-sehit-oldu": 1798095035.8122478,
+"https://dogruhaber.com.tr/gazzede-sabahtan-bu-yana-3-kisi-sehit-edildi": 1798133448.611709,
 "https://dogruhaber.com.tr/gazzeye-uluslararasi-guc-subat-ayinda-konuslandirilacak": 1798099254.461388,
 "https://dogruhaber.com.tr/gelir-dagiliminda-makas-en-zengin-kesimin-payi-476ya-cikti": 1797924032.8867896,
 "https://dogruhaber.com.tr/gida-denetimlerinde-2-milyar-370-milyon-lira-ceza-uygulandi": 1798118445.96803,
@@ -2585,6 +2612,7 @@
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-bu-topraklarda-yetisen-binlerce-sanatciyla-insanligin-ortak-defterine-imza-atmis-bir-milletiz/4167509": 1797960047.088666,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-eski-aym-baskani-ozkayayi-kabul-etti/4166146": 1797863037.5988955,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-eski-kktc-basbakani-unal-usteli-kabul-etti/4167492": 1797949234.6385026,
+"https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-milli-muharip-ucak-kaanin-seri-uretime-esas-prototipi-ilk-ucusunu-gerceklestirdi/4170282": 1798133448.611709,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiye-kuresel-siyasetteki-agirligini-artiriyor/4166067": 1797871836.290514,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiye-olarak-bolgemizdeki-her-ulke-icin-huzur-baris-ve-istikrar-istiyoruz/4168480": 1798027836.6880875,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-bir-metin-olmalidir/4165774": 1797855254.6407743,
@@ -3032,6 +3060,7 @@
 "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status": 1798113671.4279258,
 "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026": 1798125044.2401009,
 "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith": 1798111847.5236268,
+"https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window": 1798133448.611709,
 "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international": 1797939046.9772284,
 "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international": 1798113671.4279258,
 "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance": 1798100434.001048,
@@ -3307,6 +3336,7 @@
 "https://www.haksozhaber.net/piramitlerin-altindaki-karanlik-tuzak-keops-cikmazi-1252340yy.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/rubio-orta-dogu-da-diplomatik-cozum-arayislarinin-surdugunu-belirtti-1252297h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/rusya-ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirdi-1252530h.htm": 1798121444.1368122,
+"https://www.haksozhaber.net/sam-da-bir-aracta-meydana-gelen-patlama-sonucu-2-kisi-oldu-1252535h.htm": 1798133448.611709,
 "https://www.haksozhaber.net/sanders-israil-e-2-8-milyar-dolarlik-silah-satisini-engellemek-icin-calisacagini-belirtti-1252515h.htm": 1798104644.5875,
 "https://www.haksozhaber.net/seyyid-kutub-un-cagrisi-ve-modern-cahiliye-1252407h.htm": 1797936032.156891,
 "https://www.haksozhaber.net/siber-saldiri-dalgasi-buyuyor-bankalar-marketler-ve-kamu-kurumlari-hedefte-1252255h.htm": 1797849256.0348988,
@@ -3570,6 +3600,7 @@
 "https://www.milatgazetesi.com/bakan-isikhandan-emekliye-refah-payi-aciklamasi": 1797849256.0348988,
 "https://www.milatgazetesi.com/bakan-kacir-turkiyenin-otomotiv-sektoru-made-in-euya-hazir": 1798107633.2589145,
 "https://www.milatgazetesi.com/bakan-kurum-vanda-41-bagimsiz-bolumun-yikildigini-tespit-ettik": 1798109435.5963538,
+"https://www.milatgazetesi.com/bakanliktan-made-in-eu-aciklamasi": 1798133448.611709,
 "https://www.milatgazetesi.com/bangladeste-bankalara-siber-saldiri": 1797890452.868014,
 "https://www.milatgazetesi.com/basbakan-kacirilma-riskine-karsi-onlem-aldi": 1797880280.4656994,
 "https://www.milatgazetesi.com/baskan-erdogan-son-iki-anayasa-darbelerin-urunu": 1797855254.6407743,
@@ -4145,6 +4176,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967614.html": 1798017834.611294,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-projesi-bir-grubun-projesi-degil-turkiye-projesidir-967614.html": 1798021254.4770062,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html": 1797961235.683535,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek-967800.html": 1798133448.611709,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html": 1797871836.290514,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yeni-anayasa-milletin-yazdigi-parametrelerini-milletin-belirledigi-bir-metin-olmalidir-967336.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-taziye-mesaji-967579.html": 1798003231.0878983,
@@ -4340,7 +4372,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 152,
+"sayi": 155,
 "tarih": "2026-12-24"
 },
 "hatalar": {

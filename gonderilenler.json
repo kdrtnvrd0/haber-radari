@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"baris",
-"beytu",
-"golge",
-"israi",
-"kutla",
-"mesaj",
-"noel",
-"saldi"
-],
-1798153254.6438067
-],
-[
-[
 "asgar",
 "gazet",
 "karar",
@@ -1353,6 +1340,19 @@
 "nijer"
 ],
 1798239032.5827694
+],
+[
+[
+"2027",
+"hamas",
+"iddia",
+"israi",
+"nisan",
+"silah",
+"sure",
+"verdi"
+],
+1798239663.393673
 ]
 ],
 "gorulen": {
@@ -1756,6 +1756,7 @@
 "https://dogruhaber.com.tr/suriyede-10-yildan-fazla-hizmet-disi-olan-petrol-boru-onarildi": 1797933034.638701,
 "https://dogruhaber.com.tr/sutun-kaynarken-tasmasina-ragmen-suyun-tasmamasinin-sebebi-nedir": 1797932436.7154896,
 "https://dogruhaber.com.tr/tarihte-bugun-24-aralik-1": 1798068645.3123085,
+"https://dogruhaber.com.tr/tarihte-bugun-26-aralik-2": 1798239663.393673,
 "https://dogruhaber.com.tr/tarimsal-girdi-maliyetleri-ekimde-yuzde-3443-artti": 1797924667.3254128,
 "https://dogruhaber.com.tr/tbmm-ara-verdi-genel-kurul-5-ocakta-yeniden-toplanacak": 1798087233.1569152,
 "https://dogruhaber.com.tr/tcmb-aralik-ayi-enflasyon-beklentilerini-yayimladi": 1798011650.5234988,
@@ -2121,6 +2122,7 @@
 "https://www.aa.com.tr/tr/dunya/israilin-gazze-seridine-saldirilarinda-hayatini-kaybedenlerin-sayisi-8e-yukseldi-/4169085": 1798050645.4763699,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirida-bir-hemsire-hayatini-kaybetti-4-saglik-calisani-yaralandi/4167726": 1797964245.7855742,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-yonelik-saldirilarinda-3-filistinli-hayatini-kaybetti/4170213": 1798126257.8715818,
+"https://www.aa.com.tr/tr/dunya/israilin-hamasin-silahsizlandirilmasi-icin-15-nisan-2027ye-kadar-sure-verdigi-iddiasi/4171456": 1798239663.393673,
 "https://www.aa.com.tr/tr/dunya/israilin-yakit-girisini-engelledigi-gazzedeki-rantisi-hastanesinde-12-cocuk-olum-riskiyle-karsi-karsiya/4170226": 1798129247.2980719,
 "https://www.aa.com.tr/tr/dunya/israilin-yiktigi-gazzede-enkazdaki-metalleri-avrupaya-sattigi-suphesiyle-uluslararasi-sorusturma-talebi/4167254": 1797940859.5589273,
 "https://www.aa.com.tr/tr/dunya/israilli-komutan-filistin-topraklarini-gasbeden-israillilerin-saldirilarini-onleyemediklerini-itiraf-etti/4169884": 1798111847.5236268,
@@ -2152,6 +2154,7 @@
 "https://www.aa.com.tr/tr/dunya/malezyada-koalisyon-ortaginin-cekildigi-enver-ibrahim-hukumeti-5-yillik-gorev-suresini-tamamlayacak/4167135": 1797936032.156891,
 "https://www.aa.com.tr/tr/dunya/nato-ve-abden-hava-sahasi-ihlali-nedeniyle-finlandiyaya-dayanisma-mesaji/4170966": 1798201844.705612,
 "https://www.aa.com.tr/tr/dunya/netanyahu-irana-yonelik-saldiri-onerisinin-eisenkot-tarafindan-reddedildigini-one-surdu/4167638": 1797958234.0433946,
+"https://www.aa.com.tr/tr/dunya/nijeryanin-kano-eyaletinde-difteri-nedeniyle-118-kisi-hayatini-kaybetti/4171457": 1798239663.393673,
 "https://www.aa.com.tr/tr/dunya/nvidia-ceosu-huang-calisanlarinin-guvenini-yeniden-kazanmak-icin-calisacagini-belirtti-/4166675": 1797907235.3573947,
 "https://www.aa.com.tr/tr/dunya/okyanuslar-isindikca-balik-tuketimiyle-alinacak-omega-3-miktari-azalabilir/4170730": 1798192856.6677048,
 "https://www.aa.com.tr/tr/dunya/orta-doguda-2026-yili-savas-diplomatik-kirilmalar-ve-derinlesen-insani-krizlerle-gecti/4169511": 1798101047.588521,
@@ -4270,7 +4273,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 6,
+"sayi": 7,
 "tarih": "2026-12-26"
 },
 "hatalar": {

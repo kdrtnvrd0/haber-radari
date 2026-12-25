@@ -1642,6 +1642,19 @@
 "yayim"
 ],
 1798172432.0750241
+],
+[
+[
+"bakan",
+"cagri",
+"dikka",
+"firti",
+"heyel",
+"sel",
+"tedbi",
+"vatan"
+],
+1798174247.0704336
 ]
 ],
 "gorulen": {
@@ -1766,6 +1779,7 @@
 "https://dogruhaber.com.tr/bakanligin-8-bin-939-kisilik-isci-alimina-15-milyondan-fazla-basvuru": 1798120857.0446966,
 "https://dogruhaber.com.tr/bakanligin-denetim-aciklamasi-icin-gec-kalindi": 1798028188.5322776,
 "https://dogruhaber.com.tr/bakanlik-8-bin-939-surekli-isci-alacak-basvurular-basladi": 1797913607.9556866,
+"https://dogruhaber.com.tr/bakanliktan-vatandaslara-tedbir-cagrisi-sel-heyelan-ve-firtinaya-dikkat": 1798174247.0704336,
 "https://dogruhaber.com.tr/balik-tezgahlarinda-fiyatlar-ne-durumda": 1797852121.7623222,
 "https://dogruhaber.com.tr/bangladeste-siber-saldiri-alarmi-cok-sayida-banka-dijital-hizmetlerini-kisitladi": 1797883095.3096087,
 "https://dogruhaber.com.tr/bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi": 1798125866.5841067,
@@ -4615,7 +4629,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 28,
+"sayi": 29,
 "tarih": "2026-12-25"
 },
 "hatalar": {

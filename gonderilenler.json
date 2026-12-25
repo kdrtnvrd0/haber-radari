@@ -2,23 +2,6 @@
 "basliklar": [
 [
 [
-"bogaz",
-"carpa",
-"geldi",
-"hurmu",
-"iran",
-"mayin",
-"meyda",
-"nda",
-"ordus",
-"patla",
-"petro",
-"tanke"
-],
-1798135834.559025
-],
-[
-[
 "abd",
 "ait",
 "elekt",
@@ -1463,7 +1446,6 @@
 "https://dogruhaber.com.tr/asgari-ucrette-3-toplanti-bugun-yapilacak": 1797934835.1377354,
 "https://dogruhaber.com.tr/asgari-ucrette-3-toplanti-sona-erdi-bakan-isikhandan-aciklamalar": 1797961235.683535,
 "https://dogruhaber.com.tr/asgari-ucrette-3-toplanti-tarihi-ve-saati-belli-oldu": 1797936032.156891,
-"https://dogruhaber.com.tr/asgari-ucrette-kritik-hafta-1": 1797876632.6021574,
 "https://dogruhaber.com.tr/avrasya-ekonomik-birliginde-ermenistan-dugumu": 1797966057.6454697,
 "https://dogruhaber.com.tr/avrupa-ulkesinde-vatandaslara-dikkat-ceken-cagri-yakit-depolarini-doldurun-nakit-para-bulundurun": 1798086036.1534574,
 "https://dogruhaber.com.tr/avrupada-dogal-gaz-fiyatlari-4-ayin-dibine-indi": 1798110055.6166348,
@@ -1506,7 +1488,6 @@
 "https://dogruhaber.com.tr/batmanda-genc-sada-kuran-i-kerimi-guzel-okuma-yarismasi-duzenlendi": 1798033103.1618414,
 "https://dogruhaber.com.tr/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak": 1797976233.4189014,
 "https://dogruhaber.com.tr/bddkdan-kredi-karti-limitleri-icin-yeni-karar": 1798143033.4428916,
-"https://dogruhaber.com.tr/belcikada-erken-secim-icin-anayasal-surec-basladi": 1797876632.6021574,
 "https://dogruhaber.com.tr/belcikadan-kieve-10-f-16-imzasi": 1798217431.1027467,
 "https://dogruhaber.com.tr/belcikali-telekom-devi-proximusa-siber-saldiri-musteri-bilgileri-tehlikede": 1798179035.863318,
 "https://dogruhaber.com.tr/belgrad-belediye-baskani-gozaltina-alindi": 1798006235.2471397,
@@ -2687,7 +2668,6 @@
 "https://www.aa.com.tr/tr/kultur/diyarbakirdaki-ulu-caminin-taslarina-islenen-asirlik-kitabeler-tarihe-isik-tutuyor/4169648": 1798104032.7857292,
 "https://www.aa.com.tr/tr/kultur/eskisehir-tarihi-sokaklarindan-sanat-duraklarina-uzanan-rotasiyla-dikkati-cekiyor/4168167": 1798016456.714202,
 "https://www.aa.com.tr/tr/kultur/filistinli-yonetmen-omar-saleh-1-uluslararasi-filistin-filmleri-festivaline-konuk-oldu/4169084": 1798051834.5111709,
-"https://www.aa.com.tr/tr/kultur/filozof-byung-chul-han-toplumsal-baglarin-zayiflamasinin-insani-bagimliliga-surukledigini-vurguladi/4166439": 1797876632.6021574,
 "https://www.aa.com.tr/tr/kultur/fotograf-sanatcisi-suleyman-gunduzun-eserleri-sakaryada-sanatseverlerle-bulustu/4167706": 1797962454.9559941,
 "https://www.aa.com.tr/tr/kultur/gazzeli-foto-muhabiri-muhammed-zaanoun-ile-aktivist-ruba-nawaz-filistin-dayanismasini-anlatti/4170722": 1798187444.2272387,
 "https://www.aa.com.tr/tr/kultur/guney-korede-insan-katkisinin-agirlikli-oldugu-yapay-zeka-destekli-sarkilara-telif-hakki-taninacak/4168164": 1798016456.714202,
@@ -2954,6 +2934,7 @@
 "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile": 1798101633.6943614,
 "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects": 1798132728.0616434,
 "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages": 1798135255.9536796,
+"https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port": 1798222238.7898698,
 "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army": 1798167656.1420553,
 "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill": 1798175444.830022,
 "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest": 1798204256.2508335,
@@ -2972,6 +2953,7 @@
 "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning": 1798184728.313071,
 "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations": 1798206032.9862313,
 "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return": 1798197398.7492387,
+"https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19": 1798222238.7898698,
 "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia": 1798194652.6108744,
 "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea": 1798216246.1170893,
 "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount": 1798173068.6978176,
@@ -3681,6 +3663,7 @@
 "https://www.milatgazetesi.com/ogretmenlik-meslegi-kariyer-basamaklari-kilavuzu-yayimlandi": 1798029047.4824483,
 "https://www.milatgazetesi.com/olcu-aletlerinin-2027-yili-muayene-ve-damgalama-bedelleri-belirlendi": 1798093849.4315624,
 "https://www.milatgazetesi.com/ozgur-ozel-ve-3-milletvekiline-ait-dokunulmazlik-dosyalari-mecliste": 1797952236.2741535,
+"https://www.milatgazetesi.com/ozgur-ozelden-kaan-savas-ucagi-icin-tebrik-telefonu": 1798222238.7898698,
 "https://www.milatgazetesi.com/pakistan-maden-saldirisinin-arkasinda-hindistan-ve-afganistan-var": 1797923455.923148,
 "https://www.milatgazetesi.com/palantirin-gazzedeki-rolunu-itiraf-etti-islami-tehdit-gordugumuz-icin-kurduk": 1798092635.1696699,
 "https://www.milatgazetesi.com/pentagon-gocmenlere-yonelik-sinir-disi-ucuslara-destek-verecegi-iddia-edildi": 1798206633.966268,
@@ -3747,7 +3730,6 @@
 "https://www.milatgazetesi.com/yapay-zeka-ajanlari-birbirlerini-ise-alip-para-aramaya-basladi": 1798100434.001048,
 "https://www.milatgazetesi.com/yasa-disi-bahis-operasyonunda-83-tutuklama": 1798015231.838123,
 "https://www.milatgazetesi.com/yemen-ordusu-taizdeki-catismalarda-325-husi-olduruldu": 1798217431.1027467,
-"https://www.milatgazetesi.com/yemende-biri-cocuk-3-kisi-katledildi": 1797876632.6021574,
 "https://www.milatgazetesi.com/yeniden-refah-partisinde-istifa-1": 1798053038.5806248,
 "https://www.milatgazetesi.com/yere-cop-atanlara-11-bin-104-lira-ceza-kesilecek": 1798012854.9906495,
 "https://www.milatgazetesi.com/yok-uyeliklerine-4-yeni-atama": 1797974083.924244,
@@ -4313,7 +4295,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 129,
+"sayi": 130,
 "tarih": "2026-12-25"
 },
 "hatalar": {

@@ -1430,6 +1430,22 @@
 "var"
 ],
 1798206633.966268
+],
+[
+[
+"cagri",
+"duzen",
+"galat",
+"gazze",
+"katil",
+"kopru",
+"kurul",
+"nde",
+"sivil",
+"toplu",
+"yuruy"
+],
+1798207256.5484626
 ]
 ],
 "gorulen": {
@@ -1487,6 +1503,7 @@
 "https://dogruhaber.com.tr/altin-fiyatlarinda-son-durum-66": 1797863037.5988955,
 "https://dogruhaber.com.tr/altin-fiyatlarinda-son-durum-67": 1798038633.785737,
 "https://dogruhaber.com.tr/altin-gune-artisla-basladi": 1798182634.2917857,
+"https://dogruhaber.com.tr/altin-gunu-nasil-kapatti-4": 1798207256.5484626,
 "https://dogruhaber.com.tr/altin-gunu-nasil-kapatti-iste-fiyatlar": 1798127433.7586715,
 "https://dogruhaber.com.tr/altin-ile-gumus-konusunda-final-degerlendirme-islam-memisten-sasirtici-fiyat-hedefleri-acikladi": 1798110055.6166348,
 "https://dogruhaber.com.tr/altin-madeninde-cokme-30-olu-var": 1797869184.341579,
@@ -2500,6 +2517,7 @@
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-22-aralik-2026/4167452": 1797949234.6385026,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-23-aralik-2026/4168677": 1798035035.5367525,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-24-aralik-2026/4170018": 1798121444.1368122,
+"https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-25-aralik-2026/4171040": 1798207256.5484626,
 "https://www.aa.com.tr/tr/gundem/8-ilde-mali-suclarla-mucadele-operasyonlarinda-yakalanan-55-kisi-tutuklandi/4170758": 1798188631.3137953,
 "https://www.aa.com.tr/tr/gundem/aanin-tanik-eserindeki-fotograflar-gazzenin-susturulamayan-taniklari-panelinde-sergilendi/4168417": 1798022435.237812,
 "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-13-yargi-paketini-adalet-komisyonuna-gonderecegiz/4168722": 1798032648.0390012,
@@ -2683,6 +2701,7 @@
 "https://www.aa.com.tr/tr/gundem/sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincana-ulasti/4166877": 1797927632.9457364,
 "https://www.aa.com.tr/tr/gundem/sgknin-geri-odeme-listesine-66-ilac-daha-eklendi/4170604": 1798183236.8122063,
 "https://www.aa.com.tr/tr/gundem/sinopta-heyelan-nedeniyle-tedbir-amacli-tahliye-edilen-ev-sayisi-20ye-yukseldi/4169785": 1798108246.0421107,
+"https://www.aa.com.tr/tr/gundem/sivil-toplum-kuruluslarindan-galata-koprusunde-duzenlenecek-gazze-yuruyusune-katilim-cagrisi/4171074": 1798207256.5484626,
 "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-bazi-dijital-platformlarin-turkiye-icin-milli-guvenlik-sorunu-oldugunun-farkindayiz/4170087": 1798120857.0446966,
 "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-yeni-sivil-demokrat-katilimci-bir-anayasayi-yapmak-icin-kollari-sivamak-zorundayiz/4167273": 1797941433.5712268,
 "https://www.aa.com.tr/tr/gundem/tbmmye-yeni-dokunulmazlik-dosyalari-sevk-edildi/4167487": 1797949853.1670697,
@@ -3231,6 +3250,7 @@
 "https://www.haksozhaber.net/eisenkot-doneminde-bati-seria-da-10-gunde-600-den-fazla-gozalti-1252411h.htm": 1797933034.638701,
 "https://www.haksozhaber.net/esed-rejiminin-iskenceci-komutanlarindan-biri-daha-idama-mahkum-edildi-1252491h.htm": 1798056632.4761086,
 "https://www.haksozhaber.net/eski-bm-yetkilisi-gazze-de-gorduklerim-yeryuzundeki-cehennem-1252576h.htm": 1798199435.171993,
+"https://www.haksozhaber.net/fasir-de-hdk-nin-hapishane-vahseti-eski-mahkumlardan-kan-donduran-ifadeler-1252580h.htm": 1798207256.5484626,
 "https://www.haksozhaber.net/filistin-israil-in-vergi-gelirlerini-alikoydugu-filistin-in-kamu-borcu-17-milyar-dolara-ulasti-1252409h.htm": 1797932436.7154896,
 "https://www.haksozhaber.net/filistin-le-yarim-asirlik-dayanisma-adalet-ne-zaman-gelecek-1252395h.htm": 1797921063.1377728,
 "https://www.haksozhaber.net/fransa-da-siber-saldiri-tehdidine-karsi-20-uygulama-devre-disi-birakilacak-1252526h.htm": 1798117259.029678,
@@ -3262,6 +3282,7 @@
 "https://www.haksozhaber.net/irak-basini-curf-es-sahar-da-ketaib-hizbullah-a-ait-araclara-hava-saldirisi-duzenlendi-1252540h.htm": 1798142453.2641633,
 "https://www.haksozhaber.net/irak-in-basra-limani-nda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi-1252481h.htm": 1798037436.89292,
 "https://www.haksozhaber.net/irak-petrol-tankerlerine-yonelik-saldirilar-700-milyon-dolardan-fazla-zarara-neden-oldu-1252577h.htm": 1798199435.171993,
+"https://www.haksozhaber.net/iran-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti-1252581h.htm": 1798207256.5484626,
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-nda-dogal-gaz-tasiyan-gemi-mayina-carparak-alev-aldi-1252482h.htm": 1798040434.751854,
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-nda-geceden-bu-yana-4-petrol-tankerinde-patlama-meydana-geldi-1252425h.htm": 1797955262.055694,
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankeri-alev-aldi-1252440h.htm": 1797973834.1930344,
@@ -3538,6 +3559,7 @@
 "https://www.milatgazetesi.com/altin-fiyatlarinda-son-durum-21": 1798038633.785737,
 "https://www.milatgazetesi.com/altin-gune-artisla-basladi-1": 1798180834.8144178,
 "https://www.milatgazetesi.com/altin-gune-yukselisle-basladi-30": 1798094437.838394,
+"https://www.milatgazetesi.com/altin-gunu-dususle-kapatti-1": 1798207256.5484626,
 "https://www.milatgazetesi.com/altin-madeninde-gocuk-35-kisi-oldu": 1797871836.290514,
 "https://www.milatgazetesi.com/altinda-dusus-suruyor-gram-5-bin-950-liranin-altinda": 1798008653.333086,
 "https://www.milatgazetesi.com/altinda-dusus-suruyor-iste-son-fiyatlar": 1797921651.944782,
@@ -3684,6 +3706,7 @@
 "https://www.milatgazetesi.com/iran-hurmuz-bogazi-yakinlarinda-abdye-ait-mq-9-tipi-ihayi-dusurdugunu-duyurdu": 1798096235.6873884,
 "https://www.milatgazetesi.com/iran-ordusu-hurmuz-bogazinda-abdye-ait-mq-1-tipi-iha-dusuruldu": 1797927055.594863,
 "https://www.milatgazetesi.com/irandan-abdye-saldiri-tehdidi": 1797976855.7607806,
+"https://www.milatgazetesi.com/irandan-abdye-yapay-zeka-tehdidi": 1798207256.5484626,
 "https://www.milatgazetesi.com/irandan-suikastlarin-intikami-alinacak-mesaji": 1797924667.3254128,
 "https://www.milatgazetesi.com/isgalci-israil-evini-yikti-gazzeli-annenin-tek-istegi-bir-cadir": 1798014033.1053135,
 "https://www.milatgazetesi.com/isgalci-israil-lubnanin-su-kaynaklarini-caliyor": 1798100434.001048,
@@ -3949,6 +3972,7 @@
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-967544.html": 1797973254.9504426,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi-967802.html": 1798137634.6471126,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi-967436.html": 1797925232.9645345,
+"https://www.trthaber.com/haber/dunya/irandan-abdye-yapay-zeka-tehdidi-967899.html": 1798207256.5484626,
 "https://www.trthaber.com/haber/dunya/irandan-suikastlarin-intikami-alinacak-mesaji-967430.html": 1797924667.3254128,
 "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu-967867.html": 1798191043.9716797,
 "https://www.trthaber.com/haber/dunya/ispanya-israilin-katilimi-nedeniyle-2027-eurovision-sarki-yarismasina-katilmayacak-967705.html": 1798085435.2270586,
@@ -4080,6 +4104,7 @@
 "https://www.trthaber.com/haber/ekonomi/altin-gune-artisla-basladi-967843.html": 1798181434.6260097,
 "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-967585.html": 1798008653.333086,
 "https://www.trthaber.com/haber/ekonomi/altin-gune-yukselisle-basladi-967724.html": 1798095035.8122478,
+"https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-kapatti-967900.html": 1798207256.5484626,
 "https://www.trthaber.com/haber/ekonomi/altin-gunu-nasil-kapatti-iste-fiyatlar-967793.html": 1798126257.8715818,
 "https://www.trthaber.com/haber/ekonomi/altinda-dusus-suruyor-iste-son-fiyatlar-967419.html": 1797921651.944782,
 "https://www.trthaber.com/haber/ekonomi/asgari-ucret-artisini-firsata-cevirmek-isteyen-isletmeler-mercek-altinda-967618.html": 1798019435.118395,
@@ -4375,7 +4400,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 108,
+"sayi": 109,
 "tarih": "2026-12-25"
 },
 "hatalar": {

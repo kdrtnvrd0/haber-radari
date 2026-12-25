@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"bicim",
-"cenaz",
-"guclu",
-"kinad",
-"namaz",
-"pakis",
-"saldi",
-"siras",
-"teror",
-"turki",
-"yapil"
-],
-1798135255.9536796
-],
-[
-[
 "bogaz",
 "carpa",
 "geldi",
@@ -1390,6 +1374,19 @@
 "vatan"
 ],
 1798220454.3510094
+],
+[
+[
+"ibb",
+"kript",
+"opera",
+"para",
+"sorus",
+"suphe",
+"taleb",
+"tutuk"
+],
+1798222161.3004675
 ]
 ],
 "gorulen": {
@@ -1557,6 +1554,7 @@
 "https://dogruhaber.com.tr/durzi-liderden-skandal-talep-suriyede-bagimsiz-devlet-kurma-hazirligi": 1798086036.1534574,
 "https://dogruhaber.com.tr/ege-denizinde-deprem-izmirde-de-hissedildi": 1798001433.4291399,
 "https://dogruhaber.com.tr/eisenkot-ile-ilk-gorusme-trump-hamas-silah-birakmazsa-askeri-mudahaleye-destek-veririz": 1798000851.0409422,
+"https://dogruhaber.com.tr/ekrem-imamoglu-sorusturmasinda-bir-yeni-gelisme-daha": 1798222161.3004675,
 "https://dogruhaber.com.tr/emekliler-icin-60-30-10-hesaplamasi-uzman-ozgur-erdursun-detayli-sekilde-hesapladi-en-dusuk-emekli-maasi-ne-kadar-tutacak": 1797931845.8670046,
 "https://dogruhaber.com.tr/epdk-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi": 1798182052.300416,
 "https://dogruhaber.com.tr/epilepsi-nobetinde-bilincsiz-mudahaleler-tehlike-olusturuyor": 1797879050.3105593,
@@ -1788,6 +1786,7 @@
 "https://dogruhaber.com.tr/suc-orgutune-yonelik-operasyon-6-supheli-yakalandi": 1798006834.8652053,
 "https://dogruhaber.com.tr/sudan-ordusu-hdknin-etiyopya-sinirindan-sizma-girisimini-engelledik": 1798192235.7523687,
 "https://dogruhaber.com.tr/sudanda-altin-madeninde-cokme": 1797881446.6856976,
+"https://dogruhaber.com.tr/sudanda-yerinden-edilenlerin-sayisi-378-bini-asti": 1798222161.3004675,
 "https://dogruhaber.com.tr/sular-yukseliyor-alarm-buyuyor-paraguayda-iklim-felaketi-ilan-edildi": 1798088457.3064272,
 "https://dogruhaber.com.tr/super-ligden-6-kulup-pfdkye-sevk-edildi-2": 1797962454.9559941,
 "https://dogruhaber.com.tr/suriyede-10-yildan-fazla-hizmet-disi-olan-petrol-boru-onarildi": 1797933034.638701,
@@ -2263,7 +2262,6 @@
 "https://www.aa.com.tr/tr/dunya/yemen-in-baskenti-sana-daki-saldirida-en-az-17-kisi-hayatini-kaybetti/4167388": 1797945634.816649,
 "https://www.aa.com.tr/tr/dunya/yemen-ordusu-taizdeki-catismalarda-325-husi-olduruldu/4171206": 1798215430.6119642,
 "https://www.aa.com.tr/tr/dunya/yemende-husilerin-kusatmasi-altindaki-taizde-halk-suya-gidaya-ve-ilaca-erisemiyor/4168159": 1798020054.9559588,
-"https://www.aa.com.tr/tr/dunya/yemende-husilerin-kusatmasi-altindaki-taize-duzenledigi-saldirilarda-biri-cocuk-3-kisi-oldu/4166430": 1797876056.691861,
 "https://www.aa.com.tr/tr/dunya/yemende-ic-savas-ve-kurakligin-golgesinde-tarim-sektoru-ayakta-kalmakta-zorlaniyor/4167005": 1797933034.638701,
 "https://www.aa.com.tr/tr/dunya/yemende-taiz-kusatmasi-sonucu-yerlerinden-edilen-aileler-hayatta-kalma-mucadelesi-veriyor/4168151": 1798020632.0114346,
 "https://www.aa.com.tr/tr/dunya/yemendeki-husiler-kusatma-altinda-tuttuklari-taizin-dis-dunyayla-iletisimini-kesiyor/4167002": 1797933674.4303546,
@@ -2694,6 +2692,7 @@
 "https://www.aa.com.tr/tr/kultur/gazzeli-foto-muhabiri-muhammed-zaanoun-ile-aktivist-ruba-nawaz-filistin-dayanismasini-anlatti/4170722": 1798187444.2272387,
 "https://www.aa.com.tr/tr/kultur/guney-korede-insan-katkisinin-agirlikli-oldugu-yapay-zeka-destekli-sarkilara-telif-hakki-taninacak/4168164": 1798016456.714202,
 "https://www.aa.com.tr/tr/kultur/haldun-dormen-vefatinin-birinci-yilinda-son-rejisiyle-anilacak/4166449": 1797877235.2214854,
+"https://www.aa.com.tr/tr/kultur/hollandada-turk-dunyasini-bulusturan-ipek-yolu-festivali-basladi/4171286": 1798222161.3004675,
 "https://www.aa.com.tr/tr/kultur/iletisim-baskanligi-turkiye-marka-izleme-sistemi-verilerini-paylasti/4168213": 1798016456.714202,
 "https://www.aa.com.tr/tr/kultur/istanbul-photo-awards-2027nin-juri-uyeleri-aciklandi/4170897": 1798196472.8425148,
 "https://www.aa.com.tr/tr/kultur/kanye-west-2027nin-ilk-konserini-abu-dabide-verecek/4168770": 1798033836.4001095,
@@ -2720,6 +2719,7 @@
 "https://www.aa.com.tr/tr/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu/4169078": 1798055433.1001782,
 "https://www.aa.com.tr/tr/spor/ankara-keciorengucu-ziraat-turkiye-kupasinda-yarin-kocaelisporu-agirlayacak/4167981": 1798006235.2471397,
 "https://www.aa.com.tr/tr/spor/aston-villa-emiliano-buendianin-sozlesmesini-uzatti/4170941": 1798200058.436809,
+"https://www.aa.com.tr/tr/spor/bahcesehir-koleji-trabzonsporu-101-79-maglup-etti/4171291": 1798222161.3004675,
 "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-sezonun-ilk-yarisi-tamamlandi/4169616": 1798102857.9183655,
 "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-13-haftanin-perdesi-yarin-acilacak/4169430": 1798098634.869824,
 "https://www.aa.com.tr/tr/spor/besiktas-basin-sozcusu-mete-durenden-hapoel-beer-sheva-macina-iliskin-aciklama/4166464": 1797879657.5404887,
@@ -2831,7 +2831,6 @@
 "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes": 1797889834.223738,
 "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal": 1797897662.434178,
 "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted": 1797885553.869869,
-"https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people": 1797876056.691861,
 "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails": 1797878433.9343202,
 "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal": 1797890452.868014,
 "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action": 1797884433.8643003,
@@ -3385,7 +3384,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-2026-record-year-israeli-settler-attacks-west-bank": 1798055433.1001782,
 "https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks": 1797977743.357357,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-defense-secretary-hegseth-called-testify-iran-january": 1797949853.1670697,
-"https://www.middleeasteye.net/live-blog/live-blog-update/us-kills-iranian-officials-iraq-axios-reports": 1797876056.691861,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-senators-urge-eisenkot-open-medical-evacuations-gaza-report": 1798147846.6397374,
 "https://www.middleeasteye.net/live-blog/live-blog-update/wall-street-journal-retracts-column-claimed-el-sayed-said-jews-must-be": 1798156861.1105385,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait": 1797966057.6454697,
@@ -3601,6 +3599,7 @@
 "https://www.milatgazetesi.com/hurmuz-bogazinda-deniz-mayinlarina-carpan-4-petrol-tankeri-alev-aldi": 1798092635.1696699,
 "https://www.milatgazetesi.com/hurmuzde-2-petrol-tankerinde-patlama-meydana-geldi": 1798014033.1053135,
 "https://www.milatgazetesi.com/hurmuzde-bir-tanker-daha-patladi": 1797886860.4432766,
+"https://www.milatgazetesi.com/ibb-sorusturmasinda-kripto-para-operasyonu-19-supheliye-tutuklama-talebi": 1798222161.3004675,
 "https://www.milatgazetesi.com/icisleri-bakanligindan-12-il-icin-sari-kodlu-uyari": 1798180246.165277,
 "https://www.milatgazetesi.com/ikinci-el-arac-satisinda-yeni-donem-6-bin-kilometre-sarti-kaldirildi": 1798180246.165277,
 "https://www.milatgazetesi.com/iletisim-baskanligi-turkiye-marka-izleme-sistemi-verilerini-paylasti": 1798020054.9559588,
@@ -3630,6 +3629,7 @@
 "https://www.milatgazetesi.com/israilden-turkiye-mesaji-dusmanlik-politikasini-gozden-gecirmeliyiz": 1798023035.2562752,
 "https://www.milatgazetesi.com/israilliler-el-halilde-ciftcilere-saldirdi": 1798058449.049228,
 "https://www.milatgazetesi.com/issizlik-maasi-gss-ve-kidem-tazminati-ne-kadar-oldu": 1797964245.7855742,
+"https://www.milatgazetesi.com/istanbul-bogazinda-gemi-trafigi-acildi": 1798222161.3004675,
 "https://www.milatgazetesi.com/istanbul-bogazinda-gemi-trafigi-askiya-alindi-7": 1798206633.966268,
 "https://www.milatgazetesi.com/istanbulda-4-katli-bina-tahliye-edildi": 1797917443.3017192,
 "https://www.milatgazetesi.com/istanbulda-fahis-fiyat-denetimleri-devam-ediyor": 1798198255.2483802,
@@ -4313,7 +4313,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 128,
+"sayi": 129,
 "tarih": "2026-12-25"
 },
 "hatalar": {

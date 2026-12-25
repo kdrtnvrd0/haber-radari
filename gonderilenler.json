@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"basba",
-"eisen",
-"guven",
-"israi",
-"kabin",
-"lider",
-"topla"
-],
-1798142453.2641633
-],
-[
-[
 "arali",
 "ardin",
 "bakan",
@@ -1432,6 +1420,23 @@
 "tutuk"
 ],
 1798228853.2593331
+],
+[
+[
+"aldi",
+"alev",
+"bogaz",
+"carpa",
+"dogus",
+"hurmu",
+"iran",
+"mayin",
+"nin",
+"ordus",
+"petro",
+"tanke"
+],
+1798229441.8192835
 ]
 ],
 "gorulen": {
@@ -1450,6 +1455,7 @@
 "https://dogruhaber.com.tr/26-yildir-vatandasligi-bulunmayan-mehmet-ozgezer-her-seyden-mahrum-kaldim": 1797948635.5036683,
 "https://dogruhaber.com.tr/28-ulkeye-yeni-buyukelci-atamasi-yapildi": 1798085435.2270586,
 "https://dogruhaber.com.tr/4-milletvekilinin-dokunulmazlik-dosyasi-meclise-sunuldu": 1797954034.7698057,
+"https://dogruhaber.com.tr/40-duzensiz-gocmen-yakalandi-1": 1798229441.8192835,
 "https://dogruhaber.com.tr/5-6-7-9-10-ve-11-siniflar-icin-ortak-yazili-sinav-takvimi-duyuruldu": 1798000851.0409422,
 "https://dogruhaber.com.tr/66-ilac-daha-geri-odeme-listesine-ekledi": 1798185035.1195219,
 "https://dogruhaber.com.tr/ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirildi": 1798129247.2980719,
@@ -2161,6 +2167,7 @@
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemi-mayina-carparak-alev-aldi/4168841": 1798036836.6405904,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemide-mayina-carpma-sonucu-patlama-meydana-geldi/4168841": 1798036246.062133,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi/4167854": 1797973254.9504426,
+"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi/4171376": 1798229441.8192835,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-3-petrol-tankeri-daha-alev-aldi/4168515": 1798026034.4889948,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi/4166806": 1797925232.9645345,
 "https://www.aa.com.tr/tr/dunya/iranda-2026-yili-savas-liderlik-degisimi-hurmuz-bogazi-krizi-ve-ekonomik-sorunlarla-gecti/4169501": 1798100434.001048,
@@ -3373,6 +3380,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-another-vessel-hits-mine-catches-fire-near-hormuz": 1798043449.1835673,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks": 1798022435.237812,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-security-source-denies-reported-strike-kataeb-hezbollah-groups-stronghold": 1798149032.5442204,
+"https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait": 1798229441.8192835,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members": 1797893430.4874372,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-oil-exports-continue-despite-tanker-attacks-oil-ministry-says": 1798059034.199428,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-attacks-target-industrial-facility-and-residential-building-gaza": 1798145437.2818375,
@@ -3926,6 +3934,7 @@
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazi-yakinlarinda-abdye-ait-mq-9-tipi-ihayi-dusurdugunu-duyurdu-967730.html": 1798096235.6873884,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-967597.html": 1798013433.4054615,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-oldu-967390.html": 1797907235.3573947,
+"https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-967927.html": 1798229441.8192835,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi-967378.html": 1797885553.869869,
 "https://www.trthaber.com/haber/dunya/iran-irakta-3-vatandasinin-oldugu-saldiridan-abdyi-sorumlu-tuttu-967469.html": 1797937830.8939507,
 "https://www.trthaber.com/haber/dunya/iran-iran-abd-tahkim-divani-abdyi-200-milyon-dolardan-fazla-tazminat-odemeye-mahkum-etti-967809.html": 1798144245.6086993,
@@ -4358,7 +4367,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 151,
+"sayi": 153,
 "tarih": "2026-12-25"
 },
 "hatalar": {

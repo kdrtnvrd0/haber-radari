@@ -2,16 +2,6 @@
 "basliklar": [
 [
 [
-"acikl",
-"bakan",
-"enfla",
-"simse",
-"ten"
-],
-1798134635.3712964
-],
-[
-[
 "bicim",
 "cenaz",
 "guclu",
@@ -1592,6 +1582,7 @@
 "https://dogruhaber.com.tr/fransada-on-binlerce-gazetecinin-verileri-sizdirildi": 1797930635.984535,
 "https://dogruhaber.com.tr/fransada-siber-saldiri-alarmi-20-uygulama-devre-disi-birakiliyor": 1798111847.5236268,
 "https://dogruhaber.com.tr/ganada-otobus-faciasi-10-kisi-oldu-onlarca-yarali-var": 1798218634.4303787,
+"https://dogruhaber.com.tr/garzan-cayindaki-petrol-sizintisina-iliskin-tpaodan-aciklama": 1798221035.6852314,
 "https://dogruhaber.com.tr/gaziantepte-facia-biri-bebek-3-kisi-can-verdi": 1797946250.485013,
 "https://dogruhaber.com.tr/gaziantepte-facia-fizyoterapi-merkezinde-yangin-cikti-biri-cocuk-3-kisi-hayatini-kaybetti": 1797943843.2980654,
 "https://dogruhaber.com.tr/gaziantepte-sahte-para-operasyonu": 1798209636.566394,
@@ -2368,7 +2359,6 @@
 "https://www.aa.com.tr/tr/ekonomi/ikinci-el-otomobil-satislarinda-yeni-duzenlemeyle-piyasada-hareketliligin-artmasi-bekleniyor/4170974": 1798202436.647138,
 "https://www.aa.com.tr/tr/ekonomi/ikv-ve-ksodan-turkiyenin-made-in-europe-kapsamina-alinmasi-cagrisi/4166832": 1797925232.9645345,
 "https://www.aa.com.tr/tr/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-5-puanlik-prim-indiriminin-suresi-uzatildi/4169797": 1798108852.3626225,
-"https://www.aa.com.tr/tr/ekonomi/imf-dijital-finansin-dusuk-gelirli-ulkelerde-finansal-hizmetlere-erisimi-artirdigina-isaret-etti/4166427": 1797875435.1980116,
 "https://www.aa.com.tr/tr/ekonomi/ipard-iii-programi-kapsaminda-kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-verilecek/4167972": 1798004434.183604,
 "https://www.aa.com.tr/tr/ekonomi/iranli-ekonomist-macidi-savas-sonrasi-iranin-petrol-gelirlerinde-24-milyar-dolarlik-kayip-yasandi/4169018": 1798046433.7136445,
 "https://www.aa.com.tr/tr/ekonomi/is-dunyasi-temsilcilerinden-abnin-made-in-eu-duzenlemesine-iliskin-degerlendirme/4167404": 1797946250.485013,
@@ -4088,7 +4078,6 @@
 "https://www.trthaber.com/haber/gundem/2026da-cevre-ve-sehircilik-yatirimlari-23-trilyon-lirayi-asti-967630.html": 1798026034.4889948,
 "https://www.trthaber.com/haber/gundem/2027-yili-taniklik-ucret-tarifesi-ne-kadar-oldu-967584.html": 1798008653.333086,
 "https://www.trthaber.com/haber/gundem/abdnin-savas-gemileri-turk-tersanelerinde-insa-edilebilir-967756.html": 1798103431.9171627,
-"https://www.trthaber.com/haber/gundem/afganistana-26-iyilik-treni-ile-801-ton-yardim-gonderilecek-967370.html": 1797875435.1980116,
 "https://www.trthaber.com/haber/gundem/ak-parti-genel-sekreteri-inan-belediye-baskanlariniz-sizin-zoraki-baskilarinizdan-biktigi-icin-sizden-ayriliyor-967510.html": 1797949853.1670697,
 "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-kilicdaroglunun-iftira-atmasi-kabul-edilemez-967790.html": 1798125044.2401009,
 "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-suriyenin-egemenligine-ve-huzuruna-donuk-her-turlu-saldirinin-karsisindayiz-967883.html": 1798200633.825682,
@@ -4155,6 +4144,7 @@
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-chp-istanbul-il-baskanligi-binasinin-musaderesi-istendi-967666.html": 1798042832.394164,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-siluet-onaylarindan-menfaat-saglanmasi-anlatildi-967636.html": 1798027836.6880875,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-savcilik-mutalaasindan-jammer-ve-kamera-detayi-967507.html": 1797951662.098911,
+"https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-19-supheliye-tutuklama-talebi-967915.html": 1798221035.6852314,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-yeni-gozalti-967416.html": 1797920432.790096,
 "https://www.trthaber.com/haber/gundem/imamoglu-davasi-mutalaasinda-avm-ruhsati-sozlesme-devri-ve-ust-gecit-izinlerine-iliskin-rusvet-eylemleri-anlatildi-967610.html": 1798016456.714202,
 "https://www.trthaber.com/haber/gundem/imamoglu-davasi-mutalaasinda-beylikduzundeki-rusvet-eylemleri-anlatildi-967472.html": 1797935017.3534849,

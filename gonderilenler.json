@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"2027",
-"eurov",
-"ispan",
-"israi",
-"katil",
-"neden",
-"sarki",
-"yaris"
-],
-1798085435.2270586
-],
-[
-[
 "atama",
 "bakan",
 "duzey",
@@ -1670,6 +1657,19 @@
 "yenid"
 ],
 1798170635.379745
+],
+[
+[
+"115",
+"cumhu",
+"demok",
+"hayat",
+"kaybe",
+"kongo",
+"ndeki",
+"selde"
+],
+1798171850.6381402
 ]
 ],
 "gorulen": {
@@ -1754,6 +1754,7 @@
 "https://dogruhaber.com.tr/asgari-ucret-aclik-sinirinin-yuzde-7-altinda-kaldi": 1798114233.323106,
 "https://dogruhaber.com.tr/asgari-ucret-artti-bakanliktan-fahis-fiyat-denetleniyor-uyarisi": 1798007016.5899577,
 "https://dogruhaber.com.tr/asgari-ucret-belli-oldu-denetimler-artti": 1798016456.714202,
+"https://dogruhaber.com.tr/asgari-ucret-kesinlesti-resmi-gazetede-yayimlandi": 1798171850.6381402,
 "https://dogruhaber.com.tr/asgari-ucrette-3-toplanti-bugun-yapilacak": 1797934835.1377354,
 "https://dogruhaber.com.tr/asgari-ucrette-3-toplanti-sona-erdi-bakan-isikhandan-aciklamalar": 1797961235.683535,
 "https://dogruhaber.com.tr/asgari-ucrette-3-toplanti-tarihi-ve-saati-belli-oldu": 1797936032.156891,
@@ -1765,6 +1766,8 @@
 "https://dogruhaber.com.tr/aydin-ve-denizlide-fahis-fiyat-denetimi-yapildi": 1798113671.4279258,
 "https://dogruhaber.com.tr/aymde-gorev-degisimi": 1797869451.4949608,
 "https://dogruhaber.com.tr/bagimsizlik-mucadelesinden-gunumuze-libya": 1798143634.825809,
+"https://dogruhaber.com.tr/bakan-bolat-kimya-sektoru-icin-hedeflerini-duyurdu": 1798171850.6381402,
+"https://dogruhaber.com.tr/bakan-ciftci-duyurdu-152-mulki-idare-amiri-ve-afadda-kritik-atamalar": 1798171850.6381402,
 "https://dogruhaber.com.tr/bakan-ciftci-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek": 1797966057.6454697,
 "https://dogruhaber.com.tr/bakan-ciftci-yurt-disina-kacanlar-adalet-onunde-hesap-verecek": 1798093232.2381406,
 "https://dogruhaber.com.tr/bakan-ciftciden-vandaki-depreme-iliskin-son-durum-aciklamasi": 1797870647.559329,
@@ -2058,6 +2061,7 @@
 "https://dogruhaber.com.tr/soykirimci-israil-yakit-girisini-engelledi-rantisi-hastanesinde-12-cocuk-olum-riskiyle-karsi-karsiya": 1798128057.0927596,
 "https://dogruhaber.com.tr/soykirimci-netanyahudan-turkiye-aciklamasi": 1798142453.2641633,
 "https://dogruhaber.com.tr/sozde-bakan-liberman-netanyahunun-irana-saldiri-icin-yasa-disi-emir-verdigini-soyledi": 1797913847.1730719,
+"https://dogruhaber.com.tr/su-urunleri-denetimlerinde-15-milyon-lira-ceza": 1798171850.6381402,
 "https://dogruhaber.com.tr/suc-orgutune-yonelik-operasyon-6-supheli-yakalandi": 1798006834.8652053,
 "https://dogruhaber.com.tr/sudanda-altin-madeninde-cokme": 1797881446.6856976,
 "https://dogruhaber.com.tr/sular-yukseliyor-alarm-buyuyor-paraguayda-iklim-felaketi-ilan-edildi": 1798088457.3064272,
@@ -4210,6 +4214,7 @@
 "https://www.trthaber.com/haber/dunya/japonyada-sismik-manipulasyon-saptanan-nukleer-santralde-guvenlik-incelemeleri-donduruldu-967648.html": 1798032031.0871887,
 "https://www.trthaber.com/haber/dunya/kaanin-basarisi-dunya-basininda-yanki-uyandirdi-967828.html": 1798170035.04245,
 "https://www.trthaber.com/haber/dunya/kanadada-halka-72-saatlik-temel-ihtiyaclar-icin-ellerinde-nakit-para-bulundurmalari-cagrisi-967490.html": 1797943843.2980654,
+"https://www.trthaber.com/haber/dunya/kanadada-havalimaninda-ucaklar-carpisti-ucus-iptal-edildi-967831.html": 1798171850.6381402,
 "https://www.trthaber.com/haber/dunya/katil-israil-askerleri-isgal-altindaki-bati-seriaya-duzenledigi-baskinda-bir-cocugu-oldurdu-967533.html": 1797968452.8104532,
 "https://www.trthaber.com/haber/dunya/katil-israil-gazzede-bir-cocugu-daha-oldurdu-967326.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/katil-israil-lubnanin-guneyinde-bint-cubeyli-bombaladi-967554.html": 1797991254.2859588,
@@ -4227,6 +4232,7 @@
 "https://www.trthaber.com/haber/dunya/kirgizistanda-salgin-tedbiri-kapsaminda-egitime-ara-verildi-ve-mesai-saatleri-kisaltildi-967341.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/kirim-koprusu-200den-fazla-iha-ve-fuzeyle-ikinci-kez-vuruldu-967278.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/komsularini-sabahlari-calar-saatiyle-rahatsiz-eden-kisiye-para-cezasi-verildi-967497.html": 1797945046.0015469,
+"https://www.trthaber.com/haber/dunya/kongo-demokratik-cumhuriyetindeki-selde-en-az-115-kisi-hayatini-kaybetti-967832.html": 1798171850.6381402,
 "https://www.trthaber.com/haber/dunya/kuveyt-icisleri-bakanligi-ulkede-kritik-bir-tesise-yonelik-saldiri-planinin-engellendigini-acikladi-967669.html": 1798045832.6382203,
 "https://www.trthaber.com/haber/dunya/kuzey-kore-nukleer-mudahale-kapasitesini-artirmak-icin-ek-onlemler-alacagini-duyurdu-967427.html": 1797923455.923148,
 "https://www.trthaber.com/haber/dunya/lukasenko-pasinyanin-elestirileri-uzerine-ermenistandan-ozur-diledi-967596.html": 1798012854.9906495,
@@ -4624,7 +4630,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 25,
+"sayi": 26,
 "tarih": "2026-12-25"
 },
 "hatalar": {

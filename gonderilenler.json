@@ -1630,6 +1630,20 @@
 "yangi"
 ],
 1798159831.9999342
+],
+[
+[
+"annes",
+"bulbu",
+"eren",
+"hakar",
+"iceri",
+"payla",
+"sehit",
+"yakal",
+"yapan"
+],
+1798163442.9299605
 ]
 ],
 "gorulen": {
@@ -4501,6 +4515,7 @@
 "https://www.trthaber.com/haber/turkiye/hijyen-kurallarina-aykiri-tasinan-1-ton-sakatat-imha-edildi-967734.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/turkiye/igdirda-yolcu-otobusu-devrildi-7-yarali-967294.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/imamoglu-davasinin-mutalaasinda-orgutun-sisli-belediyesindeki-yapilanmasi-anlatildi-967775.html": 1798117835.1651382,
+"https://www.trthaber.com/haber/turkiye/iskeleden-denize-dusen-kisi-kurtarildi-967820.html": 1798163442.9299605,
 "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-bina-tahliye-edildi-967383.html": 1797897035.4211862,
 "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-binada-yangin-967819.html": 1798159831.9999342,
 "https://www.trthaber.com/haber/turkiye/istanbulda-goztepe-millet-bahcesi-hizmete-acildi-967455.html": 1797934835.1377354,
@@ -4534,6 +4549,7 @@
 "https://www.trthaber.com/haber/turkiye/park-halindeki-kamyona-carpan-otomobildeki-1-kisi-oldu-967815.html": 1798152634.0141995,
 "https://www.trthaber.com/haber/turkiye/patikayi-yol-sanan-alkollu-surucu-5-metrelik-kanala-dustu-967702.html": 1798084243.624776,
 "https://www.trthaber.com/haber/turkiye/sanliurfada-duzenlenen-operasyonlarda-cok-sayida-uzun-namlulu-silah-ele-gecirildi-967368.html": 1797874249.8951633,
+"https://www.trthaber.com/haber/turkiye/sehit-eren-bulbul-ve-annesine-hakaret-icerikli-paylasim-yapan-kisi-yakalandi-967821.html": 1798163442.9299605,
 "https://www.trthaber.com/haber/turkiye/siber-suclarla-mucadele-196-supheli-tutuklandi-967323.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/sinopta-tedbir-amacli-tahliye-edilen-ev-sayisi-20ye-yukseldi-967762.html": 1798108852.3626225,
 "https://www.trthaber.com/haber/turkiye/soluk-borusuna-yiyecek-kacan-ogrenci-heimlich-manevrasiyla-kurtuldu-967550.html": 1797997234.9221716,
@@ -4568,7 +4584,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 19,
+"sayi": 20,
 "tarih": "2026-12-25"
 },
 "hatalar": {

@@ -2,61 +2,6 @@
 "basliklar": [
 [
 [
-"barin",
-"calis",
-"depre",
-"duyur",
-"istiy",
-"sesle",
-"vanli",
-"yer"
-],
-1798101047.588521
-],
-[
-[
-"2027",
-"buyum",
-"dusuk",
-"ekono",
-"enfla",
-"giriy",
-"rus",
-"yukse"
-],
-1798101633.6943614
-],
-[
-[
-"binle",
-"calin",
-"frans",
-"gazet",
-"ilgil",
-"saldi",
-"siber",
-"suphe",
-"veril",
-"yakal"
-],
-1798101633.6943614
-],
-[
-[
-"binle",
-"enkaz",
-"filis",
-"gazze",
-"giriy",
-"kez",
-"uzeri",
-"yila",
-"yuz"
-],
-1798101633.6943614
-],
-[
-[
 "ailel",
 "depre",
 "etkil",
@@ -1475,6 +1420,50 @@
 "uzana"
 ],
 1798187444.2272387
+],
+[
+[
+"bulun",
+"ekono",
+"ettig",
+"irakl",
+"petro",
+"saldi",
+"tanke",
+"tehdi",
+"ulke",
+"uyari",
+"uzman",
+"yonel"
+],
+1798188036.6156168
+],
+[
+[
+"abd",
+"ayril",
+"filis",
+"gore",
+"gorev",
+"korum",
+"netan",
+"sureb",
+"uzman"
+],
+1798188036.6156168
+],
+[
+[
+"araci",
+"atese",
+"filis",
+"gasbe",
+"israi",
+"nablu",
+"topra",
+"verdi"
+],
+1798188036.6156168
 ]
 ],
 "gorulen": {
@@ -1962,6 +1951,7 @@
 "https://dogruhaber.com.tr/yesilay-adanada-1-milyondan-fazla-kisiye-ulasti": 1798113033.6418743,
 "https://dogruhaber.com.tr/yok-baskani-ozvar-universiteler-yeni-bolum-acmak-yerine-nitelige-odaklanmali": 1797954034.7698057,
 "https://dogruhaber.com.tr/yok-engelli-adaylarin-sinav-haklarina-iliskin-saglik-sartlarini-guncelledi": 1797966636.9154356,
+"https://dogruhaber.com.tr/yok-universite-izleme-ve-degerlendirme-raporu-yayimlandi-1": 1798188036.6156168,
 "https://dogruhaber.com.tr/yok-uyeliklerine-4-yeni-isim-secildi": 1797974083.924244,
 "https://dogruhaber.com.tr/yok-uyeliklerine-4-yeni-isim-secildi-1": 1798000851.0409422,
 "https://dogruhaber.com.tr/yolcu-otobusu-sarampole-yuvarlandi-12-yarali": 1798094437.838394,
@@ -2157,6 +2147,8 @@
 "https://www.aa.com.tr/tr/dunya/filistin-israilin-vergi-gelirlerini-alikoydugu-filistin-yonetiminin-kamu-borcu-17-milyar-dolara-ulasti/4166251": 1797868896.246684,
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-duzenledikleri-saldirilarla-4-filistinliyi-yaraladi/4167220": 1797939046.9772284,
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-el-halilde-ciftcilere-ve-evlere-saldirdi-/4169161": 1798056054.3837926,
+"https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-nablusta-5-araci-atese-verdi/4170741": 1798188036.6156168,
+"https://www.aa.com.tr/tr/dunya/filistinli-uzmanlara-gore-netanyahu-gorevden-ayrilsa-da-abd-korumasi-surebilir/4170712": 1798188036.6156168,
 "https://www.aa.com.tr/tr/dunya/fransa-cumhurbaskani-macron-beyrutta-lubnanli-mevkidasi-avn-ile-bir-araya-geldi/4167337": 1797946703.2497122,
 "https://www.aa.com.tr/tr/dunya/fransa-da-icisleri-bakanliginin-bilisim-sistemi-siber-saldiriya-ugradi/4170006": 1798117259.029678,
 "https://www.aa.com.tr/tr/dunya/fransa-disisleri-bakani-barrot-onceligimiz-ukrayna-hava-sahasini-korumak/4168441": 1798023035.2562752,
@@ -2208,6 +2200,7 @@
 "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-bir-petrol-tankeri-kaynagi-belirsiz-bir-muhimmatla-hedef-alindi/4166950": 1797929432.576498,
 "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi/4168780": 1798035635.7200093,
 "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi/4168823": 1798035035.5367525,
+"https://www.aa.com.tr/tr/dunya/irakli-uzmanlar-petrol-tankerlerine-yonelik-saldirilarin-ulke-ekonomisini-tehdit-ettigi-uyarisinda-bulundu/4170714": 1798188036.6156168,
 "https://www.aa.com.tr/tr/dunya/irakta-yerinden-edilen-ailelerin-curf-es-sahara-donusleri-basladi/4165783": 1797855254.6407743,
 "https://www.aa.com.tr/tr/dunya/iran-abdye-ait-mq-9-reaper-ihasi-elektronik-harp-operasyonuyla-etkisiz-hale-getirildi/4170352": 1798136432.672924,
 "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-abdnin-deniz-ablukasini-yakinda-kiracagiz/4166035": 1797859660.1964889,
@@ -2271,6 +2264,7 @@
 "https://www.aa.com.tr/tr/dunya/israilli-komutan-filistin-topraklarini-gasbeden-israillilerin-saldirilarini-onleyemediklerini-itiraf-etti/4169884": 1798111847.5236268,
 "https://www.aa.com.tr/tr/dunya/israillilerin-saldirisinda-esinin-kafatasi-kirilan-filistinli-kadin-dehset-gecesini-anlatti/4166115": 1797863037.5988955,
 "https://www.aa.com.tr/tr/dunya/isvicreden-siber-saldiri-riskine-karsi-halka-nakit-bulundurma-tavsiyesi/4169892": 1798111847.5236268,
+"https://www.aa.com.tr/tr/dunya/italyada-bir-haftada-yaklasik-835-bin-solunum-yolu-enfeksiyonu-vakasi-bildirildi/4170748": 1798188036.6156168,
 "https://www.aa.com.tr/tr/dunya/italyada-meloni-hukumeti-2026yi-sinamalarla-gecirdi-gozler-2027-secimlerinde/4170736": 1798187444.2272387,
 "https://www.aa.com.tr/tr/dunya/japonya-fukusima-santralinin-devreden-cikarilmasi-takvimini-2027de-revize-edecek/4167432": 1797948056.1278672,
 "https://www.aa.com.tr/tr/dunya/japonya-guney-korenin-dogu-denizindeki-tartismali-adaciklarin-yakinindaki-tatbikatina-tepki-gosterdi/4169506": 1798101047.588521,
@@ -2406,7 +2400,9 @@
 "https://www.aa.com.tr/tr/ekonomi/aksa-jenerator-suudi-arabistanli-gulf-powerin-hisselerinin-yuzde-51ini-almak-icin-anlasma-imzaladi/4168703": 1798032031.0871887,
 "https://www.aa.com.tr/tr/ekonomi/almanyada-sirketler-ekonomik-toparlanmaya-ragmen-istihdami-azaltmayi-planliyor/4165731": 1797849256.0348988,
 "https://www.aa.com.tr/tr/ekonomi/almanyada-zorlu-ekonomik-kosullarin-etkisiyle-ikinci-el-pazarinin-20-milyar-avroya-ulasmasi-bekleniyor/4165782": 1797849256.0348988,
+"https://www.aa.com.tr/tr/ekonomi/aras-kargonun-altyapi-icin-uc-yillik-yatirim-hedefi-100-milyon-avro/4170665": 1798188036.6156168,
 "https://www.aa.com.tr/tr/ekonomi/arnavutlukta-turk-yatirimcilar-icin-enerji-lojistik-ve-turizm-one-cikiyor/4166924": 1797929432.576498,
+"https://www.aa.com.tr/tr/ekonomi/arzumun-2027-hedefi-finansal-yeniden-yapilanmayla-satislarini-ve-karliligini-artirmak/4170733": 1798188036.6156168,
 "https://www.aa.com.tr/tr/ekonomi/asgari-ucret-tespit-komisyonunun-ucuncu-toplantisi-basladi/4167454": 1797948056.1278672,
 "https://www.aa.com.tr/tr/ekonomi/askon-avrupadan-abye-made-in-eu-uyarisi/4168333": 1798020054.9559588,
 "https://www.aa.com.tr/tr/ekonomi/avrupa-piyasalari-2027ye-siyasi-ve-ekonomik-belirsizliklerin-golgesinde-giriyor/4168233": 1798017632.5325184,
@@ -2460,6 +2456,7 @@
 "https://www.aa.com.tr/tr/ekonomi/hidrojen-sektoru-2027de-mevzuat-duzenlemeleri-ve-yatirim-ortaminin-gelistirilmesini-bekliyor/4168115": 1798013433.4054615,
 "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-enerji-isbirliklerinin-guven-odakli-olacagini-belirtti/4168657": 1798030235.8241649,
 "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-kuresel-enerji-sektorunde-siber-guvenligin-one-cikacagini-belirtti/4166024": 1797859660.1964889,
+"https://www.aa.com.tr/tr/ekonomi/ikinci-el-aracta-6-aylik-satis-kisitlamasi-4-aya-indirildi-6-bin-kilometre-sarti-kaldirildi/4170747": 1798188036.6156168,
 "https://www.aa.com.tr/tr/ekonomi/ikv-ve-ksodan-turkiyenin-made-in-europe-kapsamina-alinmasi-cagrisi/4166832": 1797925232.9645345,
 "https://www.aa.com.tr/tr/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-5-puanlik-prim-indiriminin-suresi-uzatildi/4169797": 1798108852.3626225,
 "https://www.aa.com.tr/tr/ekonomi/imf-dijital-finansin-dusuk-gelirli-ulkelerde-finansal-hizmetlere-erisimi-artirdigina-isaret-etti/4166427": 1797875435.1980116,
@@ -4417,6 +4414,7 @@
 "https://www.trthaber.com/haber/gundem/mulki-idare-amirleri-atamasi-yapildi-967816.html": 1798157362.4714735,
 "https://www.trthaber.com/haber/gundem/ozgur-ozel-ve-3-milletvekiline-ait-dokunulmazlik-dosyalari-mecliste-967508.html": 1797949234.6385026,
 "https://www.trthaber.com/haber/gundem/siddet-magduru-kadinlara-turizmde-istihdam-destegi-967772.html": 1798116634.4556167,
+"https://www.trthaber.com/haber/gundem/ssb-kaan-1in-yeni-goruntulerini-paylasti-967858.html": 1798188036.6156168,
 "https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html": 1797975649.6022286,
 "https://www.trthaber.com/haber/gundem/tffde-19-haziranda-genel-kurul-yapilacak-967487.html": 1797942649.503498,
 "https://www.trthaber.com/haber/gundem/tugva-genel-baskani-ibrahim-besinciden-gazze-yuruyusune-davet-967346.html": 1797859660.1964889,
@@ -4580,7 +4578,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 50,
+"sayi": 53,
 "tarih": "2026-12-25"
 },
 "hatalar": {

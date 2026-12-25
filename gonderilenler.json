@@ -2,32 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"avrup",
-"bitec",
-"buyuy",
-"israi",
-"subat",
-"tepki"
-],
-1798092059.0927584
-],
-[
-[
-"deki",
-"gazze",
-"gordu",
-"islam",
-"itira",
-"kurdu",
-"palan",
-"rolun",
-"tehdi"
-],
-1798092635.1696699
-],
-[
-[
 "otobu",
 "saram",
 "van",
@@ -1588,6 +1562,52 @@
 "vatan"
 ],
 1798174247.0704336
+],
+[
+[
+"bursa",
+"kavga",
+"silah",
+"yaral"
+],
+1798179035.863318
+],
+[
+[
+"inego",
+"opera",
+"suphe",
+"uyust",
+"yakal"
+],
+1798179035.863318
+],
+[
+[
+"belci",
+"bilgi",
+"devi",
+"muste",
+"proxi",
+"saldi",
+"siber",
+"tehli",
+"telek"
+],
+1798179035.863318
+],
+[
+[
+"afad",
+"atama",
+"daki",
+"degis",
+"gazet",
+"gorev",
+"kayma",
+"resmi"
+],
+1798179035.863318
 ]
 ],
 "gorulen": {
@@ -1722,6 +1742,7 @@
 "https://dogruhaber.com.tr/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak": 1797976233.4189014,
 "https://dogruhaber.com.tr/bddkdan-kredi-karti-limitleri-icin-yeni-karar": 1798143033.4428916,
 "https://dogruhaber.com.tr/belcikada-erken-secim-icin-anayasal-surec-basladi": 1797876632.6021574,
+"https://dogruhaber.com.tr/belcikali-telekom-devi-proximusa-siber-saldiri-musteri-bilgileri-tehlikede": 1798179035.863318,
 "https://dogruhaber.com.tr/belgrad-belediye-baskani-gozaltina-alindi": 1798006235.2471397,
 "https://dogruhaber.com.tr/benzine-gelen-zam-sonrasi-akaryakit-fiyatlari": 1798177233.3197415,
 "https://dogruhaber.com.tr/benzine-zam-geldi-guncel-akaryakit-fiyatlari-2": 1798128634.6476643,
@@ -1891,6 +1912,7 @@
 "https://dogruhaber.com.tr/katillerden-gazzeye-yeni-saldiri-hesaplari-1": 1798125044.2401009,
 "https://dogruhaber.com.tr/kayan-kamyonunu-durdurmak-isteyen-sofor-yasamini-yitirdi": 1797962454.9559941,
 "https://dogruhaber.com.tr/kaygiyi-azaltmanin-yollari": 1797924667.3254128,
+"https://dogruhaber.com.tr/kaymakam-atamalari-ve-afaddaki-gorev-degisiklikleri-resmi-gazetede": 1798179035.863318,
 "https://dogruhaber.com.tr/kayseride-boykot-90-haftasinda": 1797937830.8939507,
 "https://dogruhaber.com.tr/kirsal-kalkinmada-157-projeye-2-milyar-tl-hibe-destegi": 1798006834.8652053,
 "https://dogruhaber.com.tr/kis-virusleri-avrupayi-vurdu-grip-ve-covid-19-ayni-anda-yukseliste": 1798085435.2270586,
@@ -2553,6 +2575,7 @@
 "https://www.aa.com.tr/tr/ekonomi/kuresel-ham-celik-uretimi-kasimda-yuzde-2-4-azaldi/4167151": 1797936653.9767356,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-hava-kargo-tasimaciliginda-talep-artisi-yavaslarken-fiyatlar-yuzde-32-yukseldi/4169521": 1798100434.001048,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-noel-tatili-oncesi-pozitif-seyrediyor/4169323": 1798093232.2381406,
+"https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-tatil-havasinda/4170551": 1798179035.863318,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor/4166717": 1797919834.4029703,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-kritik-abd-verilerinde/4167980": 1798006235.2471397,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-yuksek-faiz-donemi-dengeleri-degistiriyor/4166897": 1797927055.594863,
@@ -4481,6 +4504,7 @@
 "https://www.trthaber.com/haber/turkiye/besiktasta-ust-gecidin-merdiveni-coktu-967441.html": 1797927055.594863,
 "https://www.trthaber.com/haber/turkiye/bulgaristanda-3-ay-tutuklu-kalan-gurbetci-turkiyeye-getirildi-967808.html": 1798143033.4428916,
 "https://www.trthaber.com/haber/turkiye/bursada-kofteci-dukkaninda-1-gun-arayla-ikinci-yangin-967574.html": 1798001433.4291399,
+"https://www.trthaber.com/haber/turkiye/bursada-silahli-kavgada-1-kisi-yaralandi-967838.html": 1798179035.863318,
 "https://www.trthaber.com/haber/turkiye/canakkale-bogazinda-suruklenen-teknedeki-2-kisi-kurtarildi-967712.html": 1798090253.9826632,
 "https://www.trthaber.com/haber/turkiye/cekme-belgeli-aracla-cocuga-carpan-ehliyetsiz-surucuye-246-bin-lira-ceza-967536.html": 1797969054.345189,
 "https://www.trthaber.com/haber/turkiye/corumda-otomobil-tirin-altina-girdi-967694.html": 1798082447.5532131,
@@ -4502,6 +4526,7 @@
 "https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-12-il-icin-sari-kodlu-uyari-967834.html": 1798173044.992639,
 "https://www.trthaber.com/haber/turkiye/igdirda-yolcu-otobusu-devrildi-7-yarali-967294.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/imamoglu-davasinin-mutalaasinda-orgutun-sisli-belediyesindeki-yapilanmasi-anlatildi-967775.html": 1798117835.1651382,
+"https://www.trthaber.com/haber/turkiye/inegolde-uyusturucu-operasyonunda-2-supheli-yakalandi-967837.html": 1798179035.863318,
 "https://www.trthaber.com/haber/turkiye/iskeleden-denize-dusen-kisi-kurtarildi-967820.html": 1798163442.9299605,
 "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-bina-tahliye-edildi-967383.html": 1797897035.4211862,
 "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-binada-yangin-967819.html": 1798159831.9999342,
@@ -4572,7 +4597,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 30,
+"sayi": 34,
 "tarih": "2026-12-25"
 },
 "hatalar": {

@@ -2,47 +2,6 @@
 "basliklar": [
 [
 [
-"ait",
-"aracl",
-"basin",
-"curf",
-"duzen",
-"hava",
-"hizbu",
-"irak",
-"ketai",
-"sahar",
-"saldi"
-],
-1798139435.306264
-],
-[
-[
-"daki",
-"den",
-"pakis",
-"saldi",
-"tepki",
-"teror",
-"turki"
-],
-1798139435.306264
-],
-[
-[
-"arkas",
-"cenaz",
-"cikti",
-"daki",
-"isid",
-"kanli",
-"pakis",
-"saldi"
-],
-1798139435.306264
-],
-[
-[
 "araya",
 "baska",
 "cocuk",
@@ -1395,6 +1354,34 @@
 "ragme"
 ],
 1798225253.9248927
+],
+[
+[
+"abdul",
+"fitne",
+"hamas",
+"koruk",
+"lubna",
+"rejim",
+"sii",
+"siyon",
+"sunni",
+"temsi"
+],
+1798225848.4559875
+],
+[
+[
+"aliha",
+"ilde",
+"kuris",
+"opera",
+"orgut",
+"suc",
+"suphe",
+"tutuk"
+],
+1798225848.4559875
 ]
 ],
 "gorulen": {
@@ -1609,6 +1596,7 @@
 "https://dogruhaber.com.tr/hakikat-yeni-tehditlerle-karsi-karsiya-iletisim-baskanligindan-kritik-mesaj": 1798209636.566394,
 "https://dogruhaber.com.tr/hakkari-merkezli-10-ilde-ihale-yolsuzlugu-ve-rusvet-operasyonu": 1798020632.0114346,
 "https://dogruhaber.com.tr/hakkinda-47-yil-kesinlesmis-hapis-cezasi-bulunan-hukumlu-yakalandi": 1797889834.223738,
+"https://dogruhaber.com.tr/hamasin-lubnan-temsilcisi-abdulhadi-siyonist-rejim-sunni-sii-fitnesini-korukluyor": 1798225848.4559875,
 "https://dogruhaber.com.tr/hamastan-avrupaya-sert-tepki": 1798096832.27152,
 "https://dogruhaber.com.tr/hamastan-baris-konseyi-aciklamasi": 1798028433.928054,
 "https://dogruhaber.com.tr/hamastan-siyonist-sevicisi-arjantin-devlet-baskanina-tepki": 1798131032.5917606,
@@ -1839,7 +1827,6 @@
 "https://dogruhaber.com.tr/umut-kervanindan-agrida-kis-mesaisi-yuzlerce-aileye-komur": 1798020054.9559588,
 "https://dogruhaber.com.tr/umut-kervaninin-filistine-destegi-belgelendi": 1798200058.436809,
 "https://dogruhaber.com.tr/usak-hashasi-tescillendi": 1797934250.5227268,
-"https://dogruhaber.com.tr/usumezsoy-cok-daha-ciddi-bir-fay-kusagi": 1797879657.5404887,
 "https://dogruhaber.com.tr/usumezsoydan-istanbul-depremi-aciklamasi-giyotin-altina-kafami-koyarim": 1797933674.4303546,
 "https://dogruhaber.com.tr/van-valisi-duyurdu-7-mahalleye-konteyner-kent-kurulacak": 1798051233.437634,
 "https://dogruhaber.com.tr/vanin-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak": 1798041657.781509,
@@ -2504,7 +2491,6 @@
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vandaki-depremlerin-ardindan-bolgede-mudahale-ve-iyilestirme-calismalari-araliksiz-suruyor/4170433": 1798143634.825809,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-suc-orgutu-elebasi-camgozun-turkiyeye-iadesine-iliskin-tesekkur-mesaji/4169402": 1798097446.5590692,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama/4167628": 1797957636.5482373,
-"https://www.aa.com.tr/tr/gundem/bakan-fidan-17-buyukelciler-konferansi-cercevesinde-bolgesel-ve-tematik-oturumlara-katildi/4166428": 1797879657.5404887,
 "https://www.aa.com.tr/tr/gundem/bakan-fidan-ukrayna-dis-istihbarat-servisi-baskani-umerov-ile-ankarada-bir-araya-geldi/4170166": 1798123833.8872657,
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-ikinci-cocuk-icin-dogum-yardimini-2-bin-lira-yapiyoruz/4168038": 1798011042.771169,
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-yeni-duzenlemeyle-15-yasini-doldurmamis-cocuklarimiz-sosyal-medyada-hesap-acamayacak/4167587": 1797954656.8764737,
@@ -2730,7 +2716,6 @@
 "https://www.aa.com.tr/tr/spor/bahcesehir-koleji-trabzonsporu-101-79-maglup-etti/4171291": 1798222161.3004675,
 "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-sezonun-ilk-yarisi-tamamlandi/4169616": 1798102857.9183655,
 "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-13-haftanin-perdesi-yarin-acilacak/4169430": 1798098634.869824,
-"https://www.aa.com.tr/tr/spor/besiktas-basin-sozcusu-mete-durenden-hapoel-beer-sheva-macina-iliskin-aciklama/4166464": 1797879657.5404887,
 "https://www.aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404": 1798141834.5470755,
 "https://www.aa.com.tr/tr/spor/besiktas-turkiye-kupasinda-yarin-eskisehirsporu-konuk-edecek/4167991": 1798006834.8652053,
 "https://www.aa.com.tr/tr/spor/besiktas-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170404": 1798140660.9372349,
@@ -3291,7 +3276,6 @@
 "https://www.haksozhaber.net/trump-in-siyasi-nufuzu-epstein-engeline-takildi-1252417h.htm": 1797948635.5036683,
 "https://www.haksozhaber.net/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-1252586h.htm": 1798216246.1170893,
 "https://www.haksozhaber.net/turkiye-de-universite-ogrencisi-sayisi-6-milyon-823-bin-773-e-ulasti-1252533h.htm": 1798130434.3024955,
-"https://www.haksozhaber.net/turkiye-den-afganistan-a-yardim-malzemesi-tasiyacak-26-iyilik-treni-yarin-yola-cikiyor-1252376h.htm": 1797879657.5404887,
 "https://www.haksozhaber.net/ukmto-umman-aciklarinda-bir-petrol-tankeri-vuruldu-olu-ve-yaralilar-var-1252519h.htm": 1798107633.2589145,
 "https://www.haksozhaber.net/ukrayna-rusya-dan-251-ukraynali-askerin-cenazesini-teslim-aldi-1252525h.htm": 1798116634.4556167,
 "https://www.haksozhaber.net/van-in-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak-1252486h.htm": 1798045832.6382203,
@@ -3419,7 +3403,6 @@
 "https://www.middleeasteye.net/news/gaza-sole-functioning-pediatric-hospital-leaves-children-imminent-risk": 1798116032.599319,
 "https://www.middleeasteye.net/news/hamas-dismantling-not-discussion-eisenkot-tells-trump": 1798030859.6236987,
 "https://www.middleeasteye.net/news/hegseth-denies-he-lobbying-resumption-iran-war-pay-tennessee-compound": 1798057234.8387845,
-"https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report": 1797879657.5404887,
 "https://www.middleeasteye.net/news/how-turkey-new-hybrid-missile-could-give-it-edge-space-race": 1797936653.9767356,
 "https://www.middleeasteye.net/news/israel-racist-attacks-leave-palestinians-traumatised-and-fearful": 1798024720.6920927,
 "https://www.middleeasteye.net/news/israel-rejects-french-foreign-ministers-account-entering-gaza-blockade-lifted": 1797940859.5589273,
@@ -3458,6 +3441,7 @@
 "https://www.middleeasteye.net/video/lana-nusseibeh-uaes-bid-uns-top-job": 1797957636.5482373,
 "https://www.milatgazetesi.com/1-ocakta-galata-koprusundeki-tarihi-bulusma-icin-cagri-yapildi": 1798204835.4391594,
 "https://www.milatgazetesi.com/10-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-gozalti": 1797921651.944782,
+"https://www.milatgazetesi.com/14-ilde-alihan-kuris-suc-orgutune-operasyon-14-supheli-tutuklandi": 1798225848.4559875,
 "https://www.milatgazetesi.com/2026-yerli-sistemlerin-envantere-girdigi-yil-oldu": 1798190435.9724176,
 "https://www.milatgazetesi.com/2026-yilinin-kelimesini-halk-sececek-iste-tdknin-belirledigi-5-aday": 1798032648.0390012,
 "https://www.milatgazetesi.com/2027-yili-taniklik-ucret-tarifesi-ne-kadar-oldu": 1798008041.54962,
@@ -3665,7 +3649,6 @@
 "https://www.milatgazetesi.com/kirli-hava-ozellikle-cocuklar-ve-yaslilar-icin-tehdit-olusturuyor": 1797939046.9772284,
 "https://www.milatgazetesi.com/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe": 1798006834.8652053,
 "https://www.milatgazetesi.com/kizilaydan-israilin-yeni-hukumetine-cagri": 1798125634.4849517,
-"https://www.milatgazetesi.com/kocaelispor-trabzonsporu-maglup-etti": 1797879657.5404887,
 "https://www.milatgazetesi.com/komsuda-israil-krizi-micotakisin-yegenine-gozalti-karari": 1798052470.7749474,
 "https://www.milatgazetesi.com/komsularini-sabahlari-calar-saatiyle-rahatsiz-eden-kisiye-para-cezasi-verildi": 1797945634.816649,
 "https://www.milatgazetesi.com/konyada-5-katli-bina-coktu": 1797887432.996279,
@@ -3877,7 +3860,6 @@
 "https://www.trthaber.com/haber/dunya/gazzedeki-yenidogan-servisinde-yasam-olum-ve-umut-967829.html": 1798170635.379745,
 "https://www.trthaber.com/haber/dunya/gronland-abd-tarafindan-alikonulmasi-ihtimaline-karsi-plan-yapiyor-967407.html": 1797916835.9430797,
 "https://www.trthaber.com/haber/dunya/gronland-basbakani-abd-tarafindan-kacirilma-ihtimaline-karsi-hazirlik-yapmis-967396.html": 1797912634.959313,
-"https://www.trthaber.com/haber/dunya/gronland-basbakani-nielsen-kacirilma-ihtimaline-karsi-onlemler-alindigini-soyledi-967373.html": 1797879657.5404887,
 "https://www.trthaber.com/haber/dunya/guney-korenin-gumruk-sistemine-siber-saldirida-yaklasik-860-bin-kisinin-verisi-sizdirilmis-olabilir-967873.html": 1798194052.015479,
 "https://www.trthaber.com/haber/dunya/hamas-fransa-disisleri-bakaninin-gazze-ablukasina-iliskin-sozlerine-aciklik-getirmesini-istedi-967425.html": 1797924032.8867896,
 "https://www.trthaber.com/haber/dunya/hizbullah-milletvekili-musavi-hukumet-karsiti-gosterilerin-artarak-surecegini-soyledi-967640.html": 1798030859.6236987,
@@ -4328,7 +4310,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 140,
+"sayi": 142,
 "tarih": "2026-12-25"
 },
 "hatalar": {

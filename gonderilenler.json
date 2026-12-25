@@ -1644,6 +1644,22 @@
 "yapan"
 ],
 1798163442.9299605
+],
+[
+[
+"atesk",
+"buyuk",
+"isted",
+"mutte",
+"olcud",
+"putin",
+"soyle",
+"surdu",
+"ukray",
+"uzati",
+"zelen"
+],
+1798169046.1488345
 ]
 ],
 "gorulen": {
@@ -4248,6 +4264,7 @@
 "https://www.trthaber.com/haber/dunya/ukmto-umman-aciklarinda-bir-petrol-tankeri-vuruldu-can-kaybi-ve-yaralanmalar-var-967758.html": 1798104644.5875,
 "https://www.trthaber.com/haber/dunya/ukrayna-ile-rusya-arasinda-iki-gunluk-noel-ateskesi-basladi-967700.html": 1798083634.0705066,
 "https://www.trthaber.com/haber/dunya/uluslararasi-stratejik-arastirmalar-enstitusu-raporunda-turkiyenin-arabuluculuk-faaliyetlerine-vurgu-967293.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/dunya/uluslararasi-uzay-istasyonundaki-uzay-yuruyusu-sorunlu-baglanti-parcasi-nedeniyle-aksadi-967825.html": 1798169046.1488345,
 "https://www.trthaber.com/haber/dunya/usta-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti-967565.html": 1797997234.9221716,
 "https://www.trthaber.com/haber/dunya/uzayli-ararken-45-araci-bicti-967727.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/dunya/vietnamda-emniyet-teskilati-yapay-zeka-destekli-robotu-polis-olarak-gorevlendirdi-967743.html": 1798099837.136683,
@@ -4265,6 +4282,7 @@
 "https://www.trthaber.com/haber/dunya/yunanistanda-muhalefet-israil-baglantili-dinleme-skandalinda-basbakan-micotakisi-sorumlu-tutuyor-967496.html": 1797945046.0015469,
 "https://www.trthaber.com/haber/dunya/yunanistanda-son-8-yilin-en-buyuk-grip-salgini-yasaniyor-967627.html": 1798023035.2562752,
 "https://www.trthaber.com/haber/dunya/zelenski-ukrayna-hava-saldirilari-altinda-967613.html": 1798017834.611294,
+"https://www.trthaber.com/haber/dunya/zelenski-ve-putin-ateskesin-buyuk-olcude-surdugunu-soyledi-ukrayna-ve-muttefikleri-uzatilmasini-istedi-967826.html": 1798169046.1488345,
 "https://www.trthaber.com/haber/dunya/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-967551.html": 1797983432.248684,
 "https://www.trthaber.com/haber/egitim/1-donem-2-ortak-yazili-sinav-tarihleri-belli-oldu-967501.html": 1797947436.773767,
 "https://www.trthaber.com/haber/egitim/bakan-tekin-bize-ornek-gosterilen-ulkeler-simdi-bizden-randevu-istiyor-967655.html": 1798033836.4001095,
@@ -4590,7 +4608,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 21,
+"sayi": 22,
 "tarih": "2026-12-25"
 },
 "hatalar": {

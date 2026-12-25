@@ -2,31 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"ait",
-"bogaz",
-"dusur",
-"duyur",
-"hurmu",
-"iha",
-"iran",
-"tipi",
-"yakin"
-],
-1798096235.6873884
-],
-[
-[
-"avrup",
-"hamas",
-"sert",
-"tan",
-"tepki"
-],
-1798096832.27152
-],
-[
-[
 "bakan",
 "imzal",
 "irak",
@@ -2084,6 +2059,7 @@
 "https://www.aa.com.tr/tr/dunya/ab-komisyonu-abdyi-match-yasasi-icin-elestirirken-turkiyeyi-made-in-eudan-dislama-cabasini-adil-rekabetle-savundu/4167397": 1797945634.816649,
 "https://www.aa.com.tr/tr/dunya/abd-baeye-yonelik-seyahat-uyarisini-guncelledi/4166503": 1797882657.1961024,
 "https://www.aa.com.tr/tr/dunya/abd-basini-sam-altman-kiyamet-siginagi-iceren-30-milyon-dolarlik-yerleske-insa-ediyor/4167079": 1797934835.1377354,
+"https://www.aa.com.tr/tr/dunya/abd-baskani-trump-gronlandda-tam-kontrol-sagladiklarini-savundu/4170595": 1798183236.8122063,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-ilerleyen-zamanda-kubaya-ne-olacagini-gorecegiz/4170520": 1798156234.0854504,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-suudi-arabistanin-abraham-anlasmalarini-imzalamaya-yakin-oldugunu-belirtti/4167985": 1798006834.8652053,
 "https://www.aa.com.tr/tr/dunya/abd-f-35-alimi-konusunda-belcika-uzerindeki-baskisini-artiriyor/4168516": 1798030235.8241649,
@@ -2740,6 +2716,7 @@
 "https://www.aa.com.tr/tr/gundem/sakaryada-duzenlenen-seminerde-dijital-diplomasi-ele-alindi/4169125": 1798054831.7850833,
 "https://www.aa.com.tr/tr/gundem/sapanca-golunde-su-samurlari-goruntulendi/4166983": 1797939046.9772284,
 "https://www.aa.com.tr/tr/gundem/sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincana-ulasti/4166877": 1797927632.9457364,
+"https://www.aa.com.tr/tr/gundem/sgknin-geri-odeme-listesine-66-ilac-daha-eklendi/4170604": 1798183236.8122063,
 "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-kapsaminda-15-ilde-duzenlenen-operasyonlarda-yakalanan-196-supheli-tutuklandi/4165816": 1797849256.0348988,
 "https://www.aa.com.tr/tr/gundem/sinopta-heyelan-nedeniyle-tedbir-amacli-tahliye-edilen-ev-sayisi-20ye-yukseldi/4169785": 1798108246.0421107,
 "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-bazi-dijital-platformlarin-turkiye-icin-milli-guvenlik-sorunu-oldugunun-farkindayiz/4170087": 1798120857.0446966,
@@ -3401,6 +3378,7 @@
 "https://www.haksozhaber.net/kemalist-putperestligin-trafik-levhasi-versiyonu-1252480h.htm": 1798032031.0871887,
 "https://www.haksozhaber.net/kemalistlerin-96-yildir-uzerinde-tepinip-durdugu-menemen-de-ne-oldu-1252463h.htm": 1798005034.7333586,
 "https://www.haksozhaber.net/kenan-alpay-a-ideolojik-tasfiye-girisimi-mahkemeden-dondu-1252413h.htm": 1797939633.9931114,
+"https://www.haksozhaber.net/kisin-karanliginda-cocukluk-anlari-olusturmak-1252565h.htm": 1798183236.8122063,
 "https://www.haksozhaber.net/kitapyurdu-nda-ekin-temmuz-alaz-ve-balik-kitap-ta-kampanya-1252341h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/kotulugu-cesaretlendiren-tepkisizlik-musibeti-1252285h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/kuveyt-iran-in-saldirilari-bolgesel-guvenligi-tehdit-ediyor-1252420h.htm": 1797948056.1278672,
@@ -3752,6 +3730,7 @@
 "https://www.milatgazetesi.com/deikten-abye-turkiye-cagrisi-stratejik-ortaklik-bekliyoruz": 1797944457.9929552,
 "https://www.milatgazetesi.com/deprem-bolgesine-10-milyon-liralik-kaynak": 1797855254.6407743,
 "https://www.milatgazetesi.com/dereye-dusen-10-yasindaki-murattan-aci-haber": 1798132728.0616434,
+"https://www.milatgazetesi.com/dhmi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak": 1798183236.8122063,
 "https://www.milatgazetesi.com/dogum-yardimi-2-bin-lira-oluyor": 1798012250.5507867,
 "https://www.milatgazetesi.com/dogum-yardimi-odemeleri-hesaplara-yatirildi-8": 1798095657.8554194,
 "https://www.milatgazetesi.com/dort-buyukler-gazze-icin-tek-yurek": 1797855254.6407743,
@@ -4335,6 +4314,7 @@
 "https://www.trthaber.com/haber/gundem/bakan-kurum-vanda-41-bagimsiz-bolumun-yikildigini-tespit-ettik-967763.html": 1798107633.2589145,
 "https://www.trthaber.com/haber/gundem/bakan-memisoglu-turkiyenin-saglik-endustrilerindeki-gucunu-ileriye-tasiyoruz-967741.html": 1798099254.461388,
 "https://www.trthaber.com/haber/gundem/bestepede-yilin-son-kabine-toplantisi-967269.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/gundem/bir-hayalden-ilk-ucusa-kaan-1-gokyuzunde-967846.html": 1798183236.8122063,
 "https://www.trthaber.com/haber/gundem/butce-maratonunun-ardindan-tbmmde-yogun-gundem-967272.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-15-temmuz-sehidi-omer-halisdemirin-kizi-ile-damadini-kabul-etti-967354.html": 1797863037.5988955,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-anayasa-mahkemesi-baskani-inceyi-kabul-etti-967797.html": 1798131655.094083,

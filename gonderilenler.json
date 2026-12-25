@@ -2,35 +2,6 @@
 "basliklar": [
 [
 [
-"arasi",
-"daki",
-"goste",
-"hizbu",
-"hukum",
-"karsi",
-"lubna",
-"noel",
-"tan"
-],
-1798099837.136683
-],
-[
-[
-"basba",
-"feder",
-"hukum",
-"irak",
-"korun",
-"sinir",
-"sorum",
-"yalni",
-"yetki",
-"zeydi"
-],
-1798099837.136683
-],
-[
-[
 "2026",
 "bogaz",
 "degis",
@@ -1443,6 +1414,35 @@
 "zarar"
 ],
 1798184728.313071
+],
+[
+[
+"arabi",
+"arap",
+"bolge",
+"duzen",
+"engel",
+"husil",
+"iha",
+"koali",
+"riyad",
+"saldi",
+"suudi"
+],
+1798186239.0700288
+],
+[
+[
+"asgar",
+"belir",
+"emekl",
+"gore",
+"gunce",
+"maasi",
+"tutar",
+"ucret"
+],
+1798186239.0700288
 ]
 ],
 "gorulen": {
@@ -1667,6 +1667,7 @@
 "https://dogruhaber.com.tr/gida-denetimlerinde-2-milyar-370-milyon-lira-ceza-uygulandi": 1798118445.96803,
 "https://dogruhaber.com.tr/goruntuleri-yurekleri-daglamisti-gazzeli-emel-bebekten-sevindiren-haber": 1798017632.5325184,
 "https://dogruhaber.com.tr/gozu-donmus-gvirin-timsahli-hendek-plani-iptal-edildi": 1797855254.6407743,
+"https://dogruhaber.com.tr/guncellenen-asgari-ucrete-gore-emeklilik-maasi-ne-tutarda-belirlenir": 1798186239.0700288,
 "https://dogruhaber.com.tr/guney-kore-gencleri-evlenmeye-tesvik-etmek-icin-nakit-yardimlarini-artiriyor": 1797955262.055694,
 "https://dogruhaber.com.tr/guney-sudanin-3-bolgesinde-kitlik-uyarisi": 1797868896.246684,
 "https://dogruhaber.com.tr/guterresin-yerine-catherine-pollard-gecici-genel-sekreter-olarak-atandi": 1798060234.4826565,
@@ -2067,6 +2068,7 @@
 "https://www.aa.com.tr/tr/dunya/anket-abdde-secmenlerin-yuzde-40i-yapay-zeka-kullanmadigini-belirten-baskan-adayini-tercih-ediyor/4170085": 1798120232.779083,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistana-4-iha-ile-duzenledigi-saldirilarin-engellendigini-acikladi/4169184": 1798057849.567695,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistanin-batisina-gonderdigi-iha-imha-edildi/4167024": 1797933674.4303546,
+"https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistanin-riyad-bolgesine-duzenledigi-iha-saldirisi-engellendi/4170659": 1798186239.0700288,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistanin-batisina-yonelik-fuze-ve-iha-saldirilari-engellendi/4167926": 1797979835.430537,
 "https://www.aa.com.tr/tr/dunya/asiri-sicaklik-kuraklik-ve-sel-riskleri-bolgelere-gore-buyuk-farklar-gosteriyor-/4166898": 1797927632.9457364,
 "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312": 1797871836.290514,
@@ -2401,6 +2403,7 @@
 "https://www.aa.com.tr/tr/ekonomi/dhmi-genel-mudurlugu-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak/4170582": 1798182052.300416,
 "https://www.aa.com.tr/tr/ekonomi/el-ninonun-kuresel-ekonomide-yol-acabilecegi-kayip-6-yilda-17-6-trilyon-dolari-bulabilir/4169498": 1798104032.7857292,
 "https://www.aa.com.tr/tr/ekonomi/elektrik-sayaclarindan-10-yilini-dolduranlarin-2027-yili-sonuna-kadar-muayenesi-veya-degisimi-gerekiyor/4169337": 1798093849.4315624,
+"https://www.aa.com.tr/tr/ekonomi/enerjide-2026-boyle-gecti/4170666": 1798186239.0700288,
 "https://www.aa.com.tr/tr/ekonomi/epdk-enerji-piyasalarinda-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi/4170577": 1798181434.6260097,
 "https://www.aa.com.tr/tr/ekonomi/epdkden-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme/4168012": 1798008653.333086,
 "https://www.aa.com.tr/tr/ekonomi/fed-buyuk-bankalara-yonelik-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak/4166665": 1797900651.8486092,
@@ -2561,6 +2564,7 @@
 "https://www.aa.com.tr/tr/gundem/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak/4167868": 1797977452.2388468,
 "https://www.aa.com.tr/tr/gundem/besiktasta-ust-gecidin-merdiveni-coktu/4166819": 1797926470.778462,
 "https://www.aa.com.tr/tr/gundem/bilim-insanlari-anne-karninin-sanildigi-kadar-karanlik-olmadigini-ortaya-koydu/4169570": 1798101633.6943614,
+"https://www.aa.com.tr/tr/gundem/bolu-belediyesine-yonelik-irtikap-davasinin-gerekceli-karari-aciklandi/4170679": 1798186239.0700288,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4166067": 1797870647.559329,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4167509": 1797958862.078425,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4168172": 1798017632.5325184,
@@ -2756,6 +2760,7 @@
 "https://www.aa.com.tr/tr/kultur/yilin-son-haftasinda-rafadan-tayfa-gordion-vizyonda-izleyiciyle-bulusuyor/4169617": 1798103431.9171627,
 "https://www.aa.com.tr/tr/kurumsal-haberler/aa-ekonomi-finans-haberleri-direktorlugu-2027-hedeflerini-belirledi/4165848": 1797855254.6407743,
 "https://www.aa.com.tr/tr/kurumsal-haberler/cukurova-gazeteciler-cemiyetinden-aaya-3-odul/4169681": 1798104644.5875,
+"https://www.aa.com.tr/tr/spor/1-ligin-ilk-devresine-bursasporlu-iheanacho-damga-vurdu/4170680": 1798186239.0700288,
 "https://www.aa.com.tr/tr/spor/91-buyuk-ataturk-kosusu-27-aralikta-gerceklestirilecek/4169795": 1798108852.3626225,
 "https://www.aa.com.tr/tr/spor/a-milli-satranc-takiminda-antrenorluge-gm-ramesh-getirildi/4169151": 1798055433.1001782,
 "https://www.aa.com.tr/tr/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu/4169078": 1798055433.1001782,
@@ -2767,6 +2772,7 @@
 "https://www.aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404": 1798141834.5470755,
 "https://www.aa.com.tr/tr/spor/besiktas-turkiye-kupasinda-yarin-eskisehirsporu-konuk-edecek/4167991": 1798006834.8652053,
 "https://www.aa.com.tr/tr/spor/besiktas-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170404": 1798140660.9372349,
+"https://www.aa.com.tr/tr/spor/besiktasin-gol-raporu/4170669": 1798186239.0700288,
 "https://www.aa.com.tr/tr/spor/chobani-yonetim-kurulu-baskani-hamdi-ulukaya-fenerbahceye-desteginin-surecegini-belirtti/4168201": 1798017034.9902415,
 "https://www.aa.com.tr/tr/spor/corum-fk-ziraat-turkiye-kupasinin-5-turunda-yarin-goztepe-ile-karsilasacak/4167990": 1798006834.8652053,
 "https://www.aa.com.tr/tr/spor/diego-maradonanin-olumuyle-ilgili-davada-karar-cikti/4167753": 1797964847.6966224,
@@ -2832,6 +2838,7 @@
 "https://www.aa.com.tr/tr/spor/trabzonspor-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170343": 1798135834.559025,
 "https://www.aa.com.tr/tr/spor/trabzonsporda-ernest-muci-kocaelispor-maci-kadrosunda-yer-almayacak/4165933": 1797855254.6407743,
 "https://www.aa.com.tr/tr/spor/trabzonsporda-puan-kayiplari-surdu/4166501": 1797882657.1961024,
+"https://www.aa.com.tr/tr/spor/trabzonsporda-super-ligin-ilk-bolumunde-en-fazla-sureyi-andre-onana-aldi/4170678": 1798186239.0700288,
 "https://www.aa.com.tr/tr/spor/trabzonspordan-gecen-sezona-benzer-grafik/4168120": 1798014033.1053135,
 "https://www.aa.com.tr/tr/spor/trendyol-1-ligde-ilk-devrede-13-takim-teknik-direktor-degistirdi/4170509": 1798152032.965431,
 "https://www.aa.com.tr/tr/spor/trendyol-super-ligde-gorunum/4166497": 1797882657.1961024,
@@ -3677,6 +3684,7 @@
 "https://www.milatgazetesi.com/besiktas-eskisehirspora-gol-olup-yagdi": 1798141834.5470755,
 "https://www.milatgazetesi.com/besiktasta-ust-gecidin-merdiveni-coktu": 1797927055.594863,
 "https://www.milatgazetesi.com/beyaz-yakalilar-abdyi-terk-ediyor-trumptan-flas-karar": 1798140660.9372349,
+"https://www.milatgazetesi.com/bitcoin-yeniden-50-bin-dolar-sinirina-yaklasti": 1798186239.0700288,
 "https://www.milatgazetesi.com/bmden-israile-gazze-tepkisi-degisen-hicbir-sey-yok": 1797939633.9931114,
 "https://www.milatgazetesi.com/borsa-gune-yukselisle-basladi-59": 1798185657.8380466,
 "https://www.milatgazetesi.com/borsa-gunu-dususle-tamamladi-25": 1797956437.4503813,
@@ -3863,6 +3871,7 @@
 "https://www.milatgazetesi.com/ticari-diplomasi-ekseninde-afrika-ve-orta-asya": 1797855254.6407743,
 "https://www.milatgazetesi.com/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi": 1798021502.212656,
 "https://www.milatgazetesi.com/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilir": 1798029047.4824483,
+"https://www.milatgazetesi.com/trumptan-gronland-cikisi-tam-kontrol-bizde": 1798186239.0700288,
 "https://www.milatgazetesi.com/trumptan-isgal-tehdidi-ve-turkiye-detayi": 1798047634.647001,
 "https://www.milatgazetesi.com/trumptan-kuba-aciklamasi": 1798146057.1499639,
 "https://www.milatgazetesi.com/turistik-dogu-ekspresine-bahar-mujdesi": 1797855254.6407743,
@@ -3994,6 +4003,7 @@
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-anne-karninin-sanildigi-kadar-karanlik-olmadigini-ortaya-koydu-967754.html": 1798102234.8315496,
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-demansi-durdurabilecek-igneyi-buyuk-bir-ilerleme-olarak-nitelendirdi-967410.html": 1797917443.3017192,
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-havadaki-karbondioksitten-geri-donusturulebilir-plastik-uretmeyi-basardi-967440.html": 1797926470.778462,
+"https://www.trthaber.com/haber/dunya/bitcoin-yeniden-50-bin-dolar-sinirina-yaklasti-967854.html": 1798186239.0700288,
 "https://www.trthaber.com/haber/dunya/blair-ve-netanyahunun-israil-yanlisi-ellison-ailesini-cbs-ve-cnni-satin-almaya-tesvik-ettigi-iddiasi-967428.html": 1797924032.8867896,
 "https://www.trthaber.com/haber/dunya/bm-2027de-insani-yardim-calismalari-icin-37-milyar-dolara-ihtiyac-duyulacak-967602.html": 1798014652.8220947,
 "https://www.trthaber.com/haber/dunya/bm-bati-seriada-bu-yil-icinde-gecen-haftaya-kadar-2-bin-650den-fazla-saldiri-gerceklesti-967681.html": 1798053038.5806248,
@@ -4513,7 +4523,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 44,
+"sayi": 46,
 "tarih": "2026-12-25"
 },
 "hatalar": {

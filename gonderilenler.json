@@ -1624,6 +1624,18 @@
 "saldi"
 ],
 1798153254.6438067
+],
+[
+[
+"asgar",
+"gazet",
+"karar",
+"komis",
+"resmi",
+"tespi",
+"ucret"
+],
+1798157362.4714735
 ]
 ],
 "gorulen": {
@@ -3149,6 +3161,7 @@
 "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm": 1797970235.574746,
 "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response": 1797984633.1327808,
 "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz": 1798071036.3490443,
+"https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz": 1798157362.4714735,
 "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency": 1797849256.0348988,
 "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover": 1797849256.0348988,
 "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends": 1797951034.4840982,
@@ -4322,6 +4335,7 @@
 "https://www.trthaber.com/haber/gundem/ak-partinin-81-il-ve-973-ilce-teskilati-cevrim-ici-toplantida-bulusacak-967374.html": 1797880248.8637545,
 "https://www.trthaber.com/haber/gundem/alihan-kuris-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari-967408.html": 1797916835.9430797,
 "https://www.trthaber.com/haber/gundem/anayasa-mahkemesi-baskanliginda-gorev-degisimi-967363.html": 1797869451.4949608,
+"https://www.trthaber.com/haber/gundem/asgari-ucret-tespit-komisyonu-karari-resmi-gazetede-967818.html": 1798157362.4714735,
 "https://www.trthaber.com/haber/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede-967713.html": 1798091437.1534634,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-beyanlarin-fiili-karsiligini-titizlikle-takip-edecegiz-967643.html": 1798029634.6804953,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-terorsuz-turkiye-toplantisinda-kaymakamlarla-bir-araya-gelecek-967525.html": 1797965434.8627446,
@@ -4399,6 +4413,7 @@
 "https://www.trthaber.com/haber/gundem/kentsel-donusum-icin-ayrilan-kaynak-bu-yil-8-katina-cikti-967749.html": 1798101047.588521,
 "https://www.trthaber.com/haber/gundem/msb-dondurucu-soguga-karsi-yureklerindeki-vatan-sevgisiyle-yuruyen-kahramanlarimizi-unutmadik-unutmayacagiz-967474.html": 1797936653.9767356,
 "https://www.trthaber.com/haber/gundem/msb-rum-teror-orgutu-eokanin-katlettigi-kibris-turklerini-andi-967307.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/gundem/mulki-idare-amirleri-atamasi-yapildi-967816.html": 1798157362.4714735,
 "https://www.trthaber.com/haber/gundem/ozgur-ozel-ve-3-milletvekiline-ait-dokunulmazlik-dosyalari-mecliste-967508.html": 1797949234.6385026,
 "https://www.trthaber.com/haber/gundem/siddet-magduru-kadinlara-turizmde-istihdam-destegi-967772.html": 1798116634.4556167,
 "https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html": 1797975649.6022286,
@@ -4553,7 +4568,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 14,
+"sayi": 16,
 "tarih": "2026-12-25"
 },
 "hatalar": {

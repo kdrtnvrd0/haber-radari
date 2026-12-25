@@ -1393,6 +1393,29 @@
 "merke"
 ],
 1798199435.171993
+],
+[
+[
+"bomba",
+"deki",
+"den",
+"saldi",
+"suriy",
+"tepki",
+"turki"
+],
+1798200058.436809
+],
+[
+[
+"belge",
+"deste",
+"filis",
+"kerva",
+"nin",
+"umut"
+],
+1798200058.436809
 ]
 ],
 "gorulen": {
@@ -1838,6 +1861,7 @@
 "https://dogruhaber.com.tr/umman-aciklarinda-tanker-vuruldu-2-hintli-denizciden-haber-alinamiyor": 1798139435.306264,
 "https://dogruhaber.com.tr/umraniyede-bir-bina-daha-tahliye-edildi": 1797916233.6754105,
 "https://dogruhaber.com.tr/umut-kervanindan-agrida-kis-mesaisi-yuzlerce-aileye-komur": 1798020054.9559588,
+"https://dogruhaber.com.tr/umut-kervaninin-filistine-destegi-belgelendi": 1798200058.436809,
 "https://dogruhaber.com.tr/usak-hashasi-tescillendi": 1797934250.5227268,
 "https://dogruhaber.com.tr/usumezsoy-cok-daha-ciddi-bir-fay-kusagi": 1797879657.5404887,
 "https://dogruhaber.com.tr/usumezsoydan-istanbul-depremi-aciklamasi-giyotin-altina-kafami-koyarim": 1797933674.4303546,
@@ -2751,6 +2775,7 @@
 "https://www.aa.com.tr/tr/spor/a-milli-satranc-takiminda-antrenorluge-gm-ramesh-getirildi/4169151": 1798055433.1001782,
 "https://www.aa.com.tr/tr/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu/4169078": 1798055433.1001782,
 "https://www.aa.com.tr/tr/spor/ankara-keciorengucu-ziraat-turkiye-kupasinda-yarin-kocaelisporu-agirlayacak/4167981": 1798006235.2471397,
+"https://www.aa.com.tr/tr/spor/aston-villa-emiliano-buendianin-sozlesmesini-uzatti/4170941": 1798200058.436809,
 "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-sezonun-ilk-yarisi-tamamlandi/4169616": 1798102857.9183655,
 "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-13-haftanin-perdesi-yarin-acilacak/4169430": 1798098634.869824,
 "https://www.aa.com.tr/tr/spor/besiktas-basin-sozcusu-mete-durenden-hapoel-beer-sheva-macina-iliskin-aciklama/4166464": 1797879657.5404887,
@@ -3462,9 +3487,11 @@
 "https://www.middleeasteye.net/news/israel-racist-attacks-leave-palestinians-traumatised-and-fearful": 1798024720.6920927,
 "https://www.middleeasteye.net/news/israel-rejects-french-foreign-ministers-account-entering-gaza-blockade-lifted": 1797940859.5589273,
 "https://www.middleeasteye.net/news/israel-restricted-gaza-aid-months-breach-trump-ceasefire-deal-military-data-shows": 1798197398.7492387,
+"https://www.middleeasteye.net/news/israel-strikes-hit-gaza-near-church-christians-mark-christmas-eve": 1798200058.436809,
 "https://www.middleeasteye.net/news/israeli-ambassador-denies-gaza-blockade-ever-existed-rebuke-french-foreign-minister": 1798040434.751854,
 "https://www.middleeasteye.net/news/israeli-defence-minister-says-netanyahu-wants-blood-streets": 1797938244.1065006,
 "https://www.middleeasteye.net/news/israeli-press-review-palestinian-taxi-driver-arabs-avoid-violence": 1798123833.8872657,
+"https://www.middleeasteye.net/news/israeli-protesters-wave-flag-glorifying-jewish-settler-massacred-29-palestinians": 1798200058.436809,
 "https://www.middleeasteye.net/news/israeli-rabbi-proposes-horrific-massacre-french-people-drive-islam-out-france": 1798113033.6418743,
 "https://www.middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation": 1797887432.996279,
 "https://www.middleeasteye.net/news/lieberman-says-ex-pm-wants-civil-war-israel-blood-streets": 1797938434.4548833,
@@ -3775,6 +3802,7 @@
 "https://www.milatgazetesi.com/turkiyeden-husilerin-saldirilarina-tepki": 1797935446.2333694,
 "https://www.milatgazetesi.com/turkiyeden-peruya-taziye-mesaji": 1798059674.0141664,
 "https://www.milatgazetesi.com/turkiyeden-sudana-bassagligi-mesaji": 1797973254.9504426,
+"https://www.milatgazetesi.com/turkiyeden-suriyedeki-bombali-saldiriya-tepki": 1798200058.436809,
 "https://www.milatgazetesi.com/turkiyenin-savunma-teknolojileri-saglik-alaninda-da-kullaniliyor": 1798016456.714202,
 "https://www.milatgazetesi.com/ucaklara-yeni-yasak-geliyor-1-ocaktan-itibaren-uygulanacak": 1798114680.363504,
 "https://www.milatgazetesi.com/umraniyede-alisveris-merkezinde-yangin": 1798051233.437634,
@@ -4054,6 +4082,7 @@
 "https://www.trthaber.com/haber/egitim/mebin-maarif-modeline-uygun-hazirladigi-calisma-kitaplari-ebada-967473.html": 1797935446.2333694,
 "https://www.trthaber.com/haber/egitim/mebin-platformu-dilim-ile-yabanci-dil-ogrenimi-kolaylasiyor-967621.html": 1798021254.4770062,
 "https://www.trthaber.com/haber/egitim/milli-egitim-akademisi-egitim-personeli-sozlu-sinavina-katilacak-adaylar-aciklandi-967798.html": 1798131655.094083,
+"https://www.trthaber.com/haber/egitim/milli-istihbarat-akademisi-ilk-mezunlarini-verdi-967882.html": 1798200058.436809,
 "https://www.trthaber.com/haber/egitim/ogretmenlik-meslegi-kariyer-basamaklari-kilavuzu-yayimlandi-967634.html": 1798027259.4053419,
 "https://www.trthaber.com/haber/egitim/turkiyede-universite-ogrencisi-sayisi-68-milyonu-asti-967792.html": 1798125866.5841067,
 "https://www.trthaber.com/haber/egitim/yok-engelli-adaylarin-sinav-haklarina-iliskin-saglik-sartlarini-guncelledi-967527.html": 1797966057.6454697,
@@ -4225,6 +4254,7 @@
 "https://www.trthaber.com/haber/gundem/turkiyeden-pakistandaki-teror-saldirisina-tepki-967804.html": 1798139435.306264,
 "https://www.trthaber.com/haber/gundem/turkiyeden-peruya-taziye-mesaji-967685.html": 1798057849.567695,
 "https://www.trthaber.com/haber/gundem/turkiyeden-sudana-bassagligi-mesaji-967534.html": 1797969054.345189,
+"https://www.trthaber.com/haber/gundem/turkiyeden-suriyedeki-bombali-saldiriya-tepki-967881.html": 1798200058.436809,
 "https://www.trthaber.com/haber/gundem/turkiyenin-kara-yolu-verileri-milli-yazilima-emanet-967598.html": 1798017834.611294,
 "https://www.trthaber.com/haber/gundem/uluslararasi-seviyede-aranan-3-sahis-antalyada-yakalandi-967774.html": 1798117259.029678,
 "https://www.trthaber.com/haber/gundem/vanda-okul-servisine-isabet-eden-mermiyle-ilgili-2-supheli-tutuklandi-967611.html": 1798017632.5325184,
@@ -4365,7 +4395,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 85,
+"sayi": 89,
 "tarih": "2026-12-25"
 },
 "hatalar": {

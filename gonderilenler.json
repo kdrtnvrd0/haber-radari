@@ -2,39 +2,6 @@
 "basliklar": [
 [
 [
-"azalt",
-"birli",
-"devle",
-"ettig",
-"gazze",
-"gore",
-"isgal",
-"israi",
-"nde",
-"ordus",
-"planl",
-"serid",
-"telev"
-],
-1798122037.0875597
-],
-[
-[
-"acilm",
-"baska",
-"cagri",
-"dan",
-"gazze",
-"kapil",
-"kizil",
-"turk",
-"yardi",
-"yilma"
-],
-1798122037.0875597
-],
-[
-[
 "arasi",
 "banka",
 "duzen",
@@ -1452,6 +1419,33 @@
 "yemen"
 ],
 1798207850.8130004
+],
+[
+[
+"378",
+"asti",
+"bini",
+"edile",
+"eyale",
+"mavi",
+"nil",
+"sayis",
+"sudan",
+"yerin"
+],
+1798208450.674752
+],
+[
+[
+"aylik",
+"basba",
+"irak",
+"ndan",
+"rest",
+"silah",
+"topla"
+],
+1798208450.674752
 ]
 ],
 "gorulen": {
@@ -1701,6 +1695,7 @@
 "https://dogruhaber.com.tr/imamoglu-ve-yavas-aday-olamazsa-ne-olacak-ozgur-ozelden-aciklama": 1797866203.8803167,
 "https://dogruhaber.com.tr/imar-yonetmeligi-degisti-cam-balkon-pencere-ve-ic-mekan-tadilatlarinda-ruhsat-sartlari-yeniden-belirlendi": 1798085435.2270586,
 "https://dogruhaber.com.tr/insanlik-sinifta-kaldi-soykirimin-golgesindeki-gazzede-sehit-sayisi-yukseldi": 1797936653.9767356,
+"https://dogruhaber.com.tr/irak-basbakani-ordunun-ulke-genelinde-konuslandirilacagini-acikladi": 1798208450.674752,
 "https://dogruhaber.com.tr/irak-basbakani-topraklarimizin-kullanilmasina-izin-vermeyecegiz": 1798056054.3837926,
 "https://dogruhaber.com.tr/irak-basbakani-zeydiden-onemli-mesaj-izin-vermeyecegiz": 1798086524.910304,
 "https://dogruhaber.com.tr/irak-basbakanindan-suikast-aciklamasi-beni-oldurmeyi-dusunuyorlar": 1798194175.6229725,
@@ -2098,6 +2093,7 @@
 "https://www.aa.com.tr/tr/dunya/bm-genel-kurulu-guterresin-yerine-catherine-pollardin-gecici-genel-sekreter-olarak-atanmasini-onayladi/4169201": 1798059034.199428,
 "https://www.aa.com.tr/tr/dunya/bm-hurmuz-bogazi-mekanizmasina-iliskin-gorusmelerde-acik-ilerleme-kaydedildi/4167744": 1797964245.7855742,
 "https://www.aa.com.tr/tr/dunya/bm-sudanda-ocak-ekim-doneminde-2-bin-230dan-fazla-sivil-olduruldu/4166407": 1797874249.8951633,
+"https://www.aa.com.tr/tr/dunya/bm-sudanin-mavi-nil-eyaletinde-yerinden-edilenlerin-sayisi-378-bini-asti/4171100": 1798208450.674752,
 "https://www.aa.com.tr/tr/dunya/bulgaristanin-varna-kentinde-grip-salgini-nedeniyle-uzaktan-egitime-gecildi/4168456": 1798023659.8423154,
 "https://www.aa.com.tr/tr/dunya/centcom-irana-uygulanan-ablukayi-ihlal-etmeye-calisan-panama-bayrakli-ticari-gemi-etkisiz-hale-getirildi/4167940": 1797983432.248684,
 "https://www.aa.com.tr/tr/dunya/cin-abd-kongresinin-yapay-zeka-ve-cip-kisitlamalarini-genisleten-yasa-tasarisina-karsi-cikiyor/4167081": 1797934835.1377354,
@@ -4410,7 +4406,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 110,
+"sayi": 112,
 "tarih": "2026-12-25"
 },
 "hatalar": {

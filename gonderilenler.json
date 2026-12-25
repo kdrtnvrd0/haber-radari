@@ -2,45 +2,6 @@
 "basliklar": [
 [
 [
-"agirl",
-"depre",
-"etkil",
-"kamu",
-"misaf",
-"otell",
-"van"
-],
-1798123833.8872657
-],
-[
-[
-"alani",
-"ankar",
-"bakan",
-"baska",
-"disis",
-"fidan",
-"ilisk",
-"irak",
-"isbir",
-"topla",
-"yapti"
-],
-1798124460.3001833
-],
-[
-[
-"binay",
-"coken",
-"durum",
-"ilisk",
-"kisme",
-"konya"
-],
-1798124460.3001833
-],
-[
-[
 "aract",
 "gelen",
 "meyda",
@@ -1779,6 +1740,7 @@
 "https://dogruhaber.com.tr/kudus-yakinlarinda-30dan-fazla-filistinli-tesise-yikim-tehdidi": 1797937260.6811373,
 "https://dogruhaber.com.tr/kurdistan-yonetimi-bagdatin-taleplerini-bir-kez-daha-reddetti": 1797954034.7698057,
 "https://dogruhaber.com.tr/kuskusuz-allah-iyilik-yapanlarin-yanindadir": 1798070462.1897721,
+"https://dogruhaber.com.tr/kuzey-egede-hafta-sonu-firtina-alarmi": 1798210875.5614877,
 "https://dogruhaber.com.tr/kuzey-koreden-japonyaya-tehdit": 1798033103.1618414,
 "https://dogruhaber.com.tr/lavrov-ile-seybani-moskovada-gorustu": 1798051233.437634,
 "https://dogruhaber.com.tr/litvanyadan-rusya-ve-belarus-vatandaslarina-kisitlama-karari": 1798053038.5806248,
@@ -1925,6 +1887,7 @@
 "https://dogruhaber.com.tr/yok-uyeliklerine-4-yeni-isim-secildi-1": 1798000851.0409422,
 "https://dogruhaber.com.tr/yolcu-otobusu-sarampole-yuvarlandi-12-yarali": 1798094437.838394,
 "https://dogruhaber.com.tr/yolcu-ugurlanirken-arkasina-neden-su-dokulur": 1797938434.4548833,
+"https://dogruhaber.com.tr/yunanistanda-grip-ve-covid-19-alarmi": 1798210875.5614877,
 "https://dogruhaber.com.tr/zam-ve-tazminatlara-iliskin-mevcut-duzenleme-2027de-de-uygulanacak": 1798095035.8122478,
 "https://dogruhaber.com.tr/zam-ve-tazminatlara-iliskin-mevcut-duzenleme-2027de-de-uygulanacak-1": 1798122037.0875597,
 "https://dogruhaber.com.tr/zelenskiy-ile-trump-esir-takasi-ve-ateskesi-gorustu": 1797961235.683535,
@@ -2118,6 +2081,7 @@
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-el-halilde-ciftcilere-ve-evlere-saldirdi-/4169161": 1798056054.3837926,
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-nablusta-5-araci-atese-verdi/4170741": 1798188036.6156168,
 "https://www.aa.com.tr/tr/dunya/filistinli-uzmanlara-gore-netanyahu-gorevden-ayrilsa-da-abd-korumasi-surebilir/4170712": 1798188036.6156168,
+"https://www.aa.com.tr/tr/dunya/finlandiya-cumhurbaskani-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi/4171158": 1798210875.5614877,
 "https://www.aa.com.tr/tr/dunya/fransa-cumhurbaskani-macron-beyrutta-lubnanli-mevkidasi-avn-ile-bir-araya-geldi/4167337": 1797946703.2497122,
 "https://www.aa.com.tr/tr/dunya/fransa-da-icisleri-bakanliginin-bilisim-sistemi-siber-saldiriya-ugradi/4170006": 1798117259.029678,
 "https://www.aa.com.tr/tr/dunya/fransa-disisleri-bakani-barrot-onceligimiz-ukrayna-hava-sahasini-korumak/4168441": 1798023035.2562752,
@@ -3041,6 +3005,7 @@
 "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure": 1798162245.468726,
 "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents": 1798175444.830022,
 "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue": 1798182634.2917857,
+"https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing": 1798210875.5614877,
 "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning": 1798184728.313071,
 "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations": 1798206032.9862313,
 "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return": 1798197398.7492387,
@@ -3189,6 +3154,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce": 1798180027.7423043,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake": 1798189840.1993926,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains": 1798172432.0750241,
+"https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites": 1798210875.5614877,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area": 1798173068.6978176,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home": 1798167656.1420553,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide": 1798162245.468726,
@@ -3926,6 +3892,7 @@
 "https://www.trthaber.com/haber/dunya/el-nino-hava-olayi-2026da-rekor-sicakliklar-ve-afetlerle-etkisini-gosterdi-967857.html": 1798187444.2272387,
 "https://www.trthaber.com/haber/dunya/el-nino-ocakta-zirve-yapacak-ve-aylarca-cok-guclu-kalacak-967570.html": 1797999633.0631118,
 "https://www.trthaber.com/haber/dunya/financial-times-anthropic-2027de-kendi-kendini-gelistiren-bir-yapay-zekanin-ortaya-cikmasini-bekliyor-967539.html": 1797971448.7869852,
+"https://www.trthaber.com/haber/dunya/finlandiya-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi-967902.html": 1798210875.5614877,
 "https://www.trthaber.com/haber/dunya/finlandiya-hava-sahasina-giren-ihayi-dusurdu-967637.html": 1798028188.5322776,
 "https://www.trthaber.com/haber/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-11-ve-25-nisan-olarak-belirlendi-967672.html": 1798047044.6428614,
 "https://www.trthaber.com/haber/dunya/fransada-grip-covid-19-ve-bronsiolit-salgini-nedeniyle-hastanelere-basvurular-artti-967650.html": 1798032648.0390012,
@@ -4387,7 +4354,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 115,
+"sayi": 116,
 "tarih": "2026-12-25"
 },
 "hatalar": {

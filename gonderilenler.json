@@ -1342,6 +1342,17 @@
 "ukray"
 ],
 1798234248.5215697
+],
+[
+[
+"118",
+"difte",
+"hayat",
+"kaybe",
+"neden",
+"nijer"
+],
+1798239032.5827694
 ]
 ],
 "gorulen": {
@@ -2059,7 +2070,6 @@
 "https://www.aa.com.tr/tr/dunya/iran-abdye-ait-mq-9-reaper-ihasi-elektronik-harp-operasyonuyla-etkisiz-hale-getirildi/4170352": 1798136432.672924,
 "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-geceden-bu-yana-4-petrol-tankerinde-patlama-meydana-geldi/4167471": 1797948635.5036683,
 "https://www.aa.com.tr/tr/dunya/iran-egemenligimize-yonelik-her-turlu-saldiriya-karsilik-verecegiz-/4170228": 1798128057.0927596,
-"https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4166485": 1797893430.4874372,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nin-batisinda-mayina-carpan-2-petrol-tankerinde-daha-patlama-meydana-geldi/4171376": 1798232455.5031135,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-yakinlarinda-abdye-ait-mq-9-tipi-ihayi-dusurdugunu-duyurdu/4169371": 1798096235.6873884,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-deniz-mayinina-carparak-patladi/4170718": 1798187444.2272387,
@@ -3275,7 +3285,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks": 1798022435.237812,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-security-source-denies-reported-strike-kataeb-hezbollah-groups-stronghold": 1798149032.5442204,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait": 1798229441.8192835,
-"https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataib-hezbollah-accuses-us-israel-killing-four-its-members": 1797893430.4874372,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-oil-exports-continue-despite-tanker-attacks-oil-ministry-says": 1798059034.199428,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-attacks-target-industrial-facility-and-residential-building-gaza": 1798145437.2818375,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-six-more-palestinians-gaza-death-toll-reaches-74968": 1798115456.871501,
@@ -3310,7 +3319,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus": 1798140033.8683414,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-offers-host-talks-two-state-solution": 1798039850.8860526,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi": 1797970235.574746,
-"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh": 1797893430.4874372,
 "https://www.middleeasteye.net/live-blog/live-blog-update/sources-close-kataeb-hezbollah-report-drone-strikes-inside-iraqi": 1798145437.2818375,
 "https://www.middleeasteye.net/live-blog/live-blog-update/sources-close-pro-iran-armed-group-report-drone-strikes-inside-iraqi": 1798144831.8712046,
 "https://www.middleeasteye.net/live-blog/live-blog-update/spain-announces-boycott-eurovision-2027": 1798024720.6920927,
@@ -3883,6 +3891,7 @@
 "https://www.trthaber.com/haber/dunya/microsoft-ceosu-yapay-zekanin-her-yerde-acik-buldugu-uyarisinda-bulundu-967412.html": 1797918634.3278403,
 "https://www.trthaber.com/haber/dunya/myanmar-hukumetinden-noel-icin-36-saatlik-tek-tarafli-ateskes-ilani-967678.html": 1798048234.2407446,
 "https://www.trthaber.com/haber/dunya/nato-genel-sekreteri-rutte-biz-cok-daha-gucluyuz-ve-putin-bunu-biliyor-967629.html": 1798025468.0662065,
+"https://www.trthaber.com/haber/dunya/nijeryada-difteri-nedeniyle-118-kisi-hayatini-kaybetti-967938.html": 1798239032.5827694,
 "https://www.trthaber.com/haber/dunya/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi-967542.html": 1797972634.8333337,
 "https://www.trthaber.com/haber/dunya/norobilim-uzmanindan-yapay-zeka-destekli-beyin-cihazlari-icin-zihin-gozetimi-riski-uyarisi-967748.html": 1798101047.588521,
 "https://www.trthaber.com/haber/dunya/openai-bazi-ortaklarina-halka-acik-olmayan-gelismis-yapay-zeka-modelleri-sunuyor-967576.html": 1798002056.7556908,
@@ -4261,7 +4270,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 5,
+"sayi": 6,
 "tarih": "2026-12-26"
 },
 "hatalar": {

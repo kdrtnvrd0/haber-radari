@@ -2,46 +2,6 @@
 "basliklar": [
 [
 [
-"atama",
-"bakan",
-"duzey",
-"gazet",
-"hazin",
-"maliy",
-"resmi",
-"ust"
-],
-1798086036.1534574
-],
-[
-[
-"bagim",
-"devle",
-"durzi",
-"hazir",
-"kurma",
-"lider",
-"skand",
-"suriy",
-"talep"
-],
-1798086036.1534574
-],
-[
-[
-"basba",
-"den",
-"irak",
-"izin",
-"mesaj",
-"oneml",
-"verme",
-"zeydi"
-],
-1798086524.910304
-],
-[
-[
 "cifti",
 "gazze",
 "israi",
@@ -2047,6 +2007,8 @@
 "https://dogruhaber.com.tr/pakistan-ile-hindistan-afganistan-arasinda-gerilim-askeri-mudahale-olabilir": 1797999033.9242854,
 "https://dogruhaber.com.tr/pakistanda-bir-binanin-catisi-coktu": 1797879050.3105593,
 "https://dogruhaber.com.tr/pakistanda-cenaze-toreninde-intihar-saldirisi-en-az-13-olu": 1798098634.869824,
+"https://dogruhaber.com.tr/pakistandaki-intihar-saldirisina-turkiyeden-taziye-mesaji": 1798173044.992639,
+"https://dogruhaber.com.tr/pasinyandan-halkina-karabag-cikisi-surdurmeye-karar-verilirse-burada-yapacak-isim-kalmaz": 1798173044.992639,
 "https://dogruhaber.com.tr/pekin-japonyayi-uyardi": 1797849256.0348988,
 "https://dogruhaber.com.tr/pitbull-sahiplerinin-dikkatine-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi-verildi": 1797928832.9539974,
 "https://dogruhaber.com.tr/putin-duyurdu-rusyadan-tarihi-hamle": 1797917171.5093467,
@@ -4136,6 +4098,7 @@
 "https://www.trthaber.com/haber/dunya/bahreyn-icisleri-bakanligindan-vatandaslara-en-yakin-guvenli-yere-gidin-cagrisi-967695.html": 1798082738.0187116,
 "https://www.trthaber.com/haber/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi-967379.html": 1797886256.0392919,
 "https://www.trthaber.com/haber/dunya/barbar-israilli-polis-filistinli-yasli-kadini-darbettikten-sonra-fotografini-ovunerek-sosyal-medyada-paylasti-967803.html": 1798138234.1918914,
+"https://www.trthaber.com/haber/dunya/baskalariyla-vakit-gecirmek-sonrasinda-bile-enerjiyi-artiriyor-ve-yorgunlugu-azaltiyor-967833.html": 1798173044.992639,
 "https://www.trthaber.com/haber/dunya/bavulun-icinde-2-bin-yildan-daha-eski-antik-bir-iblis-basi-bulundu-967703.html": 1798084243.624776,
 "https://www.trthaber.com/haber/dunya/belcikada-kamu-kurumlari-ve-sirketler-pes-pese-siber-saldirilarin-hedefi-oldu-967325.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi-967770.html": 1798113671.4279258,
@@ -4576,6 +4539,7 @@
 "https://www.trthaber.com/haber/turkiye/hatayda-trafodan-kablo-calan-hirsizlar-16-mahalleyi-elektriksiz-birakti-967622.html": 1798021849.7957551,
 "https://www.trthaber.com/haber/turkiye/hes-kanalina-dusen-traktor-surucusunu-arama-calismasi-baslatildi-967711.html": 1798089033.8736203,
 "https://www.trthaber.com/haber/turkiye/hijyen-kurallarina-aykiri-tasinan-1-ton-sakatat-imha-edildi-967734.html": 1798097446.5590692,
+"https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-12-il-icin-sari-kodlu-uyari-967834.html": 1798173044.992639,
 "https://www.trthaber.com/haber/turkiye/igdirda-yolcu-otobusu-devrildi-7-yarali-967294.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/imamoglu-davasinin-mutalaasinda-orgutun-sisli-belediyesindeki-yapilanmasi-anlatildi-967775.html": 1798117835.1651382,
 "https://www.trthaber.com/haber/turkiye/iskeleden-denize-dusen-kisi-kurtarildi-967820.html": 1798163442.9299605,

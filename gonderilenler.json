@@ -2,44 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"artar",
-"eyale",
-"hayat",
-"kaybe",
-"kizam",
-"new",
-"vakal",
-"york"
-],
-1798095035.8122478
-],
-[
-[
-"anlas",
-"degis",
-"gazet",
-"imzal",
-"kuzey",
-"maked",
-"mille",
-"resmi"
-],
-1798095035.8122478
-],
-[
-[
-"387",
-"atesk",
-"cocuk",
-"gazze",
-"ragme",
-"sehit"
-],
-1798095035.8122478
-],
-[
-[
 "artis",
 "asgar",
 "birco",
@@ -1710,6 +1672,7 @@
 "https://dogruhaber.com.tr/cinde-olumcul-mers-virusu-alarmi": 1797962454.9559941,
 "https://dogruhaber.com.tr/cinden-japon-sirketlere-yaptirim-karari": 1798039850.8860526,
 "https://dogruhaber.com.tr/cukurova-belediyesine-yolsuzluk-sorusturmasinda-sicak-gelisme": 1797883844.8223848,
+"https://dogruhaber.com.tr/cuma-hutbesinde-yeni-yil-oncesi-kumar-uyarisi": 1798182052.300416,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-anayasa-mahkemesi-baskani-inceyi-kabul-etti": 1798132249.8975983,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-4": 1798119068.41631,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-darbe-anayasasindan-kurtulmak-rustunu-ispat-sinavidir": 1797863037.5988955,
@@ -1736,6 +1699,7 @@
 "https://dogruhaber.com.tr/ege-denizinde-deprem-izmirde-de-hissedildi": 1798001433.4291399,
 "https://dogruhaber.com.tr/eisenkot-ile-ilk-gorusme-trump-hamas-silah-birakmazsa-askeri-mudahaleye-destek-veririz": 1798000851.0409422,
 "https://dogruhaber.com.tr/emekliler-icin-60-30-10-hesaplamasi-uzman-ozgur-erdursun-detayli-sekilde-hesapladi-en-dusuk-emekli-maasi-ne-kadar-tutacak": 1797931845.8670046,
+"https://dogruhaber.com.tr/epdk-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi": 1798182052.300416,
 "https://dogruhaber.com.tr/epilepsi-nobetinde-bilincsiz-mudahaleler-tehlike-olusturuyor": 1797879050.3105593,
 "https://dogruhaber.com.tr/eski-merkez-bankasi-baskani-sirbistanin-basbakan-adayi-olarak-secildi": 1798032648.0390012,
 "https://dogruhaber.com.tr/eski-sirbistan-basbakani-gozaltina-alindi": 1797852121.7623222,
@@ -2023,6 +1987,7 @@
 "https://dogruhaber.com.tr/yaalondan-netanyahuya-tutuklama-cagrisi-siddeti-kiskirtiyor": 1797855254.6407743,
 "https://dogruhaber.com.tr/yahudi-cetelerden-yeni-saldiri": 1797930635.984535,
 "https://dogruhaber.com.tr/yapay-zekanin-donusturdugu-dunyada-insanin-ve-liderligin-nasil-sekillenecek-prof-dr-pekerden-aciklama": 1798041657.781509,
+"https://dogruhaber.com.tr/yariyil-ara-tatili-ileriye-mi-alinacak-milyonlarca-ogrenciyi-ve-ailelerini-yakindan-ilgilendiren-gundem": 1798182052.300416,
 "https://dogruhaber.com.tr/yeni-asgari-ucret-aciklaniyor": 1797961235.683535,
 "https://dogruhaber.com.tr/yeni-yilda-cevreyi-kirletmenin-bedeli-agirlasiyor-iste-yeni-cezalar": 1798014033.1053135,
 "https://dogruhaber.com.tr/yerinden-edilmek-istenen-depremzede-esnaftan-buyuksehir-belediyesine-cagri-yazik-gunahtir": 1797945634.816649,
@@ -2492,6 +2457,7 @@
 "https://www.aa.com.tr/tr/ekonomi/deik-baskani-olpak-made-in-europe-yaklasimi-turkiyeyi-de-kapsamali/4166762": 1797925833.7126124,
 "https://www.aa.com.tr/tr/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi/4167344": 1797943232.615264,
 "https://www.aa.com.tr/tr/ekonomi/devlet-memurlarina-odenecek-zam-ve-tazminatlara-iliskin-mevcut-duzenleme-2027de-de-uygulanacak/4169336": 1798093849.4315624,
+"https://www.aa.com.tr/tr/ekonomi/dhmi-genel-mudurlugu-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak/4170582": 1798182052.300416,
 "https://www.aa.com.tr/tr/ekonomi/el-ninonun-kuresel-ekonomide-yol-acabilecegi-kayip-6-yilda-17-6-trilyon-dolari-bulabilir/4169498": 1798104032.7857292,
 "https://www.aa.com.tr/tr/ekonomi/elektrik-sayaclarindan-10-yilini-dolduranlarin-2027-yili-sonuna-kadar-muayenesi-veya-degisimi-gerekiyor/4169337": 1798093849.4315624,
 "https://www.aa.com.tr/tr/ekonomi/epdk-enerji-piyasalarinda-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi/4170577": 1798181434.6260097,
@@ -3103,8 +3069,10 @@
 "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages": 1798135255.9536796,
 "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army": 1798167656.1420553,
 "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill": 1798175444.830022,
+"https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases": 1798182052.300416,
 "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel": 1798169445.70846,
 "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households": 1798170635.379745,
+"https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country": 1798182052.300416,
 "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war": 1798177847.4253113,
 "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure": 1798162245.468726,
 "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents": 1798175444.830022,
@@ -3152,6 +3120,7 @@
 "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026": 1798125044.2401009,
 "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith": 1798111847.5236268,
 "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window": 1798133448.611709,
+"https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket": 1798182052.300416,
 "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi": 1798180027.7423043,
 "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international": 1797939046.9772284,
 "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international": 1798113671.4279258,
@@ -3467,6 +3436,7 @@
 "https://www.haksozhaber.net/soykirimci-israil-de-gosterilerde-katil-netanyahu-destekcisi-14-kisi-gozaltina-alindi-1252504h.htm": 1798090048.5634007,
 "https://www.haksozhaber.net/soykirimci-israil-de-ic-savas-manzaralari-1252306h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/soykirimci-israil-gazze-de-saglik-calisanlarina-saldirdi-1252432h.htm": 1797970235.574746,
+"https://www.haksozhaber.net/soykirimci-israil-ordusunun-verileri-gazze-ye-yardimlarin-engellendigini-gosterdi-1252563h.htm": 1798182052.300416,
 "https://www.haksozhaber.net/soykirimci-israil-uc-gazzeliyi-daha-katletti-1252534h.htm": 1798130434.3024955,
 "https://www.haksozhaber.net/soykirimci-netanyahu-cetesi-araplara-olum-sloganlariyla-alanlara-indi-1252558h.htm": 1798151445.8562365,
 "https://www.haksozhaber.net/su-kaynaklari-isgalci-israil-in-suriye-istahini-kabartiyor-1252449v.htm": 1797976233.4189014,
@@ -4291,6 +4261,7 @@
 "https://www.trthaber.com/haber/ekonomi/fed-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak-967388.html": 1797900033.5704305,
 "https://www.trthaber.com/haber/ekonomi/guvensiz-urunlere-goz-actirilmiyor-2-bin-7-firmaya-301-milyon-liralik-ceza-967592.html": 1798011042.771169,
 "https://www.trthaber.com/haber/ekonomi/ihtiyac-sahibi-cocuklar-icin-241-milyar-liralik-sosyal-ve-ekonomik-destek-odemesi-967309.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/ekonomi/ikinci-el-arac-ticaretinde-6-bin-kilometre-sarti-kaldirildi-967845.html": 1798182052.300416,
 "https://www.trthaber.com/haber/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-prim-indiriminin-suresi-uzatildi-967767.html": 1798112434.2055151,
 "https://www.trthaber.com/haber/ekonomi/imfden-ukraynaya-16-milyar-dolarlik-finansman-imkani-967555.html": 1797991832.5610309,
 "https://www.trthaber.com/haber/ekonomi/isikhan-asgari-ucret-tespit-komisyonunun-yapisina-iliskin-calistay-duzenleyecegiz-967333.html": 1797852121.7623222,
@@ -4574,7 +4545,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 37,
+"sayi": 39,
 "tarih": "2026-12-25"
 },
 "hatalar": {

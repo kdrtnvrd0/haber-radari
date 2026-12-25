@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"cagri",
-"daki",
-"den",
-"karde",
-"misir",
-"mucad",
-"muslu",
-"yoksu"
-],
-1798098037.806075
-],
-[
-[
 "altma",
 "basin",
 "ceo",
@@ -1478,6 +1465,19 @@
 "yapti"
 ],
 1798183849.8761914
+],
+[
+[
+"bitme",
+"den",
+"gazze",
+"hic",
+"israi",
+"kan",
+"karna",
+"nekbe"
+],
+1798184442.498179
 ]
 ],
 "gorulen": {
@@ -1588,6 +1588,7 @@
 "https://dogruhaber.com.tr/bakan-goktastan-konyadaki-bina-cokmesine-iliskin-aciklama": 1797924032.8867896,
 "https://dogruhaber.com.tr/bakan-gurlekten-13-yargi-paketine-iliskin-yeni-aciklama": 1798038633.785737,
 "https://dogruhaber.com.tr/bakan-gurlekten-vanda-hayatini-kaybeden-cocuga-iliskin-aciklama": 1798017034.9902415,
+"https://dogruhaber.com.tr/bakan-isikhan-duyurdu-66-ilac-daha-sgk-kapsamina-alindi": 1798184442.498179,
 "https://dogruhaber.com.tr/bakan-isikhandan-asgari-ucrete-iliskin-aciklama": 1797969654.346316,
 "https://dogruhaber.com.tr/bakan-isikhandan-sendikalara-asgari-ucret-ziyareti": 1797849256.0348988,
 "https://dogruhaber.com.tr/bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir": 1797939046.9772284,
@@ -3382,6 +3383,7 @@
 "https://www.haksozhaber.net/modern-dunyada-muslumanca-yasamak-6-1252247h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/muhammed-iqbal-i-ve-hind-alt-kitasini-anlamaya-calisirken-1252477yy.htm": 1798029047.4824483,
 "https://www.haksozhaber.net/nato-dan-teknoloji-ve-siber-guvenlik-sirketlerine-cagri-savasa-hazirlikli-olun-1252352h.htm": 1797849256.0348988,
+"https://www.haksozhaber.net/nekbe-den-gazze-ye-israil-in-hic-bitmeyen-kan-karnavali-1252566h.htm": 1798184442.498179,
 "https://www.haksozhaber.net/nijerya-da-10-ayda-kizamik-salgini-nedeniyle-119-cocuk-hayatini-kaybetti-1252314h.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/ocalan-a-yonelik-tepkilerin-adresi-neden-degisti-1252474yy.htm": 1798021254.4770062,
 "https://www.haksozhaber.net/olum-bizi-bekliyor-1252510h.htm": 1798099254.461388,
@@ -4247,6 +4249,7 @@
 "https://www.trthaber.com/haber/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-prim-indiriminin-suresi-uzatildi-967767.html": 1798112434.2055151,
 "https://www.trthaber.com/haber/ekonomi/imfden-ukraynaya-16-milyar-dolarlik-finansman-imkani-967555.html": 1797991832.5610309,
 "https://www.trthaber.com/haber/ekonomi/isikhan-asgari-ucret-tespit-komisyonunun-yapisina-iliskin-calistay-duzenleyecegiz-967333.html": 1797852121.7623222,
+"https://www.trthaber.com/haber/ekonomi/karadenizdeki-guvenlik-sorunu-meyve-ihracatini-raylara-tasidi-967853.html": 1798184442.498179,
 "https://www.trthaber.com/haber/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti-967479.html": 1797939046.9772284,
 "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-967582.html": 1798006834.8652053,
 "https://www.trthaber.com/haber/ekonomi/kozmetik-urunlerde-her-derde-deva-tanitimina-izin-yok-967308.html": 1797849256.0348988,
@@ -4529,7 +4532,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 41,
+"sayi": 42,
 "tarih": "2026-12-25"
 },
 "hatalar": {

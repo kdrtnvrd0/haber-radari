@@ -1409,6 +1409,16 @@
 "yuruy"
 ],
 1798227634.2520652
+],
+[
+[
+"cizre",
+"kaza",
+"nusay",
+"yolun",
+"zinci"
+],
+1798228235.307311
 ]
 ],
 "gorulen": {
@@ -1765,6 +1775,7 @@
 "https://dogruhaber.com.tr/muradiyede-813-bagimsiz-bolum-agir-hasarli": 1798102857.9183655,
 "https://dogruhaber.com.tr/musluman-kardeslerden-misirdaki-yoksullukla-mucadele-cagrisi": 1798098037.806075,
 "https://dogruhaber.com.tr/muslumanlar-geride-biraktiklari-yili-muhasebe-etmeli-bu-kutlama-bizim-degil": 1797883095.3096087,
+"https://dogruhaber.com.tr/nusaybin-cizre-yolunda-zincirleme-kaza": 1798228235.307311,
 "https://dogruhaber.com.tr/okul-saldirgani-hakkinda-sicak-gelisme-yazismalar-ortaya-cikti": 1797930060.2870712,
 "https://dogruhaber.com.tr/omer-celikten-yeni-parti-genel-baskani-ozgur-ozele-tepki-kiniyoruz": 1797951034.4840982,
 "https://dogruhaber.com.tr/onlarca-ilac-daha-sgk-kapsamina-alindi": 1798211434.2981207,
@@ -1779,6 +1790,7 @@
 "https://dogruhaber.com.tr/pitbull-sahiplerinin-dikkatine-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi-verildi": 1797928832.9539974,
 "https://dogruhaber.com.tr/prof-dr-nevzat-tarhan-su-andaki-kuresel-sistem-israfi-tesvik-ediyor": 1798190435.9724176,
 "https://dogruhaber.com.tr/putin-duyurdu-rusyadan-tarihi-hamle": 1797917171.5093467,
+"https://dogruhaber.com.tr/putinden-2027-karari-286-bin-kisi-askere-alinacak": 1798228235.307311,
 "https://dogruhaber.com.tr/resmi-gazetede-yayimlandi-ikinci-el-oto-satisinda-yeni-donem": 1798172432.0750241,
 "https://dogruhaber.com.tr/restoran-ve-kafelerde-kredi-kartiyla-bahsis-sureci-basliyor-posa-bahsis-dugmeleri-geliyor": 1797943843.2980654,
 "https://dogruhaber.com.tr/rtuk-baskani-danis-zulum-degil-adalet-sessizlik-degil-hakikat-kazanacaktir": 1798022435.237812,
@@ -2760,6 +2772,7 @@
 "https://www.aa.com.tr/tr/spor/fenerbahce-kulubu-turk-futbolunda-koklu-reform-yapilmasi-cagrisinda-bulundu/4169865": 1798110633.6570706,
 "https://www.aa.com.tr/tr/spor/fenerbahce-kupada-farka-gitti/4167800": 1797969654.346316,
 "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-deplasmanda-besiktas-fuzulu-90-71-yendi/4167784": 1797967236.3568242,
+"https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasinda-finale-yukseldi/4171356": 1798228235.307311,
 "https://www.aa.com.tr/tr/spor/fenerbahceli-futbolcu-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi/4170066": 1798119068.41631,
 "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoring-halkbank-kadinlar-turkiye-kupasinda-adini-finale-yazdirdi/4171200": 1798216246.1170893,
 "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoringde-basantrenor-frederic-dusart-ile-yollar-ayrildi/4168447": 1798029634.6804953,
@@ -3781,6 +3794,7 @@
 "https://www.trthaber.com/haber/bilim-teknoloji/bilgeden-yeni-yapay-zeka-modelleri-dogacak-967855.html": 1798187444.2272387,
 "https://www.trthaber.com/haber/bilim-teknoloji/bulasici-olmayan-hastaliklarin-erken-teshisine-yonelik-projeler-desteklenecek-967757.html": 1798104032.7857292,
 "https://www.trthaber.com/haber/bilim-teknoloji/milli-teknoloji-hamlesi-koy-okullarindaki-ogrencilerle-bulusturuluyor-967781.html": 1798120232.779083,
+"https://www.trthaber.com/haber/bilim-teknoloji/teknolojiye-ilgi-duyan-cocuklar-icin-deneyap-kis-okulu-basvurulari-basladi-967926.html": 1798228235.307311,
 "https://www.trthaber.com/haber/bilim-teknoloji/turkiyede-5g-abone-sayisi-nufusun-yarisini-asti-967609.html": 1798015834.9175167,
 "https://www.trthaber.com/haber/cevre/yere-cop-atanlara-11-bin-104-lira-ceza-kesilecek-967593.html": 1798011898.759969,
 "https://www.trthaber.com/haber/dunya/2026nin-son-ve-en-buyuk-super-ayi-dunya-genelinde-gece-gokyuzunu-aydinlatti-967699.html": 1798083045.9337788,
@@ -4337,11 +4351,10 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 148,
+"sayi": 149,
 "tarih": "2026-12-25"
 },
 "hatalar": {
-"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

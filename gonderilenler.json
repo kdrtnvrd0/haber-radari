@@ -2,33 +2,6 @@
 "basliklar": [
 [
 [
-"araya",
-"baska",
-"cocuk",
-"gazze",
-"geldi",
-"genel",
-"misir",
-"parti",
-"yalci",
-"yardi"
-],
-1798140660.9372349
-],
-[
-[
-"duzen",
-"geril",
-"hava",
-"saldi",
-"sinir",
-"turki",
-"yakin"
-],
-1798141233.9460392
-],
-[
-[
 "basba",
 "eisen",
 "guven",
@@ -1422,6 +1395,20 @@
 "yolcu"
 ],
 1798227045.704174
+],
+[
+[
+"cicek",
+"galat",
+"gazze",
+"hazir",
+"kopru",
+"ndeki",
+"sarki",
+"yayim",
+"yuruy"
+],
+1798227634.2520652
 ]
 ],
 "gorulen": {
@@ -1820,7 +1807,6 @@
 "https://dogruhaber.com.tr/su-urunleri-denetimlerinde-15-milyon-lira-ceza": 1798171850.6381402,
 "https://dogruhaber.com.tr/suc-orgutune-yonelik-operasyon-6-supheli-yakalandi": 1798006834.8652053,
 "https://dogruhaber.com.tr/sudan-ordusu-hdknin-etiyopya-sinirindan-sizma-girisimini-engelledik": 1798192235.7523687,
-"https://dogruhaber.com.tr/sudanda-altin-madeninde-cokme": 1797881446.6856976,
 "https://dogruhaber.com.tr/sudanda-yerinden-edilenlerin-sayisi-378-bini-asti": 1798222161.3004675,
 "https://dogruhaber.com.tr/sular-yukseliyor-alarm-buyuyor-paraguayda-iklim-felaketi-ilan-edildi": 1798088457.3064272,
 "https://dogruhaber.com.tr/super-ligden-6-kulup-pfdkye-sevk-edildi-2": 1797962454.9559941,
@@ -2150,7 +2136,6 @@
 "https://www.aa.com.tr/tr/dunya/iran-iran-abd-tahkim-divani-abdyi-200-milyon-dolardan-fazla-tazminat-odemeye-mahkum-etti/4170452": 1798144831.8712046,
 "https://www.aa.com.tr/tr/dunya/iran-meclis-baskani-kalibaf-cin-iran-ile-abd-arasindaki-diplomatik-surecte-rol-oynayabilir/4170928": 1798198835.6048002,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi/4170340": 1798135834.559025,
-"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abd-ye-ait-mq-1-tipi-iha-dusuruldu/4166485": 1797881446.6856976,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemi-mayina-carparak-alev-aldi/4168841": 1798036836.6405904,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemide-mayina-carpma-sonucu-patlama-meydana-geldi/4168841": 1798036246.062133,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi/4167854": 1797973254.9504426,
@@ -2582,6 +2567,7 @@
 "https://www.aa.com.tr/tr/gundem/erzurum-kars-ardahan-ve-agrida-dondurucu-soguklar-etkili-oluyor/4170607": 1798185035.1195219,
 "https://www.aa.com.tr/tr/gundem/erzurumda-bu-sene-sonbahar-yagislari-18-yillik-ortalamanin-yaklasik-1-8-katina-cikti/4170510": 1798152634.0141995,
 "https://www.aa.com.tr/tr/gundem/fetonun-kumpas-davalarinda-gorev-yapan-47-eski-hakim-ve-savcinin-yargilanmasina-baslandi/4167572": 1797953460.455079,
+"https://www.aa.com.tr/tr/gundem/galata-koprusundeki-yuruyus-icin-hazirlanan-gazzede-bir-cicek-sarkisi-yayimlandi/4171171": 1798227634.2520652,
 "https://www.aa.com.tr/tr/gundem/gaziantepte-ofiste-cikan-yanginda-3-kisi-hayatini-kaybetti/4167303": 1797942034.0778875,
 "https://www.aa.com.tr/tr/gundem/grip-vakalarindaki-mevsimsel-artis-bu-yil-erken-basladi/4169538": 1798116032.599319,
 "https://www.aa.com.tr/tr/gundem/hakemler-dosyasi-sorusturmasinda-2-zanli-tutuklandi-/4166502": 1797882657.1961024,
@@ -3363,7 +3349,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-urges-china-help-shape-new-regional-order-without-us-interference": 1798201238.172979,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-europe-and-middle-east-against-whitewashing-israels-crimes": 1798117835.1651382,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-us-and-israel-painful-and-regrettable-response-against": 1798112434.2055151,
-"https://www.middleeasteye.net/live-blog/live-blog-update/iranian-consul-three-iranians-dead-car-explosion-iraq": 1797882031.5717735,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-another-vessel-hits-mine-catches-fire-near-hormuz": 1798043449.1835673,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks": 1798022435.237812,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-security-source-denies-reported-strike-kataeb-hezbollah-groups-stronghold": 1798149032.5442204,
@@ -3471,7 +3456,6 @@
 "https://www.middleeasteye.net/news/un-housing-experts-urge-world-leaders-force-israel-let-mobile-homes-gaza": 1797952236.2741535,
 "https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees": 1798062033.3275592,
 "https://www.middleeasteye.net/news/us-judge-shields-americans-working-icc-and-francesca-albanese": 1798112434.2055151,
-"https://www.middleeasteye.net/news/us-remove-thousands-somalis-who-have-not-integrated-american-society": 1797882031.5717735,
 "https://www.middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report": 1798139435.306264,
 "https://www.middleeasteye.net/news/waiting-death-lebanese-villagers-left-behind-un-peacekeepers-withdraw": 1797943843.2980654,
 "https://www.middleeasteye.net/news/why-university-toronto-reject-report-discrimination-muslims-palestinians": 1797970756.9610755,
@@ -3614,7 +3598,6 @@
 "https://www.milatgazetesi.com/galata-koprusundeki-tarihi-bulusma-icin-hazirlanan-sarki-yayimlandi": 1798216836.9469285,
 "https://www.milatgazetesi.com/galatasaray-mussporu-maglup-etti": 1798054245.8615026,
 "https://www.milatgazetesi.com/gaziantepte-yangin-biri-bebek-3-kisi-can-verdi": 1797944457.9929552,
-"https://www.milatgazetesi.com/gazzede-11-kisi-daha-katledildi": 1797882031.5717735,
 "https://www.milatgazetesi.com/gazzede-12-cocuk-olum-riskiyle-karsi-karsiya": 1798131032.5917606,
 "https://www.milatgazetesi.com/gazzede-3-kisi-daha-katledildi": 1798129247.2980719,
 "https://www.milatgazetesi.com/gazzede-menenjit-vakalari-dort-kat-artti": 1798004434.183604,
@@ -3934,6 +3917,7 @@
 "https://www.trthaber.com/haber/dunya/irandan-abdye-yapay-zeka-tehdidi-967899.html": 1798207256.5484626,
 "https://www.trthaber.com/haber/dunya/irandan-suikastlarin-intikami-alinacak-mesaji-967430.html": 1797924667.3254128,
 "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu-967867.html": 1798191043.9716797,
+"https://www.trthaber.com/haber/dunya/isgalci-israilliler-bati-seriada-filistinlilere-saldirdi-967923.html": 1798227634.2520652,
 "https://www.trthaber.com/haber/dunya/ispanya-israilin-katilimi-nedeniyle-2027-eurovision-sarki-yarismasina-katilmayacak-967705.html": 1798085435.2270586,
 "https://www.trthaber.com/haber/dunya/ispanyada-helikopter-dustu-3-kisi-oldu-967651.html": 1798032648.0390012,
 "https://www.trthaber.com/haber/dunya/israil-baglantili-dinleme-skandalinda-yunanistan-basbakani-micotakisin-yegenine-gozalti-karari-967673.html": 1798047634.647001,
@@ -3962,7 +3946,6 @@
 "https://www.trthaber.com/haber/dunya/katil-israil-ordusunun-gazzenin-merkezine-duzenledigi-saldirilarda-3-kisi-hayatini-kaybetti-967591.html": 1798011042.771169,
 "https://www.trthaber.com/haber/dunya/katil-israil-yapay-zeka-sistemleriyle-gazzedeki-katliamlarini-mesrulastirmaya-calisiyor-967471.html": 1797935017.3534849,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzede-bir-araca-duzenledigi-saldirida-3-kisi-hayatini-kaybetti-967505.html": 1797948056.1278672,
-"https://www.trthaber.com/haber/dunya/katil-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi-967376.html": 1797881446.6856976,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-9-kisi-hayatini-kaybetti-967462.html": 1797932436.7154896,
 "https://www.trthaber.com/haber/dunya/katil-israilin-yakit-girisini-engelledigi-gazzedeki-rantisi-hastanesinde-12-cocuk-olum-riskiyle-karsi-karsiya-967794.html": 1798128057.0927596,
 "https://www.trthaber.com/haber/dunya/kendi-kendini-gelistiren-yapay-zeka-yarisi-sektordeki-guvenlik-istifalarini-yeniden-gundeme-tasidi-967615.html": 1798017834.611294,
@@ -4354,10 +4337,11 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 147,
+"sayi": 148,
 "tarih": "2026-12-25"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

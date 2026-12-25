@@ -1408,6 +1408,20 @@
 "yemen"
 ],
 1798226436.9644163
+],
+[
+[
+"alter",
+"dondu",
+"guzer",
+"iranl",
+"kalan",
+"mahsu",
+"tayla",
+"ulkel",
+"yolcu"
+],
+1798227045.704174
 ]
 ],
 "gorulen": {
@@ -3243,6 +3257,7 @@
 "https://www.haksozhaber.net/isgalci-israil-ordusu-suriye-nin-kuneytra-ilinde-tarlalarini-suren-5-ciftciyi-alikoydu-1252483h.htm": 1798041035.1884303,
 "https://www.haksozhaber.net/isgalci-israil-suriye-nin-dera-ili-kirsalinda-askeri-tahkimat-yapiyor-1252434h.htm": 1797973254.9504426,
 "https://www.haksozhaber.net/isgalci-israil-unrwa-nin-dogu-kudus-te-el-konulan-genel-merkezini-askeri-tesise-donusturuyor-1252435h.htm": 1797970756.9610755,
+"https://www.haksozhaber.net/islahat-ve-direnis-onculerimiz-birikimimizdir-1252591yy.htm": 1798227045.704174,
 "https://www.haksozhaber.net/ispanya-israil-in-katilimi-nedeniyle-2027-eurovision-sarki-yarismasi-na-katilmayacak-1252505h.htm": 1798090048.5634007,
 "https://www.haksozhaber.net/ispanyol-aktor-javier-bardem-netanyahu-nun-insanliga-karsi-suclardan-yargilanmasi-cagrisinda-bulundu-1252392h.htm": 1797890452.868014,
 "https://www.haksozhaber.net/israil-baglantili-dinleme-skandalinda-micotakis-in-yegenine-gozalti-karari-1252501h.htm": 1798089033.8736203,
@@ -3370,6 +3385,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-announces-arresting-120-people-west-bank-last-week": 1798132834.6032655,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-kills-child-during-raid-tubas": 1797972032.6123636,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-rabbi-proposes-horrific-massacre-french-people-drive-islam-out": 1798119068.41631,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-attack-palestinian-farmer-ploughing-his-land-occupied": 1798227045.704174,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-kill-two-palestinians-khan-younis-rafah": 1798053651.6887627,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-meets-trump-first-talks": 1797979835.430537,
 "https://www.middleeasteye.net/live-blog/live-blog-update/kuwait-says-it-intercepts-missiles-drones": 1797890452.868014,
@@ -3991,6 +4007,7 @@
 "https://www.trthaber.com/haber/dunya/suriyede-devrik-rejimin-savunma-bakan-yardimcisi-talal-tlas-ve-oglu-yakalandi-967916.html": 1798221653.6280138,
 "https://www.trthaber.com/haber/dunya/suudi-arabistanda-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi-967691.html": 1798074635.3677955,
 "https://www.trthaber.com/haber/dunya/tarihi-arsivlere-yapay-zeka-ablukasi-ingilterede-muze-ve-kutuphane-siteleri-cokuyor-967812.html": 1798147846.6397374,
+"https://www.trthaber.com/haber/dunya/taylandda-mahsur-kalan-iranli-yolcular-alternatif-guzergahlardan-ulkelerine-dondurulecek-967908.html": 1798227045.704174,
 "https://www.trthaber.com/haber/dunya/terorist-israil-iki-haftada-bati-seriada-yaklasik-900-gozalti-ve-saha-sorgusu-gerceklestirdi-967670.html": 1798045832.6382203,
 "https://www.trthaber.com/haber/dunya/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalayacagini-belirtti-967844.html": 1798181434.6260097,
 "https://www.trthaber.com/haber/dunya/trump-cumhurbaskani-erdogana-buyuk-saygi-duyuyorum-o-benim-dostum-967552.html": 1797990212.659349,
@@ -4337,7 +4354,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 145,
+"sayi": 147,
 "tarih": "2026-12-25"
 },
 "hatalar": {

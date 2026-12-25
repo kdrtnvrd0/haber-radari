@@ -1416,6 +1416,17 @@
 "telef"
 ],
 1798218634.4303787
+],
+[
+[
+"ameri",
+"cikma",
+"duyur",
+"girdi",
+"iran",
+"savas"
+],
+1798218973.78677
 ]
 ],
 "gorulen": {
@@ -1667,6 +1678,7 @@
 "https://dogruhaber.com.tr/irakta-araca-iha-saldirisi-protestolar-basladi": 1797886256.0392919,
 "https://dogruhaber.com.tr/irakta-bir-petrol-tankerine-saldiri-duzenlendi": 1797934835.1377354,
 "https://dogruhaber.com.tr/iran-duyurdu-abdye-ait-iha-dusuruldu-1": 1798110055.6166348,
+"https://dogruhaber.com.tr/iran-duyurdu-amerikan-savasi-cikmaza-girdi": 1798218973.78677,
 "https://dogruhaber.com.tr/iran-duyurdu-dogal-gaz-tasiyan-gemide-mayina-carpma-sonucu-patlama-meydana-geldi": 1798038633.785737,
 "https://dogruhaber.com.tr/iran-egemenligimize-yonelik-her-turlu-saldiriya-karsilik-verecegiz": 1798128057.0927596,
 "https://dogruhaber.com.tr/iran-kuveytteki-abd-ussunu-vurdu": 1797912634.959313,
@@ -4134,6 +4146,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-anayasa-mahkemesi-baskani-inceyi-kabul-etti-967797.html": 1798131655.094083,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-967764.html": 1798109435.5963538,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-bizde-sanat-rahmanidir-guzele-ve-guzellige-yonelistir-967515.html": 1797960647.7866104,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-967911.html": 1798218973.78677,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-eski-kktc-basbakani-usteli-kabul-etti-967509.html": 1797949853.1670697,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-kafede-vatandaslarla-sohbet-etti-967535.html": 1797969054.345189,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967614.html": 1798017834.611294,
@@ -4337,7 +4350,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 125,
+"sayi": 126,
 "tarih": "2026-12-25"
 },
 "hatalar": {

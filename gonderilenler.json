@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"bolge",
-"depre",
-"durum",
-"ilces",
-"kac",
-"konte",
-"kurul",
-"murad",
-"van"
-],
-1798145437.2818375
-],
-[
-[
 "belci",
 "buyuk",
 "nin",
@@ -1665,7 +1651,6 @@
 "https://dogruhaber.com.tr/irak-basbakani-topraklarimizin-kullanilmasina-izin-vermeyecegiz": 1798056054.3837926,
 "https://dogruhaber.com.tr/irak-basbakani-zeydiden-onemli-mesaj-izin-vermeyecegiz": 1798086524.910304,
 "https://dogruhaber.com.tr/irak-basbakanindan-suikast-aciklamasi-beni-oldurmeyi-dusunuyorlar": 1798194175.6229725,
-"https://dogruhaber.com.tr/irakta-araca-iha-saldirisi-protestolar-basladi": 1797886256.0392919,
 "https://dogruhaber.com.tr/irakta-bir-petrol-tankerine-saldiri-duzenlendi": 1797934835.1377354,
 "https://dogruhaber.com.tr/iran-duyurdu-abdye-ait-iha-dusuruldu-1": 1798110055.6166348,
 "https://dogruhaber.com.tr/iran-duyurdu-amerikan-savasi-cikmaza-girdi": 1798218973.78677,
@@ -2137,6 +2122,7 @@
 "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-ordusu-hurmuz-bogaziinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4166485": 1797892247.1388147,
 "https://www.aa.com.tr/tr/dunya/iran-egemenligimize-yonelik-her-turlu-saldiriya-karsilik-verecegiz-/4170228": 1798128057.0927596,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4166485": 1797893430.4874372,
+"https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nin-batisinda-mayina-carpan-2-petrol-tankerinde-daha-patlama-meydana-geldi/4171376": 1798232455.5031135,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-yakinlarinda-abdye-ait-mq-9-tipi-ihayi-dusurdugunu-duyurdu/4169371": 1798096235.6873884,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-deniz-mayinina-carparak-patladi/4170718": 1798187444.2272387,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-patladi/4168075": 1798011898.759969,
@@ -3565,6 +3551,7 @@
 "https://www.milatgazetesi.com/dhmi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak": 1798183236.8122063,
 "https://www.milatgazetesi.com/dogum-yardimi-2-bin-lira-oluyor": 1798012250.5507867,
 "https://www.milatgazetesi.com/dogum-yardimi-odemeleri-hesaplara-yatirildi-8": 1798095657.8554194,
+"https://www.milatgazetesi.com/dr-siyami-ersek-gogus-kalp-ve-damar-cerrahisi-e-a-h": 1798232455.5031135,
 "https://www.milatgazetesi.com/durandan-abd-mesaji-s-400-f-35-ve-caatsada-kritik-asama": 1798205422.962175,
 "https://www.milatgazetesi.com/edirnede-isci-servisi-devrildi-14-yarali": 1798045832.6382203,
 "https://www.milatgazetesi.com/ege-denizinde-deprem-izmirde-de-hissedildi": 1798003845.7601845,
@@ -3841,7 +3828,6 @@
 "https://www.trthaber.com/haber/dunya/avusturyali-siyasetci-yuksek-ulkede-musluman-karsitligi-koruklendi-967751.html": 1798101047.588521,
 "https://www.trthaber.com/haber/dunya/axios-yapay-zeka-alanindaki-yeni-gelismeler-kriptografi-sistemlerinin-omrunu-kisaltiyor-967644.html": 1798030235.8241649,
 "https://www.trthaber.com/haber/dunya/bahreyn-icisleri-bakanligindan-vatandaslara-en-yakin-guvenli-yere-gidin-cagrisi-967695.html": 1798082738.0187116,
-"https://www.trthaber.com/haber/dunya/bangladeste-cok-sayida-banka-siber-saldiri-endisesiyle-dijital-hizmetlerini-kisitladi-967379.html": 1797886256.0392919,
 "https://www.trthaber.com/haber/dunya/barbar-israilli-polis-filistinli-yasli-kadini-darbettikten-sonra-fotografini-ovunerek-sosyal-medyada-paylasti-967803.html": 1798138234.1918914,
 "https://www.trthaber.com/haber/dunya/baskalariyla-vakit-gecirmek-sonrasinda-bile-enerjiyi-artiriyor-ve-yorgunlugu-azaltiyor-967833.html": 1798173044.992639,
 "https://www.trthaber.com/haber/dunya/bavulun-icinde-2-bin-yildan-daha-eski-antik-bir-iblis-basi-bulundu-967703.html": 1798084243.624776,
@@ -4344,8 +4330,8 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 159,
-"tarih": "2026-12-25"
+"sayi": 0,
+"tarih": "2026-12-26"
 },
 "hatalar": {
 "Milli Gazete": 1,

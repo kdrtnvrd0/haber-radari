@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"altma",
-"basin",
-"ceo",
-"edece",
-"ilk",
-"israi",
-"kapsa",
-"kez",
-"ocakt",
-"opena",
-"ziyar"
-],
-1798098322.4600646
-],
-[
-[
 "cenaz",
 "intih",
 "olu",
@@ -1478,6 +1462,22 @@
 "nekbe"
 ],
 1798184442.498179
+],
+[
+[
+"700",
+"dolar",
+"fazla",
+"irak",
+"milyo",
+"neden",
+"petro",
+"saldi",
+"tanke",
+"yonel",
+"zarar"
+],
+1798184728.313071
 ]
 ],
 "gorulen": {
@@ -1730,6 +1730,7 @@
 "https://dogruhaber.com.tr/iki-ulke-arasinda-83-maddelik-eylem-plani-imzalandi": 1798125634.4849517,
 "https://dogruhaber.com.tr/iki-ulke-askerlerin-cenazesini-takas-etti": 1798137047.89185,
 "https://dogruhaber.com.tr/iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi": 1797859660.1964889,
+"https://dogruhaber.com.tr/ikinci-el-arac-satisinda-yeni-gelisme": 1798184728.313071,
 "https://dogruhaber.com.tr/ilac-fiyatlandirmasinda-yeni-donem-en-dusuk-5-ulkenin-ortalamasi-esas-alinacak": 1798000078.612392,
 "https://dogruhaber.com.tr/imamoglu-davasinda-chp-istanbul-il-baskanligi-binasinin-musaderesi-istendi": 1798038633.785737,
 "https://dogruhaber.com.tr/imamoglu-icin-377-yil-9-aya-kadar-hapis-cezasi-talep-edildi": 1797913231.6777344,
@@ -2196,6 +2197,7 @@
 "https://www.aa.com.tr/tr/dunya/irak-basini-curf-es-saharda-ketaib-hizbullaha-ait-araclara-hava-saldirisi-duzenlendi/4170387": 1798139435.306264,
 "https://www.aa.com.tr/tr/dunya/irak-cumhurbaskani-amedi-katar-ile-bolgesel-konularda-diplomatik-koordinasyonun-onemini-vurguladi/4169701": 1798105234.8040485,
 "https://www.aa.com.tr/tr/dunya/irak-kara-sularinda-bir-petrol-tankerine-iha-saldirisi-duzenlendi/4167309": 1797942649.503498,
+"https://www.aa.com.tr/tr/dunya/irak-petrol-tankerlerine-yonelik-saldirilar-700-milyon-dolardan-fazla-zarara-neden-oldu/4170631": 1798184728.313071,
 "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-bir-petrol-tankeri-kaynagi-belirsiz-bir-muhimmatla-hedef-alindi/4166950": 1797929432.576498,
 "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi/4168780": 1798035635.7200093,
 "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi/4168823": 1798035035.5367525,
@@ -3048,6 +3050,7 @@
 "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure": 1798162245.468726,
 "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents": 1798175444.830022,
 "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue": 1798182634.2917857,
+"https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning": 1798184728.313071,
 "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount": 1798173068.6978176,
 "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation": 1798159249.262425,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
@@ -4532,7 +4535,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 42,
+"sayi": 44,
 "tarih": "2026-12-25"
 },
 "hatalar": {

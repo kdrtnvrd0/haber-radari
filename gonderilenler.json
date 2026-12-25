@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"arapl",
-"atti",
-"cesit",
-"duzen",
-"goste",
-"hukum",
-"israi",
-"karsi",
-"kentl",
-"olum",
-"sloga"
-],
-1798147846.6397374
-],
-[
-[
 "alarm",
 "basla",
 "belad",
@@ -1381,10 +1365,27 @@
 "sivil"
 ],
 1798233632.253683
+],
+[
+[
+"arasi",
+"atesk",
+"edile",
+"erdi",
+"gecic",
+"ilan",
+"neden",
+"noel",
+"rusya",
+"sona",
+"ukray"
+],
+1798234248.5215697
 ]
 ],
 "gorulen": {
 "https://dogruhaber.com.tr/1-ocakta-basliyor-atmden-eft-ve-fast-yapanlar-ne-kadar-odeyecek": 1797937260.6811373,
+"https://dogruhaber.com.tr/11-kurulus-ve-9-kisinin-mal-varliklari-donduruldu": 1798234248.5215697,
 "https://dogruhaber.com.tr/15-yasini-doldurmamis-cocuklar-sosyal-medyada-hesap-acamayacak": 1797954656.8764737,
 "https://dogruhaber.com.tr/2-petrol-tankeri-daha-alev-aldi": 1798231235.2032785,
 "https://dogruhaber.com.tr/2013ten-bu-yana-en-buyuk-yillik-kaybini-yasiyor-23-aralik-carsamba-kapalicarsi-guncel-altin-tablosu": 1798011650.5234988,
@@ -2206,6 +2207,7 @@
 "https://www.aa.com.tr/tr/dunya/rusya-devlet-baskani-putin-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu/4169700": 1798106454.1274478,
 "https://www.aa.com.tr/tr/dunya/rusya-ermenistanin-abye-katilmasi-halinde-ekonomik-iliskileri-farkli-sekilde-kuracagiz/4170947": 1798203034.763533,
 "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-noel-nedeniyle-ilan-edilen-gecici-ateskes-basladi/4169228": 1798061444.6047697,
+"https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-noel-nedeniyle-ilan-edilen-gecici-ateskes-sona-erdi/4171442": 1798234248.5215697,
 "https://www.aa.com.tr/tr/dunya/rusya-suriyedeki-askeri-uslere-iliskin-anlasmanin-imzalanmasini-bekliyoruz/4168896": 1798039235.9488642,
 "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-nin-noel-ateskesini-346-kez-ihlal-ettigini-bildirdi/4169719": 1798109435.5963538,
 "https://www.aa.com.tr/tr/dunya/rusya-ukraynada-enerji-ve-ulasim-altyapisi-ile-yuk-gemilerini-vurduk/4166849": 1797934835.1377354,
@@ -3197,6 +3199,7 @@
 "https://www.haksozhaber.net/irak-basini-curf-es-sahar-da-ketaib-hizbullah-a-ait-araclara-hava-saldirisi-duzenlendi-1252540h.htm": 1798142453.2641633,
 "https://www.haksozhaber.net/irak-in-basra-limani-nda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi-1252481h.htm": 1798037436.89292,
 "https://www.haksozhaber.net/irak-petrol-tankerlerine-yonelik-saldirilar-700-milyon-dolardan-fazla-zarara-neden-oldu-1252577h.htm": 1798199435.171993,
+"https://www.haksozhaber.net/irak-taki-iran-destekli-ketaib-hizbullah-tan-kuveyt-teki-abd-ussune-saldiri-1252594h.htm": 1798234248.5215697,
 "https://www.haksozhaber.net/iran-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti-1252581h.htm": 1798207256.5484626,
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-nda-dogal-gaz-tasiyan-gemi-mayina-carparak-alev-aldi-1252482h.htm": 1798040434.751854,
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-nda-geceden-bu-yana-4-petrol-tankerinde-patlama-meydana-geldi-1252425h.htm": 1797955262.055694,
@@ -3701,7 +3704,6 @@
 "https://www.milatgazetesi.com/trumptan-isgal-tehdidi-ve-turkiye-detayi": 1798047634.647001,
 "https://www.milatgazetesi.com/trumptan-kuba-aciklamasi": 1798146057.1499639,
 "https://www.milatgazetesi.com/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi": 1798198255.2483802,
-"https://www.milatgazetesi.com/turk-savunma-sanayisinin-gucu-avrupa-yolunda": 1797888648.200635,
 "https://www.milatgazetesi.com/turkakimda-kritik-dava-sonuclandi": 1798057849.567695,
 "https://www.milatgazetesi.com/turkiye-gazzeli-9-aylik-emele-umut-oldu": 1797941858.3632174,
 "https://www.milatgazetesi.com/turkiye-ile-ozbekistan-arasinda-83-maddelik-yeni-eylem-plani": 1798110633.6570706,
@@ -4123,7 +4125,6 @@
 "https://www.trthaber.com/haber/gundem/erdogan-turkiyeyi-dislamaya-calisan-hicbir-girisimin-basarili-olma-sansi-yoktur-967632.html": 1798028188.5322776,
 "https://www.trthaber.com/haber/gundem/galata-koprusundeki-tarihi-bulusma-icin-hazirlanan-sarki-yayimlandi-967906.html": 1798215054.0951893,
 "https://www.trthaber.com/haber/gundem/gazzenin-susturulamayan-taniklari-sehit-283-gazeteci-ankarada-anildi-967653.html": 1798033103.1618414,
-"https://www.trthaber.com/haber/gundem/hakemler-dosyasi-sorusturmasinda-2-kisi-tutuklandi-967382.html": 1797888648.200635,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-dijital-cagda-demokrasinin-guvenligi-panelinde-konustu-967493.html": 1797951662.098911,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi-967896.html": 1798205422.962175,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-sarikamis-sehitlerini-andi-967468.html": 1797934835.1377354,
@@ -4274,7 +4275,6 @@
 "https://www.trthaber.com/haber/turkiye/kisisel-verileri-panel-sistemiyle-ele-gecirdigi-belirlenen-20-supheli-yakalandi-967415.html": 1797920432.790096,
 "https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-1-kisi-hayatini-kaybetti-967381.html": 1797891049.2046056,
 "https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-1-kisiyi-kurtarma-calismalari-suruyor-967459.html": 1797930635.984535,
-"https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-arama-kurtarma-calismalari-suruyor-967381.html": 1797888648.200635,
 "https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-hayatini-kaybedenlerin-sayisi-2ye-yukseldi-967459.html": 1797940859.5589273,
 "https://www.trthaber.com/haber/turkiye/konyada-binanin-cokmesine-tanik-olan-kisi-olay-anini-anlatti-967446.html": 1797928247.3214903,
 "https://www.trthaber.com/haber/turkiye/konyada-coken-binada-hayatini-kaybedenlerin-sayisi-3e-yukseldi-967603.html": 1798014652.8220947,
@@ -4307,7 +4307,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 1,
+"sayi": 2,
 "tarih": "2026-12-26"
 },
 "hatalar": {

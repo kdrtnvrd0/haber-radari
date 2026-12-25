@@ -1645,6 +1645,19 @@
 "zelen"
 ],
 1798169046.1488345
+],
+[
+[
+"engel",
+"gazze",
+"goste",
+"israi",
+"ordus",
+"soyki",
+"veril",
+"yardi"
+],
+1798170035.04245
 ]
 ],
 "gorulen": {
@@ -4181,6 +4194,7 @@
 "https://www.trthaber.com/haber/dunya/japonya-fukusima-santralinin-devreden-cikarilmasi-takvimini-2027de-revize-edecek-967499.html": 1797946703.2497122,
 "https://www.trthaber.com/haber/dunya/japonyada-ezme-videolari-icin-hamsterlari-olduren-adama-hapis-cezasi-967406.html": 1797916835.9430797,
 "https://www.trthaber.com/haber/dunya/japonyada-sismik-manipulasyon-saptanan-nukleer-santralde-guvenlik-incelemeleri-donduruldu-967648.html": 1798032031.0871887,
+"https://www.trthaber.com/haber/dunya/kaanin-basarisi-dunya-basininda-yanki-uyandirdi-967828.html": 1798170035.04245,
 "https://www.trthaber.com/haber/dunya/kanadada-halka-72-saatlik-temel-ihtiyaclar-icin-ellerinde-nakit-para-bulundurmalari-cagrisi-967490.html": 1797943843.2980654,
 "https://www.trthaber.com/haber/dunya/katil-israil-askerleri-isgal-altindaki-bati-seriaya-duzenledigi-baskinda-bir-cocugu-oldurdu-967533.html": 1797968452.8104532,
 "https://www.trthaber.com/haber/dunya/katil-israil-gazzede-bir-cocugu-daha-oldurdu-967326.html": 1797849256.0348988,
@@ -4228,6 +4242,7 @@
 "https://www.trthaber.com/haber/dunya/rusyanin-ukraynaya-saldirilarinda-noel-ateskesinden-saatler-once-7-kisi-oldu-967573.html": 1798001433.4291399,
 "https://www.trthaber.com/haber/dunya/singapur-nvidia-ciplerinin-cine-aktarildigi-iddialari-nedeniyle-megaspeed-sorusturmasini-genisletiyo-967299.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-20ye-yukseldi-967476.html": 1797937830.8939507,
+"https://www.trthaber.com/haber/dunya/soykirimci-israil-ordusunun-verileri-gazzeye-yardimlarin-engellendigini-gosterdi-967827.html": 1798170035.04245,
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-saldirisinda-evini-kaybeden-gazzeli-kadin-sadece-bir-cadir-istedi-967601.html": 1798014652.8220947,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilde-catisma-cikti-967275.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilde-hukumet-karsiti-gosterilerde-katil-netanyahu-destekcisi-14-kisi-gozaltina-alindi-967696.html": 1798082738.0187116,
@@ -4594,7 +4609,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 23,
+"sayi": 24,
 "tarih": "2026-12-25"
 },
 "hatalar": {

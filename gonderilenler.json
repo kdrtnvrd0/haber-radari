@@ -1398,6 +1398,19 @@
 "sicak"
 ],
 1798215054.0951893
+],
+[
+[
+"325",
+"catis",
+"deki",
+"husi",
+"oldur",
+"ordus",
+"taiz",
+"yemen"
+],
+1798215430.6119642
 ]
 ],
 "gorulen": {
@@ -2268,6 +2281,7 @@
 "https://www.aa.com.tr/tr/dunya/yapay-zekayla-artan-siber-saldirilar-avrupanin-guvenligini-tehdit-ediyor/4168248": 1798018832.5856223,
 "https://www.aa.com.tr/tr/dunya/yapay-zekayla-hiz-kazanan-siber-saldirilar-2026da-egitimden-istihbarata-bircok-alani-hedef-aldi/4168176": 1798015231.838123,
 "https://www.aa.com.tr/tr/dunya/yemen-in-baskenti-sana-daki-saldirida-en-az-17-kisi-hayatini-kaybetti/4167388": 1797945634.816649,
+"https://www.aa.com.tr/tr/dunya/yemen-ordusu-taizdeki-catismalarda-325-husi-olduruldu/4171206": 1798215430.6119642,
 "https://www.aa.com.tr/tr/dunya/yemende-husilerin-kusatmasi-altindaki-taizde-halk-suya-gidaya-ve-ilaca-erisemiyor/4168159": 1798020054.9559588,
 "https://www.aa.com.tr/tr/dunya/yemende-husilerin-kusatmasi-altindaki-taize-duzenledigi-saldirilarda-biri-cocuk-3-kisi-oldu/4166430": 1797876056.691861,
 "https://www.aa.com.tr/tr/dunya/yemende-ic-savas-ve-kurakligin-golgesinde-tarim-sektoru-ayakta-kalmakta-zorlaniyor/4167005": 1797933034.638701,
@@ -4322,7 +4336,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 119,
+"sayi": 120,
 "tarih": "2026-12-25"
 },
 "hatalar": {

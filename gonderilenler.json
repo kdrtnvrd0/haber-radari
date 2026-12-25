@@ -2,15 +2,6 @@
 "basliklar": [
 [
 [
-"ankar",
-"gozal",
-"opera",
-"uyust"
-],
-1798121444.1368122
-],
-[
-[
 "azalt",
 "birli",
 "devle",
@@ -1446,6 +1437,21 @@
 "yuruy"
 ],
 1798207256.5484626
+],
+[
+[
+"arabi",
+"deki",
+"duzen",
+"husil",
+"isa",
+"liman",
+"ras",
+"saldi",
+"suudi",
+"yemen"
+],
+1798207850.8130004
 ]
 ],
 "gorulen": {
@@ -1710,6 +1716,7 @@
 "https://dogruhaber.com.tr/irandan-abdye-irak-resti": 1798010435.3184056,
 "https://dogruhaber.com.tr/irandan-abdye-irak-tehdidi-guclu-bir-karsilik-verilecek": 1798038058.1001058,
 "https://dogruhaber.com.tr/irandan-abdye-irak-tehdidi-saldiriya-guclu-karsilik-verilecek": 1798002056.7556908,
+"https://dogruhaber.com.tr/irandan-abdye-yapay-zeka-tehdidi": 1798207850.8130004,
 "https://dogruhaber.com.tr/irandan-suikastlarin-intikami-alinacak-mesaji": 1797928247.3214903,
 "https://dogruhaber.com.tr/is-yeri-disinda-kurulan-sozlesmelerin-parasal-siniri-yukseltildi": 1798180246.165277,
 "https://dogruhaber.com.tr/isbak-istanbul-bilisim-ve-akilli-kent-teknolojileri-as": 1798059674.0141664,
@@ -2329,6 +2336,7 @@
 "https://www.aa.com.tr/tr/dunya/yemende-ic-savas-ve-kurakligin-golgesinde-tarim-sektoru-ayakta-kalmakta-zorlaniyor/4167005": 1797933034.638701,
 "https://www.aa.com.tr/tr/dunya/yemende-taiz-kusatmasi-sonucu-yerlerinden-edilen-aileler-hayatta-kalma-mucadelesi-veriyor/4168151": 1798020632.0114346,
 "https://www.aa.com.tr/tr/dunya/yemendeki-husiler-kusatma-altinda-tuttuklari-taizin-dis-dunyayla-iletisimini-kesiyor/4167002": 1797933674.4303546,
+"https://www.aa.com.tr/tr/dunya/yemendeki-husiler-suudi-arabistanin-ras-isa-limanina-duzenledigi-saldirida-2-kisi-oldu/4171097": 1798207850.8130004,
 "https://www.aa.com.tr/tr/dunya/yemendeki-taiz-valiligi-husiler-kizilhaca-ait-ilac-yuklu-tirlarin-kente-girisini-engelledi/4167946": 1797985254.7867389,
 "https://www.aa.com.tr/tr/dunya/yemenin-taiz-kentinde-husilerin-saldirilarinda-20-gunde-41-sivil-hayatini-kaybetti/4167212": 1797938434.4548833,
 "https://www.aa.com.tr/tr/dunya/yemenin-taiz-kentinde-husilerle-girilen-catismalarda-bir-ordu-komutani-ile-6-asker-yasamini-yitirdi/4168088": 1798012854.9906495,
@@ -2344,6 +2352,7 @@
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-22-aralik-2026/4167451": 1797949234.6385026,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-23-aralik-2026/4168674": 1798035035.5367525,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-24-aralik-2026/4170016": 1798121444.1368122,
+"https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-25-aralik-2026/4171041": 1798207850.8130004,
 "https://www.aa.com.tr/tr/ekonomi/ab-rus-lngsine-alternatif-ararken-moskova-yeni-pazarlara-yoneliyor/4166934": 1797928247.3214903,
 "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi/4169261": 1798070923.5188816,
 "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-beyaz-yakali-islerin-yurt-disina-kaydirilmasina-karsi-onlem-alinmasini-istedi/4170375": 1798138855.0242255,
@@ -3271,6 +3280,7 @@
 "https://www.haksozhaber.net/hamas-fransa-disisleri-bakani-nin-gazze-ablukasina-iliskin-sozlerine-aciklik-getirmesini-istedi-1252400h.htm": 1797925232.9645345,
 "https://www.haksozhaber.net/hayir-onlarin-kalpleri-bu-hususta-tam-bir-gaflet-icindedir-1252464h.htm": 1798006235.2471397,
 "https://www.haksozhaber.net/hizbullah-milletvekili-musavi-hukumet-karsiti-gosterilerin-artarak-surecegini-soyledi-1252498h.htm": 1798087831.6089854,
+"https://www.haksozhaber.net/iffetin-olmadigi-yerde-hakikat-de-barinamaz-2-1252582h.htm": 1798207850.8130004,
 "https://www.haksozhaber.net/ilham-degil-isyan-1252507yy.htm": 1798090834.1949246,
 "https://www.haksozhaber.net/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-kamu-zararlari-aktarildi-1252469h.htm": 1798015834.9175167,
 "https://www.haksozhaber.net/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-semasi-cikarildi-1252402h.htm": 1797926470.778462,
@@ -4400,7 +4410,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 109,
+"sayi": 110,
 "tarih": "2026-12-25"
 },
 "hatalar": {

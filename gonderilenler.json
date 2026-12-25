@@ -1636,6 +1636,15 @@
 "ucret"
 ],
 1798157362.4714735
+],
+[
+[
+"binad",
+"istan",
+"katli",
+"yangi"
+],
+1798159831.9999342
 ]
 ],
 "gorulen": {
@@ -4504,6 +4513,7 @@
 "https://www.trthaber.com/haber/turkiye/igdirda-yolcu-otobusu-devrildi-7-yarali-967294.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/turkiye/imamoglu-davasinin-mutalaasinda-orgutun-sisli-belediyesindeki-yapilanmasi-anlatildi-967775.html": 1798117835.1651382,
 "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-bina-tahliye-edildi-967383.html": 1797897035.4211862,
+"https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-binada-yangin-967819.html": 1798159831.9999342,
 "https://www.trthaber.com/haber/turkiye/istanbulda-goztepe-millet-bahcesi-hizmete-acildi-967455.html": 1797934835.1377354,
 "https://www.trthaber.com/haber/turkiye/istanbulda-kasim-yagislari-onceki-yila-gore-yuzde-136-artti-967444.html": 1797927632.9457364,
 "https://www.trthaber.com/haber/turkiye/istanbulda-kasimda-sicakliklar-gecen-yila-gore-yaklasik-yuzde-16-azaldi-967780.html": 1798120232.779083,
@@ -4569,7 +4579,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 16,
+"sayi": 17,
 "tarih": "2026-12-25"
 },
 "hatalar": {

@@ -1670,6 +1670,18 @@
 "selde"
 ],
 1798171850.6381402
+],
+[
+[
+"donem",
+"gazet",
+"ikinc",
+"oto",
+"resmi",
+"satis",
+"yayim"
+],
+1798172432.0750241
 ]
 ],
 "gorulen": {
@@ -2008,6 +2020,7 @@
 "https://dogruhaber.com.tr/mazlumder-gannusi-ve-tunuslu-muhaliflere-verilen-siyasi-cezalar-kabul-edilemez": 1798027259.4053419,
 "https://dogruhaber.com.tr/mazlumderden-tepki-verilen-siyasi-cezalar-kabul-edilemez": 1798035035.5367525,
 "https://dogruhaber.com.tr/mebden-ozel-egitim-yonetmeliginde-degisiklik-ders-suresi-kisaldi": 1798008041.54962,
+"https://dogruhaber.com.tr/mebden-yariyil-tatili-aciklamasi-ramazan-icin-takvim-degisecek-mi": 1798172432.0750241,
 "https://dogruhaber.com.tr/meksika-devlet-baskani-sheinbaum-abdnin-kubaya-mudahalesine-karsiyiz": 1798055433.1001782,
 "https://dogruhaber.com.tr/menenjit-alarmi-hastalarin-yuzde-73u-bebek": 1798014033.1053135,
 "https://dogruhaber.com.tr/meteoroloji-uyardi-saganak-geri-donuyor": 1798089632.457675,
@@ -2038,6 +2051,7 @@
 "https://dogruhaber.com.tr/pitbull-sahiplerinin-dikkatine-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi-verildi": 1797928832.9539974,
 "https://dogruhaber.com.tr/putin-duyurdu-rusyadan-tarihi-hamle": 1797917171.5093467,
 "https://dogruhaber.com.tr/rekabet-kurumu-bu-yil-ihlallere-23-milyar-lira-ceza-kesti": 1797849256.0348988,
+"https://dogruhaber.com.tr/resmi-gazetede-yayimlandi-ikinci-el-oto-satisinda-yeni-donem": 1798172432.0750241,
 "https://dogruhaber.com.tr/restoran-ve-kafelerde-kredi-kartiyla-bahsis-sureci-basliyor-posa-bahsis-dugmeleri-geliyor": 1797943843.2980654,
 "https://dogruhaber.com.tr/rtuk-baskani-danis-zulum-degil-adalet-sessizlik-degil-hakikat-kazanacaktir": 1798022435.237812,
 "https://dogruhaber.com.tr/rusya-2-trilyon-metrekup-rezervli-gaz-sahasini-devreye-aldi": 1797888022.2058766,
@@ -2084,6 +2098,7 @@
 "https://dogruhaber.com.tr/trump-ile-eisenkot-gorusecek-masada-hangi-konular-var": 1797877849.591765,
 "https://dogruhaber.com.tr/trump-yonetimi-ulkeyi-terk-etmeleri-icin-sure-tanidi": 1798016456.714202,
 "https://dogruhaber.com.tr/trumpin-keyfi-isim-degisikligi-yargi-onunde-dava-acildi": 1797859660.1964889,
+"https://dogruhaber.com.tr/trumptan-kuba-aciklamasi-ne-olacagini-gorecegiz": 1798172432.0750241,
 "https://dogruhaber.com.tr/turk-is-36-bin-521-liralik-asgari-ucreti-yetersiz-buldu": 1797974083.924244,
 "https://dogruhaber.com.tr/turkiye-azerbaycan-ve-gurcistandan-parlamenterler-tifliste-bir-araya-geldi": 1797940235.0637443,
 "https://dogruhaber.com.tr/turkiye-ile-gurcistan-gumruk-gecisleri-icin-yeni-imza-atti-iste-ayrintilar": 1798008653.333086,
@@ -2793,6 +2808,7 @@
 "https://www.aa.com.tr/tr/gundem/havalimanlarinda-saglik-ekipleri-yolcularin-sagligi-icin-24-saat-kesintisiz-calisiyor/4168113": 1798014033.1053135,
 "https://www.aa.com.tr/tr/gundem/havalimanlarinda-ucus-guvenligi-yerde-harekat-memurlarinin-koordinasyonuyla-basliyor/4169523": 1798100434.001048,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-terorsuz-turkiye-surecinin-her-asamasini-degerlendirecegiz/4168386": 1798021254.4770062,
+"https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4170537": 1798172432.0750241,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-klasik-yontemlerle-asamadiklari-iradeyi-organize-dezenformasyonla-yipratmaya-calisiyorlar/4167967": 1798006834.8652053,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-zihni-disaridan-sekillendirilen-bir-toplumun-sandigi-da-iradesi-de-bagimsiz-ve-ozgur-sayilmaz/4167360": 1797945046.0015469,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-kaanin-seri-uretime-esas-ilk-prototipinin-ucusuna-iliskin-paylasim/4170326": 1798135255.9536796,
@@ -3347,6 +3363,8 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon": 1798119637.0186443,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace": 1798161031.6606934,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested": 1798167656.1420553,
+"https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire": 1798172432.0750241,
+"https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains": 1798172432.0750241,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home": 1798167656.1420553,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide": 1798162245.468726,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side": 1797873633.5414019,
@@ -4630,7 +4648,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 26,
+"sayi": 28,
 "tarih": "2026-12-25"
 },
 "hatalar": {

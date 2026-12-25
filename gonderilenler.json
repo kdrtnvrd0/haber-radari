@@ -2838,6 +2838,7 @@
 "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says": 1798074053.2366028,
 "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree": 1798152032.965431,
 "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill": 1798212644.828395,
+"https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration": 1798226554.2734737,
 "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning": 1797882657.1961024,
 "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone": 1797942649.503498,
 "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right": 1798006834.8652053,
@@ -3138,6 +3139,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area": 1798173068.6978176,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home": 1798167656.1420553,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide": 1798162245.468726,
+"https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza": 1798226554.2734737,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base": 1798225253.9248927,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate": 1798181434.6260097,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass": 1798189840.1993926,
@@ -4165,6 +4167,7 @@
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-kamu-zararlari-aktarildi-967581.html": 1798005034.7333586,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-semasi-cikarildi-967432.html": 1797924667.3254128,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-uc-asamali-hedef-degerlendirmesi-967464.html": 1797932436.7154896,
+"https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-bogazicindeki-rusvet-ve-irtikap-eylemlerinin-detaylari-anlatildi-967922.html": 1798226554.2734737,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-chp-istanbul-il-baskanligi-binasinin-musaderesi-istendi-967666.html": 1798042832.394164,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-siluet-onaylarindan-menfaat-saglanmasi-anlatildi-967636.html": 1798027836.6880875,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-savcilik-mutalaasindan-jammer-ve-kamera-detayi-967507.html": 1797951662.098911,
@@ -4334,7 +4337,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 144,
+"sayi": 145,
 "tarih": "2026-12-25"
 },
 "hatalar": {

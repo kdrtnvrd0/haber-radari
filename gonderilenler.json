@@ -2,45 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"adels",
-"bakan",
-"esini",
-"hegse",
-"ilisk",
-"israi",
-"milya",
-"savun",
-"tepki"
-],
-1798119068.41631
-],
-[
-[
-"aktur",
-"cocuk",
-"fener",
-"futbo",
-"gazze",
-"misir",
-"oynad"
-],
-1798119068.41631
-],
-[
-[
-"grip",
-"hafta",
-"hayat",
-"kaybe",
-"kovid",
-"neden",
-"yunan"
-],
-1798119468.2920187
-],
-[
-[
 "ankar",
 "gozal",
 "opera",
@@ -2626,6 +2587,7 @@
 "https://www.aa.com.tr/tr/gundem/havalimanlarinda-ucus-guvenligi-yerde-harekat-memurlarinin-koordinasyonuyla-basliyor/4169523": 1798100434.001048,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-terorsuz-turkiye-surecinin-her-asamasini-degerlendirecegiz/4168386": 1798021254.4770062,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4170537": 1798172432.0750241,
+"https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi/4171056": 1798206032.9862313,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-klasik-yontemlerle-asamadiklari-iradeyi-organize-dezenformasyonla-yipratmaya-calisiyorlar/4167967": 1798006834.8652053,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-suriyedeki-bombali-saldiriyi-kinadi/4170965": 1798201238.172979,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-zihni-disaridan-sekillendirilen-bir-toplumun-sandigi-da-iradesi-de-bagimsiz-ve-ozgur-sayilmaz/4167360": 1797945046.0015469,
@@ -3046,6 +3008,7 @@
 "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents": 1798175444.830022,
 "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue": 1798182634.2917857,
 "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning": 1798184728.313071,
+"https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations": 1798206032.9862313,
 "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return": 1798197398.7492387,
 "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia": 1798194652.6108744,
 "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount": 1798173068.6978176,
@@ -4021,6 +3984,7 @@
 "https://www.trthaber.com/haber/dunya/oturma-seklimiz-demans-riskini-azaltabilir-967706.html": 1798085435.2270586,
 "https://www.trthaber.com/haber/dunya/pakistan-maden-sahasina-yonelik-saldirida-hindistan-ve-afganistanin-rolu-var-967424.html": 1797923455.923148,
 "https://www.trthaber.com/haber/dunya/paraguayda-120-gun-iklim-felaketi-ilan-edildi-967689.html": 1798069851.2459717,
+"https://www.trthaber.com/haber/dunya/pentagon-gocmenlere-yonelik-sinir-disi-ucuslara-destek-verecegi-iddia-edildi-967897.html": 1798206032.9862313,
 "https://www.trthaber.com/haber/dunya/peruda-toprak-kaymasi-sonucu-23-kisi-hayatini-kaybetti-967558.html": 1797996649.2941082,
 "https://www.trthaber.com/haber/dunya/polonyada-covid-19-vakalari-artarken-tatil-sonrasi-zirve-uyarisi-yapildi-967662.html": 1798037436.89292,
 "https://www.trthaber.com/haber/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi-967668.html": 1798045832.6382203,
@@ -4198,6 +4162,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-kultur-sanat-buyuk-odulleri-sahiplerini-buldu-967541.html": 1797972634.8333337,
 "https://www.trthaber.com/haber/gundem/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak-967665.html": 1798039496.0536957,
 "https://www.trthaber.com/haber/gundem/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-putin-ile-gorustu-967872.html": 1798192856.6677048,
+"https://www.trthaber.com/haber/gundem/duran-turkiye-uluslararasi-sistemde-kurucu-bir-rol-ustleniyor-967896.html": 1798206032.9862313,
 "https://www.trthaber.com/haber/gundem/ege-denizinde-deprem-izmirde-de-hissedildi-967578.html": 1798002637.499763,
 "https://www.trthaber.com/haber/gundem/ekrem-imamoglu-ile-3-sanigin-yargilandigi-casusluk-davasi-967674.html": 1798047634.647001,
 "https://www.trthaber.com/haber/gundem/erdogan-turkiyeyi-dislamaya-calisan-hicbir-girisimin-basarili-olma-sansi-yoktur-967632.html": 1798028188.5322776,
@@ -4390,7 +4355,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 105,
+"sayi": 106,
 "tarih": "2026-12-25"
 },
 "hatalar": {

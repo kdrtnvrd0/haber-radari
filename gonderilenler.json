@@ -1416,6 +1416,19 @@
 "yemen"
 ],
 1798194052.015479
+],
+[
+[
+"acikl",
+"basba",
+"beni",
+"dusun",
+"irak",
+"ndan",
+"oldur",
+"suika"
+],
+1798194175.6229725
 ]
 ],
 "gorulen": {
@@ -1682,6 +1695,7 @@
 "https://dogruhaber.com.tr/insanlik-sinifta-kaldi-soykirimin-golgesindeki-gazzede-sehit-sayisi-yukseldi": 1797936653.9767356,
 "https://dogruhaber.com.tr/irak-basbakani-topraklarimizin-kullanilmasina-izin-vermeyecegiz": 1798056054.3837926,
 "https://dogruhaber.com.tr/irak-basbakani-zeydiden-onemli-mesaj-izin-vermeyecegiz": 1798086524.910304,
+"https://dogruhaber.com.tr/irak-basbakanindan-suikast-aciklamasi-beni-oldurmeyi-dusunuyorlar": 1798194175.6229725,
 "https://dogruhaber.com.tr/irakta-araca-iha-saldirisi-protestolar-basladi": 1797886256.0392919,
 "https://dogruhaber.com.tr/irakta-bir-petrol-tankerine-saldiri-duzenlendi": 1797934835.1377354,
 "https://dogruhaber.com.tr/iran-devrim-muhafizlari-yakinda-karmasik-bir-operasyonla-kusatmayi-kiracagiz": 1797868896.246684,
@@ -1934,6 +1948,7 @@
 "https://www.aa.com.tr/tr/analiz/savunmada-turkiye-modeli-kuresel-rekabette-yeni-guc/4166918": 1797927632.9457364,
 "https://www.aa.com.tr/tr/analiz/veto-siyasetinin-golgesinde-bm-nin-gelecek-arayisi-nasil-bir-lider-nasil-bir-orgut/4165761": 1797849256.0348988,
 "https://www.aa.com.tr/tr/analiz/yapay-gunes-uzak-bir-hayal-mi-yakin-bir-gelecek-mi/4166911": 1797927632.9457364,
+"https://www.aa.com.tr/tr/analiz/yapay-zekada-kuresel-rekabet-modelden-sisteme/4170806": 1798194175.6229725,
 "https://www.aa.com.tr/tr/analiz/zengezur-koridoru-jeopolitik-belirsizlikler-ve-ekonomik-etkiler/4165722": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/-yapay-zekanin-yayginlasmasi-yeni-kopya-yontemlerini-beraberinde-getirdi/4168149": 1798014652.8220947,
 "https://www.aa.com.tr/tr/bilim-teknoloji/abd-ordusunu-hedef-alan-iran-ihalarinda-nvidia-ciplerinin-kullanildigi-iddia-edildi/4168014": 1798008653.333086,
@@ -4615,7 +4630,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 69,
+"sayi": 70,
 "tarih": "2026-12-25"
 },
 "hatalar": {

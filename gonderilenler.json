@@ -1380,6 +1380,28 @@
 "yaral"
 ],
 1798223445.8605154
+],
+[
+[
+"bati",
+"filis",
+"gasbe",
+"israi",
+"saldi",
+"seria",
+"topra"
+],
+1798224052.7312858
+],
+[
+[
+"adres",
+"antal",
+"opera",
+"uyust",
+"zaman"
+],
+1798224052.7312858
 ]
 ],
 "gorulen": {
@@ -1442,6 +1464,7 @@
 "https://dogruhaber.com.tr/altyapi-calismasinda-toprak-kaymasi-2-isci-yaralandi": 1798110055.6166348,
 "https://dogruhaber.com.tr/anadolu-otoyolunda-serit-daraltilacak": 1798112434.2055151,
 "https://dogruhaber.com.tr/ankarada-ilac-kacakciligi-operasyonu": 1797918634.3278403,
+"https://dogruhaber.com.tr/antalyada-20-adrese-es-zamanli-uyusturucu-operasyonu": 1798224052.7312858,
 "https://dogruhaber.com.tr/arac-kiralamada-yeni-donem-1-ocakta-basliyor": 1798143299.6503205,
 "https://dogruhaber.com.tr/arac-sahipleri-dikkat-2027-yediemin-otopark-ucretleri-belli-oldu": 1798037436.89292,
 "https://dogruhaber.com.tr/arac-sahipleri-dikkat-bir-gun-bile-geciktirirseniz-22-bin-954-tl-odeyeceksiniz": 1798008041.54962,
@@ -1762,7 +1785,6 @@
 "https://dogruhaber.com.tr/rusyadan-ab-yaptirimlarina-net-karsilik": 1798216836.9469285,
 "https://dogruhaber.com.tr/rutte-biz-cok-daha-gucluyuz-ve-putin-bunu-biliyor": 1798023659.8423154,
 "https://dogruhaber.com.tr/samda-patlama-3-olu-7-yarali-var": 1798129247.2980719,
-"https://dogruhaber.com.tr/sanliurfada-operasyon-uzun-namlulu-silahlar-ele-gecirildi": 1797878433.9343202,
 "https://dogruhaber.com.tr/saraybosnada-restoran-yangini-3-kisi-hayatini-kaybetti": 1798212644.828395,
 "https://dogruhaber.com.tr/sarp-gumruk-kapisinda-gecislerin-hizlandirilmasi-icin-degerlendirme": 1798060234.4826565,
 "https://dogruhaber.com.tr/savasan-ulkelerdeki-fiyat-artisi-turkiyenin-gerisinde-kaldi-simsekten-enflasyon-savunmasi": 1798176587.280221,
@@ -1798,7 +1820,6 @@
 "https://dogruhaber.com.tr/tomruk-cektigi-sirada-kopan-celik-halatin-carptigi-orman-iscisi-oldu": 1797951662.098911,
 "https://dogruhaber.com.tr/traktor-surucusu-hes-kanalina-dustu-arama-calismasi-baslatildi": 1798088457.3064272,
 "https://dogruhaber.com.tr/tramvay-hattinda-seferler-gecikmeli-yapiliyor": 1797921651.944782,
-"https://dogruhaber.com.tr/trump-ile-eisenkot-gorusecek-masada-hangi-konular-var": 1797877849.591765,
 "https://dogruhaber.com.tr/trump-onumuzdeki-haftalarda-kubaya-askeri-harekat-planliyor": 1798186832.6099849,
 "https://dogruhaber.com.tr/trump-yonetimi-ulkeyi-terk-etmeleri-icin-sure-tanidi": 1798016456.714202,
 "https://dogruhaber.com.tr/trumptan-kuba-aciklamasi-ne-olacagini-gorecegiz": 1798172432.0750241,
@@ -1900,6 +1921,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/guney-korede-yapay-zekayla-kopya-vakalari-sinav-sisteminin-guvenilirligini-sorgulatiyor/4168157": 1798016456.714202,
 "https://www.aa.com.tr/tr/bilim-teknoloji/guvenlik-guclerine-2-kizilelma-daha-teslim-edildi/4167776": 1797966636.9154356,
 "https://www.aa.com.tr/tr/bilim-teknoloji/ifo-almanya-dijitallesmede-geride-kaliyor/4167262": 1797940859.5589273,
+"https://www.aa.com.tr/tr/bilim-teknoloji/ingilizlerin-yuzde-60i-akilli-gozluk-kullanimindan-rahatsiz-oluyor/4171325": 1798224052.7312858,
 "https://www.aa.com.tr/tr/bilim-teknoloji/israil-hollanda-merkezli-yapay-zeka-sirketi-nebius-ile-778-milyon-dolarlik-anlasma-imzaladi/4167523": 1797951662.098911,
 "https://www.aa.com.tr/tr/bilim-teknoloji/kaanin-seri-uretime-esas-ilk-prototipi-ilk-ucusunda-10-bin-feet-irtifaya-ve-230-knot-surate-ulasti/4170348": 1798136432.672924,
 "https://www.aa.com.tr/tr/bilim-teknoloji/kaanin-yeni-ucusundaki-ozel-anlar-videoya-yansidi/4171309": 1798222837.8399992,
@@ -2041,6 +2063,7 @@
 "https://www.aa.com.tr/tr/dunya/f-35-alimi-abd-ile-belcika-arasinda-egemenlik-tartismasina-yol-acti/4167216": 1797938434.4548833,
 "https://www.aa.com.tr/tr/dunya/fetih-merkez-komitesi-genel-sekreteri-eisenkotun-netanyahu-politikalariyla-sinav-verdigini-soyledi-/4170788": 1798190435.9724176,
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-duzenledikleri-saldirilarla-4-filistinliyi-yaraladi/4167220": 1797939046.9772284,
+"https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-filistinlilere-saldirdi/4171323": 1798224052.7312858,
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-el-halilde-ciftcilere-ve-evlere-saldirdi-/4169161": 1798056054.3837926,
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-nablusta-5-araci-atese-verdi/4170741": 1798188036.6156168,
 "https://www.aa.com.tr/tr/dunya/filistinden-israili-savunan-arjantin-devlet-baskani-mileiye-tepki/4171316": 1798223445.8605154,
@@ -2162,7 +2185,6 @@
 "https://www.aa.com.tr/tr/dunya/japonyada-yaklasik-300-bin-kisinin-bilgilerinin-sizdirilmis-olabilecegi-belirtildi/4170732": 1798187444.2272387,
 "https://www.aa.com.tr/tr/dunya/kanadada-halka-72-saatlik-temel-ihtiyaclar-icin-ellerinde-nakit-para-bulundurmalari-cagrisi/4167348": 1797947436.773767,
 "https://www.aa.com.tr/tr/dunya/katar-lng-tankerinin-basra-korfezinde-vuruldugunu-acikladi/4167815": 1797971448.7869852,
-"https://www.aa.com.tr/tr/dunya/ketaib-hizbullah-irak-basbakani-zeydi-ile-arabuluculuk-surecine-gerek-kalmadi/4166450": 1797878433.9343202,
 "https://www.aa.com.tr/tr/dunya/kirgizistan-da-cumhurbaskanligi-secimi-kampanya-sureci-basladi/4168108": 1798013433.4054615,
 "https://www.aa.com.tr/tr/dunya/kktcde-63-yil-once-kanli-noel-katliaminda-sehit-olanlar-anildi/4167137": 1797937830.8939507,
 "https://www.aa.com.tr/tr/dunya/kudus-valiligi-israil-askerlerinin-baygin-haldeki-filistinli-kadinla-selfie-cekmesi-insanlik-disidir-/4170852": 1798194052.015479,
@@ -2823,7 +2845,6 @@
 "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes": 1797889834.223738,
 "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal": 1797897662.434178,
 "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted": 1797885553.869869,
-"https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails": 1797878433.9343202,
 "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal": 1797890452.868014,
 "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action": 1797884433.8643003,
 "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya": 1797897662.434178,
@@ -3313,7 +3334,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-builds-legal-case-against-us-and-israel-over-attacks-civilians": 1798111231.7148974,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-likely-behind-ship-attacks-iraq-maritime-experts": 1797968452.8104532,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-president-strongly-rejects-french-cyberattack-accusations": 1798135255.9536796,
-"https://www.middleeasteye.net/live-blog/live-blog-update/iran-purse-uae-un-security-council-over-role-us-war": 1797877849.591765,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-attack-killed-iranians-iraq-will-not-go-unanswered": 1797956788.2660012,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-has-shot-down-60-us-reaper-drones": 1798106454.1274478,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-threatens-turn-us-ai-infrastructure-ashes-if-war-resumes": 1798204835.4391594,
@@ -3673,7 +3693,6 @@
 "https://www.milatgazetesi.com/msbden-sarikamis-mesaji-unutmadik-unutmayacagiz": 1797936653.9767356,
 "https://www.milatgazetesi.com/muradiyede7-konteyner-kent-kurulacak": 1798042234.737374,
 "https://www.milatgazetesi.com/netanyahudan-erdogan-itirafi": 1798144831.8712046,
-"https://www.milatgazetesi.com/netanyahunun-iran-iddialarina-eisenkottan-yanit": 1797877849.591765,
 "https://www.milatgazetesi.com/ogretmenlik-meslegi-kariyer-basamaklari-kilavuzu-yayimlandi": 1798029047.4824483,
 "https://www.milatgazetesi.com/olcu-aletlerinin-2027-yili-muayene-ve-damgalama-bedelleri-belirlendi": 1798093849.4315624,
 "https://www.milatgazetesi.com/ozgur-ozel-ve-3-milletvekiline-ait-dokunulmazlik-dosyalari-mecliste": 1797952236.2741535,
@@ -4311,7 +4330,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 136,
+"sayi": 138,
 "tarih": "2026-12-25"
 },
 "hatalar": {

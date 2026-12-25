@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"amedi",
-"bolge",
-"cumhu",
-"diplo",
-"irak",
-"katar",
-"konul",
-"koord",
-"onemi",
-"vurgu"
-],
-1798105234.8040485
-],
-[
-[
 "acikl",
 "ardin",
 "asgar",
@@ -1454,6 +1439,20 @@
 "tipki"
 ],
 1798191043.9716797
+],
+[
+[
+"engel",
+"etiyo",
+"giris",
+"hdk",
+"nin",
+"ordus",
+"sinir",
+"sizma",
+"sudan"
+],
+1798192235.7523687
 ]
 ],
 "gorulen": {
@@ -1870,6 +1869,7 @@
 "https://dogruhaber.com.tr/sozde-bakan-liberman-netanyahunun-irana-saldiri-icin-yasa-disi-emir-verdigini-soyledi": 1797913847.1730719,
 "https://dogruhaber.com.tr/su-urunleri-denetimlerinde-15-milyon-lira-ceza": 1798171850.6381402,
 "https://dogruhaber.com.tr/suc-orgutune-yonelik-operasyon-6-supheli-yakalandi": 1798006834.8652053,
+"https://dogruhaber.com.tr/sudan-ordusu-hdknin-etiyopya-sinirindan-sizma-girisimini-engelledik": 1798192235.7523687,
 "https://dogruhaber.com.tr/sudanda-altin-madeninde-cokme": 1797881446.6856976,
 "https://dogruhaber.com.tr/sular-yukseliyor-alarm-buyuyor-paraguayda-iklim-felaketi-ilan-edildi": 1798088457.3064272,
 "https://dogruhaber.com.tr/super-ligden-6-kulup-pfdkye-sevk-edildi-2": 1797962454.9559941,
@@ -2023,6 +2023,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/teknolojik-urun-belgesi-sahibi-ar-ge-urunu-sayisi-600u-asti/4170694": 1798188631.3137953,
 "https://www.aa.com.tr/tr/bilim-teknoloji/tiktok-turkiye-etkisi-ekonomik-ve-sosyal-etki-raporu-yayimlandi/4167130": 1797936032.156891,
 "https://www.aa.com.tr/tr/bilim-teknoloji/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalayacagini-belirtti/4170565": 1798180834.8144178,
+"https://www.aa.com.tr/tr/bilim-teknoloji/turk-savunma-sanayisi-2026da-yeni-basarilara-imza-atti/4170701": 1798192235.7523687,
 "https://www.aa.com.tr/tr/bilim-teknoloji/turk-savunma-sanayisinin-teknoloji-birikimi-hayat-kurtaran-urunlere-donusuyor/4168138": 1798015231.838123,
 "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyenin-ilk-bilgisayari-ibm-650-samsunda-sergileniyor/4170027": 1798117259.029678,
 "https://www.aa.com.tr/tr/bilim-teknoloji/uzmanlar-yapay-zekanin-yayginlasmasiyla-sinav-sistemlerinde-reform-oneriyor/4168168": 1798014652.8220947,
@@ -2685,6 +2686,7 @@
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-mutalaa-hazirlandi/4166511": 1797885553.869869,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasindaki-mutalaada-kiptasa-iliskin-eylemler-anlatildi/4168671": 1798030859.6236987,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-chp-istanbul-il-baskanligi-binasinin-musaderesi-istendi/4168888": 1798038633.785737,
+"https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-orgutun-bogazici-imar-mudurlugundeki-yapilanmasi-anlatildi/4170821": 1798192235.7523687,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-orgutun-ibb-doneminde-genisletildigi-degerlendirmesi/4166884": 1797927055.594863,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-orgutun-sisli-belediyesindeki-yapilanmasi-anlatildi/4170032": 1798117835.1651382,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-oteldeki-toplantilarda-jammer-kullanimi-anlatildi/4167468": 1797949234.6385026,
@@ -2890,6 +2892,7 @@
 "https://www.aa.com.tr/tr/spor/nbade-quickleynin-40-sayisi-raptorsa-wizards-karsisinda-galibiyet-getirmedi/4168061": 1798011650.5234988,
 "https://www.aa.com.tr/tr/spor/nesibe-aydin-okullari-fenerbahce-tarfin-mucadelelerine-hazir/4167444": 1797947436.773767,
 "https://www.aa.com.tr/tr/spor/neymar-santos-ile-sozlesmesini-2027-sonuna-kadar-uzatti/4166802": 1797924667.3254128,
+"https://www.aa.com.tr/tr/spor/pfdkden-4-super-lig-kulubune-para-cezasi/4170824": 1798192235.7523687,
 "https://www.aa.com.tr/tr/spor/senegalde-koy-meydanlarindan-profesyonel-arenalara-uzanan-gures-tutkusu/4167138": 1797936653.9767356,
 "https://www.aa.com.tr/tr/spor/sivasspor-kupada-samsunsporu-konuk-edecek-/4166787": 1797924032.8867896,
 "https://www.aa.com.tr/tr/spor/sporda-2026-boyle-gecti/4166889": 1797930060.2870712,
@@ -3917,6 +3920,7 @@
 "https://www.milatgazetesi.com/kozmetik-urunlerde-her-derde-deva-tanitimina-izin-yok": 1797849256.0348988,
 "https://www.milatgazetesi.com/kurtulmus-bazi-dijital-platformlar-turkiye-icin-milli-guvenlik-sorunu": 1798125044.2401009,
 "https://www.milatgazetesi.com/maaslara-zam-gelmeden-eridi": 1797946250.485013,
+"https://www.milatgazetesi.com/mali-suclarla-mucadelede-8-ilde-operasyon-55-tutuklama": 1798192235.7523687,
 "https://www.milatgazetesi.com/mebin-yapay-zeka-uygulamalari-oecd-platformunda-ornek-gosterildi": 1797849256.0348988,
 "https://www.milatgazetesi.com/memur-zam-ve-tazminatlarinda-mevcut-duzenleme-surecek": 1798094437.838394,
 "https://www.milatgazetesi.com/merkez-bankasi-rezervleri-belli-oldu-23": 1798113671.4279258,
@@ -3947,6 +3951,7 @@
 "https://www.milatgazetesi.com/rusya-ile-ukrayna-arasinda-ateskes-basladi-1": 1798063254.7310038,
 "https://www.milatgazetesi.com/rusyanin-kirmizi-bultenle-aradigi-3-kisi-yakalandi": 1798117259.029678,
 "https://www.milatgazetesi.com/selahaddin-ussaki-fatihte-anilacak": 1798117259.029678,
+"https://www.milatgazetesi.com/seyh-hamdullahin-hattiyla-hazirlanan-eserin-tipkibasimi-erdogana-takdim-edildi": 1798192235.7523687,
 "https://www.milatgazetesi.com/sgk-66-ilaci-daha-geri-odeme-listesine-ekledi": 1798185657.8380466,
 "https://www.milatgazetesi.com/siber-saldiri-sonrasi-cekyada-kritik-gorevden-alma": 1797917443.3017192,
 "https://www.milatgazetesi.com/siber-suclulara-15-ilde-darbe-196-supheli-tutuklandi": 1797849256.0348988,
@@ -4300,6 +4305,7 @@
 "https://www.trthaber.com/haber/ekonomi/2027-yili-taniklik-ucret-tarifesi-belli-oldu-967546.html": 1797974083.924244,
 "https://www.trthaber.com/haber/ekonomi/aile-ve-genclik-fonu-ile-bu-ay-1-milyar-42-milyon-lira-odeme-yapildi-967306.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/ajet-4-ucagi-daha-filosuna-katti-967439.html": 1797925833.7126124,
+"https://www.trthaber.com/haber/ekonomi/akkuyunun-2nci-unitesinde-tasima-portalinin-yatay-kirisleri-monte-edildi-967869.html": 1798192235.7523687,
 "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967352.html": 1797863037.5988955,
 "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967664.html": 1798038058.1001058,
 "https://www.trthaber.com/haber/ekonomi/altin-gune-artisla-basladi-967843.html": 1798181434.6260097,
@@ -4451,6 +4457,7 @@
 "https://www.trthaber.com/haber/gundem/imamoglu-davasi-mutalaasinda-para-kulelerine-iliskin-sahte-bagis-makbuzlarinin-temin-edildigi-belirtildi-967498.html": 1797946250.485013,
 "https://www.trthaber.com/haber/gundem/imamoglu-davasinin-mutalaasinda-istanbul-senin-ve-ibb-hanem-uygulamalariyla-secmenin-profillendigi-belirtildi-967483.html": 1797940235.0637443,
 "https://www.trthaber.com/haber/gundem/imamoglu-davasinin-mutalaasinda-orgut-yoneticilerine-iliskin-degerlendirmeler-yer-aldi-967420.html": 1797922234.8024251,
+"https://www.trthaber.com/haber/gundem/imamoglu-davasinin-mutalaasinda-orgutun-bogazici-imar-mudurlugundeki-yapilanmasi-anlatildi-967870.html": 1798192235.7523687,
 "https://www.trthaber.com/haber/gundem/imamoglu-davasinin-mutalaasinda-orgutun-ibb-doneminde-genisletildigi-degerlendirmesi-967443.html": 1797927632.9457364,
 "https://www.trthaber.com/haber/gundem/imamoglu-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-hakim-karsisina-cikacak-967737.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/gundem/kalkinma-yolunda-tarihi-imza-967733.html": 1798097446.5590692,
@@ -4629,7 +4636,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 62,
+"sayi": 63,
 "tarih": "2026-12-25"
 },
 "hatalar": {

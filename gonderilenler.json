@@ -1658,6 +1658,18 @@
 "yardi"
 ],
 1798170035.04245
+],
+[
+[
+"deki",
+"gazze",
+"olum",
+"servi",
+"umut",
+"yasam",
+"yenid"
+],
+1798170635.379745
 ]
 ],
 "gorulen": {
@@ -3182,6 +3194,7 @@
 "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages": 1798135255.9536796,
 "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army": 1798167656.1420553,
 "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel": 1798169445.70846,
+"https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households": 1798170635.379745,
 "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure": 1798162245.468726,
 "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation": 1798159249.262425,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
@@ -4148,6 +4161,7 @@
 "https://www.trthaber.com/haber/dunya/gazzede-soguktan-olenlerin-sayisi-21e-yukseldi-967606.html": 1798014652.8220947,
 "https://www.trthaber.com/haber/dunya/gazzede-yogun-sel-ve-firtinalar-arasinda-menenjit-vakalari-dort-kat-artti-967572.html": 1798000246.5788875,
 "https://www.trthaber.com/haber/dunya/gazzede-yuz-binlerce-filistinli-yeni-yila-bir-kez-daha-enkaz-uzerinde-giriyor-967752.html": 1798101633.6943614,
+"https://www.trthaber.com/haber/dunya/gazzedeki-yenidogan-servisinde-yasam-olum-ve-umut-967829.html": 1798170635.379745,
 "https://www.trthaber.com/haber/dunya/googlei-sarsan-ikinci-istifa-yapay-zeka-cok-hizli-ilerliyor-967279.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/gronland-abd-tarafindan-alikonulmasi-ihtimaline-karsi-plan-yapiyor-967407.html": 1797916835.9430797,
 "https://www.trthaber.com/haber/dunya/gronland-basbakani-abd-tarafindan-kacirilma-ihtimaline-karsi-hazirlik-yapmis-967396.html": 1797912634.959313,
@@ -4609,7 +4623,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 24,
+"sayi": 25,
 "tarih": "2026-12-25"
 },
 "hatalar": {

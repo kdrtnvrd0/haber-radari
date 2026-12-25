@@ -2,36 +2,6 @@
 "basliklar": [
 [
 [
-"acikl",
-"ardin",
-"asgar",
-"bakan",
-"denet",
-"ekipl",
-"surdu",
-"ticar",
-"ucret"
-],
-1798105855.6281538
-],
-[
-[
-"aldi",
-"askin",
-"barin",
-"cuzda",
-"dijit",
-"dolar",
-"israi",
-"karar",
-"koyma",
-"milyo",
-"varli"
-],
-1798105855.6281538
-],
-[
-[
 "abd",
 "cagri",
 "eisen",
@@ -2303,6 +2273,7 @@
 "https://www.aa.com.tr/tr/dunya/netanyahu-irana-yonelik-saldiri-onerisinin-eisenkot-tarafindan-reddedildigini-one-surdu/4167638": 1797958234.0433946,
 "https://www.aa.com.tr/tr/dunya/nvidia-ceosu-huang-calisanlarinin-guvenini-yeniden-kazanmak-icin-calisacagini-belirtti-/4166675": 1797907235.3573947,
 "https://www.aa.com.tr/tr/dunya/nyt-nepal-hukumeti-sel-felaketinin-ardindan-dis-yardim-alma-konusunda-gecikti/4165790": 1797855254.6407743,
+"https://www.aa.com.tr/tr/dunya/okyanuslar-isindikca-balik-tuketimiyle-alinacak-omega-3-miktari-azalabilir/4170730": 1798192856.6677048,
 "https://www.aa.com.tr/tr/dunya/orta-doguda-2026-yili-savas-diplomatik-kirilmalar-ve-derinlesen-insani-krizlerle-gecti/4169511": 1798101047.588521,
 "https://www.aa.com.tr/tr/dunya/ortak-listenin-liderlerinden-tiybi-israil-meclisi-saglik-komisyonu-baskani-olarak-atandi/4169181": 1798057234.8387845,
 "https://www.aa.com.tr/tr/dunya/pakistan-basbakani-serif-nukleer-guc-olmalarinin-en-onemli-basarilarindan-biri-oldugunu-soyledi/4167147": 1797937260.6811373,
@@ -2944,6 +2915,7 @@
 "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone": 1797942649.503498,
 "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right": 1798006834.8652053,
 "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq": 1798121444.1368122,
+"https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children": 1798192856.6677048,
 "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china": 1797936653.9767356,
 "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza": 1797869451.4949608,
 "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty": 1797859660.1964889,
@@ -3105,6 +3077,7 @@
 "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel": 1798169445.70846,
 "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households": 1798170635.379745,
 "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country": 1798182052.300416,
+"https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza": 1798192856.6677048,
 "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn": 1798185657.8380466,
 "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war": 1798177847.4253113,
 "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure": 1798162245.468726,
@@ -3683,6 +3656,7 @@
 "https://www.middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report": 1798139435.306264,
 "https://www.middleeasteye.net/news/waiting-death-lebanese-villagers-left-behind-un-peacekeepers-withdraw": 1797943843.2980654,
 "https://www.middleeasteye.net/news/why-university-toronto-reject-report-discrimination-muslims-palestinians": 1797970756.9610755,
+"https://www.middleeasteye.net/opinion/egypt-sisi-2030-vice-president-military-transition-economy": 1798192856.6677048,
 "https://www.middleeasteye.net/opinion/eu-rewards-israel-changing-tone-while-wars-rage": 1797943843.2980654,
 "https://www.middleeasteye.net/opinion/how-mainstream-politics-propelled-milwaukee-mosque-attack": 1797855254.6407743,
 "https://www.middleeasteye.net/opinion/israel-elections-netanyahu-bloc-votes-palestinian-citizens-eisenkot-genocide": 1797868896.246684,
@@ -3719,6 +3693,7 @@
 "https://www.milatgazetesi.com/ak-partiden-kilicdarogluna-sert-tepki": 1798126849.360629,
 "https://www.milatgazetesi.com/ak-partiden-kilicdarogluna-sert-tepki-1": 1798126849.360629,
 "https://www.milatgazetesi.com/akifin-izinde-uluslararasi-kultur-projesi-istanbulda-basladi": 1797870032.6833937,
+"https://www.milatgazetesi.com/akkuyu-ngsde-2nci-unitede-kritik-asama-tamamlandi": 1798192856.6677048,
 "https://www.milatgazetesi.com/akkuyu-ngsde-ilk-unite-icin-geri-sayim-fiziksel-baslatma-asamasina-geciliyor": 1798115456.871501,
 "https://www.milatgazetesi.com/akturkoglundan-gazzeli-yetim-cocuklara-ziyaret": 1798044636.0720787,
 "https://www.milatgazetesi.com/alihan-kuris-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari": 1797917171.5093467,
@@ -4426,6 +4401,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-kultur-sanat-buyuk-odulleri-sahiplerini-buldu-967541.html": 1797972634.8333337,
 "https://www.trthaber.com/haber/gundem/deprem-bolgesine-10-milyon-liralik-kaynak-967338.html": 1797855254.6407743,
 "https://www.trthaber.com/haber/gundem/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak-967665.html": 1798039496.0536957,
+"https://www.trthaber.com/haber/gundem/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-putin-ile-gorustu-967872.html": 1798192856.6677048,
 "https://www.trthaber.com/haber/gundem/ege-denizinde-deprem-izmirde-de-hissedildi-967578.html": 1798002637.499763,
 "https://www.trthaber.com/haber/gundem/ekrem-imamoglu-ile-3-sanigin-yargilandigi-casusluk-davasi-967674.html": 1798047634.647001,
 "https://www.trthaber.com/haber/gundem/erdogan-turkiyeyi-dislamaya-calisan-hicbir-girisimin-basarili-olma-sansi-yoktur-967632.html": 1798028188.5322776,
@@ -4504,6 +4480,7 @@
 "https://www.trthaber.com/haber/savunma/envanterdeki-kizilelma-sayisi-5e-ulasti-967528.html": 1797966636.9154356,
 "https://www.trthaber.com/haber/savunma/gok-vatanda-milli-gurur-kaan-1-ilk-ucusunu-basariyla-gerceklestirdi-967787.html": 1798122665.4121287,
 "https://www.trthaber.com/haber/savunma/milgem-firkateynlerinin-kalbi-ve-beyni-havelsana-emanet-967732.html": 1798096832.27152,
+"https://www.trthaber.com/haber/savunma/milli-gemiler-milli-teknolojilerle-donatiliyor-967871.html": 1798192856.6677048,
 "https://www.trthaber.com/haber/savunma/savunma-sanayii-baskani-gorgun-kaan-15-dakika-suren-ucusunda-10-bin-feet-irtifaya-ulasti-967801.html": 1798135834.559025,
 "https://www.trthaber.com/haber/savunma/slovakya-turkiyeden-40-hava-savunma-sistemi-almayi-planliyor-967380.html": 1797886860.4432766,
 "https://www.trthaber.com/haber/savunma/ssb-adina-12-alanda-yurt-disi-yuksek-lisans-bursu-verilecek-967320.html": 1797849256.0348988,
@@ -4636,7 +4613,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 63,
+"sayi": 66,
 "tarih": "2026-12-25"
 },
 "hatalar": {

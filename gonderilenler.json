@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"canli",
-"hamas",
-"israi",
-"kalka",
-"kendi",
-"masal",
-"nasil",
-"sucun",
-"yuklu"
-],
-1798104223.098619
-],
-[
-[
 "basla",
 "binan",
 "coken",
@@ -1420,6 +1406,66 @@
 "yerle"
 ],
 1798190435.9724176
+],
+[
+[
+"atesk",
+"guney",
+"hava",
+"israi",
+"lubna",
+"ordus",
+"ragme",
+"saldi",
+"surdu",
+"yonel"
+],
+1798191043.9716797
+],
+[
+[
+"avn",
+"cozum",
+"cumhu",
+"dan",
+"diyal",
+"hizbu",
+"kosul",
+"krizi",
+"lubna",
+"mesaj",
+"yasan"
+],
+1798191043.9716797
+],
+[
+[
+"asker",
+"duzen",
+"esir",
+"gazze",
+"hava",
+"israi",
+"itira",
+"oldur",
+"ordus",
+"saldi"
+],
+1798191043.9716797
+],
+[
+[
+"edild",
+"erdog",
+"eseri",
+"hamdu",
+"hatti",
+"hazir",
+"seyh",
+"takdi",
+"tipki"
+],
+1798191043.9716797
 ]
 ],
 "gorulen": {
@@ -1959,6 +2005,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/cumhurbaskanligi-savunma-sanayii-baskani-haluk-gorgunden-kizilelma-paylasimi/4167804": 1797969654.346316,
 "https://www.aa.com.tr/tr/bilim-teknoloji/dosya-yapay-zeka-caginda-sinav-guvenligi/4168189": 1798016456.714202,
 "https://www.aa.com.tr/tr/bilim-teknoloji/financial-times-anthropic-2027de-kendi-kendini-gelistiren-bir-yapay-zekanin-ortaya-cikmasini-bekliyor/4167811": 1797970756.9610755,
+"https://www.aa.com.tr/tr/bilim-teknoloji/fransada-trafik-cezasi-odeme-sistemi-siber-saldiri-suphesiyle-devre-disi-birakildi/4170808": 1798191043.9716797,
 "https://www.aa.com.tr/tr/bilim-teknoloji/goksur-gece-dikey-atis-testini-basariyla-tamamladi/4166706": 1797919255.9412968,
 "https://www.aa.com.tr/tr/bilim-teknoloji/guney-korede-yapay-zekayla-kopya-vakalari-sinav-sisteminin-guvenilirligini-sorgulatiyor/4168157": 1798016456.714202,
 "https://www.aa.com.tr/tr/bilim-teknoloji/guvenlik-guclerine-2-kizilelma-daha-teslim-edildi/4167776": 1797966636.9154356,
@@ -2209,7 +2256,9 @@
 "https://www.aa.com.tr/tr/dunya/israil-lubnanin-guneyinde-bint-cubeyli-bombaladi-nebatiyede-2-evi-ihalarla-hedef-aldi/4167882": 1797976233.4189014,
 "https://www.aa.com.tr/tr/dunya/israil-maliye-bakani-bati-seriadaki-yasa-disi-yerlesimlerin-guvenligi-icin-30-milyon-dolar-odenegi-onayladi/4168959": 1798042234.737374,
 "https://www.aa.com.tr/tr/dunya/israil-meclis-komitesi-baskani-netanyahunun-eisenkot-irana-saldiri-emrini-iptal-etti-iddiasini-yalanladi/4167017": 1797933674.4303546,
+"https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu/4170795": 1798191043.9716797,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-bati-seriada-filistinli-ailenin-evini-yikarak-15-kisiyi-evsiz-birakti/4169771": 1798107633.2589145,
+"https://www.aa.com.tr/tr/dunya/israil-ordusu-gazzeye-duzenledigi-hava-saldirilarinda-esir-askerini-oldurdugunu-itiraf-etti/4170791": 1798191043.9716797,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-kuneytra-ilinde-tarlalarini-suren-5-ciftciyi-alikoydu/4168820": 1798035035.5367525,
 "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzede-bir-eve-duzenledigi-saldirida-filistinli-bir-cift-hayatini-kaybetti/4169294": 1798087233.1569152,
 "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzenin-merkezine-duzenledigi-saldirilarda-3-kisi-hayatini-kaybetti/4168041": 1798010435.3184056,
@@ -2252,6 +2301,7 @@
 "https://www.aa.com.tr/tr/dunya/lavrov-orta-dogu-ve-kuzey-afrikada-catismalarin-ancak-diplomasiyle-cozulecegini-belirtti/4168466": 1798030235.8241649,
 "https://www.aa.com.tr/tr/dunya/lubnan-basbakani-selamdan-hizbullah-destekcilerinin-protestolarina-fitne-uyarisi/4168358": 1798020632.0114346,
 "https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskani-avn-hizbullaha-iliskin-karardan-geri-adim-atmayacaklarini-belirtti/4167319": 1797946703.2497122,
+"https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskani-avndan-hizbullahla-yasanan-krizin-cozumu-icin-kosulsuz-diyalog-mesaji/4170794": 1798191043.9716797,
 "https://www.aa.com.tr/tr/dunya/lubnanda-2026da-israilin-saldirilari-ve-isgali-ile-hizbullah-destekcilerinin-gosterileri-one-cikti/4169557": 1798102234.8315496,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatarak-gosterilerini-surdurdu/4166672": 1797903048.2107317,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-gosterilerin-23-gununde-ulkenin-farkli-bolgelerinde-yollari-trafige-kapatti/4167968": 1798008653.333086,
@@ -2667,6 +2717,7 @@
 "https://www.aa.com.tr/tr/gundem/karsta-sarikamis-sehitleri-icin-sifirin-altinda-13-derecede-temsili-nobet-tutuldu/4167691": 1797964847.6966224,
 "https://www.aa.com.tr/tr/gundem/kayak-merkezlerinde-en-fazla-kar-kalinligi-165-santimetreyle-palandokende-olculdu/4167046": 1797931249.7324204,
 "https://www.aa.com.tr/tr/gundem/kirli-hava-ozellikle-cocuklar-ve-yaslilar-icin-tehdit-olusturuyor/4167203": 1797938434.4548833,
+"https://www.aa.com.tr/tr/gundem/kisin-bagisikligi-guclendirmek-icin-yesillik-ve-meyve-tuketilmesi-onerisi/4170792": 1798191043.9716797,
 "https://www.aa.com.tr/tr/gundem/kisisel-verileri-panel-sistemiyle-hukuka-aykiri-ele-gecirdigi-belirlenen-20-zanli-yakalandi/4166712": 1797920432.790096,
 "https://www.aa.com.tr/tr/gundem/kizilirmak-deltasi-kus-cennetinde-saz-horozlarinin-sayisi-artiyor/4166925": 1797935017.3534849,
 "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu-/4166588": 1797888022.2058766,
@@ -2740,6 +2791,7 @@
 "https://www.aa.com.tr/tr/gundem/vandaki-depremlerin-ardindan-uzmanlardan-yapi-stoku-uyarisi/4168147": 1798014652.8220947,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremlerin-ardindan-hasar-tespit-calismalari-suruyor/4168794": 1798036246.062133,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak/4168944": 1798041035.1884303,
+"https://www.aa.com.tr/tr/gundem/yagislar-ve-altyapi-calismalariyla-sivas-4-eylul-barajinin-doluluk-orani-bir-yilda-13-kat-artti/4170727": 1798191043.9716797,
 "https://www.aa.com.tr/tr/gundem/yardim-malzemeleri-tasiyan-iyilik-treninin-26ncisi-afganistana-hareket-etti/4167531": 1797953460.455079,
 "https://www.aa.com.tr/tr/gundem/yargitay-karar-arama-portali-yenilendi/4168032": 1798009833.514458,
 "https://www.aa.com.tr/tr/gundem/yeni-sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzuruma-ulasti/4167474": 1797949234.6385026,
@@ -2876,6 +2928,7 @@
 "https://www.aa.com.tr/tr/spor/trendyol-super-ligde-gorunum/4166497": 1797882657.1961024,
 "https://www.aa.com.tr/tr/spor/turk-badmintonu-2026da-ilklere-imza-atti/4170687": 1798186832.6099849,
 "https://www.aa.com.tr/tr/spor/turk-kuluplerinin-fiba-organizasyonlarindaki-rakipleri-belli-oldu/4169460": 1798099254.461388,
+"https://www.aa.com.tr/tr/spor/turk-satranci-yeni-antrenoru-ramesh-ile-buyuk-hamle-yapacak/4170786": 1798191043.9716797,
 "https://www.aa.com.tr/tr/spor/turk-tenisinde-2026-memnuniyeti/4168136": 1798016456.714202,
 "https://www.aa.com.tr/tr/spor/turkiye-gures-sampiyonasi-ankarada-basladi/4166411": 1797874249.8951633,
 "https://www.aa.com.tr/tr/spor/turkiye-yagli-gures-ligi-2026-sezonu-odul-toreni-gerceklestirildi/4167710": 1797962454.9559941,
@@ -4086,6 +4139,7 @@
 "https://www.trthaber.com/haber/dunya/fransada-grip-covid-19-ve-bronsiolit-salgini-nedeniyle-hastanelere-basvurular-artti-967650.html": 1798032648.0390012,
 "https://www.trthaber.com/haber/dunya/fransada-on-binlerce-gazetecinin-verilerinin-calindigi-siber-saldiriyla-ilgili-bir-supheli-yakalandi-967753.html": 1798101633.6943614,
 "https://www.trthaber.com/haber/dunya/fransada-siber-saldiri-nedeniyle-on-binlerce-gazetecinin-verileri-sizdirildi-967457.html": 1797930060.2870712,
+"https://www.trthaber.com/haber/dunya/fransada-trafik-cezasi-odeme-sistemi-siber-saldiri-suphesiyle-devre-disi-birakildi-967866.html": 1798191043.9716797,
 "https://www.trthaber.com/haber/dunya/gazzede-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti-967343.html": 1797859660.1964889,
 "https://www.trthaber.com/haber/dunya/gazzede-bu-yil-4-bebek-asiri-soguk-nedeniyle-hayatini-kaybetti-967270.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/dunya/gazzede-soguktan-olenlerin-sayisi-21e-yukseldi-967606.html": 1798014652.8220947,
@@ -4122,6 +4176,7 @@
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi-967802.html": 1798137634.6471126,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi-967436.html": 1797925232.9645345,
 "https://www.trthaber.com/haber/dunya/irandan-suikastlarin-intikami-alinacak-mesaji-967430.html": 1797924667.3254128,
+"https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu-967867.html": 1798191043.9716797,
 "https://www.trthaber.com/haber/dunya/ispanya-israilin-katilimi-nedeniyle-2027-eurovision-sarki-yarismasina-katilmayacak-967705.html": 1798085435.2270586,
 "https://www.trthaber.com/haber/dunya/ispanyada-helikopter-dustu-3-kisi-oldu-967651.html": 1798032648.0390012,
 "https://www.trthaber.com/haber/dunya/israil-baglantili-dinleme-skandalinda-yunanistan-basbakani-micotakisin-yegenine-gozalti-karari-967673.html": 1798047634.647001,
@@ -4413,6 +4468,7 @@
 "https://www.trthaber.com/haber/gundem/msb-rum-teror-orgutu-eokanin-katlettigi-kibris-turklerini-andi-967307.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/gundem/mulki-idare-amirleri-atamasi-yapildi-967816.html": 1798157362.4714735,
 "https://www.trthaber.com/haber/gundem/ozgur-ozel-ve-3-milletvekiline-ait-dokunulmazlik-dosyalari-mecliste-967508.html": 1797949234.6385026,
+"https://www.trthaber.com/haber/gundem/seyh-hamdullahin-hattiyla-hazirlanan-eserin-tipkibasimi-erdogana-takdim-edildi-967865.html": 1798191043.9716797,
 "https://www.trthaber.com/haber/gundem/siddet-magduru-kadinlara-turizmde-istihdam-destegi-967772.html": 1798116634.4556167,
 "https://www.trthaber.com/haber/gundem/ssb-kaan-1in-yeni-goruntulerini-paylasti-967858.html": 1798188036.6156168,
 "https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html": 1797975649.6022286,
@@ -4581,7 +4637,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 58,
+"sayi": 62,
 "tarih": "2026-12-25"
 },
 "hatalar": {

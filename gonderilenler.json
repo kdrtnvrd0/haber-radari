@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"aldi",
-"calis",
-"etmek",
-"finan",
-"gozal",
-"hamas",
-"ispan",
-"stk",
-"sucla"
-],
-1798150435.1456976
-],
-[
-[
 "baris",
 "beytu",
 "golge",
@@ -3069,6 +3055,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce": 1798180027.7423043,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake": 1798189840.1993926,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226": 1798233034.0941808,
+"https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan": 1798237232.053921,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains": 1798172432.0750241,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites": 1798210875.5614877,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area": 1798173068.6978176,
@@ -4275,7 +4262,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 2,
+"sayi": 3,
 "tarih": "2026-12-26"
 },
 "hatalar": {

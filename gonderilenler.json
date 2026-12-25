@@ -1353,6 +1353,21 @@
 "verdi"
 ],
 1798239663.393673
+],
+[
+[
+"arasi",
+"ardin",
+"cevre",
+"cikti",
+"hukum",
+"lubna",
+"noel",
+"olayl",
+"saray",
+"yenid"
+],
+1798242035.330508
 ]
 ],
 "gorulen": {
@@ -2149,6 +2164,7 @@
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-gosterilerin-23-gununde-ulkenin-farkli-bolgelerinde-yollari-trafige-kapatti/4167968": 1798008653.333086,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-gosterileri-turizm-sektorunu-olumsuz-etkiledi/4166671": 1797902435.1841745,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hukumet-sarayi-cevresinde-hizbullah-destekcileri-ile-guvenlik-gucleri-arasinda-olaylar-cikti/4167870": 1797978036.714383,
+"https://www.aa.com.tr/tr/dunya/lubnanda-noel-arasinin-ardindan-hukumet-sarayi-cevresinde-yeniden-olaylar-cikti/4171460": 1798242035.330508,
 "https://www.aa.com.tr/tr/dunya/lubnanli-uzmanlara-gore-hizbullah-yanlisi-protestolar-ulkede-acmaza-ve-siyasi-mucadeleye-donustu/4168154": 1798014652.8220947,
 "https://www.aa.com.tr/tr/dunya/macrondan-trump-eisenkot-gorusmesi-oncesi-iran-ile-savasin-degil-barisin-cozum-olacagi-mesaji/4167375": 1797946250.485013,
 "https://www.aa.com.tr/tr/dunya/malezyada-koalisyon-ortaginin-cekildigi-enver-ibrahim-hukumeti-5-yillik-gorev-suresini-tamamlayacak/4167135": 1797936032.156891,
@@ -2915,6 +2931,7 @@
 "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port": 1798222238.7898698,
 "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau": 1798223445.8605154,
 "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027": 1798230644.4156096,
+"https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert": 1798242035.330508,
 "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army": 1798167656.1420553,
 "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill": 1798175444.830022,
 "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest": 1798204256.2508335,
@@ -4278,7 +4295,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 8,
+"sayi": 9,
 "tarih": "2026-12-26"
 },
 "hatalar": {

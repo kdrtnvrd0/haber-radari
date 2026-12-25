@@ -2,40 +2,6 @@
 "basliklar": [
 [
 [
-"bakan",
-"imzal",
-"irak",
-"kalki",
-"muham",
-"mutab",
-"proje",
-"selma",
-"ulast",
-"uralo",
-"veheb",
-"yolu",
-"zapti"
-],
-1798097446.5590692
-],
-[
-[
-"abd",
-"belir",
-"calis",
-"dolar",
-"engel",
-"israi",
-"milya",
-"sande",
-"satis",
-"senat",
-"silah"
-],
-1798097446.5590692
-],
-[
-[
 "cagri",
 "daki",
 "den",
@@ -1495,6 +1461,23 @@
 "yonel"
 ],
 1798182634.2917857
+],
+[
+[
+"afetl",
+"cagri",
+"dogal",
+"halka",
+"hazir",
+"hukum",
+"kanad",
+"karsi",
+"olma",
+"saldi",
+"siber",
+"yapti"
+],
+1798183849.8761914
 ]
 ],
 "gorulen": {
@@ -2024,6 +2007,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/ifo-almanya-dijitallesmede-geride-kaliyor/4167262": 1797940859.5589273,
 "https://www.aa.com.tr/tr/bilim-teknoloji/israil-hollanda-merkezli-yapay-zeka-sirketi-nebius-ile-778-milyon-dolarlik-anlasma-imzaladi/4167523": 1797951662.098911,
 "https://www.aa.com.tr/tr/bilim-teknoloji/kaanin-seri-uretime-esas-ilk-prototipi-ilk-ucusunda-10-bin-feet-irtifaya-ve-230-knot-surate-ulasti/4170348": 1798136432.672924,
+"https://www.aa.com.tr/tr/bilim-teknoloji/kanadada-hukumet-halka-siber-saldirilara-ve-dogal-afetlere-karsi-hazirlikli-olma-cagrisi-yapti/4170610": 1798183849.8761914,
 "https://www.aa.com.tr/tr/bilim-teknoloji/kendi-kendini-gelistiren-yapay-zeka-yarisi-sektordeki-guvenlik-istifalarini-yeniden-gundeme-tasidi/4168232": 1798017632.5325184,
 "https://www.aa.com.tr/tr/bilim-teknoloji/mebin-yapay-zeka-uygulamalari-etik-beyan-sistemi-oecd-platformunda-ornek-gosterildi/4165748": 1797849256.0348988,
 "https://www.aa.com.tr/tr/bilim-teknoloji/milli-fuze-sungura-avrupa-yolu-gorundu-/4166570": 1797886860.4432766,
@@ -2666,6 +2650,7 @@
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-oteldeki-toplantilarda-jammer-kullanimi-anlatildi/4167468": 1797949234.6385026,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-uygulamalara-secmenin-profillendigi-belirtildi/4167232": 1797939633.9931114,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-26-supheli-gozaltina-alindi/4166721": 1797919834.4029703,
+"https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-27-supheli-adliyede-/4170588": 1798183849.8761914,
 "https://www.aa.com.tr/tr/gundem/iran-ordusu-hurmuz-bogazinda-deniz-mayinlarina-carpan-4-petrol-tankeri-alev-aldi-/4169310": 1798091437.1534634,
 "https://www.aa.com.tr/tr/gundem/isim-benzerligi-nedeniyle-bulgaristanda-3-ay-tutuklu-kalan-gurbetci-turkiyeye-getirildi/4170438": 1798144245.6086993,
 "https://www.aa.com.tr/tr/gundem/ispartada-yilki-atlari-kis-aylarinda-suruler-halinde-goruntulendi/4168736": 1798032648.0390012,
@@ -3108,6 +3093,7 @@
 "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window": 1798133448.611709,
 "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket": 1798182052.300416,
 "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi": 1798180027.7423043,
+"https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer": 1798183849.8761914,
 "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international": 1797939046.9772284,
 "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international": 1798113671.4279258,
 "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance": 1798100434.001048,
@@ -3960,6 +3946,7 @@
 "https://www.trthaber.com/haber/dunya/abd-9-kisinin-vizesini-cin-ile-isbirligi-yaptigi-gerekcesiyle-iptal-etti-967387.html": 1797900033.5704305,
 "https://www.trthaber.com/haber/dunya/abd-basini-sam-altman-kiyamet-siginagi-iceren-30-milyon-dolarlik-yerleske-insa-ediyor-967463.html": 1797932436.7154896,
 "https://www.trthaber.com/haber/dunya/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi-967688.html": 1798074635.3677955,
+"https://www.trthaber.com/haber/dunya/abd-baskani-trump-gronlandda-tam-kontrol-sagladiklarini-savundu-967852.html": 1798183849.8761914,
 "https://www.trthaber.com/haber/dunya/abd-federal-ticaret-komisyonu-cocuk-guvenligi-ve-gizlilik-ihlali-iddiasiyla-robloxa-dava-acti-967518.html": 1797956788.2660012,
 "https://www.trthaber.com/haber/dunya/abd-ile-kuba-arasindaki-gerilim-neden-tirmaniyor-967566.html": 1797997831.441992,
 "https://www.trthaber.com/haber/dunya/abd-ingiltere-vatandasi-4-palestine-action-uyesine-vize-kisitlamasi-getirdi-967431.html": 1797925232.9645345,
@@ -4270,6 +4257,7 @@
 "https://www.trthaber.com/haber/ekonomi/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti-967310.html": 1797849256.0348988,
 "https://www.trthaber.com/haber/ekonomi/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-967386.html": 1797897035.4211862,
 "https://www.trthaber.com/haber/ekonomi/serbest-bolgelerden-yilin-11-ayinda-12-milyar-dolarlik-ihracat-967288.html": 1797849256.0348988,
+"https://www.trthaber.com/haber/ekonomi/sgk-66-ilaci-daha-geri-odeme-listesine-ekledi-967851.html": 1798183849.8761914,
 "https://www.trthaber.com/haber/ekonomi/taksi-isletmecilerinin-kdv-orani-yuzde-15-oldu-967714.html": 1798092635.1696699,
 "https://www.trthaber.com/haber/ekonomi/tanap-1811-kilometrelik-dogal-gaz-boru-hattinin-dijital-ikizini-olusturdu-967776.html": 1798119068.41631,
 "https://www.trthaber.com/haber/ekonomi/tcdd-isletmesi-genel-mudurlugu-77-isci-alacak-967329.html": 1797849256.0348988,
@@ -4541,7 +4529,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 40,
+"sayi": 41,
 "tarih": "2026-12-25"
 },
 "hatalar": {

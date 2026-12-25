@@ -3166,6 +3166,7 @@
 "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile": 1798101633.6943614,
 "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects": 1798132728.0616434,
 "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages": 1798135255.9536796,
+"https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army": 1798167656.1420553,
 "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure": 1798162245.468726,
 "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation": 1798159249.262425,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike": 1797898833.2250857,
@@ -3313,6 +3314,8 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law": 1798085435.2270586,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon": 1798119637.0186443,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace": 1798161031.6606934,
+"https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested": 1798167656.1420553,
+"https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home": 1798167656.1420553,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide": 1798162245.468726,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side": 1797873633.5414019,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat": 1798047044.6428614,
@@ -4586,10 +4589,11 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 20,
+"sayi": 21,
 "tarih": "2026-12-25"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

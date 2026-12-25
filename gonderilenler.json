@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"ait",
-"elekt",
-"etkis",
-"getir",
-"hale",
-"harp",
-"iha",
-"iran",
-"opera",
-"reape"
-],
-1798136432.672924
-],
-[
-[
 "barba",
 "darbe",
 "filis",
@@ -1890,6 +1874,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/ifo-almanya-dijitallesmede-geride-kaliyor/4167262": 1797940859.5589273,
 "https://www.aa.com.tr/tr/bilim-teknoloji/israil-hollanda-merkezli-yapay-zeka-sirketi-nebius-ile-778-milyon-dolarlik-anlasma-imzaladi/4167523": 1797951662.098911,
 "https://www.aa.com.tr/tr/bilim-teknoloji/kaanin-seri-uretime-esas-ilk-prototipi-ilk-ucusunda-10-bin-feet-irtifaya-ve-230-knot-surate-ulasti/4170348": 1798136432.672924,
+"https://www.aa.com.tr/tr/bilim-teknoloji/kaanin-yeni-ucusundaki-ozel-anlar-videoya-yansidi/4171309": 1798222837.8399992,
 "https://www.aa.com.tr/tr/bilim-teknoloji/kanadada-hukumet-halka-siber-saldirilara-ve-dogal-afetlere-karsi-hazirlikli-olma-cagrisi-yapti/4170610": 1798183849.8761914,
 "https://www.aa.com.tr/tr/bilim-teknoloji/kendi-kendini-gelistiren-yapay-zeka-yarisi-sektordeki-guvenlik-istifalarini-yeniden-gundeme-tasidi/4168232": 1798017632.5325184,
 "https://www.aa.com.tr/tr/bilim-teknoloji/milli-fuze-sungura-avrupa-yolu-gorundu-/4166570": 1797886860.4432766,
@@ -2635,7 +2620,6 @@
 "https://www.aa.com.tr/tr/gundem/turkiyede-bu-kis-sicakliklarin-mevsim-normallerinin-uzerinde-seyretmesi-bekleniyor/4166895": 1797927632.9457364,
 "https://www.aa.com.tr/tr/gundem/turkiyede-gecen-ay-114-meteorolojik-afet-meydana-geldi/4169524": 1798100434.001048,
 "https://www.aa.com.tr/tr/gundem/turkiyede-universite-ogrencisi-sayisi-6-milyon-823-bin-773e-ulasti/4170155": 1798123238.3554711,
-"https://www.aa.com.tr/tr/gundem/turkiyede-yilin-en-uzun-gecesi-sinopta-yasaniyor/4166408": 1797876900.663473,
 "https://www.aa.com.tr/tr/gundem/ucak-ici-temizlik-gorevlileri-12-dakikalik-temizlik-mesaisiyle-zamana-karsi-yarisiyor/4166923": 1797927632.9457364,
 "https://www.aa.com.tr/tr/gundem/ulke-geneli-1-donem-2-ortak-yazili-sinavlar-kilavuzu-yayimlandi/4171058": 1798205422.962175,
 "https://www.aa.com.tr/tr/gundem/ulke-genelinde-yapilacak-1-donem-2-ortak-yazili-sinav-tarihleri-aciklandi/4167429": 1797946703.2497122,
@@ -2671,7 +2655,6 @@
 "https://www.aa.com.tr/tr/kultur/fotograf-sanatcisi-suleyman-gunduzun-eserleri-sakaryada-sanatseverlerle-bulustu/4167706": 1797962454.9559941,
 "https://www.aa.com.tr/tr/kultur/gazzeli-foto-muhabiri-muhammed-zaanoun-ile-aktivist-ruba-nawaz-filistin-dayanismasini-anlatti/4170722": 1798187444.2272387,
 "https://www.aa.com.tr/tr/kultur/guney-korede-insan-katkisinin-agirlikli-oldugu-yapay-zeka-destekli-sarkilara-telif-hakki-taninacak/4168164": 1798016456.714202,
-"https://www.aa.com.tr/tr/kultur/haldun-dormen-vefatinin-birinci-yilinda-son-rejisiyle-anilacak/4166449": 1797877235.2214854,
 "https://www.aa.com.tr/tr/kultur/hollandada-turk-dunyasini-bulusturan-ipek-yolu-festivali-basladi/4171286": 1798222161.3004675,
 "https://www.aa.com.tr/tr/kultur/iletisim-baskanligi-turkiye-marka-izleme-sistemi-verilerini-paylasti/4168213": 1798016456.714202,
 "https://www.aa.com.tr/tr/kultur/istanbul-photo-awards-2027nin-juri-uyeleri-aciklandi/4170897": 1798196472.8425148,
@@ -3138,7 +3121,6 @@
 "https://www.haksozhaber.net/bm-bati-seria-da-bu-yil-icinde-gecen-haftaya-kadar-2-bin-650-den-fazla-saldiri-gerceklesti-1252502h.htm": 1798089632.457675,
 "https://www.haksozhaber.net/bm-genel-kurulu-gecici-genel-sekreter-olarak-catherine-pollard-i-atadi-1252503h.htm": 1798089632.457675,
 "https://www.haksozhaber.net/bm-hurmuz-bogazi-mekanizmasina-iliskin-gorusmelerde-acik-ilerleme-kaydedildi-1252431h.htm": 1797970235.574746,
-"https://www.haksozhaber.net/bm-sudan-da-ocak-ekim-doneminde-2-bin-230-dan-fazla-sivil-olduruldu-1252374h.htm": 1797876900.663473,
 "https://www.haksozhaber.net/bugun-feryad-etmeyin-zira-siz-bizim-tarafimizdan-hic-yardim-gormeyeceksiniz-1252497h.htm": 1798085435.2270586,
 "https://www.haksozhaber.net/bulgaristan-in-varna-kentinde-grip-salgini-nedeniyle-uzaktan-egitime-gecildi-1252500h.htm": 1798089033.8736203,
 "https://www.haksozhaber.net/burkina-faso-da-rusya-destekli-despotizmin-teror-bahanesi-1252570h.htm": 1798190435.9724176,
@@ -3184,7 +3166,6 @@
 "https://www.haksozhaber.net/ingiltere-de-gida-kitligi-ve-karne-uygulamasi-endisesi-1252399h.htm": 1797925232.9645345,
 "https://www.haksozhaber.net/ingiltere-de-kovid-19-vakalari-gecen-yilin-iki-katindan-fazla-1252584h.htm": 1798215054.0951893,
 "https://www.haksozhaber.net/irak-basbakani-sinirlarin-korunmasi-yalnizca-federal-hukumetin-yetki-ve-sorumlulugunda-1252516h.htm": 1798104644.5875,
-"https://www.haksozhaber.net/irak-basini-basra-da-bir-araca-duzenlenen-saldirida-4-kisi-oldu-1252375h.htm": 1797876900.663473,
 "https://www.haksozhaber.net/irak-basini-curf-es-sahar-da-ketaib-hizbullah-a-ait-araclara-hava-saldirisi-duzenlendi-1252540h.htm": 1798142453.2641633,
 "https://www.haksozhaber.net/irak-in-basra-limani-nda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi-1252481h.htm": 1798037436.89292,
 "https://www.haksozhaber.net/irak-petrol-tankerlerine-yonelik-saldirilar-700-milyon-dolardan-fazla-zarara-neden-oldu-1252577h.htm": 1798199435.171993,
@@ -3683,6 +3664,7 @@
 "https://www.milatgazetesi.com/sirbistanda-hukumet-kurma-gorevi-soskice-verildi": 1798054831.7850833,
 "https://www.milatgazetesi.com/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-20ye-yukseldi": 1797937830.8939507,
 "https://www.milatgazetesi.com/super-ligden-6-kulup-pfdkye-sevk-edildi": 1797962454.9559941,
+"https://www.milatgazetesi.com/suriyede-devrik-rejimin-eski-bakan-yardimcisi-yakalandi": 1798222837.8399992,
 "https://www.milatgazetesi.com/taksi-isletmecilerinin-kdv-orani-yuzde-15-oldu": 1798092635.1696699,
 "https://www.milatgazetesi.com/tarimsal-destek-odemeleri-hesaplara-aktarilacak": 1798216246.1170893,
 "https://www.milatgazetesi.com/teknolojik-urun-belgesi-sahibi-ar-ge-urunu-sayisi-600u-asti": 1798190435.9724176,

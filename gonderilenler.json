@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"arasi",
-"banka",
-"duzen",
-"odeme",
-"saldi",
-"siber",
-"siste",
-"yunan"
-],
-1798123238.3554711
-],
-[
-[
 "agirl",
 "depre",
 "etkil",
@@ -2792,6 +2779,7 @@
 "https://www.aa.com.tr/tr/kultur/yapimci-selman-ecirli-yapay-zekanin-sinema-sektorundeki-donusumunu-degerlendirdi/4168137": 1798017034.9902415,
 "https://www.aa.com.tr/tr/kultur/yazar-zeki-bulduk-savas-ve-yikim-cografyalarinin-hikayelerini-eserlerine-tasiyor/4170000": 1798116634.4556167,
 "https://www.aa.com.tr/tr/kultur/yilin-son-haftasinda-rafadan-tayfa-gordion-vizyonda-izleyiciyle-bulusuyor/4169617": 1798103431.9171627,
+"https://www.aa.com.tr/tr/kurumsal-haberler/aydin-gazeteciler-cemiyeti-basin-yarismasinda-aaya-2-odul-/4171140": 1798210232.5217757,
 "https://www.aa.com.tr/tr/kurumsal-haberler/cukurova-gazeteciler-cemiyetinden-aaya-3-odul/4169681": 1798104644.5875,
 "https://www.aa.com.tr/tr/spor/1-ligin-ilk-devresine-bursasporlu-iheanacho-damga-vurdu/4170680": 1798186239.0700288,
 "https://www.aa.com.tr/tr/spor/91-buyuk-ataturk-kosusu-27-aralikta-gerceklestirilecek/4169795": 1798108852.3626225,
@@ -3475,6 +3463,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-senators-urge-eisenkot-open-medical-evacuations-gaza-report": 1798147846.6397374,
 "https://www.middleeasteye.net/live-blog/live-blog-update/wall-street-journal-retracts-column-claimed-el-sayed-said-jews-must-be": 1798156861.1105385,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait": 1797966057.6454697,
+"https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-say-nearly-1000-houthis-killed-latest-operations": 1798210232.5217757,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-foreign-ministry-condemns-attack-qatari-tanker": 1798131032.5917606,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-13-killed-saudi-strike-sanaa-outskirts": 1797941433.5712268,
 "https://www.middleeasteye.net/news/abu-dhabi-offloads-major-stake-trump-owned-crypto-firm-ahead-investigations-democrats": 1798051233.437634,
@@ -4398,7 +4387,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 114,
+"sayi": 115,
 "tarih": "2026-12-25"
 },
 "hatalar": {

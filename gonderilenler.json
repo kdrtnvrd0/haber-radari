@@ -2,35 +2,6 @@
 "basliklar": [
 [
 [
-"bulun",
-"calis",
-"enkaz",
-"geome",
-"idlib",
-"ilind",
-"kaldi",
-"motif",
-"mozai",
-"nin",
-"siras",
-"suriy"
-],
-1798114233.323106
-],
-[
-[
-"aclik",
-"altin",
-"asgar",
-"kaldi",
-"sinir",
-"ucret",
-"yuzde"
-],
-1798114233.323106
-],
-[
-[
 "bakan",
 "bilis",
 "frans",
@@ -3210,6 +3181,7 @@
 "https://www.haksozhaber.net/abd-li-kongre-uyesi-filistin-in-devlet-olarak-taninmasi-icin-karar-tasarisi-sunacak-1252520h.htm": 1798107633.2589145,
 "https://www.haksozhaber.net/abd-li-kongre-uyesi-green-den-filistin-devleti-nin-taninmasi-cagrisi-1252550h.htm": 1798147233.7451065,
 "https://www.haksozhaber.net/abd-nin-kuba-ya-yonelik-olasi-operasyon-planlarini-hizlandirdigi-iddia-edildi-1252441h.htm": 1797976233.4189014,
+"https://www.haksozhaber.net/ahlaki-curumenin-seyirlik-malzemeye-donusmesi-1252578h.htm": 1798200633.825682,
 "https://www.haksozhaber.net/alman-hukumetinin-silahlanma-adimlari-muhalefetten-ve-toplumdan-elestirilerle-karsilasiyor-1252568h.htm": 1798190435.9724176,
 "https://www.haksozhaber.net/almanya-basbakani-merz-afd-nin-geri-goc-planlarini-etnik-temizlik-olarak-nitelendirdi-1252415h.htm": 1797943843.2980654,
 "https://www.haksozhaber.net/ankara-dan-afganistan-a-801-ton-yardim-gonderildi-1252430h.htm": 1797964245.7855742,
@@ -3750,6 +3722,7 @@
 "https://www.milatgazetesi.com/microsoft-ceosundan-yapay-zeka-uyarisi-her-yerde-acik-buluyor": 1797919255.9412968,
 "https://www.milatgazetesi.com/milli-gemiler-milli-teknolojilerle-donatiliyor": 1798104032.7857292,
 "https://www.milatgazetesi.com/milli-gemiler-milli-teknolojilerle-donatiliyor-1": 1798193433.3330846,
+"https://www.milatgazetesi.com/milli-istihbarat-akademisi-ilk-mezunlarini-verdi": 1798200633.825682,
 "https://www.milatgazetesi.com/milli-savas-ucaginda-filo-buyuyor": 1797970831.8522198,
 "https://www.milatgazetesi.com/motorine-zam-geldi-2": 1797918634.3278403,
 "https://www.milatgazetesi.com/motorine-zam-geliyor-bu-gece-yarisi-tabelalar-degisecek": 1797863037.5988955,
@@ -3951,6 +3924,7 @@
 "https://www.trthaber.com/haber/dunya/husiler-yemende-kusatma-altinda-tuttuklari-taizde-saldirilariyla-binlerce-aileyi-goce-zorluyor-967453.html": 1797929432.576498,
 "https://www.trthaber.com/haber/dunya/influenza-ve-covid-19-avrupadan-asyaya-amerikadan-afrikaya-kadar-bircok-ulkede-artis-gosteriyor-967717.html": 1798093459.501988,
 "https://www.trthaber.com/haber/dunya/ingilterede-12-yasindaki-cocuk-sahilde-700-bin-yillik-mamut-disi-buldu-967639.html": 1798029047.4824483,
+"https://www.trthaber.com/haber/dunya/ingilterede-covid-19-vakalari-gecen-yilin-iki-katindan-fazla-967884.html": 1798200633.825682,
 "https://www.trthaber.com/haber/dunya/ingilterede-gida-kitligi-ve-karne-uygulamasi-endisesi-967409.html": 1797917171.5093467,
 "https://www.trthaber.com/haber/dunya/ingilterede-grip-vakalarinda-artis-bekleniyor-967675.html": 1798048234.2407446,
 "https://www.trthaber.com/haber/dunya/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-kullanilmasina-izin-vermeyecegiz-967684.html": 1798055433.1001782,
@@ -4076,6 +4050,7 @@
 "https://www.trthaber.com/haber/dunya/zelenski-ve-putin-ateskesin-buyuk-olcude-surdugunu-soyledi-ukrayna-ve-muttefikleri-uzatilmasini-istedi-967826.html": 1798169046.1488345,
 "https://www.trthaber.com/haber/dunya/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-967551.html": 1797983432.248684,
 "https://www.trthaber.com/haber/egitim/1-donem-2-ortak-yazili-sinav-tarihleri-belli-oldu-967501.html": 1797947436.773767,
+"https://www.trthaber.com/haber/egitim/akran-zorbaligiyla-mucadele-calismalarinda-62-milyon-ogrenciye-ulasildi-967885.html": 1798200633.825682,
 "https://www.trthaber.com/haber/egitim/bakan-tekin-bize-ornek-gosterilen-ulkeler-simdi-bizden-randevu-istiyor-967655.html": 1798033836.4001095,
 "https://www.trthaber.com/haber/egitim/dinlemeizleme-ve-konusma-sinavlarina-yonelik-uygulama-kilavuzlari-yayimlandi-967777.html": 1798119068.41631,
 "https://www.trthaber.com/haber/egitim/mebden-ozel-egitim-ihtiyaci-olan-bireylere-erken-telafi-egitimi-duzenlemesi-967623.html": 1798022435.237812,
@@ -4154,6 +4129,7 @@
 "https://www.trthaber.com/haber/gundem/afganistana-26-iyilik-treni-ile-801-ton-yardim-gonderilecek-967370.html": 1797875435.1980116,
 "https://www.trthaber.com/haber/gundem/ak-parti-genel-sekreteri-inan-belediye-baskanlariniz-sizin-zoraki-baskilarinizdan-biktigi-icin-sizden-ayriliyor-967510.html": 1797949853.1670697,
 "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-kilicdaroglunun-iftira-atmasi-kabul-edilemez-967790.html": 1798125044.2401009,
+"https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-suriyenin-egemenligine-ve-huzuruna-donuk-her-turlu-saldirinin-karsisindayiz-967883.html": 1798200633.825682,
 "https://www.trthaber.com/haber/gundem/ak-partinin-81-il-ve-973-ilce-teskilati-cevrim-ici-toplantida-bulusacak-967374.html": 1797880248.8637545,
 "https://www.trthaber.com/haber/gundem/alihan-kuris-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari-967408.html": 1797916835.9430797,
 "https://www.trthaber.com/haber/gundem/anayasa-mahkemesi-baskanliginda-gorev-degisimi-967363.html": 1797869451.4949608,

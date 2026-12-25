@@ -1458,6 +1458,15 @@
 "yaral"
 ],
 1798209045.9982793
+],
+[
+[
+"gazia",
+"opera",
+"para",
+"sahte"
+],
+1798209636.566394
 ]
 ],
 "gorulen": {
@@ -1656,6 +1665,7 @@
 "https://dogruhaber.com.tr/fransada-siber-saldiri-alarmi-20-uygulama-devre-disi-birakiliyor": 1798111847.5236268,
 "https://dogruhaber.com.tr/gaziantepte-facia-biri-bebek-3-kisi-can-verdi": 1797946250.485013,
 "https://dogruhaber.com.tr/gaziantepte-facia-fizyoterapi-merkezinde-yangin-cikti-biri-cocuk-3-kisi-hayatini-kaybetti": 1797943843.2980654,
+"https://dogruhaber.com.tr/gaziantepte-sahte-para-operasyonu": 1798209636.566394,
 "https://dogruhaber.com.tr/gazprom-2027-butcesini-enerji-fiyatlarinin-dusecegi-varsayimiyla-hazirladi": 1797963634.347243,
 "https://dogruhaber.com.tr/gazze-panelinde-isgalin-tarihi-ve-filistinlilerin-yasadiklari-anlatildi": 1798009833.514458,
 "https://dogruhaber.com.tr/gazzede-ateskese-ragmen-387-cocuk-sehit-oldu": 1798095035.8122478,
@@ -1671,6 +1681,7 @@
 "https://dogruhaber.com.tr/guney-sudanin-3-bolgesinde-kitlik-uyarisi": 1797868896.246684,
 "https://dogruhaber.com.tr/guterresin-yerine-catherine-pollard-gecici-genel-sekreter-olarak-atandi": 1798060234.4826565,
 "https://dogruhaber.com.tr/hakemler-sorusturmasinda-sicak-gelisme-bir-istifa-geldi": 1797928832.9539974,
+"https://dogruhaber.com.tr/hakikat-yeni-tehditlerle-karsi-karsiya-iletisim-baskanligindan-kritik-mesaj": 1798209636.566394,
 "https://dogruhaber.com.tr/hakkari-merkezli-10-ilde-ihale-yolsuzlugu-ve-rusvet-operasyonu": 1798020632.0114346,
 "https://dogruhaber.com.tr/hakkinda-47-yil-kesinlesmis-hapis-cezasi-bulunan-hukumlu-yakalandi": 1797889834.223738,
 "https://dogruhaber.com.tr/hamastan-avrupaya-sert-tepki": 1798096832.27152,
@@ -2832,6 +2843,7 @@
 "https://www.aa.com.tr/tr/spor/kadin-basketbolunun-oyuncu-fabrikasi-botas-ligde-de-kupada-da-iddiali/4169479": 1798108246.0421107,
 "https://www.aa.com.tr/tr/spor/kocaelispor-deplasman-performansiyla-dikkati-cekiyor/4168126": 1798014652.8220947,
 "https://www.aa.com.tr/tr/spor/kocaelispor-deplasmanda-trabzonsporu-yendi/4166433": 1797880832.1801152,
+"https://www.aa.com.tr/tr/spor/kulupler-birligi-vakfi-istanbulda-toplandi/4171123": 1798209636.566394,
 "https://www.aa.com.tr/tr/spor/manchester-citynin-mali-kurallari-ihlaliyle-ilgili-karar-ocak-ayinda-aciklanacak/4166943": 1797931249.7324204,
 "https://www.aa.com.tr/tr/spor/manchester-united-ligde-kumeye-borsada-tepeye-oynuyor/4168119": 1798014033.1053135,
 "https://www.aa.com.tr/tr/spor/milli-judocu-emirin-olimpiyat-sampiyonlugu-hedefi/4169256": 1798071635.6032119,
@@ -3197,6 +3209,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u": 1798201844.705612,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia": 1798201238.172979,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability": 1798190435.9724176,
+"https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition": 1798209636.566394,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side": 1797873633.5414019,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat": 1798047044.6428614,
 "https://www.haksozhaber.net/2027-de-yemen-de-yerinden-edilenlerin-sayisi-800-bini-asabilir-1252512h.htm": 1798103431.9171627,
@@ -4385,7 +4398,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 113,
+"sayi": 114,
 "tarih": "2026-12-25"
 },
 "hatalar": {

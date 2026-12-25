@@ -2,40 +2,6 @@
 "basliklar": [
 [
 [
-"alma",
-"atama",
-"bazi",
-"gazet",
-"gorev",
-"karar",
-"resmi"
-],
-1798090834.1949246
-],
-[
-[
-"akary",
-"benzi",
-"fiyat",
-"geldi",
-"gunce",
-"iste",
-"zam"
-],
-1798091437.1534634
-],
-[
-[
-"abluk",
-"bebeg",
-"israi",
-"oldur",
-"soyki"
-],
-1798091437.1534634
-],
-[
-[
 "abd",
 "avrup",
 "bitec",
@@ -3163,6 +3129,7 @@
 "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill": 1798175444.830022,
 "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel": 1798169445.70846,
 "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households": 1798170635.379745,
+"https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war": 1798177847.4253113,
 "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure": 1798162245.468726,
 "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents": 1798175444.830022,
 "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount": 1798173068.6978176,
@@ -3371,6 +3338,7 @@
 "https://www.haksozhaber.net/bugun-feryad-etmeyin-zira-siz-bizim-tarafimizdan-hic-yardim-gormeyeceksiniz-1252497h.htm": 1798085435.2270586,
 "https://www.haksozhaber.net/bulgaristan-in-varna-kentinde-grip-salgini-nedeniyle-uzaktan-egitime-gecildi-1252500h.htm": 1798089033.8736203,
 "https://www.haksozhaber.net/cadirlarda-namaz-kilan-gazzeliler-camilerine-kavusmak-istiyor-1252499h.htm": 1798089033.8736203,
+"https://www.haksozhaber.net/cihadini-sehadetle-taclandiran-komutan-zahran-allus-1252560h.htm": 1798177847.4253113,
 "https://www.haksozhaber.net/cin-den-abd-ye-cip-ihracati-kisitlamalarina-sert-tepki-1252355h.htm": 1797852121.7623222,
 "https://www.haksozhaber.net/cok-insancil-olan-trump-in-yuregine-olum-korkusu-dusmus-1252305yy.htm": 1797849256.0348988,
 "https://www.haksozhaber.net/dar-alana-sikistirilan-turk-kimligi-mi-yoksa-geri-kalan-tum-kimlikler-mi-1252495h.htm": 1798093232.2381406,
@@ -4604,7 +4572,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 29,
+"sayi": 30,
 "tarih": "2026-12-25"
 },
 "hatalar": {

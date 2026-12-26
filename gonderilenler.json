@@ -1907,6 +1907,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-suriye-konusunda-diyalog-kurmayi-kabul-ettiklerini-acikladi/4168004": 1798008653.333086,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-turkiye-ile-iliskilerin-yeniden-ele-alinmasi-gerektigini-soyledi/4168160": 1798014652.8220947,
 "https://www.aa.com.tr/tr/dunya/israil-basini-openai-ceosu-altman-ocakta-is-ziyareti-kapsaminda-ilk-kez-israili-ziyaret-edecek/4169422": 1798098322.4600646,
+"https://www.aa.com.tr/tr/dunya/israil-bati-seriada-44-donum-araziye-el-koyma-karari-aldi/4172082": 1798317042.2777455,
 "https://www.aa.com.tr/tr/dunya/israil-devlet-televizyonu-eisenkot-iranin-kimyasal-silah-programini-oncelikli-tehdit-olarak-gormuyor/4171731": 1798285835.838998,
 "https://www.aa.com.tr/tr/dunya/israil-devlet-televizyonuna-gore-israil-ordusu-isgal-ettigi-gazze-seridinde-birliklerini-azaltmayi-planliyor/4170130": 1798122037.0875597,
 "https://www.aa.com.tr/tr/dunya/israil-filistin-topraklarini-gasbetmeyi-1047-yasa-disi-konut-planiyla-genisletiyor/4170959": 1798201844.705612,
@@ -2796,6 +2797,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume": 1798301433.7564938,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas": 1798270832.3981218,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz": 1798304912.4389946,
+"https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy": 1798317042.2777455,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children": 1798248642.6821444,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children": 1798299049.8254418,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism": 1798297257.317884,
@@ -2999,6 +3001,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-has-shot-down-60-us-reaper-drones": 1798106454.1274478,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-threatens-turn-us-ai-infrastructure-ashes-if-war-resumes": 1798204835.4391594,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-urges-china-help-shape-new-regional-order-without-us-interference": 1798201238.172979,
+"https://www.middleeasteye.net/live-blog/live-blog-update/iran-urges-dialogue-end-deadlock-between-iraqi-government-and-kataeb": 1798317042.2777455,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-europe-and-middle-east-against-whitewashing-israels-crimes": 1798117835.1651382,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-us-and-israel-painful-and-regrettable-response-against": 1798112434.2055151,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-another-vessel-hits-mine-catches-fire-near-hormuz": 1798043449.1835673,
@@ -3719,6 +3722,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek-967800.html": 1798133448.611709,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-daha-da-buyutecegiz-967988.html": 1798297257.317884,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yarisi-bizden-kampanyamizi-izmirde-de-baslatiyoruz-967977.html": 1798284645.8838122,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi-968000.html": 1798317042.2777455,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-taziye-mesaji-967579.html": 1798003231.0878983,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967632.html": 1798026634.012089,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967977.html": 1798282236.7411416,
@@ -3884,7 +3888,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 139,
+"sayi": 141,
 "tarih": "2026-12-26"
 },
 "hatalar": {

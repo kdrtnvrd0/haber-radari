@@ -1195,6 +1195,18 @@
 "siber"
 ],
 1798284049.587825
+],
+[
+[
+"basla",
+"bizde",
+"cumhu",
+"erdog",
+"izmir",
+"kampa",
+"yaris"
+],
+1798284645.8838122
 ]
 ],
 "gorulen": {
@@ -1410,6 +1422,7 @@
 "https://dogruhaber.com.tr/guterresin-yerine-catherine-pollard-gecici-genel-sekreter-olarak-atandi": 1798060234.4826565,
 "https://dogruhaber.com.tr/hakikat-yeni-tehditlerle-karsi-karsiya-iletisim-baskanligindan-kritik-mesaj": 1798209636.566394,
 "https://dogruhaber.com.tr/hakkari-merkezli-10-ilde-ihale-yolsuzlugu-ve-rusvet-operasyonu": 1798020632.0114346,
+"https://dogruhaber.com.tr/haksiad-genel-baskani-turguttan-genc-is-insanlarina-cagri": 1798284645.8838122,
 "https://dogruhaber.com.tr/hamasin-lubnan-temsilcisi-abdulhadi-siyonist-rejim-sunni-sii-fitnesini-korukluyor": 1798225848.4559875,
 "https://dogruhaber.com.tr/hamastan-avrupaya-sert-tepki": 1798096832.27152,
 "https://dogruhaber.com.tr/hamastan-baris-konseyi-aciklamasi": 1798028433.928054,
@@ -2281,6 +2294,7 @@
 "https://www.aa.com.tr/tr/gundem/hukuk-muhakemelerindeki-gider-avansi-ve-taniklik-ucret-tarifeleri-resmi-gazetede/4171620": 1798282862.271564,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-terorsuz-turkiye-surecinin-her-asamasini-degerlendirecegiz/4168386": 1798021254.4770062,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4170537": 1798172432.0750241,
+"https://www.aa.com.tr/tr/gundem/igdirdaki-bazi-sulak-alanlar-dondu/4171699": 1798284645.8838122,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi/4171056": 1798206032.9862313,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-klasik-yontemlerle-asamadiklari-iradeyi-organize-dezenformasyonla-yipratmaya-calisiyorlar/4167967": 1798006834.8652053,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-suriyedeki-bombali-saldiriyi-kinadi/4170965": 1798201238.172979,
@@ -3790,6 +3804,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-projesi-bir-grubun-projesi-degil-turkiye-projesidir-967614.html": 1798021254.4770062,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-967515.html": 1797961235.683535,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek-967800.html": 1798133448.611709,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yarisi-bizden-kampanyamizi-izmirde-de-baslatiyoruz-967977.html": 1798284645.8838122,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-taziye-mesaji-967579.html": 1798003231.0878983,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967515.html": 1797958862.078425,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967632.html": 1798026634.012089,
@@ -3965,7 +3980,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 66,
+"sayi": 67,
 "tarih": "2026-12-26"
 },
 "hatalar": {

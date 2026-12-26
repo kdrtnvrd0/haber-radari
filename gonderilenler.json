@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"engel",
-"etiyo",
-"giris",
-"hdk",
-"nin",
-"ordus",
-"sinir",
-"sizma",
-"sudan"
-],
-1798192235.7523687
-],
-[
-[
 "asker",
 "baygi",
 "cekme",
@@ -1159,6 +1145,21 @@
 "vatan"
 ],
 1798278635.4423897
+],
+[
+[
+"982",
+"bin",
+"gazze",
+"hayat",
+"israi",
+"katil",
+"kaybe",
+"saldi",
+"sayis",
+"yukse"
+],
+1798279251.7418518
 ]
 ],
 "gorulen": {
@@ -1583,6 +1584,7 @@
 "https://dogruhaber.com.tr/uc-virusun-eszamanli-dalgasi-mi-basladi-yogun-bakim-dolulugu-arti": 1798098634.869824,
 "https://dogruhaber.com.tr/ukrayna-saldirilarinda-zarar-gormustu-kopru-yeniden-hizmette": 1798188631.3137953,
 "https://dogruhaber.com.tr/ukraynadaki-enerji-ve-ulasim-altyapisi-hedef-alindi": 1798021254.4770062,
+"https://dogruhaber.com.tr/uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi": 1798279251.7418518,
 "https://dogruhaber.com.tr/uluslararasi-seviyede-aranan-sahis-antalyada-yakalandi": 1798273238.0927556,
 "https://dogruhaber.com.tr/uluslararasi-uzay-istasyonunda-kritik-ariza-astronotlar-saatlerce-uzayda-onarim-yapti": 1798176035.1318448,
 "https://dogruhaber.com.tr/umman-aciklarinda-tanker-vuruldu-2-hintli-denizciden-haber-alinamiyor": 1798139435.306264,
@@ -1657,6 +1659,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/beyin-taramalari-otizmli-cocuklarin-ihtiyaclarinin-erken-yasta-belirlenmesine-yardimci-olabilir/4168083": 1798012250.5507867,
 "https://www.aa.com.tr/tr/bilim-teknoloji/cip-savasinda-gozler-cin-in-nadir-metaller-ve-nadir-toprak-elementleri-kozuna-cevrildi/4170725": 1798190435.9724176,
 "https://www.aa.com.tr/tr/bilim-teknoloji/cumhurbaskanligi-savunma-sanayii-baskani-haluk-gorgunden-kizilelma-paylasimi/4167804": 1797969654.346316,
+"https://www.aa.com.tr/tr/bilim-teknoloji/cumhurbaskanligi-savunma-sanayii-baskanligindan-kaan-kazanimlari-paylasimi/4171635": 1798279251.7418518,
 "https://www.aa.com.tr/tr/bilim-teknoloji/deneyap-kis-okuluna-basvurular-4-ocak-2027ye-kadar-yapilabilecek/4171336": 1798224635.4945498,
 "https://www.aa.com.tr/tr/bilim-teknoloji/dijitallesme-yayincilikta-uretimden-okurla-bulusmaya-kadar-tum-surecleri-degistiriyor/4171599": 1798276233.5856826,
 "https://www.aa.com.tr/tr/bilim-teknoloji/dosya-yapay-zeka-caginda-sinav-guvenligi/4168189": 1798016456.714202,
@@ -2401,6 +2404,7 @@
 "https://www.aa.com.tr/tr/kultur/hollandada-turk-dunyasini-bulusturan-ipek-yolu-festivali-basladi/4171286": 1798222161.3004675,
 "https://www.aa.com.tr/tr/kultur/iletisim-baskanligi-turkiye-marka-izleme-sistemi-verilerini-paylasti/4168213": 1798016456.714202,
 "https://www.aa.com.tr/tr/kultur/istanbul-photo-awards-2027nin-juri-uyeleri-aciklandi/4170897": 1798196472.8425148,
+"https://www.aa.com.tr/tr/kultur/kalemini-milletinin-mucadelesine-adayan-sair-mehmet-akif-ersoy/4171622": 1798279251.7418518,
 "https://www.aa.com.tr/tr/kultur/kanye-west-2027nin-ilk-konserini-abu-dabide-verecek/4168770": 1798033836.4001095,
 "https://www.aa.com.tr/tr/kultur/meddahlik-gelenegi-rami-kutuphanesinde-yeni-anlaticilarla-yasatilacak/4167727": 1797964245.7855742,
 "https://www.aa.com.tr/tr/kultur/oscarli-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti/4167970": 1798005034.7333586,
@@ -3425,6 +3429,7 @@
 "https://www.milatgazetesi.com/turkiyeden-suriyedeki-bombali-saldiriya-tepki": 1798200058.436809,
 "https://www.milatgazetesi.com/turkiyenin-savunma-teknolojileri-saglik-alaninda-da-kullaniliyor": 1798016456.714202,
 "https://www.milatgazetesi.com/ucaklara-yeni-yasak-geliyor-1-ocaktan-itibaren-uygulanacak": 1798114680.363504,
+"https://www.milatgazetesi.com/uludagda-telesiyej-arizasi-cok-sayida-kisi-mahsur-kaldi": 1798279251.7418518,
 "https://www.milatgazetesi.com/uluslararasi-seviyede-aranan-sahis-antalyada-yakalandi-1": 1798275032.4427614,
 "https://www.milatgazetesi.com/umraniyede-alisveris-merkezinde-yangin": 1798051233.437634,
 "https://www.milatgazetesi.com/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu": 1798105855.6281538,
@@ -3543,6 +3548,7 @@
 "https://www.trthaber.com/haber/dunya/fransada-on-binlerce-gazetecinin-verilerinin-calindigi-siber-saldiriyla-ilgili-bir-supheli-yakalandi-967753.html": 1798101633.6943614,
 "https://www.trthaber.com/haber/dunya/fransada-trafik-cezasi-odeme-sistemi-siber-saldiri-suphesiyle-devre-disi-birakildi-967866.html": 1798191043.9716797,
 "https://www.trthaber.com/haber/dunya/ganada-otobus-faciasi-10-kisi-oldu-50-kisi-yaralandi-967910.html": 1798218054.2559009,
+"https://www.trthaber.com/haber/dunya/gazzede-katil-israil-saldirilarinda-hayatini-kaybedenlerin-sayisi-74-bin-982ye-yukseldi-967973.html": 1798279251.7418518,
 "https://www.trthaber.com/haber/dunya/gazzede-soguktan-olenlerin-sayisi-21e-yukseldi-967606.html": 1798014652.8220947,
 "https://www.trthaber.com/haber/dunya/gazzede-yogun-sel-ve-firtinalar-arasinda-menenjit-vakalari-dort-kat-artti-967572.html": 1798000246.5788875,
 "https://www.trthaber.com/haber/dunya/gazzede-yuz-binlerce-filistinli-yeni-yila-bir-kez-daha-enkaz-uzerinde-giriyor-967752.html": 1798101633.6943614,
@@ -3977,7 +3983,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 57,
+"sayi": 58,
 "tarih": "2026-12-26"
 },
 "hatalar": {

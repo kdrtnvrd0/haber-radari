@@ -1263,6 +1263,15 @@
 "yedek"
 ],
 1798309846.9663115
+],
+[
+[
+"acikl",
+"eisen",
+"suriy",
+"tan"
+],
+1798311033.4766476
 ]
 ],
 "gorulen": {
@@ -2366,6 +2375,7 @@
 "https://www.aa.com.tr/tr/gundem/oscarli-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti/4167970": 1798004434.183604,
 "https://www.aa.com.tr/tr/gundem/pendikte-kacan-3-koyun-adliyelik-oldu-sahibi-aliciyla-uzlasti-saticidan-sikayetci/4169588": 1798185035.1195219,
 "https://www.aa.com.tr/tr/gundem/planli-alanlar-imar-yonetmeliginde-yeni-duzenlemeler-yapildi/4169379": 1798096832.27152,
+"https://www.aa.com.tr/tr/gundem/ramazan-imsakiyeleri-erisime-acildi/4172026": 1798311033.4766476,
 "https://www.aa.com.tr/tr/gundem/risk-olusturan-madde-bagimlilarina-yonelik-zorunlu-tedavi-duzenlemesinde-sona-gelindi/4170508": 1798153254.6438067,
 "https://www.aa.com.tr/tr/gundem/rus-turistlerin-tatil-tercihlerinde-turkiye-liderligini-korudu/4168743": 1798033103.1618414,
 "https://www.aa.com.tr/tr/gundem/rusya-adli-makamlarinca-uluslararasi-seviyede-aranan-sergey-magin-antalyada-yakalandi/4171656": 1798281652.7186086,
@@ -3247,6 +3257,7 @@
 "https://www.milatgazetesi.com/durandan-abd-mesaji-s-400-f-35-ve-caatsada-kritik-asama": 1798205422.962175,
 "https://www.milatgazetesi.com/edirnede-isci-servisi-devrildi-14-yarali": 1798045832.6382203,
 "https://www.milatgazetesi.com/ege-denizinde-deprem-izmirde-de-hissedildi": 1798003845.7601845,
+"https://www.milatgazetesi.com/eisenkottan-suriye-aciklamasi": 1798311033.4766476,
 "https://www.milatgazetesi.com/eisenkottan-trump-aciklamasi": 1798060481.9095747,
 "https://www.milatgazetesi.com/ekvadorda-heyelan-17-kisi-hayatini-kaybetti": 1798267245.3738663,
 "https://www.milatgazetesi.com/el-nino-alarmi-dunya-genelinde-gida-fiyatlarini-yukseltiyor": 1798015231.838123,
@@ -3931,7 +3942,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 128,
+"sayi": 129,
 "tarih": "2026-12-26"
 },
 "hatalar": {

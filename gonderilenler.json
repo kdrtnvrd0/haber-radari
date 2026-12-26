@@ -2,15 +2,6 @@
 "basliklar": [
 [
 [
-"facia",
-"gana",
-"otobu",
-"yaral"
-],
-1798218054.2559009
-],
-[
-[
 "cumhu",
 "erdog",
 "genel",
@@ -1237,6 +1228,40 @@
 "ziyar"
 ],
 1798302033.327068
+],
+[
+[
+"gelir",
+"isine",
+"karis",
+"kimin",
+"pakis"
+],
+1798304455.3953068
+],
+[
+[
+"145",
+"asker",
+"cad",
+"disis",
+"mesaj",
+"nden",
+"saldi",
+"taziy",
+"yaral"
+],
+1798304455.3953068
+],
+[
+[
+"afyon",
+"carpi",
+"iki",
+"kamyo",
+"olu"
+],
+1798304455.3953068
 ]
 ],
 "gorulen": {
@@ -1364,6 +1389,7 @@
 "https://dogruhaber.com.tr/brent-petrolun-varili-ne-kadar-27": 1798098322.4600646,
 "https://dogruhaber.com.tr/bu-da-oldu-uyusturucu-sevkiyatinda-yeni-deneme": 1798269644.6430414,
 "https://dogruhaber.com.tr/bursanin-manevi-simgelerinden-uftade-turbesinde-tepki-ceken-yikim": 1798126849.360629,
+"https://dogruhaber.com.tr/cadda-saldiri-56-asker-oldu-145-asker-yaralandi-disislerinden-taziye-mesaji": 1798304455.3953068,
 "https://dogruhaber.com.tr/cadirlarda-namaz-kilan-gazzeliler-camilerine-kavusmak-istiyor": 1798031433.311632,
 "https://dogruhaber.com.tr/cekmekoyde-cuma-mescidi-bulunmayan-okul-kalmadi": 1798133448.611709,
 "https://dogruhaber.com.tr/cetelesme-ve-uyusturucu-tehdidi-buyuyor": 1798223445.8605154,
@@ -2682,6 +2708,7 @@
 "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor": 1798248642.6821444,
 "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of": 1798272053.429043,
 "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return": 1798281652.7186086,
+"https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba": 1798304455.3953068,
 "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far": 1798278635.4423897,
 "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow": 1798253448.548425,
 "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election": 1798290636.4260578,
@@ -2853,6 +2880,7 @@
 "https://www.haksozhaber.net/alman-hukumetinin-silahlanma-adimlari-muhalefetten-ve-toplumdan-elestirilerle-karsilasiyor-1252568h.htm": 1798190435.9724176,
 "https://www.haksozhaber.net/ankara-dan-afganistan-a-801-ton-yardim-gonderildi-1252430h.htm": 1797964245.7855742,
 "https://www.haksozhaber.net/arakan-da-dengeler-sarsiliyor-arsa-dan-maungdaw-da-budist-arakan-ordusu-na-darbe-1252445h.htm": 1797975048.2049596,
+"https://www.haksozhaber.net/arap-birligi-ve-iit-den-israil-i-savunan-arjantin-devlet-baskani-milei-ye-sozlerini-geri-alma-cagrisi-1252617h.htm": 1798304455.3953068,
 "https://www.haksozhaber.net/arap-koalisyonu-husilerin-riyad-bolgesine-duzenledigi-iha-saldirisi-engellendi-1252569h.htm": 1798190435.9724176,
 "https://www.haksozhaber.net/asgari-ucret-tespit-komisyonu-karari-resmi-gazete-de-1252564h.htm": 1798182634.2917857,
 "https://www.haksozhaber.net/avm-lerde-ibadet-ambargosu-cuma-vakti-kapatmaya-ceza-kesiliyor-1252588h.htm": 1798218634.4303787,
@@ -2953,6 +2981,7 @@
 "https://www.haksozhaber.net/pakistan-da-cenaze-namazina-bombali-saldiri-en-az-27-olu-1252537h.htm": 1798132249.8975983,
 "https://www.haksozhaber.net/pakistan-da-cenaze-toreninde-intihar-saldirisi-en-az-13-olu-1252511h.htm": 1798099837.136683,
 "https://www.haksozhaber.net/pakistan-daki-kanli-cenaze-saldirisinin-arkasindan-isid-cikti-1252538h.htm": 1798139435.306264,
+"https://www.haksozhaber.net/pakistan-i-karistirmak-kimin-isine-gelir-1252615h.htm": 1798304455.3953068,
 "https://www.haksozhaber.net/rehaveti-asmak-ve-kulluk-bilincini-kusanmak-1252579h.htm": 1798204835.4391594,
 "https://www.haksozhaber.net/rusya-ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirdi-1252530h.htm": 1798121444.1368122,
 "https://www.haksozhaber.net/sam-da-bir-aracta-meydana-gelen-patlama-sonucu-2-kisi-oldu-1252535h.htm": 1798133448.611709,
@@ -2983,10 +3012,12 @@
 "https://www.haksozhaber.net/van-in-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak-1252486h.htm": 1798045832.6382203,
 "https://www.haksozhaber.net/yargidaki-usulsuzluk-iddialarina-her-gecen-gun-bir-yenisi-daha-ekleniyor-1252472h.htm": 1798020632.0114346,
 "https://www.haksozhaber.net/yemen-husilerin-taiz-kusatmasinin-kaldirilmasi-icin-acil-uluslararasi-adim-atilmasini-istedi-1252602h.htm": 1798278635.4423897,
+"https://www.haksozhaber.net/yemen-ordusu-husilerin-taiz-de-sivillerin-sigindigi-okula-saldirisinda-7-kisi-hayatini-kaybetti-1252618h.htm": 1798304455.3953068,
 "https://www.haksozhaber.net/yeni-asgari-ucret-belli-oldu-2-1252462h.htm": 1797985254.7867389,
 "https://www.haksozhaber.net/yeni-siyonist-hukumet-bati-seria-daki-yasa-disi-yerlesimlerin-guvenligi-icin-30-milyon-dolar-odenegi-onayladi-1252487h.htm": 1798050645.4763699,
 "https://www.haksozhaber.net/yetmis-uc-kelamda-hakki-ustun-tutmak-1252476h.htm": 1798024720.6920927,
 "https://www.haksozhaber.net/yorgunluk-teslim-olmak-degildir-1252508h.htm": 1798098037.806075,
+"https://www.haksozhaber.net/yunan-dijital-bankasina-siber-saldirida-20-binden-fazla-musterinin-verileri-sizdirilmis-olabilir-1252616h.htm": 1798304455.3953068,
 "https://www.haksozhaber.net/zeydi-kontrol-disi-silahlari-6-ayda-sona-erdirecegiz-1252567h.htm": 1798189840.1993926,
 "https://www.haksozhaber.net/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-1252466h.htm": 1798014652.8220947,
 "https://www.middleeasteye.net/discover/butlerian-jihad-how-dune-explores-islam-ai-and-anti-imperialist-violence": 1798107807.489477,
@@ -3162,6 +3193,7 @@
 "https://www.milatgazetesi.com/abddeki-yapay-zeka-talebi-veri-merkezlerinin-su-ve-enerji-ihtiyacini-artiriyor": 1798273238.0927556,
 "https://www.milatgazetesi.com/abdnin-savas-gemileri-turk-tersanelerinde-insa-edilebilir": 1798104032.7857292,
 "https://www.milatgazetesi.com/abdnin-ticari-ham-petrol-stoklari-800-bin-varil-artti": 1798093232.2381406,
+"https://www.milatgazetesi.com/afyonkarahisarda-iki-kamyon-carpisti-1-olu": 1798304455.3953068,
 "https://www.milatgazetesi.com/ak-partiden-kilicdarogluna-sert-tepki": 1798126849.360629,
 "https://www.milatgazetesi.com/ak-partiden-kilicdarogluna-sert-tepki-1": 1798126849.360629,
 "https://www.milatgazetesi.com/akkuyu-ngsde-2nci-unitede-kritik-asama-tamamlandi": 1798192856.6677048,
@@ -3850,6 +3882,7 @@
 "https://www.trthaber.com/haber/turkiye/2026-yilinin-kelimesini-halk-sececek-iste-tdknin-belirledigi-5-aday-967646.html": 1798031433.311632,
 "https://www.trthaber.com/haber/turkiye/26nci-iyilik-treni-afganistana-hareket-etti-967537.html": 1797969054.345189,
 "https://www.trthaber.com/haber/turkiye/46-ilde-sahte-ve-kacak-icki-operasyonlarinda-148-supheliye-adli-islem-967879.html": 1798198835.6048002,
+"https://www.trthaber.com/haber/turkiye/6-ilde-duzenlenen-operasyonlarda-11i-doktor-21-kisi-yakalandi-967990.html": 1798304455.3953068,
 "https://www.trthaber.com/haber/turkiye/72-metre-bakir-kablo-calindi-6-binden-fazla-kisi-elektriksiz-kaldi-967586.html": 1798008653.333086,
 "https://www.trthaber.com/haber/turkiye/73-bin-dolarlik-dolandiricilik-son-anda-onlendi-967842.html": 1798180834.8144178,
 "https://www.trthaber.com/haber/turkiye/acik-kalan-damper-isikli-uyari-levhasini-yerinden-soktu-967564.html": 1797996140.952353,
@@ -3926,7 +3959,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 114,
+"sayi": 117,
 "tarih": "2026-12-26"
 },
 "hatalar": {

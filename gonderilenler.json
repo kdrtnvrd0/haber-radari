@@ -2,17 +2,6 @@
 "basliklar": [
 [
 [
-"ameri",
-"cikma",
-"duyur",
-"girdi",
-"iran",
-"savas"
-],
-1798218973.78677
-],
-[
-[
 "acikl",
 "iha",
 "irak",
@@ -1261,6 +1250,21 @@
 "yangi"
 ],
 1798304912.4389946
+],
+[
+[
+"asker",
+"boko",
+"cad",
+"duzen",
+"haram",
+"hayat",
+"kaybe",
+"orgut",
+"saldi",
+"teror"
+],
+1798305636.7691724
 ]
 ],
 "gorulen": {
@@ -1570,6 +1574,7 @@
 "https://dogruhaber.com.tr/litvanyadan-rusya-ve-belarus-vatandaslarina-kisitlama-karari": 1798053038.5806248,
 "https://dogruhaber.com.tr/maduro-gitti-abdnin-golgesindeki-yonetim-kaldi": 1798105855.6281538,
 "https://dogruhaber.com.tr/maldivlerden-siyonist-rejime-tarihi-karar-siyonistlere-giris-yasagi": 1798302646.0253758,
+"https://dogruhaber.com.tr/mandalinanin-beyaz-lifli-tabaka-kisimlarinin-faydalari-nelerdir-cope-atmak-dogru-mu": 1798305636.7691724,
 "https://dogruhaber.com.tr/marketler-cildirdi-zamli-maas-subatta-etiket-artisi-aralikta": 1798266031.6358776,
 "https://dogruhaber.com.tr/mazlumder-gannusi-ve-tunuslu-muhaliflere-verilen-siyasi-cezalar-kabul-edilemez": 1798027259.4053419,
 "https://dogruhaber.com.tr/mazlumderden-tepki-verilen-siyasi-cezalar-kabul-edilemez": 1798035035.5367525,
@@ -1856,6 +1861,7 @@
 "https://www.aa.com.tr/tr/dunya/bm-hurmuz-bogazi-mekanizmasina-iliskin-gorusmelerde-acik-ilerleme-kaydedildi/4167744": 1797964245.7855742,
 "https://www.aa.com.tr/tr/dunya/bm-sudanin-mavi-nil-eyaletinde-yerinden-edilenlerin-sayisi-378-bini-asti/4171100": 1798208450.674752,
 "https://www.aa.com.tr/tr/dunya/bulgaristanin-varna-kentinde-grip-salgini-nedeniyle-uzaktan-egitime-gecildi/4168456": 1798023659.8423154,
+"https://www.aa.com.tr/tr/dunya/cadda-teror-orgutu-boko-haramin-duzenledigi-saldirida-56-asker-hayatini-kaybetti/4171999": 1798305636.7691724,
 "https://www.aa.com.tr/tr/dunya/centcom-irana-uygulanan-ablukayi-ihlal-etmeye-calisan-panama-bayrakli-ticari-gemi-etkisiz-hale-getirildi/4167940": 1797983432.248684,
 "https://www.aa.com.tr/tr/dunya/cinde-yapay-zeka-kullanici-sayisi-711-milyona-ulasti/4168448": 1798029634.6804953,
 "https://www.aa.com.tr/tr/dunya/deprem-sel-ve-heyelan-gibi-dogal-afetler-2026da-binlerce-kisinin-olumune-yol-acti/4170716": 1798187444.2272387,
@@ -3948,7 +3954,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 119,
+"sayi": 120,
 "tarih": "2026-12-26"
 },
 "hatalar": {

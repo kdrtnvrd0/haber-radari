@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"arasi",
-"atesk",
-"edile",
-"erdi",
-"gecic",
-"ilan",
-"neden",
-"noel",
-"rusya",
-"sona",
-"ukray"
-],
-1798234248.5215697
-],
-[
-[
 "118",
 "difte",
 "hayat",
@@ -1243,6 +1227,22 @@
 "yasak"
 ],
 1798318855.2357821
+],
+[
+[
+"alind",
+"askiy",
+"beyru",
+"deste",
+"hizbu",
+"lubna",
+"neden",
+"ogled",
+"oncek",
+"prote",
+"ucusl"
+],
+1798320654.8481562
 ]
 ],
 "gorulen": {
@@ -1917,6 +1917,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu/4170795": 1798191043.9716797,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-bati-seriada-filistinli-ailenin-evini-yikarak-15-kisiyi-evsiz-birakti/4169771": 1798107633.2589145,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-gazzeye-duzenledigi-hava-saldirilarinda-esir-askerini-oldurdugunu-itiraf-etti/4170791": 1798191043.9716797,
+"https://www.aa.com.tr/tr/dunya/israil-ordusu-hizbullah-in-askeri-kanadinin-liderini-hedef-aldigini-ileri-surdu/4172072": 1798320654.8481562,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanda-ust-duzey-hizbullah-mensubunu-hava-saldirisiyla-hedef-aldigini-one-surdu/4172072": 1798317634.172184,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-kuneytra-ilinde-tarlalarini-suren-5-ciftciyi-alikoydu/4168820": 1798035035.5367525,
 "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzede-bir-eve-duzenledigi-saldirida-filistinli-bir-cift-hayatini-kaybetti/4169294": 1798087233.1569152,
@@ -1952,6 +1953,7 @@
 "https://www.aa.com.tr/tr/dunya/lubnan-da-hizbullah-destekcileri-beyrut-ta-havalimanina-cikan-tum-yollari-trafige-kapatti/4171729": 1798285835.838998,
 "https://www.aa.com.tr/tr/dunya/lubnanda-2026da-israilin-saldirilari-ve-isgali-ile-hizbullah-destekcilerinin-gosterileri-one-cikti/4169557": 1798102234.8315496,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-gosterilerin-23-gununde-ulkenin-farkli-bolgelerinde-yollari-trafige-kapatti/4167968": 1798008653.333086,
+"https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-protestosu-nedeniyle-beyrutta-ogleden-onceki-ucuslar-askiya-alindi/4172115": 1798320654.8481562,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hukumet-sarayi-cevresinde-hizbullah-destekcileri-ile-guvenlik-gucleri-arasinda-olaylar-cikti/4167870": 1797978036.714383,
 "https://www.aa.com.tr/tr/dunya/lubnanda-noel-arasinin-ardindan-hukumet-sarayi-cevresinde-yeniden-olaylar-cikti/4171460": 1798242035.330508,
 "https://www.aa.com.tr/tr/dunya/lubnanli-uzmanlara-gore-hizbullah-yanlisi-protestolar-ulkede-acmaza-ve-siyasi-mucadeleye-donustu/4168154": 1798014652.8220947,
@@ -2520,9 +2522,6 @@
 "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom": 1798212644.828395,
 "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians": 1798267844.2750013,
 "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak": 1797978646.1892903,
-"https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january": 1797975048.2049596,
-"https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director": 1797975048.2049596,
-"https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs": 1797975048.2049596,
 "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know": 1797980458.6453674,
 "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike": 1798010435.3184056,
 "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table": 1798032648.0390012,
@@ -2705,7 +2704,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba": 1797976233.4189014,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul": 1797978646.1892903,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump": 1797982244.4347088,
-"https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects": 1797975048.2049596,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son": 1797976233.4189014,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death": 1797976233.4189014,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody": 1797978646.1892903,
@@ -2820,7 +2818,6 @@
 "https://www.haksozhaber.net/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-14-supheli-tutuklandi-1252595h.htm": 1798236633.0934494,
 "https://www.haksozhaber.net/aliyev-diktasina-muhalif-bahtiyar-iskandarov-neyin-bedeli-olarak-azerbaycan-a-deport-ediliyor-1252592h.htm": 1798228853.2593331,
 "https://www.haksozhaber.net/alman-hukumetinin-silahlanma-adimlari-muhalefetten-ve-toplumdan-elestirilerle-karsilasiyor-1252568h.htm": 1798190435.9724176,
-"https://www.haksozhaber.net/arakan-da-dengeler-sarsiliyor-arsa-dan-maungdaw-da-budist-arakan-ordusu-na-darbe-1252445h.htm": 1797975048.2049596,
 "https://www.haksozhaber.net/arap-birligi-ve-iit-den-israil-i-savunan-arjantin-devlet-baskani-milei-ye-sozlerini-geri-alma-cagrisi-1252617h.htm": 1798304455.3953068,
 "https://www.haksozhaber.net/arap-koalisyonu-husilerin-riyad-bolgesine-duzenledigi-iha-saldirisi-engellendi-1252569h.htm": 1798190435.9724176,
 "https://www.haksozhaber.net/asgari-ucret-tespit-komisyonu-karari-resmi-gazete-de-1252564h.htm": 1798182634.2917857,
@@ -3243,7 +3240,6 @@
 "https://www.milatgazetesi.com/gazzede-soguktan-olenlerin-sayisi-21e-yukseldi": 1798014652.8220947,
 "https://www.milatgazetesi.com/gazzede-yuz-binlerce-filistinli-yeni-yila-bir-kez-daha-enkaz-uzerinde-giriyor": 1798103431.9171627,
 "https://www.milatgazetesi.com/gazzedeki-yenidogan-servisinde-yasam-olum-ve-umut": 1798182634.2917857,
-"https://www.milatgazetesi.com/gazzeden-turkiyeye-resimli-mesaj": 1797975048.2049596,
 "https://www.milatgazetesi.com/gercek-ask-hikayeleri-oykuye-donustu-merve-kantarci-culhanin-ilk-kitabi-kirik-kafes-raflarda": 1798029634.6804953,
 "https://www.milatgazetesi.com/guney-korede-siber-saldiri-alarmi-860-bin-kisinin-verisi-tehlikede": 1798194052.015479,
 "https://www.milatgazetesi.com/gungoren-belediye-baskanligi-2": 1798318855.2357821,
@@ -3617,7 +3613,6 @@
 "https://www.trthaber.com/haber/egitim/turkiyede-universite-ogrencisi-sayisi-68-milyonu-asti-967792.html": 1798125866.5841067,
 "https://www.trthaber.com/haber/ekonomi/10-yilini-dolduran-sayaclarin-2027-yili-sonuna-kadar-muayenesi-veya-degisimi-gerekiyor-967719.html": 1798093849.4315624,
 "https://www.trthaber.com/haber/ekonomi/2027-yili-bilirkisilik-ucretleri-belli-oldu-967950.html": 1798267245.3738663,
-"https://www.trthaber.com/haber/ekonomi/2027-yili-noterlik-ucret-tarifesi-belirlendi-967547.html": 1797975048.2049596,
 "https://www.trthaber.com/haber/ekonomi/akkuyunun-2nci-unitesinde-tasima-portalinin-yatay-kirisleri-monte-edildi-967869.html": 1798192235.7523687,
 "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967664.html": 1798038058.1001058,
 "https://www.trthaber.com/haber/ekonomi/altin-gune-artisla-basladi-967843.html": 1798181434.6260097,

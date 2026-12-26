@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"hizbu",
-"misil",
-"saldi",
-"tan",
-"ussu",
-"vurul"
-],
-1798231235.2032785
-],
-[
-[
 "alind",
 "genel",
 "gorev",
@@ -1240,6 +1228,20 @@
 "ust"
 ],
 1798317634.172184
+],
+[
+[
+"asiri",
+"catis",
+"eden",
+"eisen",
+"hukum",
+"israi",
+"polis",
+"prote",
+"sagci"
+],
+1798318235.9882207
 ]
 ],
 "gorulen": {
@@ -1730,7 +1732,6 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/milli-gemiler-milli-teknolojilerle-donatiliyor/4169634": 1798104032.7857292,
 "https://www.aa.com.tr/tr/bilim-teknoloji/milli-muharip-ucak-kaana-tubitak-imzasi/4171392": 1798230644.4156096,
 "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-geoffrey-hinton-yapay-zekayi-anlamanin-giderek-zorlastigini-soyledi/4171972": 1798302033.327068,
-"https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi/4167838": 1797972634.8333337,
 "https://www.aa.com.tr/tr/bilim-teknoloji/openai-ceosu-altman-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi/4169293": 1798087233.1569152,
 "https://www.aa.com.tr/tr/bilim-teknoloji/sanal-dugun-yapan-yapay-zeka-ajanlari-gercek-gorevleri-icin-pembe-dizi-dramlarindan-yararlanmis-olabilir/4169921": 1798113033.6418743,
 "https://www.aa.com.tr/tr/bilim-teknoloji/sanayi-ve-teknoloji-bakani-kacir-vefat-yil-donumunde-cahit-arfi-yapay-zeka-vurgusuyla-andi/4171784": 1798291233.8669927,
@@ -1826,6 +1827,7 @@
 "https://www.aa.com.tr/tr/dunya/dosya-almanya-ordusunu-donusturuyor/4169598": 1798102234.8315496,
 "https://www.aa.com.tr/tr/dunya/dunya-genelinde-2026daki-arkeolojik-bulgular-insanligin-gecmisine-dair-yeni-ipuclari-sundu/4171552": 1798273238.0927556,
 "https://www.aa.com.tr/tr/dunya/dunyada-2026-boyle-gecti/4168101": 1798017632.5325184,
+"https://www.aa.com.tr/tr/dunya/eisenkot-hukumetini-protesto-eden-asiri-sagcilar-israil-polisiyle-catisti/4172094": 1798318235.9882207,
 "https://www.aa.com.tr/tr/dunya/eisenkot-trump-ile-yaptigi-gorusmenin-detaylari-hakkinda-netanyahuyu-bilgilendirdi-/4170902": 1798196472.8425148,
 "https://www.aa.com.tr/tr/dunya/eisenkot-trump-ile-yaptigi-gorusmenin-detaylari-hakkinda-netanyahuyu-bilgilendirecek/4170269": 1798132728.0616434,
 "https://www.aa.com.tr/tr/dunya/eisenkot-trumpla-suriye-den-cekilmeyi-ele-almadiklarini-savunarak-isgalin-surecegi-mesajini-verdi/4172010": 1798306832.2493718,
@@ -2706,7 +2708,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba": 1797976233.4189014,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul": 1797978646.1892903,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump": 1797982244.4347088,
-"https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news": 1797972634.8333337,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects": 1797975048.2049596,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son": 1797976233.4189014,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death": 1797976233.4189014,
@@ -3548,7 +3549,6 @@
 "https://www.trthaber.com/haber/dunya/myanmar-hukumetinden-noel-icin-36-saatlik-tek-tarafli-ateskes-ilani-967678.html": 1798048234.2407446,
 "https://www.trthaber.com/haber/dunya/nato-genel-sekreteri-rutte-biz-cok-daha-gucluyuz-ve-putin-bunu-biliyor-967629.html": 1798025468.0662065,
 "https://www.trthaber.com/haber/dunya/nijeryada-difteri-nedeniyle-118-kisi-hayatini-kaybetti-967938.html": 1798239032.5827694,
-"https://www.trthaber.com/haber/dunya/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi-967542.html": 1797972634.8333337,
 "https://www.trthaber.com/haber/dunya/norobilim-uzmanindan-yapay-zeka-destekli-beyin-cihazlari-icin-zihin-gozetimi-riski-uyarisi-967748.html": 1798101047.588521,
 "https://www.trthaber.com/haber/dunya/openai-bazi-ortaklarina-halka-acik-olmayan-gelismis-yapay-zeka-modelleri-sunuyor-967576.html": 1798002056.7556908,
 "https://www.trthaber.com/haber/dunya/openai-ceosu-altman-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi-967710.html": 1798087831.6089854,
@@ -3721,7 +3721,6 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967632.html": 1798026634.012089,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967977.html": 1798282236.7411416,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967988.html": 1798296033.6418002,
-"https://www.trthaber.com/haber/gundem/cumhurbaskanligi-kultur-sanat-buyuk-odulleri-sahiplerini-buldu-967541.html": 1797972634.8333337,
 "https://www.trthaber.com/haber/gundem/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak-967665.html": 1798039496.0536957,
 "https://www.trthaber.com/haber/gundem/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-putin-ile-gorustu-967872.html": 1798192856.6677048,
 "https://www.trthaber.com/haber/gundem/duran-turkiye-uluslararasi-sistemde-kurucu-bir-rol-ustleniyor-967896.html": 1798206032.9862313,
@@ -3882,7 +3881,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 142,
+"sayi": 143,
 "tarih": "2026-12-26"
 },
 "hatalar": {

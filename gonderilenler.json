@@ -1140,6 +1140,17 @@
 "siyas"
 ],
 1798286469.9273033
+],
+[
+[
+"acikl",
+"bulun",
+"cumhu",
+"dan",
+"erdog",
+"izmir"
+],
+1798286787.49947
 ]
 ],
 "gorulen": {
@@ -1286,6 +1297,7 @@
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-4": 1798119068.41631,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-4": 1798219850.5009315,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-yarisi-bizden-kampanyamizi-izmirde-de-baslatiyoruz": 1798285835.838998,
+"https://dogruhaber.com.tr/cumhurbaskani-erdogandan-izmirde-aciklamalarda-bulundu": 1798286787.49947,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogandan-onemli-aciklamalar-28": 1798018832.5856223,
 "https://dogruhaber.com.tr/d-8-ulastirma-bakanlari-toplantisi-gerceklestirildi": 1798046433.7136445,
 "https://dogruhaber.com.tr/damon-cezaevinde-72-filistinli-kadin-esir-bulunuyor": 1798278032.608942,
@@ -2310,6 +2322,7 @@
 "https://www.aa.com.tr/tr/gundem/turkiyede-universite-ogrencisi-sayisi-6-milyon-823-bin-773e-ulasti/4170155": 1798123238.3554711,
 "https://www.aa.com.tr/tr/gundem/ulke-geneli-1-donem-2-ortak-yazili-sinavlar-kilavuzu-yayimlandi/4171058": 1798205422.962175,
 "https://www.aa.com.tr/tr/gundem/ulke-genelinde-yapilacak-1-donem-2-ortak-yazili-sinav-tarihleri-aciklandi/4167429": 1797946703.2497122,
+"https://www.aa.com.tr/tr/gundem/uludagda-arizalanan-telesiyejde-mahsur-kalan-64-kisi-kurtarildi/4171625": 1798286787.49947,
 "https://www.aa.com.tr/tr/gundem/uludagda-arizalanan-telesiyejde-mahsur-kalanlar-icin-kurtarma-calismasi-baslatildi/4171625": 1798279798.2631605,
 "https://www.aa.com.tr/tr/gundem/uludagda-telesiyejde-mahsur-kalanlar-kurtarildi/4171625": 1798285835.838998,
 "https://www.aa.com.tr/tr/gundem/universite-izleme-ve-degerlendirme-genel-raporu-2026-yayimlandi/4170787": 1798190435.9724176,
@@ -3902,7 +3915,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 74,
+"sayi": 75,
 "tarih": "2026-12-26"
 },
 "hatalar": {

@@ -2367,7 +2367,6 @@
 "https://www.aa.com.tr/tr/gundem/turk-devletleri-teskilatina-iliskin-anlasmanin-onaylanmasinin-uygun-bulunduguna-dair-kanun-teklifi-tbmmde-kabul-edildi/4169017": 1798046433.7136445,
 "https://www.aa.com.tr/tr/gundem/turk-diplomasisinin-hafizasi-soz-ve-muhur-sergisi-acildi/4167979": 1798008653.333086,
 "https://www.aa.com.tr/tr/gundem/turk-kizilay-baskani-yilmazdan-gazzeye-yardim-kapilarinin-acilmasi-cagrisi/4170080": 1798122037.0875597,
-"https://www.aa.com.tr/tr/gundem/turkiye-bilisim-odulleri-2026-sahiplerini-buldu/4167858": 1797973834.1930344,
 "https://www.aa.com.tr/tr/gundem/turkiye-cadda-duzenlenen-teror-saldirisini-siddetle-kinadi/4171949": 1798298432.7339869,
 "https://www.aa.com.tr/tr/gundem/turkiye-diyanet-vakfi-mufettis-yardimcisi-istihdam-edecek/4168420": 1798021502.212656,
 "https://www.aa.com.tr/tr/gundem/turkiye-pakistanda-cenaze-namazi-sirasinda-yapilan-teror-saldirisini-en-guclu-bicimde-kinadi/4170330": 1798135255.9536796,
@@ -2900,7 +2899,6 @@
 "https://www.haksozhaber.net/irak-taki-iran-destekli-ketaib-hizbullah-tan-kuveyt-teki-abd-ussune-saldiri-2-1252603h.htm": 1798279798.2631605,
 "https://www.haksozhaber.net/iran-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti-1252581h.htm": 1798207256.5484626,
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-nda-dogal-gaz-tasiyan-gemi-mayina-carparak-alev-aldi-1252482h.htm": 1798040434.751854,
-"https://www.haksozhaber.net/iran-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankeri-alev-aldi-1252440h.htm": 1797973834.1930344,
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-yakinlarinda-abd-ye-ait-mq-9-tipi-iha-yi-dusurdu-1252522h.htm": 1798110633.6570706,
 "https://www.haksozhaber.net/iranli-teknoloji-uzmani-ve-soforu-olduruldu-1252475h.htm": 1798023659.8423154,
 "https://www.haksozhaber.net/isgalci-cin-dogu-turkistan-da-uygur-turkcesini-yasakliyor-1252627h.htm": 1798318855.2357821,
@@ -3098,7 +3096,6 @@
 "https://www.middleeasteye.net/news/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations": 1798220454.3510094,
 "https://www.middleeasteye.net/news/eisenkots-first-gift-trump-olive-sculpture-made-rubble-gazas-jabalia": 1798028433.928054,
 "https://www.middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil": 1798205422.962175,
-"https://www.middleeasteye.net/news/former-lebanese-prime-minister-and-president-indicted-over-2020-beirut-port-blast": 1797973834.1930344,
 "https://www.middleeasteye.net/news/gaza-christmas-grief-christians": 1798107807.489477,
 "https://www.middleeasteye.net/news/gaza-sole-functioning-paediatric-hospital-leaves-children-imminent-risk": 1798131655.094083,
 "https://www.middleeasteye.net/news/gaza-sole-functioning-pediatric-hospital-leaves-children-imminent-risk": 1798116032.599319,
@@ -3784,7 +3781,6 @@
 "https://www.trthaber.com/haber/gundem/uluslararasi-seviyede-aranan-sahis-antalyada-yakalandi-967962.html": 1798273238.0927556,
 "https://www.trthaber.com/haber/gundem/vanda-okul-servisine-isabet-eden-mermiyle-ilgili-2-supheli-tutuklandi-967611.html": 1798017632.5325184,
 "https://www.trthaber.com/haber/gundem/yerin-derinliklerinden-gelen-numuneler-tpao-laboratuvarlarinda-ekonomik-degere-donusuyor-967624.html": 1798023035.2562752,
-"https://www.trthaber.com/haber/gundem/yok-uyeliklerine-4-yeni-isim-secildi-967545.html": 1797973834.1930344,
 "https://www.trthaber.com/haber/gundem/yurt-genelindeki-operasyonlarda-13-yasa-disi-icki-imalathanesi-tespit-edildi-967987.html": 1798295448.61783,
 "https://www.trthaber.com/haber/kultur-sanat/abdde-muzayedeye-cikarilan-iznik-cinileri-ana-vatanina-donuyor-967628.html": 1798023659.8423154,
 "https://www.trthaber.com/haber/kultur-sanat/eski-istanbul-sokaklarina-dijital-yolculuk-967744.html": 1798107051.007287,
@@ -3897,6 +3893,7 @@
 "tarih": "2026-12-27"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

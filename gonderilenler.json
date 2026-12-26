@@ -1115,6 +1115,16 @@
 "sured"
 ],
 1798288833.2522933
+],
+[
+[
+"artik",
+"hedef",
+"isgal",
+"misir",
+"rejim"
+],
+1798289434.4275215
 ]
 ],
 "gorulen": {
@@ -1375,6 +1385,7 @@
 "https://dogruhaber.com.tr/isbak-istanbul-bilisim-ve-akilli-kent-teknolojileri-as": 1798059674.0141664,
 "https://dogruhaber.com.tr/isci-servisi-devrildi-14-yarali-var": 1798045262.2448163,
 "https://dogruhaber.com.tr/isgal-polisinin-baygin-halde-fotografini-cekip-alay-ettigi-filistinli-yasli-kadin-yasadiklarini-anlatti": 1798218634.4303787,
+"https://dogruhaber.com.tr/isgal-rejimin-yeni-hedefi-artik-misir": 1798289434.4275215,
 "https://dogruhaber.com.tr/isgal-rejiminden-6-milyon-dolarlik-dijital-gasp": 1798150234.9765995,
 "https://dogruhaber.com.tr/isgalciler-el-halilde-ciftcilere-ve-evlere-saldirdi": 1798057234.8387845,
 "https://dogruhaber.com.tr/isgalciler-suriye-kirsalina-sizarak-5-kisiyi-kacirdi": 1798036836.6405904,
@@ -3436,6 +3447,7 @@
 "https://www.trthaber.com/haber/dunya/bulgaristanin-varna-kentinde-grip-salgini-nedeniyle-uzaktan-egitime-gecildi-967649.html": 1798032031.0871887,
 "https://www.trthaber.com/haber/dunya/cadirlarda-namaz-kilan-gazzeliler-camilerine-kavusmak-istiyor-967645.html": 1798030859.6236987,
 "https://www.trthaber.com/haber/dunya/cin-yasa-disi-galyum-ihrac-ettikleri-gerekcesiyle-iki-japon-sirketine-para-cezasi-verdi-967642.html": 1798029047.4824483,
+"https://www.trthaber.com/haber/dunya/cinde-yapay-zeka-hamlesi-sosyal-bilimler-ve-sanat-bolumlerini-kapatiyor-967983.html": 1798289434.4275215,
 "https://www.trthaber.com/haber/dunya/dunyanin-mevsim-takvimi-sanilandan-cok-daha-karmasik-cikti-967956.html": 1798268456.0770624,
 "https://www.trthaber.com/haber/dunya/ekvadorda-heyelan-17-kisi-hayatini-kaybetti-967947.html": 1798263044.0819876,
 "https://www.trthaber.com/haber/dunya/el-nino-alarmi-dunya-genelinde-gida-fiyatlarini-yukseltiyor-967604.html": 1798015231.838123,
@@ -3692,6 +3704,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-bizde-sanat-rahmanidir-guzele-ve-guzellige-yonelistir-967515.html": 1797960647.7866104,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-967911.html": 1798218973.78677,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-eski-kktc-basbakani-usteli-kabul-etti-967509.html": 1797949853.1670697,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti-967982.html": 1798289434.4275215,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-kafede-vatandaslarla-sohbet-etti-967535.html": 1797969054.345189,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967614.html": 1798017834.611294,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-projesi-bir-grubun-projesi-degil-turkiye-projesidir-967614.html": 1798021254.4770062,
@@ -3733,6 +3746,7 @@
 "https://www.trthaber.com/haber/gundem/imamoglu-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-hakim-karsisina-cikacak-967737.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/gundem/imamoglunun-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-yargilanmasina-baslandi-967880.html": 1798198835.6048002,
 "https://www.trthaber.com/haber/gundem/imamoglunun-sahte-diploma-iddiasiyla-yargilandigi-davada-dosya-mutalaa-icin-savciya-gonderildi-967874.html": 1798195236.602897,
+"https://www.trthaber.com/haber/gundem/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-967984.html": 1798289434.4275215,
 "https://www.trthaber.com/haber/gundem/kaanin-ucusu-gok-vatanda-bagimsizlik-bildirgesi-967894.html": 1798215054.0951893,
 "https://www.trthaber.com/haber/gundem/kalkinma-yolunda-tarihi-imza-967733.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/gundem/kentsel-donusum-icin-ayrilan-kaynak-bu-yil-8-katina-cikti-967749.html": 1798101047.588521,
@@ -3871,7 +3885,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 77,
+"sayi": 78,
 "tarih": "2026-12-26"
 },
 "hatalar": {

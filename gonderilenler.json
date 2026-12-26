@@ -1241,6 +1241,19 @@
 "yikik"
 ],
 1798299635.302576
+],
+[
+[
+"acikl",
+"arast",
+"hatip",
+"iki",
+"imam",
+"merke",
+"nin",
+"rapor"
+],
+1798300231.9035146
 ]
 ],
 "gorulen": {
@@ -2316,6 +2329,7 @@
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-kaanin-seri-uretime-esas-ilk-prototipinin-ucusuna-iliskin-paylasim/4170326": 1798135255.9536796,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-pakistandaki-teror-saldirisinda-hayatini-kaybedenler-icin-taziye-mesaji/4170463": 1798146057.1499639,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskanliginda-iletisimde-guc-anlamda-birlik-terminoloji-paneli-duzenlendi/4169979": 1798116634.4556167,
+"https://www.aa.com.tr/tr/gundem/imam-hatip-arastirmalari-merkezinin-iki-arastirma-raporu-aciklandi/4171905": 1798300231.9035146,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-eylemleri-anlatildi/4168180": 1798015231.838123,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-kamu-zararlari-aktarildi/4167596": 1797955262.055694,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-rusvet-eylemleri-anlatildi/4168180": 1798016456.714202,
@@ -2548,6 +2562,7 @@
 "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities": 1798201238.172979,
 "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival": 1798283169.2383556,
 "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children": 1798192856.6677048,
+"https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death": 1798300231.9035146,
 "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom": 1798212644.828395,
 "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians": 1798267844.2750013,
 "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river": 1797970235.574746,
@@ -3026,6 +3041,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-damage-121-houses-yemens-taiz-october": 1798223445.8605154,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-wound-14-civilians-including-six-children-yemens-taiz": 1798066247.042324,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port": 1798231835.1250758,
+"https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces": 1798300231.9035146,
 "https://www.middleeasteye.net/live-blog/live-blog-update/indonesia-denies-planning-buy-s-400-air-defence-turkey": 1798271436.4809945,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-builds-legal-case-against-us-and-israel-over-attacks-civilians": 1798111231.7148974,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-declares-australian-navy-terror-organisation-retaliation-irgc": 1798251654.863911,
@@ -3412,6 +3428,7 @@
 "https://www.milatgazetesi.com/turkiye-kasim-ayinda-114-meteorolojik-afetle-karsi-karsiya-kaldi": 1798106454.1274478,
 "https://www.milatgazetesi.com/turkiyede-5g-abone-sayisi-nufusun-yarisini-asti": 1798016456.714202,
 "https://www.milatgazetesi.com/turkiyede-salgin-var-mi-saglik-bakanligindan-ilk-aciklama": 1798119068.41631,
+"https://www.milatgazetesi.com/turkiyeden-caddaki-teror-saldirisina-tepki-1": 1798300231.9035146,
 "https://www.milatgazetesi.com/turkiyeden-kongo-demokratik-cumhuriyetine-taziye-mesaji": 1798219850.5009315,
 "https://www.milatgazetesi.com/turkiyeden-peruya-taziye-mesaji": 1798059674.0141664,
 "https://www.milatgazetesi.com/turkiyeden-sudana-bassagligi-mesaji": 1797973254.9504426,
@@ -3943,7 +3960,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 107,
+"sayi": 109,
 "tarih": "2026-12-26"
 },
 "hatalar": {

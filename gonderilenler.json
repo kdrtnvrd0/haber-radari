@@ -1355,6 +1355,16 @@
 "endon"
 ],
 1798244438.3515015
+],
+[
+[
+"carpi",
+"iki",
+"kahra",
+"otomo",
+"yaral"
+],
+1798247435.9443293
 ]
 ],
 "gorulen": {
@@ -4236,6 +4246,7 @@
 "https://www.trthaber.com/haber/turkiye/istanbulun-yesil-istilacilari-ev-sahibi-oldu-967633.html": 1798027259.4053419,
 "https://www.trthaber.com/haber/turkiye/izmir-aciklarinda-40-duzensiz-gocmen-yakalandi-967823.html": 1798167034.2436998,
 "https://www.trthaber.com/haber/turkiye/izmirde-kacak-kazi-yapan-7-supheli-gozaltina-alindi-967839.html": 1798179634.0275998,
+"https://www.trthaber.com/haber/turkiye/kahramanmarasta-iki-otomobil-carpisti-7-yarali-967942.html": 1798247435.9443293,
 "https://www.trthaber.com/haber/turkiye/kayan-kamyonunu-durdurmak-isteyen-sofor-yasamini-yitirdi-967520.html": 1797958862.078425,
 "https://www.trthaber.com/haber/turkiye/kazada-parmaklarini-kaybeden-gence-ayagindan-parmak-nakli-yapildi-967519.html": 1797958234.0433946,
 "https://www.trthaber.com/haber/turkiye/kerem-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi-967779.html": 1798119468.2920187,
@@ -4275,7 +4286,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 13,
+"sayi": 14,
 "tarih": "2026-12-26"
 },
 "hatalar": {

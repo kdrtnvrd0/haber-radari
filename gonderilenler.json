@@ -1252,6 +1252,18 @@
 "seria"
 ],
 1798321239.4534204
+],
+[
+[
+"arabi",
+"den",
+"saldi",
+"suudi",
+"tepki",
+"turki",
+"yonel"
+],
+1798321833.3738441
 ]
 ],
 "gorulen": {
@@ -2389,7 +2401,6 @@
 "https://www.aa.com.tr/tr/gundem/yargitay-karar-arama-portali-yenilendi/4168032": 1798009833.514458,
 "https://www.aa.com.tr/tr/gundem/yavru-fok-aydinda-balikcilarin-agina-takildi/4171652": 1798281045.899267,
 "https://www.aa.com.tr/tr/gundem/yeni-nesil-suc-orgutlerine-yonelik-ankara-merkezli-operasyonda-24-supheli-tutuklandi/4171440": 1798233632.253683,
-"https://www.aa.com.tr/tr/gundem/yok-uyeliklerine-secme-karari-resmi-gazetede/4167881": 1797975649.6022286,
 "https://www.aa.com.tr/tr/gundem/yurt-genelindeki-operasyonlarda-13-yasa-disi-icki-imalathanesi-tespit-edildi/4171866": 1798312237.232264,
 "https://www.aa.com.tr/tr/kultur/1-uluslararasi-filistin-filmleri-festivalinde-oduller-sahiplerini-buldu/4171561": 1798276437.7408164,
 "https://www.aa.com.tr/tr/kultur/121-yillik-osmanli-saray-saati-turkiyede-restore-edilerek-saraybosnaya-getirildi/4168982": 1798044038.742208,
@@ -2986,7 +2997,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations": 1798238435.390699,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-praises-trumps-unwavering-support-israel-us-partnership": 1798048856.969462,
 "https://www.middleeasteye.net/live-blog/live-blog-update/former-israeli-lawmakers-say-anti-arab-pogroms-not-protected-freedom": 1798244438.3515015,
-"https://www.middleeasteye.net/live-blog/live-blog-update/former-lebanese-prime-minister-and-president-among-those-indicted-over": 1797975649.6022286,
 "https://www.middleeasteye.net/live-blog/live-blog-update/four-drones-intercepted-and-destroyed-over-riyadh-saudi-led-coalition": 1798058449.049228,
 "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-newborns-imminent-risk-after-generators-fail-sole-pediatric": 1798122037.0875597,
 "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-last-specialist-childrens-hospital-faces-closure-within-24-hours": 1798108246.0421107,
@@ -3017,7 +3027,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-freed-palestinian-prisoner-gaza-strike-reports-say": 1798312237.232264,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-six-more-palestinians-gaza-death-toll-reaches-74968": 1798115456.871501,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-launches-strikes-lebanon-amid-hezbollah-protests": 1798024236.6551478,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost": 1797975649.6022286,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strikes-injure-six-palestinians-across-gaza-strip": 1798137047.89185,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-ambassador-denies-gaza-blockade-ever-existed-rebuke-french": 1798044636.0720787,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza": 1798271436.4809945,
@@ -3292,6 +3301,7 @@
 "https://www.milatgazetesi.com/istanbul-bogazinda-gemi-trafigi-acildi": 1798222161.3004675,
 "https://www.milatgazetesi.com/istanbul-bogazinda-gemi-trafigi-askiya-alindi-7": 1798206633.966268,
 "https://www.milatgazetesi.com/istanbul-havalimaninda-yilda-110-120-bin-esya-unutuluyor": 1798278635.4423897,
+"https://www.milatgazetesi.com/istanbulda-denize-dusen-bebek-kurtarildi": 1798321833.3738441,
 "https://www.milatgazetesi.com/istanbulda-fahis-fiyat-denetimleri-devam-ediyor": 1798198255.2483802,
 "https://www.milatgazetesi.com/istanbulda-is-haninin-cati-katinda-yangin": 1798267245.3738663,
 "https://www.milatgazetesi.com/istanbulda-okullarin-mescidleri-tamamlaniyor": 1798230644.4156096,
@@ -3761,13 +3771,13 @@
 "https://www.trthaber.com/haber/gundem/siddet-magduru-kadinlara-turizmde-istihdam-destegi-967772.html": 1798116634.4556167,
 "https://www.trthaber.com/haber/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-967937.html": 1798236054.3522887,
 "https://www.trthaber.com/haber/gundem/ssb-kaan-1in-yeni-goruntulerini-paylasti-967858.html": 1798188036.6156168,
-"https://www.trthaber.com/haber/gundem/tff-tahkim-kurulu-bahis-nedeniyle-sevk-edilen-447-kisiyi-cezalandirdi-967548.html": 1797975649.6022286,
 "https://www.trthaber.com/haber/gundem/turkiye-ile-ozbekistan-arasinda-83-maddelik-yeni-eylem-plani-967765.html": 1798110633.6570706,
 "https://www.trthaber.com/haber/gundem/turkiyeden-caddaki-teror-saldirisina-tepki-967989.html": 1798299049.8254418,
 "https://www.trthaber.com/haber/gundem/turkiyeden-kongo-demokratik-cumhuriyetine-taziye-mesaji-967912.html": 1798219850.5009315,
 "https://www.trthaber.com/haber/gundem/turkiyeden-pakistandaki-teror-saldirisina-tepki-967804.html": 1798139435.306264,
 "https://www.trthaber.com/haber/gundem/turkiyeden-peruya-taziye-mesaji-967685.html": 1798057849.567695,
 "https://www.trthaber.com/haber/gundem/turkiyeden-suriyedeki-bombali-saldiriya-tepki-967881.html": 1798200058.436809,
+"https://www.trthaber.com/haber/gundem/turkiyeden-suudi-arabistana-yonelik-saldiriya-tepki-968002.html": 1798321833.3738441,
 "https://www.trthaber.com/haber/gundem/turkiyenin-kara-yolu-verileri-milli-yazilima-emanet-967598.html": 1798017834.611294,
 "https://www.trthaber.com/haber/gundem/uluslararasi-seviyede-aranan-3-sahis-antalyada-yakalandi-967774.html": 1798117259.029678,
 "https://www.trthaber.com/haber/gundem/uluslararasi-seviyede-aranan-sahis-antalyada-yakalandi-967962.html": 1798273238.0927556,
@@ -3881,7 +3891,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 2,
+"sayi": 3,
 "tarih": "2026-12-27"
 },
 "hatalar": {

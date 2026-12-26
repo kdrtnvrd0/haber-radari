@@ -2156,7 +2156,6 @@
 "https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskani-avn-hizbullaha-iliskin-karardan-geri-adim-atmayacaklarini-belirtti/4167319": 1797946703.2497122,
 "https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskani-avndan-hizbullahla-yasanan-krizin-cozumu-icin-kosulsuz-diyalog-mesaji/4170794": 1798191043.9716797,
 "https://www.aa.com.tr/tr/dunya/lubnanda-2026da-israilin-saldirilari-ve-isgali-ile-hizbullah-destekcilerinin-gosterileri-one-cikti/4169557": 1798102234.8315496,
-"https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatarak-gosterilerini-surdurdu/4166672": 1797903048.2107317,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-gosterilerin-23-gununde-ulkenin-farkli-bolgelerinde-yollari-trafige-kapatti/4167968": 1798008653.333086,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hukumet-sarayi-cevresinde-hizbullah-destekcileri-ile-guvenlik-gucleri-arasinda-olaylar-cikti/4167870": 1797978036.714383,
 "https://www.aa.com.tr/tr/dunya/lubnanda-noel-arasinin-ardindan-hukumet-sarayi-cevresinde-yeniden-olaylar-cikti/4171460": 1798242035.330508,
@@ -3271,6 +3270,7 @@
 "https://www.haksozhaber.net/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-1252466h.htm": 1798014652.8220947,
 "https://www.middleeasteye.net/discover/butlerian-jihad-how-dune-explores-islam-ai-and-anti-imperialist-violence": 1798107807.489477,
 "https://www.middleeasteye.net/explainers/palestinian-christians-settlers-west-bank-gaza-israel": 1797955262.055694,
+"https://www.middleeasteye.net/live-blog/live-blog-update/about-48-percent-gaza-households-went-bed-hungry-once-october-wfp-says": 1798249088.3836074,
 "https://www.middleeasteye.net/live-blog/live-blog-update/burnham-and-eisenkot-commit-more-constructive-collaborative-uk-israel": 1798116634.4556167,
 "https://www.middleeasteye.net/live-blog/live-blog-update/conditions-gaza-are-hell-earth-says-former-world-food-programme-head": 1798061444.6047697,
 "https://www.middleeasteye.net/live-blog/live-blog-update/conditions-gaza-are-hell-earth-says-former-world-food-programme-head-0": 1798104644.5875,
@@ -4288,10 +4288,11 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 17,
+"sayi": 18,
 "tarih": "2026-12-26"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

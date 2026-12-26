@@ -2,31 +2,6 @@
 "basliklar": [
 [
 [
-"115",
-"cumhu",
-"demok",
-"hayat",
-"kaybe",
-"kongo",
-"ndeki",
-"selde"
-],
-1798171850.6381402
-],
-[
-[
-"donem",
-"gazet",
-"ikinc",
-"oto",
-"resmi",
-"satis",
-"yayim"
-],
-1798172432.0750241
-],
-[
-[
 "bakan",
 "cagri",
 "dikka",
@@ -1310,6 +1285,16 @@
 "yaral"
 ],
 1798247435.9443293
+],
+[
+[
+"cati",
+"hanin",
+"istan",
+"katin",
+"yangi"
+],
+1798258832.1132474
 ]
 ],
 "gorulen": {
@@ -1409,6 +1394,7 @@
 "https://dogruhaber.com.tr/bakan-goktas-duyurdu-ikinci-cocuk-icin-dogum-yardimi-yukseltildi": 1798093459.501988,
 "https://dogruhaber.com.tr/bakan-goktastan-konyadaki-bina-cokmesine-iliskin-aciklama": 1797924032.8867896,
 "https://dogruhaber.com.tr/bakan-gurlekten-13-yargi-paketine-iliskin-yeni-aciklama": 1798038633.785737,
+"https://dogruhaber.com.tr/bakan-gurlekten-imamoglu-aciklamasi-boyle-bir-sey-yok": 1798258832.1132474,
 "https://dogruhaber.com.tr/bakan-gurlekten-vanda-hayatini-kaybeden-cocuga-iliskin-aciklama": 1798017034.9902415,
 "https://dogruhaber.com.tr/bakan-isikhan-duyurdu-66-ilac-daha-sgk-kapsamina-alindi": 1798184442.498179,
 "https://dogruhaber.com.tr/bakan-isikhandan-asgari-ucrete-iliskin-aciklama": 1797969654.346316,
@@ -1555,7 +1541,6 @@
 "https://dogruhaber.com.tr/ikinci-el-arac-satisinda-yeni-gelisme": 1798184728.313071,
 "https://dogruhaber.com.tr/ilac-fiyatlandirmasinda-yeni-donem-en-dusuk-5-ulkenin-ortalamasi-esas-alinacak": 1798000078.612392,
 "https://dogruhaber.com.tr/imamoglu-davasinda-chp-istanbul-il-baskanligi-binasinin-musaderesi-istendi": 1798038633.785737,
-"https://dogruhaber.com.tr/imamoglu-icin-377-yil-9-aya-kadar-hapis-cezasi-talep-edildi": 1797913231.6777344,
 "https://dogruhaber.com.tr/imamoglu-sorusturmasi-gelisme-cok-sayida-gozalti-karari": 1797920624.9803462,
 "https://dogruhaber.com.tr/imar-yonetmeligi-degisti-cam-balkon-pencere-ve-ic-mekan-tadilatlarinda-ruhsat-sartlari-yeniden-belirlendi": 1798085435.2270586,
 "https://dogruhaber.com.tr/insanlik-sinifta-kaldi-soykirimin-golgesindeki-gazzede-sehit-sayisi-yukseldi": 1797936653.9767356,
@@ -1617,7 +1602,6 @@
 "https://dogruhaber.com.tr/komsu-ulkede-grip-salgini-nedeniyle-uzaktan-egitime-gecildi": 1798033836.4001095,
 "https://dogruhaber.com.tr/komsu-ulkede-son-8-yilin-en-buyuk-grip-salgini-yasaniyor": 1798022435.237812,
 "https://dogruhaber.com.tr/kontrolden-cikan-tir-devrildi-1": 1797958862.078425,
-"https://dogruhaber.com.tr/konyada-bina-coktu-aci-haber-geldi-6-kisi-gozaltina-alindi": 1797913231.6777344,
 "https://dogruhaber.com.tr/konyada-bina-coktu-son-gelismeler": 1797931249.7324204,
 "https://dogruhaber.com.tr/konyada-binanin-cokmesine-tanik-olan-kisi-olay-anini-anlatti": 1797929432.576498,
 "https://dogruhaber.com.tr/konyada-coken-bina-hakkinda-sicak-gelisme": 1798215054.0951893,
@@ -2207,7 +2191,6 @@
 "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-beyaz-yakali-islerin-yurt-disina-kaydirilmasina-karsi-onlem-alinmasini-istedi/4170375": 1798138855.0242255,
 "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-bu-yilin-ucuncu-ceyreginde-yuzde-4-3-buyudu/4168757": 1798033103.1618414,
 "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-ucuncu-ceyrekte-yuzde-4-3-buyudu/4168757": 1798035635.7200093,
-"https://www.aa.com.tr/tr/ekonomi/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661": 1797913231.6777344,
 "https://www.aa.com.tr/tr/ekonomi/abd-ve-cin-busan-mutabakatini-10-temmuz-2027ye-kadar-uzatma-konusunda-anlasti/4169249": 1798064433.8623705,
 "https://www.aa.com.tr/tr/ekonomi/abdden-ulusal-guvenlik-gerekcesiyle-antrasit-komuru-ithalatina-yuzde-100-gumruk-vergisi/4166746": 1797922234.8024251,
 "https://www.aa.com.tr/tr/ekonomi/abdnin-ihracat-kurallarini-ihlal-ettiginden-suphelenilen-sirketlere-kisitlama-getirmedigi-iddia-edildi/4168028": 1798009833.514458,
@@ -2889,6 +2872,7 @@
 "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian": 1798195832.2572722,
 "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant": 1798198835.6048002,
 "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides": 1798256434.883201,
+"https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within": 1798258832.1132474,
 "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor": 1798248642.6821444,
 "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow": 1798253448.548425,
 "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm": 1797970235.574746,
@@ -2957,7 +2941,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death": 1797976233.4189014,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody": 1797978646.1892903,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island": 1797942649.503498,
-"https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition": 1797913231.6777344,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages": 1797954656.8764737,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls": 1797917171.5093467,
 "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste": 1797920432.790096,
@@ -3031,6 +3014,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition": 1798209636.566394,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire": 1798256434.883201,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas": 1798248035.414223,
+"https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis": 1798258832.1132474,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226": 1798248035.414223,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods": 1798254632.1585162,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children": 1798248642.6821444,
@@ -4175,6 +4159,7 @@
 "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-binada-yangin-967819.html": 1798159831.9999342,
 "https://www.trthaber.com/haber/turkiye/istanbulda-fahis-fiyat-denetimleri-devam-ediyor-967877.html": 1798197398.7492387,
 "https://www.trthaber.com/haber/turkiye/istanbulda-goztepe-millet-bahcesi-hizmete-acildi-967455.html": 1797934835.1377354,
+"https://www.trthaber.com/haber/turkiye/istanbulda-is-haninin-cati-katinda-yangin-967943.html": 1798258832.1132474,
 "https://www.trthaber.com/haber/turkiye/istanbulda-kasim-yagislari-onceki-yila-gore-yuzde-136-artti-967444.html": 1797927632.9457364,
 "https://www.trthaber.com/haber/turkiye/istanbulda-kasimda-sicakliklar-gecen-yila-gore-yaklasik-yuzde-16-azaldi-967780.html": 1798120232.779083,
 "https://www.trthaber.com/haber/turkiye/istanbulda-organ-ve-doku-ticareti-operasyonu-8-gozalti-967489.html": 1797943232.615264,
@@ -4224,7 +4209,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 24,
+"sayi": 25,
 "tarih": "2026-12-26"
 },
 "hatalar": {

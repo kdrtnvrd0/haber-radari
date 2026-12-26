@@ -1682,6 +1682,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/cip-savasinda-gozler-cin-in-nadir-metaller-ve-nadir-toprak-elementleri-kozuna-cevrildi/4170725": 1798190435.9724176,
 "https://www.aa.com.tr/tr/bilim-teknoloji/cumhurbaskanligi-savunma-sanayii-baskani-haluk-gorgunden-kizilelma-paylasimi/4167804": 1797969654.346316,
 "https://www.aa.com.tr/tr/bilim-teknoloji/deneyap-kis-okuluna-basvurular-4-ocak-2027ye-kadar-yapilabilecek/4171336": 1798224635.4945498,
+"https://www.aa.com.tr/tr/bilim-teknoloji/dijitallesme-yayincilikta-uretimden-okurla-bulusmaya-kadar-tum-surecleri-degistiriyor/4171599": 1798276233.5856826,
 "https://www.aa.com.tr/tr/bilim-teknoloji/dosya-yapay-zeka-caginda-sinav-guvenligi/4168189": 1798016456.714202,
 "https://www.aa.com.tr/tr/bilim-teknoloji/financial-times-anthropic-2027de-kendi-kendini-gelistiren-bir-yapay-zekanin-ortaya-cikmasini-bekliyor/4167811": 1797970756.9610755,
 "https://www.aa.com.tr/tr/bilim-teknoloji/fransada-trafik-cezasi-odeme-sistemi-siber-saldiri-suphesiyle-devre-disi-birakildi/4170808": 1798191043.9716797,
@@ -2523,6 +2524,7 @@
 "https://www.aa.com.tr/tr/spor/nbade-quickleynin-40-sayisi-raptorsa-wizards-karsisinda-galibiyet-getirmedi/4168061": 1798011650.5234988,
 "https://www.aa.com.tr/tr/spor/nesibe-aydin-okullari-fenerbahce-tarfin-mucadelelerine-hazir/4167444": 1797947436.773767,
 "https://www.aa.com.tr/tr/spor/pfdkden-4-super-lig-kulubune-para-cezasi/4170824": 1798192235.7523687,
+"https://www.aa.com.tr/tr/spor/robinhodan-cicinhoya-25-yildizin-terlettigi-formalar-sivasspora-destek-icin-satista/4171541": 1798276233.5856826,
 "https://www.aa.com.tr/tr/spor/samsunlu-para-milli-sporcu-kendisine-ait-avrupa-rekorunu-kirmak-istiyor/4171433": 1798240217.960991,
 "https://www.aa.com.tr/tr/spor/senegalde-koy-meydanlarindan-profesyonel-arenalara-uzanan-gures-tutkusu/4167138": 1797936653.9767356,
 "https://www.aa.com.tr/tr/spor/suleyman-sebanin-hatiralari-besiktaslilarla-bulusuyor/4169477": 1798104644.5875,
@@ -3152,6 +3154,7 @@
 "https://www.middleeasteye.net/news/conditions-gaza-are-hell-earth-says-former-world-food-programme-head": 1798059674.0141664,
 "https://www.middleeasteye.net/news/diplomatic-gains-economic-ruin-winners-losers-hormuz-crisis": 1798198255.2483802,
 "https://www.middleeasteye.net/news/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza": 1798038633.785737,
+"https://www.middleeasteye.net/news/egypt-sisi-initiated-contact-eisenkot-hope-strengthen-israel-ties-sources-say": 1798276233.5856826,
 "https://www.middleeasteye.net/news/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations": 1798220454.3510094,
 "https://www.middleeasteye.net/news/eisenkot-set-meet-trump-talks-iran-and-gaza": 1797945046.0015469,
 "https://www.middleeasteye.net/news/eisenkots-first-gift-trump-olive-sculpture-made-rubble-gazas-jabalia": 1798028433.928054,
@@ -3767,6 +3770,7 @@
 "https://www.trthaber.com/haber/ekonomi/borsa-gune-yukselisle-basladi-967850.html": 1798182634.2917857,
 "https://www.trthaber.com/haber/ekonomi/borsa-gunu-dususle-tamamladi-967516.html": 1797955838.7308626,
 "https://www.trthaber.com/haber/ekonomi/bu-yil-1-milyon-346-bin-gida-denetimi-gerceklestirildi-967786.html": 1798121444.1368122,
+"https://www.trthaber.com/haber/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclari-aciklanacak-967963.html": 1798276233.5856826,
 "https://www.trthaber.com/haber/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayiyi-sonuclari-aciklanacak-967963.html": 1798275032.4427614,
 "https://www.trthaber.com/haber/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi-967491.html": 1797943843.2980654,
 "https://www.trthaber.com/haber/ekonomi/dhmi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak-967847.html": 1798182634.2917857,
@@ -4024,7 +4028,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 51,
+"sayi": 52,
 "tarih": "2026-12-26"
 },
 "hatalar": {

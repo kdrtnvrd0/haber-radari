@@ -1233,6 +1233,19 @@
 "tan"
 ],
 1798311033.4766476
+],
+[
+[
+"cagri",
+"dan",
+"gelis",
+"ilisk",
+"irak",
+"iran",
+"itida",
+"taki"
+],
+1798312833.451269
 ]
 ],
 "gorulen": {
@@ -1871,6 +1884,7 @@
 "https://www.aa.com.tr/tr/dunya/irakin-basra-limaninda-iki-petrol-tankerine-iha-ile-saldiri-duzenlendi/4168823": 1798035035.5367525,
 "https://www.aa.com.tr/tr/dunya/irakli-uzmanlar-petrol-tankerlerine-yonelik-saldirilarin-ulke-ekonomisini-tehdit-ettigi-uyarisinda-bulundu/4170714": 1798188036.6156168,
 "https://www.aa.com.tr/tr/dunya/iran-abdye-ait-mq-9-reaper-ihasi-elektronik-harp-operasyonuyla-etkisiz-hale-getirildi/4170352": 1798136432.672924,
+"https://www.aa.com.tr/tr/dunya/iran-dan-irak-taki-gelismelere-iliskin-itidal-cagrisi/4172054": 1798312833.451269,
 "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-ateskes-konusunda-abdden-ciddi-bir-girisim-gorulmedi/4171521": 1798272053.429043,
 "https://www.aa.com.tr/tr/dunya/iran-egemenligimize-yonelik-her-turlu-saldiriya-karsilik-verecegiz-/4170228": 1798128057.0927596,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nda-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi/4171584": 1798281652.7186086,
@@ -3894,7 +3908,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 130,
+"sayi": 131,
 "tarih": "2026-12-26"
 },
 "hatalar": {

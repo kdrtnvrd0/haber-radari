@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"binan",
-"cokme",
-"ilgil",
-"katli",
-"kisme",
-"konya",
-"suphe",
-"tutuk"
-],
-1798213233.1173034
-],
-[
-[
 "bina",
 "coken",
 "gelis",
@@ -1238,6 +1225,22 @@
 "taiz"
 ],
 1798299049.8254418
+],
+[
+[
+"1308",
+"agir",
+"ardin",
+"bagim",
+"belir",
+"bolum",
+"depre",
+"hasar",
+"oldug",
+"van",
+"yikik"
+],
+1798299635.302576
 ]
 ],
 "gorulen": {
@@ -1255,7 +1258,6 @@
 "https://dogruhaber.com.tr/2027-yili-taniklik-ucretleri-belli-oldu-yol-konaklama-ve-beslenme-giderleri-karsilanacak": 1798042832.394164,
 "https://dogruhaber.com.tr/24-25-aralik-12-noktada-elektrik-kesintisi-iste-ilce-ilce-mahalle-mahalle-tam-liste": 1798011650.5234988,
 "https://dogruhaber.com.tr/28-ulkeye-yeni-buyukelci-atamasi-yapildi": 1798085435.2270586,
-"https://dogruhaber.com.tr/4-milletvekilinin-dokunulmazlik-dosyasi-meclise-sunuldu": 1797954034.7698057,
 "https://dogruhaber.com.tr/40-duzensiz-gocmen-yakalandi-1": 1798229441.8192835,
 "https://dogruhaber.com.tr/5-6-7-9-10-ve-11-siniflar-icin-ortak-yazili-sinav-takvimi-duyuruldu": 1798000851.0409422,
 "https://dogruhaber.com.tr/66-ilac-daha-geri-odeme-listesine-ekledi": 1798185035.1195219,
@@ -1269,7 +1271,6 @@
 "https://dogruhaber.com.tr/abd-ve-abden-turkiyeye-uclu-kiskac-1": 1798056632.4761086,
 "https://dogruhaber.com.tr/abdde-200den-fazla-ucus-iptal-edildi": 1798138234.1918914,
 "https://dogruhaber.com.tr/abdde-carpici-anket-genclerin-cogu-yapay-zeka-iceriklerini-istemiyor": 1798026634.012089,
-"https://dogruhaber.com.tr/abdde-firtina-felaketi-275-bin-hane-karanliga-gomuldu-binlerce-ucus-iptal-edildi": 1797954034.7698057,
 "https://dogruhaber.com.tr/abdde-kar-firtinasi-binlerce-ucusu-aksatti": 1797968452.8104532,
 "https://dogruhaber.com.tr/abdden-orta-dogudaki-vatandaslarina-guvenlik-ve-seyahat-uyarisi": 1797967236.3568242,
 "https://dogruhaber.com.tr/abdullati-ile-lapidin-ilk-temasi-gazze-gundemiyle-gerceklesti": 1798018267.3301659,
@@ -1376,6 +1377,7 @@
 "https://dogruhaber.com.tr/cetelesme-ve-uyusturucu-tehdidi-buyuyor": 1798223445.8605154,
 "https://dogruhaber.com.tr/cetelesme-ve-uyusturucu-tehdidi-buyuyor-1": 1798246235.4864895,
 "https://dogruhaber.com.tr/cinde-olumcul-mers-virusu-alarmi": 1797962454.9559941,
+"https://dogruhaber.com.tr/cinden-abdnin-cip-yasasina-sert-tepki-kuresel-kaosa-yol-acar": 1798299635.302576,
 "https://dogruhaber.com.tr/cinden-abdye-kuba-cagrisi-1": 1798213233.1173034,
 "https://dogruhaber.com.tr/cinden-japon-sirketlere-yaptirim-karari": 1798039850.8860526,
 "https://dogruhaber.com.tr/cuma-hutbesinde-yeni-yil-oncesi-kumar-uyarisi": 1798182052.300416,
@@ -1545,7 +1547,6 @@
 "https://dogruhaber.com.tr/kredi-karti-limitlerine-yeni-duzenleme-bddk-duyurdu": 1798173632.6286879,
 "https://dogruhaber.com.tr/kuba-aciklarinda-kritik-gelisme-abd-gemisi-goruntulendi": 1798297257.317884,
 "https://dogruhaber.com.tr/kubaya-askeri-mudahale-sinyali": 1798030859.6236987,
-"https://dogruhaber.com.tr/kurdistan-yonetimi-bagdatin-taleplerini-bir-kez-daha-reddetti": 1797954034.7698057,
 "https://dogruhaber.com.tr/kuskusuz-allah-iyilik-yapanlarin-yanindadir": 1798070462.1897721,
 "https://dogruhaber.com.tr/kuzey-egede-hafta-sonu-firtina-alarmi": 1798210875.5614877,
 "https://dogruhaber.com.tr/kuzey-koreden-japonyaya-tehdit": 1798033103.1618414,
@@ -1598,7 +1599,6 @@
 "https://dogruhaber.com.tr/rusya-ile-ukrayna-arasindaki-ateskes-sona-erdi": 1798260035.5958602,
 "https://dogruhaber.com.tr/rusya-ukrayna-gecici-ateskesi-346-kez-ihlal-etti": 1798116032.599319,
 "https://dogruhaber.com.tr/rusya-ukraynadaki-ateskesin-uzatilmasina-yonelik-gorusme-yok": 1798109435.5963538,
-"https://dogruhaber.com.tr/rusya-ukraynanin-enerji-ve-ulasim-altyapisini-hedef-aldi": 1797954034.7698057,
 "https://dogruhaber.com.tr/rusyada-altin-madeninde-gocuk-cok-sayida-olu-ve-yarali-var": 1798223445.8605154,
 "https://dogruhaber.com.tr/rusyadan-ab-yaptirimlarina-net-karsilik": 1798216836.9469285,
 "https://dogruhaber.com.tr/rusyadan-almanyaya-sert-uyari-karsilik-verilecek": 1798296633.8699858,
@@ -1687,7 +1687,6 @@
 "https://dogruhaber.com.tr/yeni-yilda-cevreyi-kirletmenin-bedeli-agirlasiyor-iste-yeni-cezalar": 1798014033.1053135,
 "https://dogruhaber.com.tr/yesilay-adanada-1-milyondan-fazla-kisiye-ulasti": 1798113033.6418743,
 "https://dogruhaber.com.tr/yilbasi-kutlamalarinin-islamin-inanc-ve-ahlak-anlayisiyla-iliskisi-nedir": 1798278032.608942,
-"https://dogruhaber.com.tr/yok-baskani-ozvar-universiteler-yeni-bolum-acmak-yerine-nitelige-odaklanmali": 1797954034.7698057,
 "https://dogruhaber.com.tr/yok-engelli-adaylarin-sinav-haklarina-iliskin-saglik-sartlarini-guncelledi": 1797966636.9154356,
 "https://dogruhaber.com.tr/yok-universite-izleme-ve-degerlendirme-raporu-yayimlandi-1": 1798188036.6156168,
 "https://dogruhaber.com.tr/yok-uyeliklerine-4-yeni-isim-secildi": 1797974083.924244,
@@ -2299,7 +2298,6 @@
 "https://www.aa.com.tr/tr/gundem/enkaz-altindayken-telefonla-112-ekiplerini-yonlendiren-7-yasindaki-cocuk-yasadiklarini-anlatti/4171016": 1798204256.2508335,
 "https://www.aa.com.tr/tr/gundem/erzurum-kars-ardahan-ve-agrida-dondurucu-soguklar-etkili-oluyor/4170607": 1798185035.1195219,
 "https://www.aa.com.tr/tr/gundem/erzurumda-bu-sene-sonbahar-yagislari-18-yillik-ortalamanin-yaklasik-1-8-katina-cikti/4170510": 1798152634.0141995,
-"https://www.aa.com.tr/tr/gundem/fetonun-kumpas-davalarinda-gorev-yapan-47-eski-hakim-ve-savcinin-yargilanmasina-baslandi/4167572": 1797953460.455079,
 "https://www.aa.com.tr/tr/gundem/galata-koprusundeki-yuruyus-icin-hazirlanan-gazzede-bir-cicek-sarkisi-yayimlandi/4171171": 1798227634.2520652,
 "https://www.aa.com.tr/tr/gundem/grip-vakalarindaki-mevsimsel-artis-bu-yil-erken-basladi/4169538": 1798116032.599319,
 "https://www.aa.com.tr/tr/gundem/hakkari-merkezli-10-ildeki-ihalelerde-usulsuzluk-operasyonunda-yakalanan-28-supheli-tutuklandi/4168000": 1798008653.333086,
@@ -2400,11 +2398,11 @@
 "https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenen-aileler-konteynerlere-yerlesiyor/4170729": 1798190435.9724176,
 "https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenenler-icin-barinma-ve-altyapi-calismalari-suruyor/4168043": 1798012250.5507867,
 "https://www.aa.com.tr/tr/gundem/vanda-depremlerden-etkilenen-aileler-konteynerlere-yerlestiriliyor/4169466": 1798102234.8315496,
+"https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956": 1798299635.302576,
 "https://www.aa.com.tr/tr/gundem/vandaki-depremlerin-ardindan-uzmanlardan-yapi-stoku-uyarisi/4168147": 1798014652.8220947,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremlerin-ardindan-hasar-tespit-calismalari-suruyor/4168794": 1798036246.062133,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak/4168944": 1798041035.1884303,
 "https://www.aa.com.tr/tr/gundem/yagislar-ve-altyapi-calismalariyla-sivas-4-eylul-barajinin-doluluk-orani-bir-yilda-13-kat-artti/4170727": 1798191043.9716797,
-"https://www.aa.com.tr/tr/gundem/yardim-malzemeleri-tasiyan-iyilik-treninin-26ncisi-afganistana-hareket-etti/4167531": 1797953460.455079,
 "https://www.aa.com.tr/tr/gundem/yargitay-karar-arama-portali-yenilendi/4168032": 1798009833.514458,
 "https://www.aa.com.tr/tr/gundem/yavru-fok-aydinda-balikcilarin-agina-takildi/4171652": 1798281045.899267,
 "https://www.aa.com.tr/tr/gundem/yeni-nesil-suc-orgutlerine-yonelik-ankara-merkezli-operasyonda-24-supheli-tutuklandi/4171440": 1798233632.253683,
@@ -2565,7 +2563,6 @@
 "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director": 1797975048.2049596,
 "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs": 1797975048.2049596,
 "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know": 1797980458.6453674,
-"https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia": 1797953460.455079,
 "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org": 1797966057.6454697,
 "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike": 1798010435.3184056,
 "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table": 1798032648.0390012,
@@ -2910,6 +2907,7 @@
 "https://www.haksozhaber.net/hamas-avrupa-nin-israil-le-iliskilerini-normallestirmesi-israil-in-suclarini-odullendirmek-anlamina-gelir-1252494h.htm": 1798062033.3275592,
 "https://www.haksozhaber.net/hayir-onlarin-kalpleri-bu-hususta-tam-bir-gaflet-icindedir-1252464h.htm": 1798006235.2471397,
 "https://www.haksozhaber.net/hizbullah-milletvekili-musavi-hukumet-karsiti-gosterilerin-artarak-surecegini-soyledi-1252498h.htm": 1798087831.6089854,
+"https://www.haksozhaber.net/husilerin-baskent-riyad-a-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi-1252614h.htm": 1798299635.302576,
 "https://www.haksozhaber.net/iffetin-olmadigi-yerde-hakikat-de-barinamaz-2-1252582h.htm": 1798207850.8130004,
 "https://www.haksozhaber.net/ilham-degil-isyan-1252507yy.htm": 1798090834.1949246,
 "https://www.haksozhaber.net/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-kamu-zararlari-aktarildi-1252469h.htm": 1798015834.9175167,
@@ -3100,6 +3098,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-attacked-iraqs-basra-port": 1798034473.0519593,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-mines-east-hormuz-iranian-navy-says": 1798237850.4043396,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says": 1798262433.1851952,
+"https://www.middleeasteye.net/live-blog/live-blog-update/two-women-killed-saudi-arabia-after-missile-interception": 1798299635.302576,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-condemns-houthi-attacks-taiz-governorate": 1797959432.9507463,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-israeli-pms-speak-first-time": 1798063254.7310038,
 "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-another-vessel-hit-near-iraqs-basra": 1798046433.7136445,
@@ -3944,7 +3943,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 106,
+"sayi": 107,
 "tarih": "2026-12-26"
 },
 "hatalar": {

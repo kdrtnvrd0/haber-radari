@@ -1163,6 +1163,41 @@
 "turki"
 ],
 1798297850.4041822
+],
+[
+[
+"cad",
+"duzen",
+"kinad",
+"saldi",
+"sidde",
+"teror",
+"turki"
+],
+1798298432.7339869
+],
+[
+[
+"bagda",
+"erakc",
+"gelis",
+"gorus",
+"irakl",
+"mevki",
+"taki"
+],
+1798298432.7339869
+],
+[
+[
+"azala",
+"enerj",
+"erdog",
+"fatur",
+"finan",
+"iyile"
+],
+1798298432.7339869
 ]
 ],
 "gorulen": {
@@ -1331,6 +1366,7 @@
 "https://dogruhaber.com.tr/ekrem-imamoglu-sorusturmasinda-bir-yeni-gelisme-daha": 1798222161.3004675,
 "https://dogruhaber.com.tr/endonezyada-55-buyuklugunde-deprem-1": 1798258245.054209,
 "https://dogruhaber.com.tr/epdk-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi": 1798182052.300416,
+"https://dogruhaber.com.tr/erakci-irakli-mevkidasiyla-bagdattaki-gelismeleri-gorustu": 1798298432.7339869,
 "https://dogruhaber.com.tr/erken-baslayan-grip-dalgasina-karsi-uyari": 1798278032.608942,
 "https://dogruhaber.com.tr/eski-merkez-bankasi-baskani-sirbistanin-basbakan-adayi-olarak-secildi": 1798032648.0390012,
 "https://dogruhaber.com.tr/etiyopyadan-misira-225-milyar-dolarlik-tazminat-talebi": 1798104032.7857292,
@@ -2309,6 +2345,7 @@
 "https://www.aa.com.tr/tr/gundem/turk-diplomasisinin-hafizasi-soz-ve-muhur-sergisi-acildi/4167979": 1798008653.333086,
 "https://www.aa.com.tr/tr/gundem/turk-kizilay-baskani-yilmazdan-gazzeye-yardim-kapilarinin-acilmasi-cagrisi/4170080": 1798122037.0875597,
 "https://www.aa.com.tr/tr/gundem/turkiye-bilisim-odulleri-2026-sahiplerini-buldu/4167858": 1797973834.1930344,
+"https://www.aa.com.tr/tr/gundem/turkiye-cadda-duzenlenen-teror-saldirisini-siddetle-kinadi/4171949": 1798298432.7339869,
 "https://www.aa.com.tr/tr/gundem/turkiye-diyanet-vakfi-mufettis-yardimcisi-istihdam-edecek/4168420": 1798021502.212656,
 "https://www.aa.com.tr/tr/gundem/turkiye-ile-turkmenistan-arasinda-goc-alaninda-isbirligi-mutabakati-imzalandi/4167593": 1797955262.055694,
 "https://www.aa.com.tr/tr/gundem/turkiye-pakistanda-cenaze-namazi-sirasinda-yapilan-teror-saldirisini-en-guclu-bicimde-kinadi/4170330": 1798135255.9536796,
@@ -3179,6 +3216,7 @@
 "https://www.milatgazetesi.com/enerji-piyasalarinda-uygulanacak-cezalar-yeniden-belirlendi": 1798182634.2917857,
 "https://www.milatgazetesi.com/epdkdan-lisanssiz-elektrik-uretimine-yeni-duzenleme": 1798009275.2951987,
 "https://www.milatgazetesi.com/erdogan-aliyev-ile-gorustu-2": 1798108852.3626225,
+"https://www.milatgazetesi.com/erdogan-enerji-faturasi-azalacak-finansman-iyilesecek": 1798298432.7339869,
 "https://www.milatgazetesi.com/erdogan-guterres-ile-gorustu": 1798219850.5009315,
 "https://www.milatgazetesi.com/erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek": 1798138855.0242255,
 "https://www.milatgazetesi.com/erdogandan-asgari-ucrete-ilk-aciklama": 1798018832.5856223,
@@ -3865,7 +3903,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 98,
+"sayi": 101,
 "tarih": "2026-12-26"
 },
 "hatalar": {

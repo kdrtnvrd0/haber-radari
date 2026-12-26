@@ -2,28 +2,6 @@
 "basliklar": [
 [
 [
-"bati",
-"filis",
-"gasbe",
-"israi",
-"saldi",
-"seria",
-"topra"
-],
-1798224052.7312858
-],
-[
-[
-"adres",
-"antal",
-"opera",
-"uyust",
-"zaman"
-],
-1798224052.7312858
-],
-[
-[
 "bayra",
 "gazze",
 "hazir",
@@ -1439,6 +1417,7 @@
 "https://dogruhaber.com.tr/durzi-liderden-skandal-talep-suriyede-bagimsiz-devlet-kurma-hazirligi": 1798086036.1534574,
 "https://dogruhaber.com.tr/ege-denizinde-deprem-izmirde-de-hissedildi": 1798001433.4291399,
 "https://dogruhaber.com.tr/eisenkot-ile-ilk-gorusme-trump-hamas-silah-birakmazsa-askeri-mudahaleye-destek-veririz": 1798000851.0409422,
+"https://dogruhaber.com.tr/eisenkot-trumpi-yalanladi-suriyenin-isgali-surecek-dedi": 1798310455.3359458,
 "https://dogruhaber.com.tr/ekrem-imamoglu-sorusturmasinda-bir-yeni-gelisme-daha": 1798222161.3004675,
 "https://dogruhaber.com.tr/endonezyada-55-buyuklugunde-deprem-1": 1798258245.054209,
 "https://dogruhaber.com.tr/epdk-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi": 1798182052.300416,
@@ -1621,6 +1600,7 @@
 "https://dogruhaber.com.tr/papa-leodan-gazze-uyarisi": 1798282236.7411416,
 "https://dogruhaber.com.tr/pasinyandan-halkina-karabag-cikisi-surdurmeye-karar-verilirse-burada-yapacak-isim-kalmaz": 1798173044.992639,
 "https://dogruhaber.com.tr/peruda-toprak-kaymasi-sonucu-olenlerin-sayisi-yukseldi": 1798262267.8798149,
+"https://dogruhaber.com.tr/pezeskiyandan-azerbaycan-mesaji-dis-mudahaleler-iliskimize-zarar-veremez": 1798310455.3359458,
 "https://dogruhaber.com.tr/prof-dr-nevzat-tarhan-su-andaki-kuresel-sistem-israfi-tesvik-ediyor": 1798190435.9724176,
 "https://dogruhaber.com.tr/putinden-2027-karari-286-bin-kisi-askere-alinacak": 1798228235.307311,
 "https://dogruhaber.com.tr/resim-ogretmeni-gazzede-yasanan-insanlik-dramini-125-metrekarelik-resme-yansitti": 1798281652.7186086,
@@ -1971,7 +1951,6 @@
 "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzenin-merkezine-duzenledigi-saldirilarda-3-kisi-hayatini-kaybetti/4168041": 1798010435.3184056,
 "https://www.aa.com.tr/tr/dunya/israil-saldirilari-ve-ablukasi-altindaki-gazzede-soguktan-hayatini-kaybedenlerin-sayisi-22ye-yukseldi/4169822": 1798116032.599319,
 "https://www.aa.com.tr/tr/dunya/israil-saldirisinda-evini-kaybeden-gazzeli-kadin-sadece-bir-cadir-istedi/4168148": 1798020632.0114346,
-"https://www.aa.com.tr/tr/dunya/israil-unrwanin-dogu-kuduste-el-konulan-genel-merkezini-askeri-tesise-donusturuyor/4167747": 1797964847.6966224,
 "https://www.aa.com.tr/tr/dunya/israilde-cesitli-kentlerde-gosteriler-duzenleyen-hukumet-karsitlari-araplara-olum-sloganlari-atti/4170478": 1798147846.6397374,
 "https://www.aa.com.tr/tr/dunya/israilde-irana-saldirilarla-baslayan-2026-netanyahunun-iktidari-kaybetmesiyle-son-buldu/4169517": 1798102234.8315496,
 "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-/4171605": 1798276834.7173445,
@@ -2360,7 +2339,6 @@
 "https://www.aa.com.tr/tr/gundem/istanbulda-yeni-nesil-suc-orgutlerine-yonelik-operasyonlarda-yakalanan-161-zanli-tutuklandi/4169620": 1798111231.7148974,
 "https://www.aa.com.tr/tr/gundem/istanbullu-ciftin-haydarpasa-garindan-medine-tren-istasyonuna-motosikletle-uzanan-umre-yolculugu/4169526": 1798110055.6166348,
 "https://www.aa.com.tr/tr/gundem/kafatasinda-sivi-biriken-9-aylik-gazzeli-bebek-istanbulda-ameliyat-edildi/4168194": 1798015834.9175167,
-"https://www.aa.com.tr/tr/gundem/karsta-sarikamis-sehitleri-icin-sifirin-altinda-13-derecede-temsili-nobet-tutuldu/4167691": 1797964847.6966224,
 "https://www.aa.com.tr/tr/gundem/kisin-bagisikligi-guclendirmek-icin-yesillik-ve-meyve-tuketilmesi-onerisi/4170792": 1798191043.9716797,
 "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesiyle-ilgili-1-supheli-tutuklandi/4171186": 1798213233.1173034,
 "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-6-katli-binanin-enkazi-kaldirildi/4170885": 1798195236.602897,
@@ -2488,7 +2466,6 @@
 "https://www.aa.com.tr/tr/spor/besiktasta-sezonun-ilk-bolumunde-en-cok-sure-alan-futbolcu-alexander-nubel/4170708": 1798186832.6099849,
 "https://www.aa.com.tr/tr/spor/chobani-yonetim-kurulu-baskani-hamdi-ulukaya-fenerbahceye-desteginin-surecegini-belirtti/4168201": 1798017034.9902415,
 "https://www.aa.com.tr/tr/spor/corum-fk-ziraat-turkiye-kupasinin-5-turunda-yarin-goztepe-ile-karsilasacak/4167990": 1798006834.8652053,
-"https://www.aa.com.tr/tr/spor/diego-maradonanin-olumuyle-ilgili-davada-karar-cikti/4167753": 1797964847.6966224,
 "https://www.aa.com.tr/tr/spor/dron-futbolunda-goller-anadolu-icin-atilacak/4168114": 1798014033.1053135,
 "https://www.aa.com.tr/tr/spor/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-rusya-devlet-baskani-putin-ile-gorustu/4170575": 1798180834.8144178,
 "https://www.aa.com.tr/tr/spor/etnospor-kultur-festivalinin-2027de-rusyada-duzenlenmesi-planlaniyor/4168809": 1798035035.5367525,
@@ -3119,7 +3096,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/three-indian-crew-members-injured-two-missing-tanker-attack-oman": 1798120857.0446966,
 "https://www.middleeasteye.net/live-blog/live-blog-update/three-killed-after-vehicle-explodes-syrian-capital-damascus": 1798131655.094083,
 "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says": 1798218054.2559009,
-"https://www.middleeasteye.net/live-blog/live-blog-update/tony-blair-and-netanyahu-backed-ellisonss-ambitions-dominate-us-media": 1797964847.6966224,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-eisenkot-netanyahu-iran": 1798056054.3837926,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-attacked-iraqs-basra-port": 1798034473.0519593,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-mines-east-hormuz-iranian-navy-says": 1798237850.4043396,

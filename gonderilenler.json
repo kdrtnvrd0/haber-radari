@@ -2,29 +2,6 @@
 "basliklar": [
 [
 [
-"cizre",
-"kaza",
-"nusay",
-"yolun",
-"zinci"
-],
-1798228235.307311
-],
-[
-[
-"amacl",
-"cikar",
-"imamo",
-"orgut",
-"sorus",
-"suc",
-"suphe",
-"tutuk"
-],
-1798228853.2593331
-],
-[
-[
 "aldi",
 "alev",
 "bogaz",
@@ -1242,6 +1219,28 @@
 "yardi"
 ],
 1798313448.1886628
+],
+[
+[
+"ailel",
+"baska",
+"filis",
+"genel",
+"hasta",
+"misir",
+"parti",
+"yalci",
+"yardi",
+"ziyar"
+],
+1798315253.9362206
+],
+[
+[
+"katle",
+"yemen"
+],
+1798315253.9362206
 ]
 ],
 "gorulen": {
@@ -1794,6 +1793,7 @@
 "https://www.aa.com.tr/tr/dunya/abdnin-cesitli-kesimlerinde-siddetli-firtina-hayati-olumsuz-etkiledi/4170775": 1798189840.1993926,
 "https://www.aa.com.tr/tr/dunya/abdnin-kuba-harekati-iddialarinin-yogun-oldugu-donemde-floridadaki-hava-hareketliligi-dikkati-cekti-/4172005": 1798306247.0924342,
 "https://www.aa.com.tr/tr/dunya/abdnin-kubaya-yonelik-olasi-operasyon-planlarini-hizlandirdigi-iddia-edildi/4167816": 1797971448.7869852,
+"https://www.aa.com.tr/tr/dunya/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-filistinli-hastalari-ve-aileleri-ziyaret-etti/4172055": 1798315253.9362206,
 "https://www.aa.com.tr/tr/dunya/alman-hukumetinin-silahlanma-adimlari-muhalefetten-ve-toplumdan-elestirilerle-karsilasiyor/4170710": 1798187444.2272387,
 "https://www.aa.com.tr/tr/dunya/almanya-ekonomi-ve-enerji-bakani-reicheden-nukleer-enerjiden-cikis-kararini-gozden-gecirme-cagrisi/4168426": 1798022435.237812,
 "https://www.aa.com.tr/tr/dunya/almanyada-afd-partisi-saksonya-anhalttaki-asiri-sagci-tanimini-degistirmek-istiyor/4171217": 1798215632.6325586,
@@ -1946,6 +1946,7 @@
 "https://www.aa.com.tr/tr/dunya/ketaib-hizbullah-tan-irak-basbakani-zeydi-ye-yonelik-tehdit-iceren-aciklama/4171735": 1798286469.9273033,
 "https://www.aa.com.tr/tr/dunya/kiev-belediye-baskani-klicko-rusyanin-baskente-fuzeli-saldiri-duzenledigini-belirtti/4171664": 1798282236.7411416,
 "https://www.aa.com.tr/tr/dunya/kirgizistan-da-cumhurbaskanligi-secimi-kampanya-sureci-basladi/4168108": 1798013433.4054615,
+"https://www.aa.com.tr/tr/dunya/kuba-norodejeneratif-hastaliklardan-alzheimer-icin-gelistirilen-ilaca-onay-verdi/4172065": 1798315253.9362206,
 "https://www.aa.com.tr/tr/dunya/kudus-valiligi-israil-askerlerinin-baygin-haldeki-filistinli-kadinla-selfie-cekmesi-insanlik-disidir-/4170852": 1798194052.015479,
 "https://www.aa.com.tr/tr/dunya/kuveyt-ordusu-iha-saldirilari-nedeniyle-hava-savunma-sistemlerimiz-devreye-girdi/4170276": 1798132728.0616434,
 "https://www.aa.com.tr/tr/dunya/kuzey-kutbunda-kayitlara-gecen-en-sicak-altinci-yil-2026-oldu/4169637": 1798104032.7857292,
@@ -2656,6 +2657,7 @@
 "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies": 1798308637.3689826,
 "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate": 1798260035.5958602,
 "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow": 1798264852.9142814,
+"https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding": 1798315253.9362206,
 "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor": 1798248642.6821444,
 "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of": 1798272053.429043,
 "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return": 1798281652.7186086,
@@ -3142,7 +3144,6 @@
 "https://www.milatgazetesi.com/73-bin-dolarlik-dolandiricilik-son-anda-onlendi": 1798180834.8144178,
 "https://www.milatgazetesi.com/abd-ve-avrupada-israile-tepki-buyuyor-28-subat-gibi-israil-de-bitecek": 1798092059.0927584,
 "https://www.milatgazetesi.com/abdde-binlerce-hemsire-yapay-zeka-kullanimina-karsi-greve-gitti": 1798099837.136683,
-"https://www.milatgazetesi.com/abdde-kar-firtinasi-1": 1797969054.345189,
 "https://www.milatgazetesi.com/abddeki-yapay-zeka-talebi-veri-merkezlerinin-su-ve-enerji-ihtiyacini-artiriyor": 1798273238.0927556,
 "https://www.milatgazetesi.com/abdnin-savas-gemileri-turk-tersanelerinde-insa-edilebilir": 1798104032.7857292,
 "https://www.milatgazetesi.com/abdnin-ticari-ham-petrol-stoklari-800-bin-varil-artti": 1798093232.2381406,
@@ -3413,6 +3414,7 @@
 "https://www.milatgazetesi.com/yapay-zeka-ajanlari-birbirlerini-ise-alip-para-aramaya-basladi": 1798100434.001048,
 "https://www.milatgazetesi.com/yasa-disi-bahis-operasyonunda-83-tutuklama": 1798015231.838123,
 "https://www.milatgazetesi.com/yemen-ordusu-taizdeki-catismalarda-325-husi-olduruldu": 1798217431.1027467,
+"https://www.milatgazetesi.com/yemende-3-kisi-daha-katledildi": 1798315253.9362206,
 "https://www.milatgazetesi.com/yeniden-refah-partisinde-istifa-1": 1798053038.5806248,
 "https://www.milatgazetesi.com/yere-cop-atanlara-11-bin-104-lira-ceza-kesilecek": 1798012854.9906495,
 "https://www.milatgazetesi.com/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi": 1798282236.7411416,
@@ -3727,7 +3729,6 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-967911.html": 1798218973.78677,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti-967982.html": 1798289434.4275215,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmirde-967982.html": 1798293034.9213765,
-"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-kafede-vatandaslarla-sohbet-etti-967535.html": 1797969054.345189,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967614.html": 1798017834.611294,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-projesi-bir-grubun-projesi-degil-turkiye-projesidir-967614.html": 1798021254.4770062,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek-967800.html": 1798133448.611709,
@@ -3783,7 +3784,6 @@
 "https://www.trthaber.com/haber/gundem/turkiyeden-kongo-demokratik-cumhuriyetine-taziye-mesaji-967912.html": 1798219850.5009315,
 "https://www.trthaber.com/haber/gundem/turkiyeden-pakistandaki-teror-saldirisina-tepki-967804.html": 1798139435.306264,
 "https://www.trthaber.com/haber/gundem/turkiyeden-peruya-taziye-mesaji-967685.html": 1798057849.567695,
-"https://www.trthaber.com/haber/gundem/turkiyeden-sudana-bassagligi-mesaji-967534.html": 1797969054.345189,
 "https://www.trthaber.com/haber/gundem/turkiyeden-suriyedeki-bombali-saldiriya-tepki-967881.html": 1798200058.436809,
 "https://www.trthaber.com/haber/gundem/turkiyenin-kara-yolu-verileri-milli-yazilima-emanet-967598.html": 1798017834.611294,
 "https://www.trthaber.com/haber/gundem/uluslararasi-seviyede-aranan-3-sahis-antalyada-yakalandi-967774.html": 1798117259.029678,
@@ -3819,7 +3819,6 @@
 "https://www.trthaber.com/haber/turkiye/11-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-supheli-tutuklandi-967931.html": 1798235442.5042772,
 "https://www.trthaber.com/haber/turkiye/11-ilde-yeni-nesil-suc-orgutlerine-operasyon-32-supheli-gozaltina-alindi-967931.html": 1798233034.0941808,
 "https://www.trthaber.com/haber/turkiye/2026-yilinin-kelimesini-halk-sececek-iste-tdknin-belirledigi-5-aday-967646.html": 1798031433.311632,
-"https://www.trthaber.com/haber/turkiye/26nci-iyilik-treni-afganistana-hareket-etti-967537.html": 1797969054.345189,
 "https://www.trthaber.com/haber/turkiye/46-ilde-sahte-ve-kacak-icki-operasyonlarinda-148-supheliye-adli-islem-967879.html": 1798198835.6048002,
 "https://www.trthaber.com/haber/turkiye/6-ilde-duzenlenen-operasyonlarda-11i-doktor-21-kisi-yakalandi-967990.html": 1798304455.3953068,
 "https://www.trthaber.com/haber/turkiye/72-metre-bakir-kablo-calindi-6-binden-fazla-kisi-elektriksiz-kaldi-967586.html": 1798008653.333086,
@@ -3839,7 +3838,6 @@
 "https://www.trthaber.com/haber/turkiye/bursada-kofteci-dukkaninda-1-gun-arayla-ikinci-yangin-967574.html": 1798001433.4291399,
 "https://www.trthaber.com/haber/turkiye/bursada-silahli-kavgada-1-kisi-yaralandi-967838.html": 1798179035.863318,
 "https://www.trthaber.com/haber/turkiye/canakkale-bogazinda-suruklenen-teknedeki-2-kisi-kurtarildi-967712.html": 1798090253.9826632,
-"https://www.trthaber.com/haber/turkiye/cekme-belgeli-aracla-cocuga-carpan-ehliyetsiz-surucuye-246-bin-lira-ceza-967536.html": 1797969054.345189,
 "https://www.trthaber.com/haber/turkiye/corumda-otomobil-tirin-altina-girdi-967694.html": 1798082447.5532131,
 "https://www.trthaber.com/haber/turkiye/depremde-hasar-goren-sanliurfa-ulu-camii-yeniden-ibadete-hazirlaniyor-967965.html": 1798275032.4427614,
 "https://www.trthaber.com/haber/turkiye/diyarbakirda-iscilerin-kaldigi-konteynerde-yangin-cikti-967991.html": 1798304912.4389946,
@@ -3887,6 +3885,7 @@
 "https://www.trthaber.com/haber/turkiye/uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-967974.html": 1798279798.2631605,
 "https://www.trthaber.com/haber/turkiye/umraniyede-alisveris-merkezinde-yangin-967679.html": 1798049451.9215274,
 "https://www.trthaber.com/haber/turkiye/uyusturucu-operasyonlarinda-yakalanan-15-kisi-tutuklandi-967939.html": 1798240217.960991,
+"https://www.trthaber.com/haber/turkiye/van-valisi-balci-1308-bagimsiz-bolum-agir-hasarli-ve-yikik-olarak-tespit-edildi-967997.html": 1798315253.9362206,
 "https://www.trthaber.com/haber/turkiye/vanda-depremlerden-etkilenenler-otellerde-ve-kamu-misafirhanelerinde-agirlaniyor-967784.html": 1798123833.8872657,
 "https://www.trthaber.com/haber/turkiye/vanda-yolcu-otobusu-sarampole-yuvarlandi-12-yarali-967716.html": 1798093459.501988,
 "https://www.trthaber.com/haber/turkiye/vanda-yolcu-otobusu-sarampole-yuvarlandi-13-yarali-967716.html": 1798095035.8122478,
@@ -3899,7 +3898,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 136,
+"sayi": 138,
 "tarih": "2026-12-26"
 },
 "hatalar": {

@@ -1812,7 +1812,6 @@
 "https://www.aa.com.tr/tr/dunya/arap-birligi-ve-iitden-israili-savunan-arjantin-devlet-baskani-mileiye-sozlerini-geri-alma-cagrisi/4171855": 1798294222.464026,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistana-4-iha-ile-duzenledigi-saldirilarin-engellendigini-acikladi/4169184": 1798057849.567695,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistanin-riyad-bolgesine-duzenledigi-iha-saldirisi-engellendi/4170659": 1798186239.0700288,
-"https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistanin-batisina-yonelik-fuze-ve-iha-saldirilari-engellendi/4167926": 1797979835.430537,
 "https://www.aa.com.tr/tr/dunya/avrupali-liderlerden-ukraynada-8-ocaka-kadar-kesintisiz-ateskes-cagrisi/4169590": 1798103431.9171627,
 "https://www.aa.com.tr/tr/dunya/avrupanin-hizli-tren-isletmecisi-eurostarin-yolcularina-sahte-rezervasyon-iptal-e-postalari-gonderildi/4170232": 1798128634.6476643,
 "https://www.aa.com.tr/tr/dunya/avustralya-asiri-sicaklarin-yol-actigi-orman-yanginlariyla-mucadele-ediyor/4168077": 1798012250.5507867,
@@ -3025,7 +3024,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-attack-palestinian-farmer-ploughing-his-land-occupied": 1798227045.704174,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldier-faces-war-crimes-complaint-argentina-over-southern": 1798246852.6891441,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-kill-two-palestinians-khan-younis-rafah": 1798053651.6887627,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israels-eisenkot-meets-trump-first-talks": 1797979835.430537,
 "https://www.middleeasteye.net/live-blog/live-blog-update/least-five-killed-attack-kataib-hezbollah-vehicles-iraq-sources-say": 1798148437.7778783,
 "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-183": 1798272635.4018664,
 "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-led-protests-reignite-israels-dilemma-jewish-or-democratic": 1798129247.2980719,
@@ -3095,6 +3093,7 @@
 "https://www.middleeasteye.net/news/israeli-rabbi-proposes-horrific-massacre-french-people-drive-islam-out-france": 1798113033.6418743,
 "https://www.middleeasteye.net/news/israeli-settler-violence-turns-school-daily-ordeal-palestinian-children": 1798287634.4467592,
 "https://www.middleeasteye.net/news/netanyahu-led-protests-reignite-israels-dilemma-jewish-or-democratic": 1798122665.4121287,
+"https://www.middleeasteye.net/news/over-100-palestinians-killed-dahieh-doctrine-general-eisenkot-took-office": 1798326055.0889466,
 "https://www.middleeasteye.net/news/pakistan-bans-al-jazeera-footage-officials-close-islamabad-bureau": 1798281045.899267,
 "https://www.middleeasteye.net/news/palestinian-shocked-photo-israeli-officers-smiling-unconscious-body": 1798201844.705612,
 "https://www.middleeasteye.net/news/rival-israeli-football-fans-unite-death-chants-against-palestinian-politician-ahmad-tibi": 1798032648.0390012,
@@ -3870,7 +3869,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 5,
+"sayi": 6,
 "tarih": "2026-12-27"
 },
 "hatalar": {

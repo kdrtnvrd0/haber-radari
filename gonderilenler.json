@@ -1298,6 +1298,18 @@
 "yerle"
 ],
 1798259455.8968334
+],
+[
+[
+"alind",
+"baske",
+"gozal",
+"opera",
+"sanal",
+"suphe",
+"tetik"
+],
+1798262433.1851952
 ]
 ],
 "gorulen": {
@@ -2402,6 +2414,7 @@
 "https://www.aa.com.tr/tr/gundem/bakan-uraloglu-antalyada-acilisi-yapilan-kavsaklarla-1-milyar-880-milyon-lira-tasarruf-edecegiz/4167196": 1797937830.8939507,
 "https://www.aa.com.tr/tr/gundem/bakan-uraloglu-havaciligi-turkiyenin-stratejik-unsurlarindan-biri-olarak-goruyoruz/4167327": 1797948635.5036683,
 "https://www.aa.com.tr/tr/gundem/bakan-uraloglu-kalkinma-yolu-projesinde-calismalara-gelecek-yilin-ilk-aylarinda-baslamayi-hedefliyoruz/4168898": 1798042234.737374,
+"https://www.aa.com.tr/tr/gundem/baskentte-sanal-tetik-operasyonlarinda-11-supheli-gozaltina-alindi/4171467": 1798262433.1851952,
 "https://www.aa.com.tr/tr/gundem/bazi-atama-ve-gorevden-alma-kararlari-resmi-gazetede/4169307": 1798090834.1949246,
 "https://www.aa.com.tr/tr/gundem/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak/4167868": 1797977452.2388468,
 "https://www.aa.com.tr/tr/gundem/besiktasta-ust-gecidin-merdiveni-coktu/4166819": 1797926470.778462,
@@ -3278,6 +3291,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-eisenkot-netanyahu-iran": 1798056054.3837926,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-attacked-iraqs-basra-port": 1798034473.0519593,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-mines-east-hormuz-iranian-navy-says": 1798237850.4043396,
+"https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says": 1798262433.1851952,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-condemns-houthi-attacks-taiz-governorate": 1797959432.9507463,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-israeli-pms-speak-first-time": 1798063254.7310038,
 "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-another-vessel-hit-near-iraqs-basra": 1798046433.7136445,
@@ -4205,7 +4219,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 28,
+"sayi": 29,
 "tarih": "2026-12-26"
 },
 "hatalar": {

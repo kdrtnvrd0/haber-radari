@@ -1243,6 +1243,15 @@
 "ucusl"
 ],
 1798320654.8481562
+],
+[
+[
+"bati",
+"edili",
+"ilhak",
+"seria"
+],
+1798321239.4534204
 ]
 ],
 "gorulen": {
@@ -2649,6 +2658,7 @@
 "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate": 1798260035.5958602,
 "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow": 1798264852.9142814,
 "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding": 1798315253.9362206,
+"https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations": 1798321239.4534204,
 "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor": 1798248642.6821444,
 "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of": 1798272053.429043,
 "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return": 1798281652.7186086,
@@ -2780,6 +2790,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions": 1798264236.439906,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas": 1798248035.414223,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis": 1798258832.1132474,
+"https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226": 1798321239.4534204,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226": 1798248035.414223,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226": 1798308054.5928745,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse": 1798261833.233658,
@@ -3165,6 +3176,7 @@
 "https://www.milatgazetesi.com/bakan-kurum-vanda-41-bagimsiz-bolumun-yikildigini-tespit-ettik": 1798109435.5963538,
 "https://www.milatgazetesi.com/bakan-kurumdan-gaziantep-kuzeysehirdeki-afet-konutlarina-iliskin-paylasim": 1798225253.9248927,
 "https://www.milatgazetesi.com/bakanliktan-made-in-eu-aciklamasi": 1798133448.611709,
+"https://www.milatgazetesi.com/bati-seria-ilhak-ediliyor": 1798321239.4534204,
 "https://www.milatgazetesi.com/bddkdan-kredi-karti-limitlerine-yeni-duzenleme": 1798143634.825809,
 "https://www.milatgazetesi.com/belcikada-siber-saldiri-dalgasi-siyasete-sicradi": 1798286469.9273033,
 "https://www.milatgazetesi.com/belcikanin-basi-dertte-siber-saldiri-resmen-duyuruldu": 1798149653.139434,
@@ -3869,7 +3881,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 1,
+"sayi": 2,
 "tarih": "2026-12-27"
 },
 "hatalar": {

@@ -1195,6 +1195,20 @@
 "ulusl"
 ],
 1798276437.7408164
+],
+[
+[
+"atesk",
+"duzen",
+"filis",
+"gazze",
+"hayat",
+"israi",
+"kaybe",
+"ragme",
+"saldi"
+],
+1798276834.7173445
 ]
 ],
 "gorulen": {
@@ -1256,6 +1270,7 @@
 "https://dogruhaber.com.tr/altmandan-kritik-uyari-modeller-bazi-acilardan-insandan-daha-akilli-yapay-zeka-icin-federal-kurum-sart": 1798087831.6089854,
 "https://dogruhaber.com.tr/altyapi-calismasinda-toprak-kaymasi-2-isci-yaralandi": 1798110055.6166348,
 "https://dogruhaber.com.tr/anadolu-otoyolunda-serit-daraltilacak": 1798112434.2055151,
+"https://dogruhaber.com.tr/ankarada-bir-yilda-76-milyon-muayene-gerceklestirildi": 1798276834.7173445,
 "https://dogruhaber.com.tr/ankarada-sanal-tetik-operasyonlari-11-supheli-gozaltina-alindi": 1798263634.0114048,
 "https://dogruhaber.com.tr/antalyada-20-adrese-es-zamanli-uyusturucu-operasyonu": 1798224052.7312858,
 "https://dogruhaber.com.tr/arac-kiralamada-yeni-donem-1-ocakta-basliyor": 1798143299.6503205,
@@ -1930,6 +1945,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-yapay-zeka-sistemleriyle-gazzedeki-katliamlarini-mesrulastirmaya-calisiyor/4167006": 1797933674.4303546,
 "https://www.aa.com.tr/tr/dunya/israilde-cesitli-kentlerde-gosteriler-duzenleyen-hukumet-karsitlari-araplara-olum-sloganlari-atti/4170478": 1798147846.6397374,
 "https://www.aa.com.tr/tr/dunya/israilde-irana-saldirilarla-baslayan-2026-netanyahunun-iktidari-kaybetmesiyle-son-buldu/4169517": 1798102234.8315496,
+"https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-/4171605": 1798276834.7173445,
 "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-6-filistinli-hayatini-kaybetti/4169822": 1798109435.5963538,
 "https://www.aa.com.tr/tr/dunya/israilin-evlerini-bombaladigi-gazzeliler-caresizliklerini-anlatti/4167224": 1797943232.615264,
 "https://www.aa.com.tr/tr/dunya/israilin-gazze-seridine-saldirilarinda-hayatini-kaybedenlerin-sayisi-8e-yukseldi-/4169085": 1798050645.4763699,
@@ -2722,6 +2738,7 @@
 "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant": 1798198835.6048002,
 "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides": 1798256434.883201,
 "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil": 1798270832.3981218,
+"https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack": 1798276834.7173445,
 "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu": 1798261833.233658,
 "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change": 1798267245.3738663,
 "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within": 1798258832.1132474,
@@ -3937,6 +3954,7 @@
 "https://www.trthaber.com/haber/savunma/milgem-firkateynlerinin-kalbi-ve-beyni-havelsana-emanet-967732.html": 1798096832.27152,
 "https://www.trthaber.com/haber/savunma/milli-gemiler-milli-teknolojilerle-donatiliyor-967871.html": 1798192856.6677048,
 "https://www.trthaber.com/haber/savunma/milli-muharip-ucak-kaana-tubitak-imzasi-967933.html": 1798233632.253683,
+"https://www.trthaber.com/haber/savunma/mke-muhimmat-ham-maddesinde-disa-bagimliligi-bitirecek-967967.html": 1798276834.7173445,
 "https://www.trthaber.com/haber/savunma/savunma-sanayii-baskani-gorgun-kaan-15-dakika-suren-ucusunda-10-bin-feet-irtifaya-ulasti-967801.html": 1798135834.559025,
 "https://www.trthaber.com/haber/savunma/turkiye-ve-suudi-arabistan-savunmada-is-birligini-guclendiriyor-967513.html": 1797952834.2365382,
 "https://www.trthaber.com/haber/savunma/turkiyenin-savunma-teknolojileri-saglik-alaninda-da-kullaniliyor-967608.html": 1798015834.9175167,
@@ -4031,7 +4049,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 53,
+"sayi": 54,
 "tarih": "2026-12-26"
 },
 "hatalar": {

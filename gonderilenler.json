@@ -3325,6 +3325,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/sources-close-pro-iran-armed-group-report-drone-strikes-inside-iraqi": 1798144831.8712046,
 "https://www.middleeasteye.net/live-blog/live-blog-update/spain-announces-boycott-eurovision-2027": 1798024720.6920927,
 "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people": 1798054072.3998234,
+"https://www.middleeasteye.net/live-blog/live-blog-update/syrias-assad-era-deputy-defence-minister-son-arrested": 1798254056.7945404,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says": 1798213233.1173034,
 "https://www.middleeasteye.net/live-blog/live-blog-update/three-indian-crew-members-injured-two-missing-tanker-attack-oman": 1798120857.0446966,
 "https://www.middleeasteye.net/live-blog/live-blog-update/three-killed-after-vehicle-explodes-syrian-capital-damascus": 1798131655.094083,
@@ -4268,10 +4269,11 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 20,
+"sayi": 21,
 "tarih": "2026-12-26"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

@@ -1248,6 +1248,22 @@
 "patla"
 ],
 1798323037.7653282
+],
+[
+[
+"asker",
+"duyul",
+"guney",
+"israi",
+"nin",
+"nokta",
+"ordus",
+"sesle",
+"silah",
+"suriy",
+"yakin"
+],
+1798327843.2252169
 ]
 ],
 "gorulen": {
@@ -1917,6 +1933,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-gazzeye-duzenledigi-hava-saldirilarinda-esir-askerini-oldurdugunu-itiraf-etti/4170791": 1798191043.9716797,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-hizbullah-in-askeri-kanadinin-liderini-hedef-aldigini-ileri-surdu/4172072": 1798320654.8481562,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanda-ust-duzey-hizbullah-mensubunu-hava-saldirisiyla-hedef-aldigini-one-surdu/4172072": 1798317634.172184,
+"https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-guneyindeki-israil-askeri-noktasi-yakinlarinda-silah-sesleri-duyuldu/4172126": 1798327843.2252169,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-kuneytra-ilinde-tarlalarini-suren-5-ciftciyi-alikoydu/4168820": 1798035035.5367525,
 "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzede-bir-eve-duzenledigi-saldirida-filistinli-bir-cift-hayatini-kaybetti/4169294": 1798087233.1569152,
 "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzenin-merkezine-duzenledigi-saldirilarda-3-kisi-hayatini-kaybetti/4168041": 1798010435.3184056,
@@ -3856,7 +3873,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 8,
+"sayi": 9,
 "tarih": "2026-12-27"
 },
 "hatalar": {

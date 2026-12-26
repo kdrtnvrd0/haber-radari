@@ -1258,6 +1258,22 @@
 "surdu"
 ],
 1798272635.4018664
+],
+[
+[
+"abd",
+"banka",
+"edile",
+"gelec",
+"hafta",
+"kures",
+"merke",
+"piyas",
+"takip",
+"topla",
+"tutan"
+],
+1798273843.0547934
 ]
 ],
 "gorulen": {
@@ -1608,6 +1624,7 @@
 "https://dogruhaber.com.tr/muradiye-ilcesinde-depremlerin-ardindan-hasar-tespit-calismalari-suruyor": 1798038633.785737,
 "https://dogruhaber.com.tr/muradiyede-813-bagimsiz-bolum-agir-hasarli": 1798102857.9183655,
 "https://dogruhaber.com.tr/musluman-kardeslerden-misirdaki-yoksullukla-mucadele-cagrisi": 1798098037.806075,
+"https://dogruhaber.com.tr/nafaka-duzenlemesinde-yeni-model": 1798273843.0547934,
 "https://dogruhaber.com.tr/nusaybin-cizre-yolunda-zincirleme-kaza": 1798228235.307311,
 "https://dogruhaber.com.tr/okul-saldirgani-hakkinda-sicak-gelisme-yazismalar-ortaya-cikti": 1797930060.2870712,
 "https://dogruhaber.com.tr/omer-celikten-yeni-parti-genel-baskani-ozgur-ozele-tepki-kiniyoruz": 1797951034.4840982,
@@ -2218,6 +2235,7 @@
 "https://www.aa.com.tr/tr/ekonomi/kuresel-hava-kargo-tasimaciliginda-talep-artisi-yavaslarken-fiyatlar-yuzde-32-yukseldi/4169521": 1798100434.001048,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-noel-tatili-oncesi-pozitif-seyrediyor/4169323": 1798093232.2381406,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-tatil-havasinda/4170551": 1798179035.863318,
+"https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gelecek-hafta-abd-merkez-bankasinin-toplanti-tutanaklari-takip-edilecek/4171560": 1798273843.0547934,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-kritik-abd-verilerinde/4167980": 1798006235.2471397,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-ruzgar-enerjisi-sektorunde-2030a-kadar-682-bin-teknisyene-ihtiyac-olacak/4169513": 1798100434.001048,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-veri-merkezi-sogutma-pazarinda-2033-buyume-ongorusu-37-62-milyar-dolar/4168141": 1798030859.6236987,
@@ -2273,6 +2291,7 @@
 "https://www.aa.com.tr/tr/ekonomi/turkiye-rus-turistlerin-seyahat-tercihlerinde-2026da-da-liderligini-korudu/4170958": 1798201238.172979,
 "https://www.aa.com.tr/tr/ekonomi/turkiye-yatak-yan-sanayisinde-cinin-ardindan-ikinci-sirada/4170731": 1798190458.6647582,
 "https://www.aa.com.tr/tr/ekonomi/turkiyede-2025te-maddi-mallara-7-7-trilyon-liralik-yatirim-gerceklestirildi/4169432": 1798098322.4600646,
+"https://www.aa.com.tr/tr/ekonomi/turkiyede-enerji-depolama-yatirimlarinin-yeni-yilda-artmasi-bekleniyor/4171564": 1798273843.0547934,
 "https://www.aa.com.tr/tr/ekonomi/turkiyenin-aricilik-ve-hayvancilik-deneyimi-turk-cumhuriyetlerine-ve-dogu-avrupaya-tasindi/4166968": 1797936653.9767356,
 "https://www.aa.com.tr/tr/ekonomi/turkiyenin-elektrik-kurulu-gucunde-ruzgar-ve-gunesin-payi-yuzde-35i-asti/4167074": 1797933034.638701,
 "https://www.aa.com.tr/tr/ekonomi/turkonfed-2027de-fiyat-istikrarindaki-kazanimlarin-uretim-ve-yatirimla-guclendirilmesini-oncelikli-goruyor/4170695": 1798189254.2756848,
@@ -4107,7 +4126,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 47,
+"sayi": 48,
 "tarih": "2026-12-26"
 },
 "hatalar": {

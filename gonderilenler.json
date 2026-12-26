@@ -2,46 +2,6 @@
 "basliklar": [
 [
 [
-"aile",
-"bulun",
-"evde",
-"kisil",
-"mersi",
-"olu"
-],
-1798226436.9644163
-],
-[
-[
-"acil",
-"adim",
-"atilm",
-"husil",
-"isted",
-"kaldi",
-"kusat",
-"taiz",
-"ulusl",
-"yemen"
-],
-1798226436.9644163
-],
-[
-[
-"alter",
-"dondu",
-"guzer",
-"iranl",
-"kalan",
-"mahsu",
-"tayla",
-"ulkel",
-"yolcu"
-],
-1798227045.704174
-],
-[
-[
 "cicek",
 "galat",
 "gazze",
@@ -1246,6 +1206,56 @@
 "taki"
 ],
 1798312833.451269
+],
+[
+[
+"buros",
+"cezir",
+"islam",
+"kapat",
+"nin",
+"pakis"
+],
+1798313448.1886628
+],
+[
+[
+"cocuk",
+"eglen",
+"gazze",
+"kapil",
+"olurk",
+"yilba"
+],
+1798313448.1886628
+],
+[
+[
+"afgan",
+"agir",
+"bedel",
+"cocuk",
+"mayin",
+"oduyo"
+],
+1798313448.1886628
+],
+[
+[
+"basli",
+"den",
+"dort",
+"hamas",
+"ihh",
+"kerva",
+"kurul",
+"sucla",
+"tamam",
+"turki",
+"umut",
+"yardi"
+],
+1798313448.1886628
 ]
 ],
 "gorulen": {
@@ -1271,7 +1281,6 @@
 "https://dogruhaber.com.tr/abdde-200den-fazla-ucus-iptal-edildi": 1798138234.1918914,
 "https://dogruhaber.com.tr/abdde-carpici-anket-genclerin-cogu-yapay-zeka-iceriklerini-istemiyor": 1798026634.012089,
 "https://dogruhaber.com.tr/abdde-kar-firtinasi-binlerce-ucusu-aksatti": 1797968452.8104532,
-"https://dogruhaber.com.tr/abdden-orta-dogudaki-vatandaslarina-guvenlik-ve-seyahat-uyarisi": 1797967236.3568242,
 "https://dogruhaber.com.tr/abdullati-ile-lapidin-ilk-temasi-gazze-gundemiyle-gerceklesti": 1798018267.3301659,
 "https://dogruhaber.com.tr/abdye-ait-bir-ihayi-dusuruldu": 1798021849.7957551,
 "https://dogruhaber.com.tr/adalet-bakanligi-duyurdu-2027-taniklik-ucreti-tarifesi-resmi-gazetede": 1798000078.612392,
@@ -1638,6 +1647,7 @@
 "https://dogruhaber.com.tr/turkiye-saglik-vadisi-icin-kritik-karar-ankara-kizilcahamam-secildi": 1798092635.1696699,
 "https://dogruhaber.com.tr/turkiye-sinirinin-yakininda-gerilim-hava-saldirisi-duzenlendi": 1798141233.9460392,
 "https://dogruhaber.com.tr/turkiyede-hava-yeniden-soguyor-meteoroloji-ve-akomdan-pes-pese-uyarilar-saganak-firtina-ve-kar-geliyor": 1798002056.7556908,
+"https://dogruhaber.com.tr/turkiyeden-17-yardim-kurulusuna-hamas-suclamasi-umut-kervani-ile-ihh-dort-basligin-tamaminda": 1798313448.1886628,
 "https://dogruhaber.com.tr/turkiyeden-kongo-demokratik-cumhuriyetine-taziye-mesaji": 1798219850.5009315,
 "https://dogruhaber.com.tr/turkiyeden-pakistandaki-saldiriya-kinama-4": 1798144245.6086993,
 "https://dogruhaber.com.tr/turkiyeden-peruya-taziye-mesaji": 1798059674.0141664,
@@ -2150,7 +2160,6 @@
 "https://www.aa.com.tr/tr/ekonomi/tcmb-aralik-ayi-hanehalki-beklenti-anketini-yayimladi/4168050": 1798011042.771169,
 "https://www.aa.com.tr/tr/ekonomi/tcmb-sektorel-enflasyon-beklentilerini-yayimladi/4168046": 1798010435.3184056,
 "https://www.aa.com.tr/tr/ekonomi/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-dondurulurken-bazilarina-yonelik-karar-kaldirildi/4171469": 1798269050.095996,
-"https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-verilmeyecektir/4167793": 1797967729.4674442,
 "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-halkbank-esnafimiza-11-ayda-211-bin-kredi-kullandirdi/4171806": 1798291848.6594994,
 "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-11-ayda-1-4-milyonun-uzerinde-urun-denetledi/4168035": 1798010435.3184056,
 "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-abdeki-made-in-eu-konusunda-ortak-calismalar-suruyor/4170248": 1798131655.094083,
@@ -2211,6 +2220,7 @@
 "https://www.aa.com.tr/tr/gundem/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-14-supheli-tutuklandi/4171349": 1798226436.9644163,
 "https://www.aa.com.tr/tr/gundem/anadoludaki-saga-cekirgelerinin-gecmisi-20-milyon-yil-oncesine-uzaniyor/4171581": 1798275032.4427614,
 "https://www.aa.com.tr/tr/gundem/ankara-barajlarina-gelen-yillik-su-miktari-son-10-yilin-en-yuksek-seviyesine-ulasti/4171538": 1798273238.0927556,
+"https://www.aa.com.tr/tr/gundem/ankara-emniyet-muduru-yuksek-yilbasi-oncesi-guvenlik-uygulamalarini-denetledi/4172040": 1798313448.1886628,
 "https://www.aa.com.tr/tr/gundem/ankarada-yil-boyunca-76-milyon-muayene-gerceklestirildi/4171548": 1798275032.4427614,
 "https://www.aa.com.tr/tr/gundem/ankaranin-kizilcahamam-ilcesinde-bazi-alanlar-turkiye-saglik-vadisi-endustri-bolgesi-ilan-edildi/4169347": 1798094437.838394,
 "https://www.aa.com.tr/tr/gundem/aralik-ayi-dogum-yardimi-odemeleri-hesaplara-yatirildi/4169343": 1798094437.838394,
@@ -2451,7 +2461,6 @@
 "https://www.aa.com.tr/tr/spor/fenerbahce-baskan-vekili-gokturk-gorevinden-istifa-etti/4168655": 1798030235.8241649,
 "https://www.aa.com.tr/tr/spor/fenerbahce-kulubu-turk-futbolunda-koklu-reform-yapilmasi-cagrisinda-bulundu/4169865": 1798110633.6570706,
 "https://www.aa.com.tr/tr/spor/fenerbahce-kupada-farka-gitti/4167800": 1797969654.346316,
-"https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-deplasmanda-besiktas-fuzulu-90-71-yendi/4167784": 1797967236.3568242,
 "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasinda-finale-yukseldi/4171356": 1798228235.307311,
 "https://www.aa.com.tr/tr/spor/fenerbahcede-ilk-yarinin-en-golcu-ismi-mason-greenwood/4171537": 1798272635.4018664,
 "https://www.aa.com.tr/tr/spor/fenerbahceli-futbolcu-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi/4170066": 1798119068.41631,
@@ -2830,6 +2839,7 @@
 "https://www.haksozhaber.net/abd-li-kongre-uyesi-green-den-filistin-devleti-nin-taninmasi-cagrisi-1252550h.htm": 1798147233.7451065,
 "https://www.haksozhaber.net/abd-li-universiteden-17-turkiye-merkezli-yardim-kurulusunu-hedef-gosteren-rapor-1252608h.htm": 1798288833.2522933,
 "https://www.haksozhaber.net/abd-nin-kuba-ya-yonelik-olasi-operasyon-planlarini-hizlandirdigi-iddia-edildi-1252441h.htm": 1797976233.4189014,
+"https://www.haksozhaber.net/afganistan-da-mayinlarin-en-agir-bedelini-cocuklar-oduyor-1252625h.htm": 1798313448.1886628,
 "https://www.haksozhaber.net/ahlaki-curumenin-seyirlik-malzemeye-donusmesi-1252578h.htm": 1798200633.825682,
 "https://www.haksozhaber.net/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-14-supheli-tutuklandi-1252595h.htm": 1798236633.0934494,
 "https://www.haksozhaber.net/aliyev-diktasina-muhalif-bahtiyar-iskandarov-neyin-bedeli-olarak-azerbaycan-a-deport-ediliyor-1252592h.htm": 1798228853.2593331,
@@ -2869,6 +2879,7 @@
 "https://www.haksozhaber.net/finlandiya-cumhurbaskani-23-aralik-ta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi-1252583h.htm": 1798214456.0803876,
 "https://www.haksozhaber.net/firat-universitesi-ogrencilerinden-gazze-ile-dayanisma-eylemi-1252610h.htm": 1798293034.9213765,
 "https://www.haksozhaber.net/fransa-da-siber-saldiri-tehdidine-karsi-20-uygulama-devre-disi-birakilacak-1252526h.htm": 1798117259.029678,
+"https://www.haksozhaber.net/gazze-de-cocuklar-olurken-yilbasi-eglencelerine-kapilmak-1252624h.htm": 1798313448.1886628,
 "https://www.haksozhaber.net/gazze-de-soguktan-olenlerin-sayisi-21-e-yukseldi-1252470h.htm": 1798016456.714202,
 "https://www.haksozhaber.net/gazze-de-yogun-sel-ve-firtinalar-arasinda-menenjit-vakalari-dort-kat-artti-1252468h.htm": 1798015834.9175167,
 "https://www.haksozhaber.net/gazze-de-yuz-binlerce-filistinli-yeni-yila-bir-kez-daha-enkaz-uzerinde-giriyor-1252523h.htm": 1798110633.6570706,
@@ -2939,6 +2950,7 @@
 "https://www.haksozhaber.net/pakistan-da-cenaze-namazina-bombali-saldiri-en-az-27-olu-1252537h.htm": 1798132249.8975983,
 "https://www.haksozhaber.net/pakistan-da-cenaze-toreninde-intihar-saldirisi-en-az-13-olu-1252511h.htm": 1798099837.136683,
 "https://www.haksozhaber.net/pakistan-daki-kanli-cenaze-saldirisinin-arkasindan-isid-cikti-1252538h.htm": 1798139435.306264,
+"https://www.haksozhaber.net/pakistan-el-cezire-nin-islamabad-burosunu-kapatti-1252626h.htm": 1798313448.1886628,
 "https://www.haksozhaber.net/pakistan-i-karistirmak-kimin-isine-gelir-1252615h.htm": 1798304455.3953068,
 "https://www.haksozhaber.net/rehaveti-asmak-ve-kulluk-bilincini-kusanmak-1252579h.htm": 1798204835.4391594,
 "https://www.haksozhaber.net/rusya-ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirdi-1252530h.htm": 1798121444.1368122,
@@ -3240,7 +3252,6 @@
 "https://www.milatgazetesi.com/erdogandan-asgari-ucrete-ilk-aciklama": 1798018832.5856223,
 "https://www.milatgazetesi.com/erdogandan-cemil-tugayin-makaminda-ziyaret": 1798302033.327068,
 "https://www.milatgazetesi.com/eyyubiler-ve-melik-efdal-sempozyumu-icin-akademik-istisare": 1798140033.8683414,
-"https://www.milatgazetesi.com/fenerbahce-kupada-tarihi-farkla-turladi": 1797967729.4674442,
 "https://www.milatgazetesi.com/feto-elebasinin-yegeninden-kan-donduran-itiraflar-cocuklari-zincirleyip-kirbaclardi": 1798202436.647138,
 "https://www.milatgazetesi.com/finlandiya-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi": 1798211971.0907402,
 "https://www.milatgazetesi.com/finlandiya-hava-sahasina-giren-ihayi-dusurdu": 1798028433.928054,
@@ -3656,7 +3667,6 @@
 "https://www.trthaber.com/haber/ekonomi/asgari-ucret-artisini-firsata-cevirmek-isteyen-isletmeler-mercek-altinda-967618.html": 1798019435.118395,
 "https://www.trthaber.com/haber/ekonomi/asgari-ucretteki-artis-bircok-odeme-kalemini-degistirecek-967728.html": 1798096235.6873884,
 "https://www.trthaber.com/haber/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz-967921.html": 1798224635.4945498,
-"https://www.trthaber.com/haber/ekonomi/bakan-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-verilmeyecek-967530.html": 1797967729.4674442,
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-eksik-kalacaktir-967930.html": 1798233632.253683,
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiye-otomotiv-yatirimlari-icin-en-dogru-adres-olmayi-surdurecek-967683.html": 1798054072.3998234,
 "https://www.trthaber.com/haber/ekonomi/bakan-simsek-eldeki-imkanlari-emeklilerimiz-icin-seferber-edecegiz-967807.html": 1798141834.5470755,
@@ -3900,7 +3910,6 @@
 "https://www.trthaber.com/haber/turkiye/vanda-yolcu-otobusu-sarampole-yuvarlandi-13-yarali-967716.html": 1798095035.8122478,
 "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-2-ocaka-kadar-tatil-edildi-967992.html": 1798306247.0924342,
 "https://www.trthaber.com/haber/turkiye/yasa-disi-bahis-operasyonunda-83-tutuklama-967605.html": 1798014652.8220947,
-"https://www.trthaber.com/haber/turkiye/yola-sacilan-paralari-benim-diyerek-topladi-sahibi-gelince-senin-icin-topladik-dedi-967529.html": 1797967236.3568242,
 "https://www.trthaber.com/haber/turkiye/zehir-ticaretinde-hava-yolu-denemesi-polise-takildi-967958.html": 1798270245.3805184,
 "https://www.trthaber.com/haber/yasam/ac-kalan-geyik-yerlesim-yerine-indi-967607.html": 1798019435.118395,
 "https://www.trthaber.com/haber/yasam/alzheimera-ragmen-71-yasinda-universite-hayalini-gerceklestirdi-967656.html": 1798034473.0519593,
@@ -3908,7 +3917,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 131,
+"sayi": 135,
 "tarih": "2026-12-26"
 },
 "hatalar": {

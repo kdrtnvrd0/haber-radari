@@ -1242,6 +1242,18 @@
 "sagci"
 ],
 1798318235.9882207
+],
+[
+[
+"cin",
+"dogu",
+"isgal",
+"turkc",
+"turki",
+"uygur",
+"yasak"
+],
+1798318855.2357821
 ]
 ],
 "gorulen": {
@@ -1599,6 +1611,7 @@
 "https://dogruhaber.com.tr/sednaydaki-iskenceci-general-icin-idam-karari": 1798090048.5634007,
 "https://dogruhaber.com.tr/siber-saldirilarla-baslari-belada-72-saatlik-siber-kriz-alarmi": 1798149653.139434,
 "https://dogruhaber.com.tr/sirbistanda-halk-yarin-sandik-basina-gidecek": 1798282236.7411416,
+"https://dogruhaber.com.tr/sisli-belediye-baskanligi-6": 1798318855.2357821,
 "https://dogruhaber.com.tr/sivil-havacilik-genel-muduru-gorevden-alindi": 1798233632.253683,
 "https://dogruhaber.com.tr/siyonist-hahamdan-fransada-katliam-onerisi": 1798231235.2032785,
 "https://dogruhaber.com.tr/sobadan-sizan-gaz-olume-yol-acti": 1798054831.7850833,
@@ -1893,7 +1906,6 @@
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nin-batisinda-mayina-carpan-2-petrol-tankerinde-daha-patlama-meydana-geldi/4171376": 1798231835.1250758,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemi-mayina-carparak-alev-aldi/4168841": 1798036836.6405904,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemide-mayina-carpma-sonucu-patlama-meydana-geldi/4168841": 1798036246.062133,
-"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi/4167854": 1797973254.9504426,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi/4171376": 1798229441.8192835,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-3-petrol-tankeri-daha-alev-aldi/4168515": 1798026034.4889948,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-sozcusu-gorunuse-gore-kisa-surede-en-azindan-muzakere-ve-anlasma-konusu-da-ortadan-kalkti/4171768": 1798288833.2522933,
@@ -2224,7 +2236,6 @@
 "https://www.aa.com.tr/tr/gundem/bakan-gurlek-yargida-birlik-dernegini-ziyaret-etti/4169149": 1798056054.3837926,
 "https://www.aa.com.tr/tr/gundem/bakan-kurum-izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylarini-paylasti/4171779": 1798288833.2522933,
 "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-kizilcahamamda-65-milyon-metrekarelik-alan-turkiye-saglik-vadisi-endustri-bolgesi-ilan-edildi/4170162": 1798125044.2401009,
-"https://www.aa.com.tr/tr/gundem/bakan-memisoglu-turkiye-saglikla-ilgili-her-alanda-baskasinin-ornek-aldigi-ulkedir/4167495": 1797973254.9504426,
 "https://www.aa.com.tr/tr/gundem/bakan-tekin-son-3-yilda-izmirde-yapilan-155-okulun-acilisini-yapiyoruz/4171764": 1798288246.4958544,
 "https://www.aa.com.tr/tr/gundem/bakan-uraloglu-kalkinma-yolu-projesinde-calismalara-gelecek-yilin-ilk-aylarinda-baslamayi-hedefliyoruz/4168898": 1798042234.737374,
 "https://www.aa.com.tr/tr/gundem/bartinda-maden-ocagindaki-gocukte-yaralanan-1-kisi-daha-hayatini-kaybetti/4171511": 1798270832.3981218,
@@ -2262,7 +2273,6 @@
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-eski-kktc-basbakani-ustel-ile-ankarada-bir-araya-geldi/4168591": 1798029047.4824483,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-suriyedeki-bombali-saldiriyi-en-guclu-sekilde-kinadi/4170938": 1798199435.171993,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-peruda-meydana-gelen-heyelanlara-iliskin-aciklama/4169174": 1798056845.5137043,
-"https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-sudandaki-maden-kazasinda-hayatini-kaybedenler-icin-taziye-mesaji/4167849": 1797973254.9504426,
 "https://www.aa.com.tr/tr/gundem/dogu-akdeniz-aciklari-icin-firtina-uyarisi/4167867": 1797978646.1892903,
 "https://www.aa.com.tr/tr/gundem/dogu-anadoluda-sulak-alanlar-buzla-kaplandi/4168049": 1798011042.771169,
 "https://www.aa.com.tr/tr/gundem/edirne-ve-kirklarelinde-saganak-etkili-oluyor/4170559": 1798180834.8144178,
@@ -2416,7 +2426,6 @@
 "https://www.aa.com.tr/tr/kultur/sarikaya-roma-hamaminin-tarihine-dijital-teknolojiyle-isik-tutuluyor/4168030": 1798009833.514458,
 "https://www.aa.com.tr/tr/kultur/setanin-2026-turk-dis-politikasi-belgeseli-yayimlandi/4171809": 1798291450.3369303,
 "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-ankarada-yapildi/4170373": 1798138855.0242255,
-"https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850": 1797973254.9504426,
 "https://www.aa.com.tr/tr/kultur/turk-yapimi-filmler-56-uluslararasi-rotterdam-film-festivaline-secildi/4170030": 1798117835.1651382,
 "https://www.aa.com.tr/tr/kultur/unesco-listesindeki-mahmutbey-camisinin-bahcesinde-jeoradar-calismasi-yapildi/4171550": 1798285233.9786766,
 "https://www.aa.com.tr/tr/kultur/yapimci-selman-ecirli-yapay-zekanin-sinema-sektorundeki-donusumunu-degerlendirdi/4168137": 1798017034.9902415,
@@ -2443,6 +2452,7 @@
 "https://www.aa.com.tr/tr/spor/corum-fk-ziraat-turkiye-kupasinin-5-turunda-yarin-goztepe-ile-karsilasacak/4167990": 1798006834.8652053,
 "https://www.aa.com.tr/tr/spor/dron-futbolunda-goller-anadolu-icin-atilacak/4168114": 1798014033.1053135,
 "https://www.aa.com.tr/tr/spor/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-rusya-devlet-baskani-putin-ile-gorustu/4170575": 1798180834.8144178,
+"https://www.aa.com.tr/tr/spor/dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ilk-gun-tamamlandi/4172095": 1798318855.2357821,
 "https://www.aa.com.tr/tr/spor/etnospor-kultur-festivalinin-2027de-rusyada-duzenlenmesi-planlaniyor/4168809": 1798035035.5367525,
 "https://www.aa.com.tr/tr/spor/fenerbahce-baskan-vekili-gokturk-gorevinden-istifa-etti/4168655": 1798030235.8241649,
 "https://www.aa.com.tr/tr/spor/fenerbahce-kulubu-turk-futbolunda-koklu-reform-yapilmasi-cagrisinda-bulundu/4169865": 1798110633.6570706,
@@ -2649,6 +2659,7 @@
 "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy": 1798290636.4260578,
 "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl": 1798292444.9630325,
 "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within": 1798258832.1132474,
+"https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast": 1798318855.2357821,
 "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies": 1798308637.3689826,
 "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate": 1798260035.5958602,
 "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow": 1798264852.9142814,
@@ -2892,11 +2903,11 @@
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankeri-alev-aldi-1252440h.htm": 1797973834.1930344,
 "https://www.haksozhaber.net/iran-hurmuz-bogazi-yakinlarinda-abd-ye-ait-mq-9-tipi-iha-yi-dusurdu-1252522h.htm": 1798110633.6570706,
 "https://www.haksozhaber.net/iranli-teknoloji-uzmani-ve-soforu-olduruldu-1252475h.htm": 1798023659.8423154,
+"https://www.haksozhaber.net/isgalci-cin-dogu-turkistan-da-uygur-turkcesini-yasakliyor-1252627h.htm": 1798318855.2357821,
 "https://www.haksozhaber.net/isgalci-israil-bati-seria-da-iki-haftada-900-filistinliyi-gozaltina-aldi-1252488h.htm": 1798050645.4763699,
 "https://www.haksozhaber.net/isgalci-israil-filistin-topraklarini-gasbetmeyi-1047-yasa-disi-konut-planiyla-genisletiyor-1252587h.htm": 1798218634.4303787,
 "https://www.haksozhaber.net/isgalci-israil-lubnan-in-guneyinde-bint-cubeyl-i-bombaladi-nebatiye-de-2-evi-iha-larla-hedef-aldi-1252452h.htm": 1797977743.357357,
 "https://www.haksozhaber.net/isgalci-israil-ordusu-suriye-nin-kuneytra-ilinde-tarlalarini-suren-5-ciftciyi-alikoydu-1252483h.htm": 1798041035.1884303,
-"https://www.haksozhaber.net/isgalci-israil-suriye-nin-dera-ili-kirsalinda-askeri-tahkimat-yapiyor-1252434h.htm": 1797973254.9504426,
 "https://www.haksozhaber.net/islahat-ve-direnis-onculerimiz-birikimimizdir-1252591yy.htm": 1798227045.704174,
 "https://www.haksozhaber.net/ispanya-israil-in-katilimi-nedeniyle-2027-eurovision-sarki-yarismasi-na-katilmayacak-1252505h.htm": 1798090048.5634007,
 "https://www.haksozhaber.net/israil-baglantili-dinleme-skandalinda-micotakis-in-yegenine-gozalti-karari-1252501h.htm": 1798089033.8736203,
@@ -3239,6 +3250,7 @@
 "https://www.milatgazetesi.com/fransada-cumhurbaskani-secim-tarihleri-netlesti": 1798045262.2448163,
 "https://www.milatgazetesi.com/galata-koprusundeki-tarihi-bulusma-icin-hazirlanan-sarki-yayimlandi": 1798216836.9469285,
 "https://www.milatgazetesi.com/galatasaray-mussporu-maglup-etti": 1798054245.8615026,
+"https://www.milatgazetesi.com/gaziosmanpasa-10-aile-mahkemesi-hakimligi-1": 1798318855.2357821,
 "https://www.milatgazetesi.com/gazzede-12-cocuk-olum-riskiyle-karsi-karsiya": 1798131032.5917606,
 "https://www.milatgazetesi.com/gazzede-3-kisi-daha-katledildi": 1798129247.2980719,
 "https://www.milatgazetesi.com/gazzede-katledilen-insan-sayisi-75-bine-dayandi": 1798281652.7186086,
@@ -3249,6 +3261,7 @@
 "https://www.milatgazetesi.com/gazzeden-turkiyeye-resimli-mesaj": 1797975048.2049596,
 "https://www.milatgazetesi.com/gercek-ask-hikayeleri-oykuye-donustu-merve-kantarci-culhanin-ilk-kitabi-kirik-kafes-raflarda": 1798029634.6804953,
 "https://www.milatgazetesi.com/guney-korede-siber-saldiri-alarmi-860-bin-kisinin-verisi-tehlikede": 1798194052.015479,
+"https://www.milatgazetesi.com/gungoren-belediye-baskanligi-2": 1798318855.2357821,
 "https://www.milatgazetesi.com/guvensiz-urunlere-goz-actirilmiyor-2-bin-7-firmaya-301-milyon-liralik-ceza": 1798011042.771169,
 "https://www.milatgazetesi.com/hafta-sonu-hava-nasil-olacak-53": 1798089632.457675,
 "https://www.milatgazetesi.com/hamasta-avrupaya-israil-tepkisi": 1798061444.6047697,
@@ -3371,7 +3384,6 @@
 "https://www.milatgazetesi.com/turkiyeden-caddaki-teror-saldirisina-tepki-1": 1798300231.9035146,
 "https://www.milatgazetesi.com/turkiyeden-kongo-demokratik-cumhuriyetine-taziye-mesaji": 1798219850.5009315,
 "https://www.milatgazetesi.com/turkiyeden-peruya-taziye-mesaji": 1798059674.0141664,
-"https://www.milatgazetesi.com/turkiyeden-sudana-bassagligi-mesaji": 1797973254.9504426,
 "https://www.milatgazetesi.com/turkiyeden-suriyedeki-bombali-saldiriya-tepki": 1798200058.436809,
 "https://www.milatgazetesi.com/turkiyenin-savunma-teknolojileri-saglik-alaninda-da-kullaniliyor": 1798016456.714202,
 "https://www.milatgazetesi.com/ucaklara-yeni-yasak-geliyor-1-ocaktan-itibaren-uygulanacak": 1798114680.363504,
@@ -3379,6 +3391,7 @@
 "https://www.milatgazetesi.com/uluslararasi-seviyede-aranan-sahis-antalyada-yakalandi-1": 1798275032.4427614,
 "https://www.milatgazetesi.com/umraniyede-alisveris-merkezinde-yangin": 1798051233.437634,
 "https://www.milatgazetesi.com/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu": 1798105855.6281538,
+"https://www.milatgazetesi.com/vali-balci-vandaki-bilancoyu-acikladi": 1798318855.2357821,
 "https://www.milatgazetesi.com/vali-gul-ayrintilari-acikladi-istanbulda-fiyatlara-ramazan-indirimi": 1798024720.6920927,
 "https://www.milatgazetesi.com/vanda-depremden-etkilenenler-icin-barinma-ve-altyapi-calismalari-suruyor": 1798011042.771169,
 "https://www.milatgazetesi.com/vanda-yolcu-otobusu-sarampole-yuvarlandi-13-yarali": 1798095035.8122478,
@@ -3518,7 +3531,6 @@
 "https://www.trthaber.com/haber/dunya/iran-iran-abd-tahkim-divani-abdyi-200-milyon-dolardan-fazla-tazminat-odemeye-mahkum-etti-967809.html": 1798144245.6086993,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-deniz-mayinlarina-carpan-4-petrol-tankeri-alev-aldi-967715.html": 1798092635.1696699,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemide-mayina-carpma-sonucu-patlama-meydana-geldi-967661.html": 1798036836.6405904,
-"https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-967544.html": 1797973254.9504426,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi-967802.html": 1798137634.6471126,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi-967969.html": 1798277445.569176,
 "https://www.trthaber.com/haber/dunya/irandan-abdye-yapay-zeka-tehdidi-967899.html": 1798207256.5484626,
@@ -3636,7 +3648,6 @@
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-eksik-kalacaktir-967930.html": 1798233632.253683,
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiye-otomotiv-yatirimlari-icin-en-dogru-adres-olmayi-surdurecek-967683.html": 1798054072.3998234,
 "https://www.trthaber.com/haber/ekonomi/bakan-simsek-eldeki-imkanlari-emeklilerimiz-icin-seferber-edecegiz-967807.html": 1798141834.5470755,
-"https://www.trthaber.com/haber/ekonomi/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak-967543.html": 1797973254.9504426,
 "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html": 1798140210.5019,
 "https://www.trthaber.com/haber/ekonomi/bitkisel-uretim-tahillar-ve-diger-bitkisel-urunlerde-artti-967864.html": 1798189840.1993926,
 "https://www.trthaber.com/haber/ekonomi/borsa-gune-1101646-puandan-basladi-967731.html": 1798096235.6873884,
@@ -3881,8 +3892,8 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 143,
-"tarih": "2026-12-26"
+"sayi": 1,
+"tarih": "2026-12-27"
 },
 "hatalar": {
 "Milli Gazete": 1,

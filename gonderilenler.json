@@ -2012,7 +2012,6 @@
 "https://www.aa.com.tr/tr/dunya/suudi-arabistan-sivil-savunma-mudurlugu-riyada-fuze-saldirisinda-sarapnellerin-dusmesi-sonucu-2-kadin-oldu/4171886": 1798295448.61783,
 "https://www.aa.com.tr/tr/dunya/trump-abdnin-kubaya-olasi-askeri-mudahalesine-iliskin-kararin-birkac-hafta-icinde-netlesecegini-soyledi/4170447": 1798144831.8712046,
 "https://www.aa.com.tr/tr/dunya/trump-hurmuz-bogazindan-iranla-savasin-oncesine-kiyasla-daha-cok-petrol-elde-ettiklerini-savundu-/4169353": 1798095657.8554194,
-"https://www.aa.com.tr/tr/dunya/trump-israil-in-yeni-basbakani-eisenkot-ile-ilk-kez-bir-araya-geldi/4167936": 1797982831.153798,
 "https://www.aa.com.tr/tr/dunya/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilecegini-soyledi/4168678": 1798031433.311632,
 "https://www.aa.com.tr/tr/dunya/trumpin-gundeminde-olmadigini-soylemesine-ragmen-kuba-da-askeri-secenekleri-degerlendirdigi-iddiasi/4169559": 1798102234.8315496,
 "https://www.aa.com.tr/tr/dunya/turk-firmasi-tarafindan-isletilen-mogadisu-limaninin-geliri-2025te-yuzde-35-artti/4168296": 1798029634.6804953,
@@ -2710,7 +2709,6 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning": 1798059674.0141664,
 "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine": 1798144831.8712046,
 "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips": 1798312539.5283732,
-"https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump": 1797982244.4347088,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director": 1798002056.7556908,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod": 1797993045.0784295,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226": 1798068645.3123085,
@@ -3007,6 +3005,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-freed-palestinian-prisoner-gaza-strike-reports-say": 1798312237.232264,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-six-more-palestinians-gaza-death-toll-reaches-74968": 1798115456.871501,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-launches-strikes-lebanon-amid-hezbollah-protests": 1798024236.6551478,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-it-targeted-hezbollah-chief-staff-strike-south-beirut": 1798328434.7021346,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strikes-injure-six-palestinians-across-gaza-strip": 1798137047.89185,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-ambassador-denies-gaza-blockade-ever-existed-rebuke-french": 1798044636.0720787,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza": 1798271436.4809945,
@@ -3873,7 +3872,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 9,
+"sayi": 10,
 "tarih": "2026-12-27"
 },
 "hatalar": {

@@ -1101,6 +1101,18 @@
 "yerin"
 ],
 1798293657.1196673
+],
+[
+[
+"altya",
+"finan",
+"mit",
+"opera",
+"siber",
+"sucla",
+"ten"
+],
+1798294222.464026
 ]
 ],
 "gorulen": {
@@ -1677,6 +1689,7 @@
 "https://www.aa.com.tr/tr/dunya/almanyada-sahte-diplomali-milletvekili-partisinden-ihrac-edildi/4168192": 1798015834.9175167,
 "https://www.aa.com.tr/tr/dunya/almanyanin-silahlanma-programlari-ve-askerlik-sistemi-adimlari/4168177": 1798015834.9175167,
 "https://www.aa.com.tr/tr/dunya/anket-abdde-secmenlerin-yuzde-40i-yapay-zeka-kullanmadigini-belirten-baskan-adayini-tercih-ediyor/4170085": 1798120232.779083,
+"https://www.aa.com.tr/tr/dunya/arap-birligi-ve-iitden-israili-savunan-arjantin-devlet-baskani-mileiye-sozlerini-geri-alma-cagrisi/4171855": 1798294222.464026,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistana-4-iha-ile-duzenledigi-saldirilarin-engellendigini-acikladi/4169184": 1798057849.567695,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistanin-riyad-bolgesine-duzenledigi-iha-saldirisi-engellendi/4170659": 1798186239.0700288,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistanin-batisina-yonelik-fuze-ve-iha-saldirilari-engellendi/4167926": 1797979835.430537,
@@ -2069,6 +2082,7 @@
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-23-aralik-2026/4168677": 1798035035.5367525,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-24-aralik-2026/4170018": 1798121444.1368122,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-25-aralik-2026/4171040": 1798207256.5484626,
+"https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-26-aralik-2026/4171805": 1798294222.464026,
 "https://www.aa.com.tr/tr/gundem/8-ilde-mali-suclarla-mucadele-operasyonlarinda-yakalanan-55-kisi-tutuklandi/4170758": 1798188631.3137953,
 "https://www.aa.com.tr/tr/gundem/aa-genel-muduru-karagoz-kanit-kitabi-soykirima-sahit-olan-bir-insanin-kendisini-sorumlu-hissedip-yapmis-oldugu-bir-is/4171787": 1798292444.9630325,
 "https://www.aa.com.tr/tr/gundem/aa-ile-ytb-isbirliginde-duzenlenen-nj101-egitimi-sertifika-toreni-yapildi/4171240": 1798219850.5009315,
@@ -3585,6 +3599,7 @@
 "https://www.trthaber.com/haber/ekonomi/kvkkya-yapilan-basvurularin-yuzde-95i-sonuclandirildi-967970.html": 1798277445.569176,
 "https://www.trthaber.com/haber/ekonomi/memurlarin-zam-ve-tazminatlarina-iliskin-mevcut-duzenleme-2027de-de-uygulanacak-967721.html": 1798093849.4315624,
 "https://www.trthaber.com/haber/ekonomi/milli-hizli-tren-tum-testlerden-gecti-967976.html": 1798281652.7186086,
+"https://www.trthaber.com/haber/ekonomi/mitten-siber-suclarin-finansal-altyapisina-operasyon-967986.html": 1798294222.464026,
 "https://www.trthaber.com/haber/ekonomi/olcu-aletlerinin-2027-yili-muayene-ve-damgalama-bedelleri-belirlendi-967720.html": 1798093849.4315624,
 "https://www.trthaber.com/haber/ekonomi/planli-alanlar-imar-yonetmeliginde-duzenlemeler-yapildi-967736.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yasinda-967928.html": 1798230032.4248745,
@@ -3812,7 +3827,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 88,
+"sayi": 89,
 "tarih": "2026-12-26"
 },
 "hatalar": {

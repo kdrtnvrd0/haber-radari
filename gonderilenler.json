@@ -3,20 +3,6 @@
 [
 [
 "cagri",
-"dunya",
-"filis",
-"gazid",
-"gazze",
-"ihtiy",
-"islam",
-"size",
-"var"
-],
-1798206633.966268
-],
-[
-[
-"cagri",
 "duzen",
 "galat",
 "gazze",
@@ -1077,6 +1063,32 @@
 "yaral"
 ],
 1798290636.4260578
+],
+[
+[
+"abd",
+"duvar",
+"gibid",
+"guven",
+"irak",
+"iranl",
+"kagit",
+"mesaj",
+"yasla",
+"yetki"
+],
+1798293034.9213765
+],
+[
+[
+"dayan",
+"eylem",
+"firat",
+"gazze",
+"ogren",
+"unive"
+],
+1798293034.9213765
 ]
 ],
 "gorulen": {
@@ -1756,6 +1768,7 @@
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-sozcusu-gorunuse-gore-kisa-surede-en-azindan-muzakere-ve-anlasma-konusu-da-ortadan-kalkti/4171768": 1798288833.2522933,
 "https://www.aa.com.tr/tr/dunya/iranda-2026-yili-savas-liderlik-degisimi-hurmuz-bogazi-krizi-ve-ekonomik-sorunlarla-gecti/4169501": 1798100434.001048,
 "https://www.aa.com.tr/tr/dunya/irandan-abdye-bolgedeki-yapay-zeka-yatirimlarinizi-hedef-aliriz-tehdidi-/4170989": 1798203658.5333903,
+"https://www.aa.com.tr/tr/dunya/iranli-yetkiliden-iraka-abdye-guvenmek-kagittan-bir-duvara-yaslanmak-gibidir-mesaji/4171838": 1798293034.9213765,
 "https://www.aa.com.tr/tr/dunya/israil-6-milyon-dolari-askin-varlik-barindiran-53-dijital-cuzdana-el-koyma-karari-aldi/4169706": 1798105855.6281538,
 "https://www.aa.com.tr/tr/dunya/israil-askerleri-isgal-altindaki-bati-seriaya-duzenledigi-baskinda-bir-cocugu-oldurdu/4167874": 1797976855.7607806,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-hava-saldirilariyla-iranda-yonetim-degisikliginin-mumkun-olmadigini-soyledi/4168272": 1798019435.118395,
@@ -2738,6 +2751,7 @@
 "https://www.haksozhaber.net/fasir-de-hdk-nin-hapishane-vahseti-eski-mahkumlardan-kan-donduran-ifadeler-1252580h.htm": 1798207256.5484626,
 "https://www.haksozhaber.net/filistinliler-uzerinde-denenmis-olan-bu-sistem-simdi-amerika-daki-gocmenlere-yoneltiliyor-1252597h.htm": 1798267844.2750013,
 "https://www.haksozhaber.net/finlandiya-cumhurbaskani-23-aralik-ta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi-1252583h.htm": 1798214456.0803876,
+"https://www.haksozhaber.net/firat-universitesi-ogrencilerinden-gazze-ile-dayanisma-eylemi-1252610h.htm": 1798293034.9213765,
 "https://www.haksozhaber.net/fransa-da-siber-saldiri-tehdidine-karsi-20-uygulama-devre-disi-birakilacak-1252526h.htm": 1798117259.029678,
 "https://www.haksozhaber.net/gazze-de-soguktan-olenlerin-sayisi-21-e-yukseldi-1252470h.htm": 1798016456.714202,
 "https://www.haksozhaber.net/gazze-de-yogun-sel-ve-firtinalar-arasinda-menenjit-vakalari-dort-kat-artti-1252468h.htm": 1798015834.9175167,
@@ -3250,6 +3264,7 @@
 "https://www.milatgazetesi.com/suudi-arabistandan-yemene-hava-saldirisi-sana-ve-ras-isa-limani-hedef-alindi": 1798267245.3738663,
 "https://www.milatgazetesi.com/taksi-isletmecilerinin-kdv-orani-yuzde-15-oldu": 1798092635.1696699,
 "https://www.milatgazetesi.com/tarimsal-destek-odemeleri-hesaplara-aktarilacak": 1798216246.1170893,
+"https://www.milatgazetesi.com/tarladan-markete-davasinda-41-sanik-hakim-karsisina-cikiyor": 1798293034.9213765,
 "https://www.milatgazetesi.com/teknolojik-urun-belgesi-sahibi-ar-ge-urunu-sayisi-600u-asti": 1798190435.9724176,
 "https://www.milatgazetesi.com/teror-finansmanina-darbe-9-kisi-ve-11-kurulusun-mal-varligi-donduruldu": 1798269644.6430414,
 "https://www.milatgazetesi.com/toki-bu-yil-200-bine-yakin-konutu-sahiplerine-teslim-etti": 1798191633.641072,
@@ -3627,6 +3642,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-967911.html": 1798218973.78677,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-eski-kktc-basbakani-usteli-kabul-etti-967509.html": 1797949853.1670697,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti-967982.html": 1798289434.4275215,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmirde-967982.html": 1798293034.9213765,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-kafede-vatandaslarla-sohbet-etti-967535.html": 1797969054.345189,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967614.html": 1798017834.611294,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-projesi-bir-grubun-projesi-degil-turkiye-projesidir-967614.html": 1798021254.4770062,
@@ -3783,6 +3799,7 @@
 "https://www.trthaber.com/haber/turkiye/sehit-eren-bulbul-ve-annesine-hakaret-icerikli-paylasim-yapan-kisi-yakalandi-967821.html": 1798163442.9299605,
 "https://www.trthaber.com/haber/turkiye/sinopta-tedbir-amacli-tahliye-edilen-ev-sayisi-20ye-yukseldi-967762.html": 1798108852.3626225,
 "https://www.trthaber.com/haber/turkiye/soluk-borusuna-yiyecek-kacan-ogrenci-heimlich-manevrasiyla-kurtuldu-967550.html": 1797997234.9221716,
+"https://www.trthaber.com/haber/turkiye/tarladan-markete-davasinda-41-sanik-hakim-karsisina-cikiyor-967985.html": 1798293034.9213765,
 "https://www.trthaber.com/haber/turkiye/telesiyejde-mahsur-kalan-64-kisi-kurtarildi-967974.html": 1798288246.4958544,
 "https://www.trthaber.com/haber/turkiye/turkiye-kasim-ayinda-114-meteorolojik-afetle-karsi-karsiya-kaldi-967759.html": 1798105234.8040485,
 "https://www.trthaber.com/haber/turkiye/uludagda-telesiyej-arizasi-48-kisi-kurtarildi-967974.html": 1798282236.7411416,
@@ -3802,7 +3819,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 84,
+"sayi": 86,
 "tarih": "2026-12-26"
 },
 "hatalar": {

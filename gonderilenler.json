@@ -1283,6 +1283,18 @@
 "yasag"
 ],
 1798306832.2493718
+],
+[
+[
+"bakan",
+"degis",
+"disis",
+"erakc",
+"iran",
+"nukle",
+"polit"
+],
+1798309236.091281
 ]
 ],
 "gorulen": {
@@ -1467,7 +1479,6 @@
 "https://dogruhaber.com.tr/ganada-otobus-faciasi-10-kisi-oldu-onlarca-yarali-var": 1798218634.4303787,
 "https://dogruhaber.com.tr/garzan-cayindaki-petrol-sizintisina-iliskin-tpaodan-aciklama": 1798221035.6852314,
 "https://dogruhaber.com.tr/gaziantepte-sahte-para-operasyonu": 1798209636.566394,
-"https://dogruhaber.com.tr/gazprom-2027-butcesini-enerji-fiyatlarinin-dusecegi-varsayimiyla-hazirladi": 1797963634.347243,
 "https://dogruhaber.com.tr/gazze-kan-agliyor-sehit-sayisi-75-bine-dayandi": 1798284049.587825,
 "https://dogruhaber.com.tr/gazze-panelinde-isgalin-tarihi-ve-filistinlilerin-yasadiklari-anlatildi": 1798009833.514458,
 "https://dogruhaber.com.tr/gazzede-ateskese-ragmen-387-cocuk-sehit-oldu": 1798095035.8122478,
@@ -1517,6 +1528,7 @@
 "https://dogruhaber.com.tr/irak-basbakani-zeydiden-onemli-mesaj-izin-vermeyecegiz": 1798086524.910304,
 "https://dogruhaber.com.tr/irak-basbakanindan-suikast-aciklamasi-beni-oldurmeyi-dusunuyorlar": 1798194175.6229725,
 "https://dogruhaber.com.tr/iran-disisleri-bakani-arakciden-ateskese-iliskin-aciklama": 1798273238.0927556,
+"https://dogruhaber.com.tr/iran-disisleri-bakani-erakci-nukleer-politikamiz-degismedi": 1798309236.091281,
 "https://dogruhaber.com.tr/iran-duyurdu-abdye-ait-iha-dusuruldu-1": 1798110055.6166348,
 "https://dogruhaber.com.tr/iran-duyurdu-amerikan-savasi-cikmaza-girdi": 1798218973.78677,
 "https://dogruhaber.com.tr/iran-duyurdu-dogal-gaz-tasiyan-gemide-mayina-carpma-sonucu-patlama-meydana-geldi": 1798038633.785737,
@@ -2186,7 +2198,6 @@
 "https://www.aa.com.tr/tr/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yilini-doldurdu/4170862": 1798194652.6108744,
 "https://www.aa.com.tr/tr/ekonomi/sanayi-ve-teknoloji-bakani-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-kesinlikle-eksik-kalacaktir/4171227": 1798216836.9469285,
 "https://www.aa.com.tr/tr/ekonomi/sanayi-ve-teknoloji-bakanligi-corumda-bir-bolgeyi-yatirim-alani-olarak-belirledi/4170567": 1798180834.8144178,
-"https://www.aa.com.tr/tr/ekonomi/sp-global-nvidianin-kredi-notunu-dusurdu/4167724": 1797963634.347243,
 "https://www.aa.com.tr/tr/ekonomi/su-kaynaklarindaki-olumlu-gorunum-tarimda-yeni-sezon-icin-umut-verdi/4168181": 1798015231.838123,
 "https://www.aa.com.tr/tr/ekonomi/tanap-1811-kilometrelik-dogal-gaz-boru-hattinin-dijital-ikizini-olusturdu/4169965": 1798114837.7007208,
 "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligi-bu-yil-1-milyon-346-bin-gida-denetimi-gerceklestirdi/4169727": 1798106454.1274478,
@@ -3954,7 +3965,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 126,
+"sayi": 127,
 "tarih": "2026-12-26"
 },
 "hatalar": {

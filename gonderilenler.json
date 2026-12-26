@@ -2,17 +2,6 @@
 "basliklar": [
 [
 [
-"alind",
-"genel",
-"gorev",
-"havac",
-"mudur",
-"sivil"
-],
-1798233632.253683
-],
-[
-[
 "arasi",
 "atesk",
 "edile",
@@ -1639,7 +1628,6 @@
 "https://dogruhaber.com.tr/trump-onumuzdeki-haftalarda-kubaya-askeri-harekat-planliyor": 1798186832.6099849,
 "https://dogruhaber.com.tr/trump-yonetimi-ulkeyi-terk-etmeleri-icin-sure-tanidi": 1798016456.714202,
 "https://dogruhaber.com.tr/trumptan-kuba-aciklamasi-ne-olacagini-gorecegiz": 1798172432.0750241,
-"https://dogruhaber.com.tr/turk-is-36-bin-521-liralik-asgari-ucreti-yetersiz-buldu": 1797974083.924244,
 "https://dogruhaber.com.tr/turkiye-ile-gurcistan-gumruk-gecisleri-icin-yeni-imza-atti-iste-ayrintilar": 1798008653.333086,
 "https://dogruhaber.com.tr/turkiye-ile-ozbekistan-arasinda-83-maddelik-yeni-anlasma-imzalandi": 1798120857.0446966,
 "https://dogruhaber.com.tr/turkiye-saglik-vadisi-icin-kritik-karar-ankara-kizilcahamam-secildi": 1798092635.1696699,
@@ -1688,7 +1676,6 @@
 "https://dogruhaber.com.tr/yesilay-adanada-1-milyondan-fazla-kisiye-ulasti": 1798113033.6418743,
 "https://dogruhaber.com.tr/yilbasi-kutlamalarinin-islamin-inanc-ve-ahlak-anlayisiyla-iliskisi-nedir": 1798278032.608942,
 "https://dogruhaber.com.tr/yok-universite-izleme-ve-degerlendirme-raporu-yayimlandi-1": 1798188036.6156168,
-"https://dogruhaber.com.tr/yok-uyeliklerine-4-yeni-isim-secildi": 1797974083.924244,
 "https://dogruhaber.com.tr/yok-uyeliklerine-4-yeni-isim-secildi-1": 1798000851.0409422,
 "https://dogruhaber.com.tr/yolcu-otobusu-sarampole-yuvarlandi-12-yarali": 1798094437.838394,
 "https://dogruhaber.com.tr/yolcu-ucaginda-tasinabilir-sarj-cihazinin-alev-almasi-panige-neden-oldu": 1798228853.2593331,
@@ -3414,7 +3401,6 @@
 "https://www.milatgazetesi.com/yeniden-refah-partisinde-istifa-1": 1798053038.5806248,
 "https://www.milatgazetesi.com/yere-cop-atanlara-11-bin-104-lira-ceza-kesilecek": 1798012854.9906495,
 "https://www.milatgazetesi.com/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi": 1798282236.7411416,
-"https://www.milatgazetesi.com/yok-uyeliklerine-4-yeni-atama": 1797974083.924244,
 "https://www.milatgazetesi.com/yunan-basininda-gundem-kaan-turkler-dengeleri-degistiriyor": 1798218634.4303787,
 "https://www.milatgazetesi.com/yunanistanda-bankalara-siber-saldiri": 1798125634.4849517,
 "https://www.milatgazetesi.com/yunanistanda-son-8-yilin-en-buyuk-grip-salgini-yasaniyor": 1798025468.0662065,
@@ -3632,7 +3618,6 @@
 "https://www.trthaber.com/haber/ekonomi/10-yilini-dolduran-sayaclarin-2027-yili-sonuna-kadar-muayenesi-veya-degisimi-gerekiyor-967719.html": 1798093849.4315624,
 "https://www.trthaber.com/haber/ekonomi/2027-yili-bilirkisilik-ucretleri-belli-oldu-967950.html": 1798267245.3738663,
 "https://www.trthaber.com/haber/ekonomi/2027-yili-noterlik-ucret-tarifesi-belirlendi-967547.html": 1797975048.2049596,
-"https://www.trthaber.com/haber/ekonomi/2027-yili-taniklik-ucret-tarifesi-belli-oldu-967546.html": 1797974083.924244,
 "https://www.trthaber.com/haber/ekonomi/akkuyunun-2nci-unitesinde-tasima-portalinin-yatay-kirisleri-monte-edildi-967869.html": 1798192235.7523687,
 "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967664.html": 1798038058.1001058,
 "https://www.trthaber.com/haber/ekonomi/altin-gune-artisla-basladi-967843.html": 1798181434.6260097,
@@ -3893,7 +3878,6 @@
 "tarih": "2026-12-27"
 },
 "hatalar": {
-"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

@@ -1223,6 +1223,19 @@
 "teki"
 ],
 1798377633.840953
+],
+[
+[
+"anlam",
+"calis",
+"egiti",
+"farki",
+"gazze",
+"ideal",
+"ndan",
+"vakfi"
+],
+1798378836.606258
 ]
 ],
 "gorulen": {
@@ -1304,7 +1317,6 @@
 "https://dogruhaber.com.tr/bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi": 1798125866.5841067,
 "https://dogruhaber.com.tr/bati-seriada-yaklasik-900-kisi-gozaltina-alindi": 1798044636.0720787,
 "https://dogruhaber.com.tr/batman-halkindan-sehrin-girisine-yapilan-195-milyonluk-tabelaya-tepki": 1798270832.3981218,
-"https://dogruhaber.com.tr/batmanda-genc-sada-kuran-i-kerimi-guzel-okuma-yarismasi-duzenlendi": 1798033103.1618414,
 "https://dogruhaber.com.tr/bddkdan-kredi-karti-limitleri-icin-yeni-karar": 1798143033.4428916,
 "https://dogruhaber.com.tr/belcikadan-kieve-10-f-16-imzasi": 1798217431.1027467,
 "https://dogruhaber.com.tr/belcikali-telekom-devi-proximusa-siber-saldiri-musteri-bilgileri-tehlikede": 1798179035.863318,
@@ -1419,6 +1431,7 @@
 "https://dogruhaber.com.tr/iceceklere-cay-kahve-ve-limonata-yeni-standartlar-geliyor-etiketlere-ve-icerige-gelen-yeni-kurallar-neler": 1798279798.2631605,
 "https://dogruhaber.com.tr/icme-suyu-aritma-personeli-icin-sertifika-donemi": 1798265581.049389,
 "https://dogruhaber.com.tr/icra-sinavi-sonuclari-aciklandi": 1798197398.7492387,
+"https://dogruhaber.com.tr/ideal-egitim-vakfindan-gazze-icin-anlamli-farkindalik-calismasi": 1798378836.606258,
 "https://dogruhaber.com.tr/iki-otizmli-ogrenciyi-yaralayan-cocuk-gelisimcisine-saka-gini-ceza": 1798135255.9536796,
 "https://dogruhaber.com.tr/iki-ulke-arasinda-83-maddelik-eylem-plani-imzalandi": 1798125634.4849517,
 "https://dogruhaber.com.tr/iki-ulke-askerlerin-cenazesini-takas-etti": 1798137047.89185,
@@ -1492,7 +1505,6 @@
 "https://dogruhaber.com.tr/kumar-bagimliligi-intihara-surukluyor": 1798366233.874984,
 "https://dogruhaber.com.tr/kuskusuz-allah-iyilik-yapanlarin-yanindadir": 1798070462.1897721,
 "https://dogruhaber.com.tr/kuzey-egede-hafta-sonu-firtina-alarmi": 1798210875.5614877,
-"https://dogruhaber.com.tr/kuzey-koreden-japonyaya-tehdit": 1798033103.1618414,
 "https://dogruhaber.com.tr/lavrov-ile-seybani-moskovada-gorustu": 1798051233.437634,
 "https://dogruhaber.com.tr/litvanyadan-rusya-ve-belarus-vatandaslarina-kisitlama-karari": 1798053038.5806248,
 "https://dogruhaber.com.tr/maduro-gitti-abdnin-golgesindeki-yonetim-kaldi": 1798105855.6281538,
@@ -1661,6 +1673,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/cip-savasinda-gozler-cin-in-nadir-metaller-ve-nadir-toprak-elementleri-kozuna-cevrildi/4170725": 1798190435.9724176,
 "https://www.aa.com.tr/tr/bilim-teknoloji/cumhurbaskanligi-savunma-sanayii-baskanligindan-kaan-kazanimlari-paylasimi/4171635": 1798279251.7418518,
 "https://www.aa.com.tr/tr/bilim-teknoloji/deneyap-kis-okuluna-basvurular-4-ocak-2027ye-kadar-yapilabilecek/4171336": 1798224635.4945498,
+"https://www.aa.com.tr/tr/bilim-teknoloji/deneyap-ogrencilerinin-gelistirdigi-yenilikci-projeler-havacilik-ve-uzay-bilimleri-senliginde-sergilendi/4172498": 1798378836.606258,
 "https://www.aa.com.tr/tr/bilim-teknoloji/dijitallesme-yayincilikta-uretimden-okurla-bulusmaya-kadar-tum-surecleri-degistiriyor/4171599": 1798276233.5856826,
 "https://www.aa.com.tr/tr/bilim-teknoloji/firma-bilgilerinin-yapay-zekaya-kontrolsuz-aktarimi-ticari-sirlari-riske-atiyor/4171602": 1798276437.7408164,
 "https://www.aa.com.tr/tr/bilim-teknoloji/fransada-trafik-cezasi-odeme-sistemi-siber-saldiri-suphesiyle-devre-disi-birakildi/4170808": 1798191043.9716797,
@@ -1948,7 +1961,6 @@
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-25-aralik-2026/4171041": 1798207850.8130004,
 "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi/4169261": 1798070923.5188816,
 "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-beyaz-yakali-islerin-yurt-disina-kaydirilmasina-karsi-onlem-alinmasini-istedi/4170375": 1798138855.0242255,
-"https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-bu-yilin-ucuncu-ceyreginde-yuzde-4-3-buyudu/4168757": 1798033103.1618414,
 "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-ucuncu-ceyrekte-yuzde-4-3-buyudu/4168757": 1798035635.7200093,
 "https://www.aa.com.tr/tr/ekonomi/abd-ve-cin-busan-mutabakatini-10-temmuz-2027ye-kadar-uzatma-konusunda-anlasti/4169249": 1798064433.8623705,
 "https://www.aa.com.tr/tr/ekonomi/aras-kargonun-altyapi-icin-uc-yillik-yatirim-hedefi-100-milyon-avro/4170665": 1798188036.6156168,
@@ -2221,7 +2233,6 @@
 "https://www.aa.com.tr/tr/gundem/ramazan-imsakiyeleri-erisime-acildi/4172026": 1798311033.4766476,
 "https://www.aa.com.tr/tr/gundem/risk-olusturan-madde-bagimlilarina-yonelik-zorunlu-tedavi-duzenlemesinde-sona-gelindi/4170508": 1798153254.6438067,
 "https://www.aa.com.tr/tr/gundem/roman-cocuklar-yuzme-ve-robotik-kodlama-egitimleriyle-gelecege-hazirlaniyor/4172320": 1798363844.3150773,
-"https://www.aa.com.tr/tr/gundem/rus-turistlerin-tatil-tercihlerinde-turkiye-liderligini-korudu/4168743": 1798033103.1618414,
 "https://www.aa.com.tr/tr/gundem/rusya-adli-makamlarinca-uluslararasi-seviyede-aranan-sergey-magin-antalyada-yakalandi/4171656": 1798281652.7186086,
 "https://www.aa.com.tr/tr/gundem/saglik-bakanligindan-grip-vakalarina-iliskin-aciklama/4169969": 1798115456.871501,
 "https://www.aa.com.tr/tr/gundem/sakaryada-duzenlenen-seminerde-dijital-diplomasi-ele-alindi/4169125": 1798054831.7850833,
@@ -2575,10 +2586,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226": 1798068645.3123085,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226": 1798056054.3837926,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament": 1798038633.785737,
-"https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests": 1798033103.1618414,
-"https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return": 1798033103.1618414,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza": 1798036836.6405904,
-"https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness": 1798033103.1618414,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures": 1798045262.2448163,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire": 1798060481.9095747,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice": 1798063832.204901,
@@ -3395,7 +3403,6 @@
 "https://www.trthaber.com/haber/dunya/uluslararasi-uzay-istasyonundaki-uzay-yuruyusu-sorunlu-baglanti-parcasi-nedeniyle-aksadi-967825.html": 1798169046.1488345,
 "https://www.trthaber.com/haber/dunya/uzayli-ararken-45-araci-bicti-967727.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/dunya/vietnamda-emniyet-teskilati-yapay-zeka-destekli-robotu-polis-olarak-gorevlendirdi-967743.html": 1798099837.136683,
-"https://www.trthaber.com/haber/dunya/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu-967652.html": 1798033103.1618414,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-ajanlari-birbirlerini-ise-alip-para-aramaya-basladi-967746.html": 1798100434.001048,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-hastalar-israr-edince-hayati-tibbi-tavsiyelerden-vazgeciyor-967813.html": 1798147846.6397374,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-sirketlerinin-kitaplari-dijitallestirip-imha-etmesi-bilginin-tekellesmesi-endisesini-artiriyor-967875.html": 1798195832.2572722,
@@ -3513,7 +3520,6 @@
 "https://www.trthaber.com/haber/gundem/ekrem-imamoglu-ile-3-sanigin-yargilandigi-casusluk-davasi-967674.html": 1798047634.647001,
 "https://www.trthaber.com/haber/gundem/erdogan-turkiye-maruz-kaldigi-onca-saldiriya-ragmen-guven-ve-istikrarini-korudu-967988.html": 1798297850.4041822,
 "https://www.trthaber.com/haber/gundem/galata-koprusundeki-tarihi-bulusma-icin-hazirlanan-sarki-yayimlandi-967906.html": 1798215054.0951893,
-"https://www.trthaber.com/haber/gundem/gazzenin-susturulamayan-taniklari-sehit-283-gazeteci-ankarada-anildi-967653.html": 1798033103.1618414,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi-967896.html": 1798205422.962175,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-mehmet-akif-ersoy-tarihimize-silinmez-bir-muhur-vurmustur-968043.html": 1798375838.6646886,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-terorle-mucadelede-suriye-halkini-desteklemeye-devam-edecegiz-967888.html": 1798201238.172979,
@@ -3563,7 +3569,6 @@
 "https://www.trthaber.com/haber/saglik/ankarada-bir-yilda-76-milyon-muayene-gerceklestirildi-967966.html": 1798275671.5605097,
 "https://www.trthaber.com/haber/saglik/erken-baslayan-grip-dalgasina-karsi-el-hijyeni-maske-ve-asi-uyarisi-967968.html": 1798277445.569176,
 "https://www.trthaber.com/haber/saglik/grip-vakalarindaki-artis-bu-yil-erken-basladi-967750.html": 1798101047.588521,
-"https://www.trthaber.com/haber/saglik/kirgiz-hastanin-tumorlu-dokulari-antalyada-ameliyatla-temizlendi-967654.html": 1798033103.1618414,
 "https://www.trthaber.com/haber/savunma/2026-yerli-sistemlerin-envantere-girdigi-yil-oldu-967859.html": 1798188631.3137953,
 "https://www.trthaber.com/haber/savunma/akincidan-sahin-som-b1-seyir-fuzesi-ile-tam-isabet-967979.html": 1798286469.9273033,
 "https://www.trthaber.com/haber/savunma/gok-vatanda-milli-gurur-kaan-1-ilk-ucusunu-basariyla-gerceklestirdi-967787.html": 1798122665.4121287,
@@ -3657,7 +3662,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 88,
+"sayi": 89,
 "tarih": "2026-12-27"
 },
 "hatalar": {

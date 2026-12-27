@@ -2,17 +2,6 @@
 "basliklar": [
 [
 [
-"cemil",
-"dan",
-"erdog",
-"makam",
-"tugay",
-"ziyar"
-],
-1798302033.327068
-],
-[
-[
 "gelir",
 "isine",
 "karis",
@@ -1176,6 +1165,17 @@
 "vurdu"
 ],
 1798387265.9963243
+],
+[
+[
+"asker",
+"gucle",
+"guven",
+"harek",
+"irak",
+"konus"
+],
+1798389043.0877452
 ]
 ],
 "gorulen": {
@@ -1290,6 +1290,7 @@
 "https://dogruhaber.com.tr/depremzedeler-eksi-20-derecede-hayatta-kalma-mucadelesi-veriyor-huda-par-van-il-baskani-saygin-mudahalede-gec-kalindi": 1798122037.0875597,
 "https://dogruhaber.com.tr/dereye-dusen-10-yasindaki-murattan-aci-haber": 1798129247.2980719,
 "https://dogruhaber.com.tr/dereye-dusen-10-yasindaki-murattan-aci-haber-1": 1798129377.2010005,
+"https://dogruhaber.com.tr/dijital-sistemler-alarmda-ulkelerden-pes-pese-nakit-stoklayin-uyarisi": 1798389043.0877452,
 "https://dogruhaber.com.tr/dikkat-ceken-iddia-hedef-kuba-mi": 1798272635.4018664,
 "https://dogruhaber.com.tr/disisleri-bakanligindan-paraguay-icin-taziye-mesaji": 1798353637.4673624,
 "https://dogruhaber.com.tr/diyarbakir-osbde-silahli-kavga-olu-ve-yaralilar-var": 1798290636.4260578,
@@ -2587,6 +2588,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria": 1798362078.5229528,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador": 1798386053.6118004,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents": 1798368633.611686,
+"https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike": 1798389043.0877452,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley": 1798371050.6322486,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria": 1798345237.2106245,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2": 1798343436.731326,
@@ -2758,7 +2760,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/conditions-gaza-are-hell-earth-says-former-world-food-programme-head": 1798061444.6047697,
 "https://www.middleeasteye.net/live-blog/live-blog-update/conditions-gaza-are-hell-earth-says-former-world-food-programme-head-0": 1798104644.5875,
 "https://www.middleeasteye.net/live-blog/live-blog-update/drone-strikes-kill-three-sudan-army-says-rsf-attacked-ethiopia": 1798265436.8839056,
-"https://www.middleeasteye.net/live-blog/live-blog-update/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza": 1798043115.5054905,
 "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza-0": 1798110055.6166348,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations": 1798238435.390699,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-praises-trumps-unwavering-support-israel-us-partnership": 1798048856.969462,
@@ -2827,7 +2828,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-183": 1798272635.4018664,
 "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-184": 1798359035.3225806,
 "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-led-protests-reignite-israels-dilemma-jewish-or-democratic": 1798129247.2980719,
-"https://www.middleeasteye.net/live-blog/live-blog-update/no-situation-where-hamas-will-remain-gaza-eisenkot-tells-trump": 1798043115.5054905,
 "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-16-injured-air-strike-sanaa": 1798294834.661608,
 "https://www.middleeasteye.net/live-blog/live-blog-update/over-100-palestinians-killed-dahieh-doctrine-general-eisenkot-took": 1798326644.173361,
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-died-wounds-sustained-israeli-strike-gaza": 1798355434.3286288,
@@ -3050,6 +3050,7 @@
 "https://www.milatgazetesi.com/imamoglu-davasinin-mutalaasinda-rusvet-ve-irtikap-eylemlerinin-detaylari-anlatildi": 1798219850.5009315,
 "https://www.milatgazetesi.com/imamoglu-hakim-karsisinda-7-yil-hapsi-isteniyor": 1798201238.172979,
 "https://www.milatgazetesi.com/inegolde-uyusturucu-operasyonunda-2-supheli-yakalandi": 1798180834.8144178,
+"https://www.milatgazetesi.com/irakta-askeri-hareketlilik-guvenlik-gucleri-konuslandirildi": 1798389043.0877452,
 "https://www.milatgazetesi.com/iran-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti": 1798204256.2508335,
 "https://www.milatgazetesi.com/iran-her-turlu-saldiriya-karsilik-verecegiz": 1798131655.094083,
 "https://www.milatgazetesi.com/iran-hurmuz-bogazi-yakinlarinda-abdye-ait-mq-9-tipi-ihayi-dusurdugunu-duyurdu": 1798096235.6873884,
@@ -3058,7 +3059,6 @@
 "https://www.milatgazetesi.com/isgalci-israil-lubnanin-su-kaynaklarini-caliyor": 1798100434.001048,
 "https://www.milatgazetesi.com/isgalci-israilden-59-yasa-disi-yerlesimde-isim-oyunu": 1798267844.2750013,
 "https://www.milatgazetesi.com/ispanyadan-eurovisiona-israil-resti-2027de-de-yok": 1798090048.5634007,
-"https://www.milatgazetesi.com/israil-bati-seria-isgali-icin-onay-verdi": 1798043115.5054905,
 "https://www.milatgazetesi.com/israilliler-el-halilde-ciftcilere-saldirdi": 1798058449.049228,
 "https://www.milatgazetesi.com/istanbul-bogazinda-gemi-trafigi-acildi": 1798222161.3004675,
 "https://www.milatgazetesi.com/istanbul-bogazinda-gemi-trafigi-askiya-alindi-7": 1798206633.966268,
@@ -3578,7 +3578,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 108,
+"sayi": 110,
 "tarih": "2026-12-27"
 },
 "hatalar": {

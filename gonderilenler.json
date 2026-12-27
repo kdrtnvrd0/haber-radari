@@ -2173,6 +2173,7 @@
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4172238": 1798360246.822453,
 "https://www.aa.com.tr/tr/gundem/igdirdaki-bazi-sulak-alanlar-dondu/4171699": 1798284645.8838122,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi/4171056": 1798206032.9862313,
+"https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172480": 1798376452.7716928,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-suriyedeki-bombali-saldiriyi-kinadi/4170965": 1798201238.172979,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-kaanin-seri-uretime-esas-ilk-prototipinin-ucusuna-iliskin-paylasim/4170326": 1798135255.9536796,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-pakistandaki-teror-saldirisinda-hayatini-kaybedenler-icin-taziye-mesaji/4170463": 1798146057.1499639,
@@ -2218,6 +2219,7 @@
 "https://www.aa.com.tr/tr/gundem/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-birakti/4171875": 1798295448.61783,
 "https://www.aa.com.tr/tr/gundem/msb-kaan-1in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-tarihi-bir-donum-noktasidir/4170428": 1798144831.8712046,
 "https://www.aa.com.tr/tr/gundem/msb-s-400lerin-sahipliginden-cikma-surecini-baslattik/4169625": 1798103431.9171627,
+"https://www.aa.com.tr/tr/gundem/muglanin-seydikemer-ilcesinin-yuksek-kesimlerinde-kar-yagisi-etkili-oldu/4172479": 1798376452.7716928,
 "https://www.aa.com.tr/tr/gundem/pendikte-bir-binanin-girisinde-meydana-gelen-patlamada-1i-agir-4-kisi-yaralandi/4172128": 1798329033.131062,
 "https://www.aa.com.tr/tr/gundem/pendikte-kacan-3-koyun-adliyelik-oldu-sahibi-aliciyla-uzlasti-saticidan-sikayetci/4169588": 1798185035.1195219,
 "https://www.aa.com.tr/tr/gundem/planli-alanlar-imar-yonetmeliginde-yeni-duzenlemeler-yapildi/4169379": 1798096832.27152,
@@ -2302,6 +2304,7 @@
 "https://www.aa.com.tr/tr/kurumsal-haberler/aydin-gazeteciler-cemiyeti-basin-yarismasinda-aaya-2-odul-/4171140": 1798210232.5217757,
 "https://www.aa.com.tr/tr/kurumsal-haberler/cukurova-gazeteciler-cemiyetinden-aaya-3-odul/4169681": 1798104644.5875,
 "https://www.aa.com.tr/tr/spor/1-ligin-ilk-devresine-bursasporlu-iheanacho-damga-vurdu/4170680": 1798186239.0700288,
+"https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-/4172454": 1798376452.7716928,
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-basladi/4172454": 1798374662.7374089,
 "https://www.aa.com.tr/tr/spor/91-buyuk-ataturk-kosusu-27-aralikta-gerceklestirilecek/4169795": 1798108852.3626225,
 "https://www.aa.com.tr/tr/spor/91-buyuk-ataturk-kosusu-yapildi/4172355": 1798369255.9722993,
@@ -2511,6 +2514,7 @@
 "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far": 1798278635.4423897,
 "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow": 1798253448.548425,
 "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election": 1798290636.4260578,
+"https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable": 1798376452.7716928,
 "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet": 1798337453.9336247,
 "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict": 1798339232.7446024,
 "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug": 1798368633.611686,
@@ -3670,7 +3674,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 81,
+"sayi": 82,
 "tarih": "2026-12-27"
 },
 "hatalar": {

@@ -1153,6 +1153,7 @@
 "https://dogruhaber.com.tr/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama": 1798378003.3222065,
 "https://dogruhaber.com.tr/bakan-fidan-ukraynali-yetkili-umerov-ile-gorustu": 1798125634.4849517,
 "https://dogruhaber.com.tr/bakan-goktas-duyurdu-ikinci-cocuk-icin-dogum-yardimi-yukseltildi": 1798093459.501988,
+"https://dogruhaber.com.tr/bakan-goktastan-dijital-dunya-aciklamasi": 1798394636.7761936,
 "https://dogruhaber.com.tr/bakan-gurlekten-imamoglu-aciklamasi-boyle-bir-sey-yok": 1798258832.1132474,
 "https://dogruhaber.com.tr/bakan-isikhan-duyurdu-66-ilac-daha-sgk-kapsamina-alindi": 1798184442.498179,
 "https://dogruhaber.com.tr/bakan-kacirdan-made-in-eu-kararina-tepki-yasaya-karsi-elimiz-bos-degil": 1798054072.3998234,
@@ -1264,7 +1265,6 @@
 "https://dogruhaber.com.tr/hamasin-lubnan-temsilcisi-abdulhadi-siyonist-rejim-sunni-sii-fitnesini-korukluyor": 1798225848.4559875,
 "https://dogruhaber.com.tr/hamastan-avrupaya-sert-tepki": 1798096832.27152,
 "https://dogruhaber.com.tr/hamastan-siyonist-sevicisi-arjantin-devlet-baskanina-tepki": 1798131032.5917606,
-"https://dogruhaber.com.tr/hapishanede-isyan-1-olu-32-yarali-oldugunu-duyurdular": 1798048856.969462,
 "https://dogruhaber.com.tr/hastanenin-ana-jeneratoru-devre-disi-kaldi-acil-mudahale-cagrisi-yapildi": 1798383032.7371821,
 "https://dogruhaber.com.tr/hatay-erzinde-iki-otomobil-carpisti": 1798392031.7322955,
 "https://dogruhaber.com.tr/hazine-ve-maliye-bakanliginda-ust-duzey-atamalar-resmi-gazetede": 1798086036.1534574,
@@ -1329,6 +1329,7 @@
 "https://dogruhaber.com.tr/kampusler-doldu-tasti-turkiyede-kac-milyon-universite-ogrencisi-var": 1798126257.8715818,
 "https://dogruhaber.com.tr/kamulastirilmadan-agaclandirilan-araziye-es-deger-tasinmaz-verilecek": 1798272635.4018664,
 "https://dogruhaber.com.tr/kan-testi-neden-tokken-degil-acken-yapilir": 1798110055.6166348,
+"https://dogruhaber.com.tr/karayiplerde-tansiyon-yukseldi-kubaya-giden-dizel-yakita-el-konuldu": 1798394636.7761936,
 "https://dogruhaber.com.tr/katillerden-gazzeye-yeni-saldiri-hesaplari": 1798066857.698691,
 "https://dogruhaber.com.tr/katillerden-gazzeye-yeni-saldiri-hesaplari-1": 1798125044.2401009,
 "https://dogruhaber.com.tr/kaymakam-atamalari-ve-afaddaki-gorev-degisiklikleri-resmi-gazetede": 1798179035.863318,
@@ -2674,7 +2675,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/drone-strikes-kill-three-sudan-army-says-rsf-attacked-ethiopia": 1798265436.8839056,
 "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza-0": 1798110055.6166348,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations": 1798238435.390699,
-"https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-praises-trumps-unwavering-support-israel-us-partnership": 1798048856.969462,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports": 1798387841.4081812,
 "https://www.middleeasteye.net/live-blog/live-blog-update/former-israeli-lawmakers-say-anti-arab-pogroms-not-protected-freedom": 1798244438.3515015,
 "https://www.middleeasteye.net/live-blog/live-blog-update/four-drones-intercepted-and-destroyed-over-riyadh-saudi-led-coalition": 1798058449.049228,
@@ -3485,7 +3485,6 @@
 "tarih": "2026-12-27"
 },
 "hatalar": {
-"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

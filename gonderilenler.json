@@ -1135,6 +1135,20 @@
 "zehir"
 ],
 1798401034.2059848
+],
+[
+[
+"acikl",
+"bazi",
+"bilgi",
+"erisi",
+"ingil",
+"muste",
+"saldi",
+"siber",
+"vodaf"
+],
+1798402235.2291203
 ]
 ],
 "gorulen": {
@@ -1152,7 +1166,6 @@
 "https://dogruhaber.com.tr/ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirildi": 1798129247.2980719,
 "https://dogruhaber.com.tr/abd-ile-cin-ticari-ateskeste-sureyi-uzatti": 1798090048.5634007,
 "https://dogruhaber.com.tr/abd-ussu-vuruldu-irak-hizbullahindan-misilleme": 1798231835.1250758,
-"https://dogruhaber.com.tr/abd-ve-abden-turkiyeye-uclu-kiskac-1": 1798056632.4761086,
 "https://dogruhaber.com.tr/abdde-200den-fazla-ucus-iptal-edildi": 1798138234.1918914,
 "https://dogruhaber.com.tr/afganistan-irana-kursun-ve-cinko-cevheri-sevkiyati-yapti": 1798371050.6322486,
 "https://dogruhaber.com.tr/afganistandan-pakistana-misilleme-istihbarat-tesisi-vuruldu": 1798112434.2055151,
@@ -1657,7 +1670,6 @@
 "https://www.aa.com.tr/tr/dunya/belcikada-aciklamalari-tartismalara-yol-acan-abd-buyukelcisi-white-uslubunu-savundu/4169708": 1798106454.1274478,
 "https://www.aa.com.tr/tr/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi/4169933": 1798114680.363504,
 "https://www.aa.com.tr/tr/dunya/belcikanin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi/4170470": 1798146057.1499639,
-"https://www.aa.com.tr/tr/dunya/berlin-de-filistin-e-destek-gosterisi-duzenlendi/4169171": 1798056632.4761086,
 "https://www.aa.com.tr/tr/dunya/beytullahimde-noel-israil-saldirilarinin-golgesinde-baris-mesajlariyla-kutlaniyor/4170512": 1798153254.6438067,
 "https://www.aa.com.tr/tr/dunya/bm-genel-kurulu-guterresin-yerine-catherine-pollardin-gecici-genel-sekreter-olarak-atanmasini-onayladi/4169201": 1798059034.199428,
 "https://www.aa.com.tr/tr/dunya/bm-sudanin-mavi-nil-eyaletinde-yerinden-edilenlerin-sayisi-378-bini-asti/4171100": 1798208450.674752,
@@ -1836,6 +1848,7 @@
 "https://www.aa.com.tr/tr/dunya/uluslararasi-af-orgutunden-israilin-2-yildir-alikoydugu-doktor-ebu-safiyyenin-serbest-birakilmasi-cagrisi/4172574": 1798386053.6118004,
 "https://www.aa.com.tr/tr/dunya/uluslararasi-trablus-havaalaninda-12-yil-aradan-sonra-ilk-ticari-ucus-bugun-gerceklestirilecek/4170889": 1798195832.2572722,
 "https://www.aa.com.tr/tr/dunya/uzmanlara-gore-israil-de-eisenkot-yonetimi-iran-konusunda-abdyle-es-gudum-arayabilir-catisma-riski-suruyor/4170752": 1798188631.3137953,
+"https://www.aa.com.tr/tr/dunya/vodafone-ingiltere-siber-saldirida-bazi-musteri-bilgilerine-erisildigini-acikladi/4172733": 1798402235.2291203,
 "https://www.aa.com.tr/tr/dunya/yahoo-mailde-erisim-ve-oturum-acma-sorunlari-yasaniyor/4169978": 1798115456.871501,
 "https://www.aa.com.tr/tr/dunya/yapay-zekaya-yogunlasan-silikon-vadisi-calisanlarinin-spirituel-meraklari-gundemde/4169591": 1798104032.7857292,
 "https://www.aa.com.tr/tr/dunya/yemen-ordusu-husilerin-taizde-yerinden-edilen-sivillerin-sigindigi-okula-saldirisinda-7-kisi-hayatini-kaybetti/4171845": 1798293657.1196673,
@@ -2212,7 +2225,6 @@
 "https://www.aa.com.tr/tr/spor/fenerbahceli-futbolcu-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi/4170066": 1798119068.41631,
 "https://www.aa.com.tr/tr/spor/fenerbahcenin-en-istikrarli-ismi-milan-skriniar/4171533": 1798272635.4018664,
 "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoring-halkbank-kadinlar-turkiye-kupasinda-adini-finale-yazdirdi/4171200": 1798216246.1170893,
-"https://www.aa.com.tr/tr/spor/galatasaray-ziraat-turkiye-kupasinda-son-16-turuna-kaldi/4169158": 1798056632.4761086,
 "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-ve-sallai/4172291": 1798361435.258694,
 "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunun-en-golcusu-osimhen/4171527": 1798272635.4018664,
 "https://www.aa.com.tr/tr/spor/galatasarayda-osimhen-ve-leao-ozel-programlari-dogrultusunda-calisti/4170396": 1798140210.5019,
@@ -2282,7 +2294,6 @@
 "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice": 1798063254.7310038,
 "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit": 1798063254.7310038,
 "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock": 1798070923.5188816,
-"https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports": 1798056632.4761086,
 "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official": 1798063832.204901,
 "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know": 1798063254.7310038,
 "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue": 1798070923.5188816,
@@ -2569,6 +2580,7 @@
 "https://www.haksozhaber.net/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-14-supheli-tutuklandi-1252595h.htm": 1798236633.0934494,
 "https://www.haksozhaber.net/aliyev-diktasina-muhalif-bahtiyar-iskandarov-neyin-bedeli-olarak-azerbaycan-a-deport-ediliyor-1252592h.htm": 1798228853.2593331,
 "https://www.haksozhaber.net/alman-hukumetinin-silahlanma-adimlari-muhalefetten-ve-toplumdan-elestirilerle-karsilasiyor-1252568h.htm": 1798190435.9724176,
+"https://www.haksozhaber.net/anket-bati-avrupalilar-ve-abd-liler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor-1252651h.htm": 1798402235.2291203,
 "https://www.haksozhaber.net/arap-birligi-ve-iit-den-israil-i-savunan-arjantin-devlet-baskani-milei-ye-sozlerini-geri-alma-cagrisi-1252617h.htm": 1798304455.3953068,
 "https://www.haksozhaber.net/arap-koalisyonu-husilerin-riyad-bolgesine-duzenledigi-iha-saldirisi-engellendi-1252569h.htm": 1798190435.9724176,
 "https://www.haksozhaber.net/asgari-ucret-tespit-komisyonu-karari-resmi-gazete-de-1252564h.htm": 1798182634.2917857,
@@ -2600,7 +2612,6 @@
 "https://www.haksozhaber.net/di-az-canel-abd-saldirganligina-boyun-egmeyecegiz-1252640h.htm": 1798374033.0429518,
 "https://www.haksozhaber.net/ecir-kapisi-dernegi-nin-instagram-hesabina-erisim-engeli-1252539h.htm": 1798141834.5470755,
 "https://www.haksozhaber.net/emanet-seffaflik-ve-ahlak-yardimlasmanin-uc-sacayagidir-1252620h.htm": 1798307436.9872875,
-"https://www.haksozhaber.net/esed-rejiminin-iskenceci-komutanlarindan-biri-daha-idama-mahkum-edildi-1252491h.htm": 1798056632.4761086,
 "https://www.haksozhaber.net/eski-bm-yetkilisi-gazze-de-gorduklerim-yeryuzundeki-cehennem-1252576h.htm": 1798199435.171993,
 "https://www.haksozhaber.net/fasir-de-hdk-nin-hapishane-vahseti-eski-mahkumlardan-kan-donduran-ifadeler-1252580h.htm": 1798207256.5484626,
 "https://www.haksozhaber.net/filistinliler-uzerinde-denenmis-olan-bu-sistem-simdi-amerika-daki-gocmenlere-yoneltiliyor-1252597h.htm": 1798267844.2750013,
@@ -3197,6 +3208,7 @@
 "https://www.trthaber.com/haber/dunya/iran-disisleri-bakani-arakci-ateskes-konusunda-abdden-ciddi-bir-girisim-gorulmedi-967961.html": 1798273238.0927556,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazi-yakinlarinda-abdye-ait-mq-9-tipi-ihayi-dusurdugunu-duyurdu-967730.html": 1798096235.6873884,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-batisinda-mayina-carpan-2-petrol-tankerinde-daha-patlama-meydana-geldi-967932.html": 1798233034.0941808,
+"https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-bugune-kadar-112den-fazla-gemi-hasar-gordu-968058.html": 1798402235.2291203,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-967927.html": 1798229441.8192835,
 "https://www.trthaber.com/haber/dunya/iran-hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-968018.html": 1798357839.219722,
 "https://www.trthaber.com/haber/dunya/iran-iran-abd-tahkim-divani-abdyi-200-milyon-dolardan-fazla-tazminat-odemeye-mahkum-etti-967809.html": 1798144245.6086993,
@@ -3515,7 +3527,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 133,
+"sayi": 134,
 "tarih": "2026-12-27"
 },
 "hatalar": {

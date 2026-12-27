@@ -2,24 +2,6 @@
 "basliklar": [
 [
 [
-"aldig",
-"duzey",
-"hava",
-"hedef",
-"hizbu",
-"israi",
-"lubna",
-"mensu",
-"one",
-"ordus",
-"saldi",
-"surdu",
-"ust"
-],
-1798317634.172184
-],
-[
-[
 "asiri",
 "catis",
 "eden",
@@ -1184,6 +1166,21 @@
 "tekne"
 ],
 1798404032.5175314
+],
+[
+[
+"acti",
+"bati",
+"filis",
+"gasbe",
+"israi",
+"kunda",
+"seria",
+"topra",
+"yapiy",
+"yol"
+],
+1798404632.6252975
 ]
 ],
 "gorulen": {
@@ -1685,6 +1682,7 @@
 "https://www.aa.com.tr/tr/dunya/afganistan-pakistanin-gerilimin-cozulmesine-yonelik-talepleri-kabul-edilemez/4172580": 1798386637.1063144,
 "https://www.aa.com.tr/tr/dunya/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-filistinli-hastalari-ve-aileleri-ziyaret-etti/4172055": 1798315253.9362206,
 "https://www.aa.com.tr/tr/dunya/alman-hukumetinin-silahlanma-adimlari-muhalefetten-ve-toplumdan-elestirilerle-karsilasiyor/4170710": 1798187444.2272387,
+"https://www.aa.com.tr/tr/dunya/alman-ordusu-aachen-sehrindeki-kisla-genisletme-planini-gosteriler-sonrasi-kuculttu/4172768": 1798404632.6252975,
 "https://www.aa.com.tr/tr/dunya/almanyada-afd-partisi-saksonya-anhalttaki-asiri-sagci-tanimini-degistirmek-istiyor/4171217": 1798215632.6325586,
 "https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934": 1798299049.8254418,
 "https://www.aa.com.tr/tr/dunya/almanyanin-onde-gelen-hacker-grubu-ccc-siber-saldirinin-hedefi-oldu/4172631": 1798390857.4426224,
@@ -1726,6 +1724,7 @@
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-nablusta-5-araci-atese-verdi/4170741": 1798188036.6156168,
 "https://www.aa.com.tr/tr/dunya/filistinden-israili-savunan-arjantin-devlet-baskani-mileiye-tepki/4171316": 1798223445.8605154,
 "https://www.aa.com.tr/tr/dunya/filistinli-uzmanlara-gore-netanyahu-gorevden-ayrilsa-da-abd-korumasi-surebilir/4170712": 1798188036.6156168,
+"https://www.aa.com.tr/tr/dunya/filistinlilerin-topraklarini-gasbeden-israilliler-bati-seriada-bir-yapiyi-kundakladi-ve-yeni-yol-acti/4172769": 1798404632.6252975,
 "https://www.aa.com.tr/tr/dunya/finlandiya-cumhurbaskani-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi/4171158": 1798210875.5614877,
 "https://www.aa.com.tr/tr/dunya/fransa-da-icisleri-bakanliginin-bilisim-sistemi-siber-saldiriya-ugradi/4170006": 1798117259.029678,
 "https://www.aa.com.tr/tr/dunya/fransada-on-binlerce-gazetecinin-verilerinin-calindigi-siber-saldiriyla-ilgili-bir-supheli-yakalandi/4169577": 1798103431.9171627,
@@ -1860,6 +1859,7 @@
 "https://www.aa.com.tr/tr/dunya/singapurda-saglik-kurulusunun-sistemine-siber-saldirida-1-1-milyon-kisinin-verileri-ele-gecirildi/4170060": 1798118445.96803,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-halk-erken-cumhurbaskani-secimi-icin-yarin-sandik-basina-gidecek/4171655": 1798281652.7186086,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-meydanlardan-meclise-uzanan-ogrenci-hareketinin-yeni-hedefi-cumhurbaskanligi/4170719": 1798187444.2272387,
+"https://www.aa.com.tr/tr/dunya/sirbistanda-ogrenci-listesinin-adayi-saicic-cumhurbaskani-seciminde-zaferini-ilan-etti/4172771": 1798404632.6252975,
 "https://www.aa.com.tr/tr/dunya/sirbistandaki-erken-cumhurbaskani-seciminde-oy-verme-islemi-basladi/4172185": 1798358464.833046,
 "https://www.aa.com.tr/tr/dunya/soykirim-uzmani-israilin-gazzedeki-soykirimi-terorle-mucadele-soylemiyle-ortbas-etmeye-calistigini-yazdi/4169636": 1798104032.7857292,
 "https://www.aa.com.tr/tr/dunya/spacex-ukraynada-starlinkin-kotuye-kullanimini-onlemek-icin-hiz-siniri-uyguladigini-acikladi/4169199": 1798059034.199428,
@@ -2194,6 +2194,7 @@
 "https://www.aa.com.tr/tr/gundem/uludagda-arizalanan-telesiyejde-mahsur-kalanlar-icin-kurtarma-calismasi-baslatildi/4171625": 1798279798.2631605,
 "https://www.aa.com.tr/tr/gundem/uludagda-telesiyejde-mahsur-kalanlar-kurtarildi/4171625": 1798285835.838998,
 "https://www.aa.com.tr/tr/gundem/universite-izleme-ve-degerlendirme-genel-raporu-2026-yayimlandi/4170787": 1798190435.9724176,
+"https://www.aa.com.tr/tr/gundem/uzaktan-hasta-degerlendirme-sistemi-kapsaminda-11-ayda-336-bin-489-muayene-yapildi/4172757": 1798404632.6252975,
 "https://www.aa.com.tr/tr/gundem/uzmanlardan-siber-dolandiriciliga-karsi-telefon-ve-bilgisayarlarinizi-guncel-tutun-cagrisi/4171545": 1798274434.722346,
 "https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenen-aileler-konteynerlere-yerlesiyor/4170729": 1798190435.9724176,
 "https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenenler-icin-psikososyal-destek-ekipleri-sahada/4172107": 1798329644.4387596,
@@ -2438,6 +2439,7 @@
 "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable": 1798376452.7716928,
 "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet": 1798337453.9336247,
 "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions": 1798401034.2059848,
+"https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz": 1798404632.6252975,
 "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict": 1798339232.7446024,
 "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon": 1798386053.6118004,
 "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug": 1798368633.611686,
@@ -2761,9 +2763,9 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza-0": 1798110055.6166348,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations": 1798238435.390699,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports": 1798387841.4081812,
+"https://www.middleeasteye.net/live-blog/live-blog-update/ex-army-spokesman-named-head-communications-israeli-government": 1798404632.6252975,
 "https://www.middleeasteye.net/live-blog/live-blog-update/explosive-laden-drone-hits-iranian-kurdish-opposition-group-camp-iraq": 1798395648.6512687,
 "https://www.middleeasteye.net/live-blog/live-blog-update/former-israeli-lawmakers-say-anti-arab-pogroms-not-protected-freedom": 1798244438.3515015,
-"https://www.middleeasteye.net/live-blog/live-blog-update/four-drones-intercepted-and-destroyed-over-riyadh-saudi-led-coalition": 1798058449.049228,
 "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-newborns-imminent-risk-after-generators-fail-sole-pediatric": 1798122037.0875597,
 "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-last-specialist-childrens-hospital-faces-closure-within-24-hours": 1798108246.0421107,
 "https://www.middleeasteye.net/live-blog/live-blog-update/gulf-states-condemn-riyadh-missile-attack-killed-two-women": 1798309846.9663115,
@@ -2935,6 +2937,7 @@
 "https://www.milatgazetesi.com/ankarada-yarin-bazi-yollar-trafige-kapatilacak-14": 1798288246.4958544,
 "https://www.milatgazetesi.com/antalyada-toprak-kaymasi-2-bina-bosaltildi": 1798390234.7854567,
 "https://www.milatgazetesi.com/antalyayi-saganak-vurdu-yollar-suyla-kaplandi-sokaklar-bosaldi": 1798368633.611686,
+"https://www.milatgazetesi.com/ara-tatil-kaldirilacak-mi-bakan-tekin-acikladi": 1798404632.6252975,
 "https://www.milatgazetesi.com/arac-sahipleri-dikkat-benzine-zam-geldi-3": 1798094437.838394,
 "https://www.milatgazetesi.com/arap-koalisyonu-husilerin-suudi-arabistana-gonderdigi-2-iha-imha-edildi": 1798357839.219722,
 "https://www.milatgazetesi.com/artvinde-otel-insaatinda-iskele-coktu-2-olu": 1798113671.4279258,
@@ -3052,7 +3055,6 @@
 "https://www.milatgazetesi.com/isgalci-israil-lubnanin-su-kaynaklarini-caliyor": 1798100434.001048,
 "https://www.milatgazetesi.com/isgalci-israilden-59-yasa-disi-yerlesimde-isim-oyunu": 1798267844.2750013,
 "https://www.milatgazetesi.com/ispanyadan-eurovisiona-israil-resti-2027de-de-yok": 1798090048.5634007,
-"https://www.milatgazetesi.com/israilliler-el-halilde-ciftcilere-saldirdi": 1798058449.049228,
 "https://www.milatgazetesi.com/istanbul-bogazinda-gemi-trafigi-acildi": 1798222161.3004675,
 "https://www.milatgazetesi.com/istanbul-bogazinda-gemi-trafigi-askiya-alindi-7": 1798206633.966268,
 "https://www.milatgazetesi.com/istanbul-havalimaninda-yilda-110-120-bin-esya-unutuluyor": 1798278635.4423897,
@@ -3564,7 +3566,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 139,
+"sayi": 142,
 "tarih": "2026-12-27"
 },
 "hatalar": {

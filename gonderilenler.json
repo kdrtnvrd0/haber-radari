@@ -1143,6 +1143,23 @@
 "olu"
 ],
 1798402836.8377042
+],
+[
+[
+"170",
+"abd",
+"ait",
+"bogaz",
+"dusur",
+"hurmu",
+"iha",
+"iran",
+"mqm",
+"nda",
+"ordus",
+"tipi"
+],
+1798403447.371889
 ]
 ],
 "gorulen": {
@@ -1730,6 +1747,7 @@
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi/4171584": 1798275032.4427614,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi/4170340": 1798135834.559025,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nin-batisinda-mayina-carpan-2-petrol-tankerinde-daha-patlama-meydana-geldi/4171376": 1798231835.1250758,
+"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abdye-ait-mqm-170-tipi-iha-dusuruldu/4172750": 1798403447.371889,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4172200": 1798356034.7524397,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi/4171376": 1798229441.8192835,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-sozcusu-gorunuse-gore-kisa-surede-en-azindan-muzakere-ve-anlasma-konusu-da-ortadan-kalkti/4171768": 1798288833.2522933,
@@ -2112,6 +2130,7 @@
 "https://www.aa.com.tr/tr/gundem/mevsimsel-gribe-karsi-hijyen-ve-asi-cagrisi/4171546": 1798274434.722346,
 "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-dunyaya-evrensel-baris-cagrisi/4172271": 1798360246.822453,
 "https://www.aa.com.tr/tr/gundem/milli-egitim-akademisi-sozlesmeli-egitim-personeli-sozlu-sinavina-katilacak-adaylar-aciklandi/4170261": 1798131655.094083,
+"https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-ara-tatilleri-kaldirmak-gundemimizde-yok-/4172747": 1798403447.371889,
 "https://www.aa.com.tr/tr/gundem/milli-istihbarat-akademisi-ilk-mezunlarini-verdi/4170910": 1798197632.3584683,
 "https://www.aa.com.tr/tr/gundem/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-birakti/4171875": 1798295448.61783,
 "https://www.aa.com.tr/tr/gundem/msb-kaan-1in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-tarihi-bir-donum-noktasidir/4170428": 1798144831.8712046,
@@ -2736,6 +2755,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-carried-out-197-air-raids-sanaa-11": 1798340457.089772,
 "https://www.middleeasteye.net/live-blog/live-blog-update/indonesia-denies-planning-buy-s-400-air-defence-turkey": 1798271436.4809945,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-builds-legal-case-against-us-and-israel-over-attacks-civilians": 1798111231.7148974,
+"https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-israels-terrorist-killing-hezbollah-commander": 1798403447.371889,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-declares-australian-navy-terror-organisation-retaliation-irgc": 1798251654.863911,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-president-strongly-rejects-french-cyberattack-accusations": 1798135255.9536796,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-has-shot-down-60-us-reaper-drones": 1798106454.1274478,
@@ -3519,7 +3539,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 135,
+"sayi": 137,
 "tarih": "2026-12-27"
 },
 "hatalar": {

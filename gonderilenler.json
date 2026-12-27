@@ -2,16 +2,6 @@
 "basliklar": [
 [
 [
-"cati",
-"hanin",
-"istan",
-"katin",
-"yangi"
-],
-1798258832.1132474
-],
-[
-[
 "adini",
 "bati",
 "daki",
@@ -1306,7 +1296,6 @@
 "https://dogruhaber.com.tr/2-petrol-tankeri-daha-alev-aldi": 1798231235.2032785,
 "https://dogruhaber.com.tr/2013ten-bu-yana-en-buyuk-yillik-kaybini-yasiyor-23-aralik-carsamba-kapalicarsi-guncel-altin-tablosu": 1798011650.5234988,
 "https://dogruhaber.com.tr/2026-yilinin-kelimesini-halk-sececek-iste-tdknin-belirledigi-5-aday": 1798031433.311632,
-"https://dogruhaber.com.tr/2027-asgari-ucret-belli-oldu-sendikalardan-pes-pese-tepki-iste-ilk-aciklamalar": 1797999033.9242854,
 "https://dogruhaber.com.tr/2027-yediemin-otopark-ucretleri-belli-oldu-arac-sahipleri-gunluk-ne-kadar-odeyecek": 1798009275.2951987,
 "https://dogruhaber.com.tr/2027-yili-taniklik-ucretleri-belli-oldu-yol-konaklama-ve-beslenme-giderleri-karsilanacak": 1798042832.394164,
 "https://dogruhaber.com.tr/2027de-milyonlari-ilgilendiren-degisiklikler-asgari-ucretten-arac-satisina-elektrik-faturasindan-dogum-yardimina": 1798306247.0924342,
@@ -1622,7 +1611,6 @@
 "https://dogruhaber.com.tr/otel-insaatinda-iskele-coktu-2-olu": 1798116032.599319,
 "https://dogruhaber.com.tr/otomobil-carptigi-polis-aracinin-uzerine-cikti": 1798122665.4121287,
 "https://dogruhaber.com.tr/ozel-egitimde-erken-telafi-egitimi-donemi-basliyor": 1798023659.8423154,
-"https://dogruhaber.com.tr/pakistan-ile-hindistan-afganistan-arasinda-gerilim-askeri-mudahale-olabilir": 1797999033.9242854,
 "https://dogruhaber.com.tr/pakistanda-cenaze-toreninde-intihar-saldirisi-en-az-13-olu": 1798098634.869824,
 "https://dogruhaber.com.tr/pakistandaki-intihar-saldirisina-turkiyeden-taziye-mesaji": 1798173044.992639,
 "https://dogruhaber.com.tr/papa-leodan-gazze-uyarisi": 1798282236.7411416,
@@ -1671,7 +1659,6 @@
 "https://dogruhaber.com.tr/tbmm-ara-verdi-genel-kurul-5-ocakta-yeniden-toplanacak": 1798087233.1569152,
 "https://dogruhaber.com.tr/tcmb-aralik-ayi-enflasyon-beklentilerini-yayimladi": 1798011650.5234988,
 "https://dogruhaber.com.tr/tdk-yilin-kelimesi-icin-5-aday-belirledi": 1798045832.6382203,
-"https://dogruhaber.com.tr/tff-tahkim-kurulundan-bahis-kararlari": 1797999633.0631118,
 "https://dogruhaber.com.tr/ticaret-bakanligi-denetledi-milyonlarca-lira-ceza-kesildi": 1798009275.2951987,
 "https://dogruhaber.com.tr/ticaret-bakanligindan-aciklama-firsatcilara-karsi-teni-hukuki-duzenlemeler-geliyor": 1798266645.299512,
 "https://dogruhaber.com.tr/ticaret-bakanligindan-made-in-eu-aciklamasi": 1798132249.8975983,
@@ -2702,6 +2689,7 @@
 "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict": 1798339232.7446024,
 "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment": 1798330849.27692,
 "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut": 1798341794.2231045,
+"https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts": 1798345237.2106245,
 "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz": 1798071036.3490443,
 "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz": 1798157362.4714735,
 "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port": 1798245047.0286992,
@@ -2841,7 +2829,9 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya": 1798299049.8254418,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews": 1798331445.5253801,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel": 1798336857.0869865,
+"https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria": 1798345237.2106245,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2": 1798343436.731326,
+"https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film": 1798345237.2106245,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat": 1798047044.6428614,
 "https://www.haksozhaber.net/2027-de-yemen-de-yerinden-edilenlerin-sayisi-800-bini-asabilir-1252512h.htm": 1798103431.9171627,
 "https://www.haksozhaber.net/80-yasinda-harvardli-akademisyen-musluman-oldu-1252571h.htm": 1798195236.602897,
@@ -3479,7 +3469,6 @@
 "https://www.trthaber.com/haber/dunya/amazon-avustralyada-yapay-zeka-destekli-bazi-oyuncaklari-satistan-kaldirmaya-basladi-967735.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/dunya/anne-karni-sanildigi-gibi-karanlik-degil-967590.html": 1798009833.514458,
 "https://www.trthaber.com/haber/dunya/anthropic-yapay-zekayi-daha-iyi-denetlemek-icin-claudeun-kurallarini-guncelledi-967577.html": 1798002056.7556908,
-"https://www.trthaber.com/haber/dunya/anthropicin-yapay-zeka-ajanlari-sirketin-bildiginden-daha-fazla-yalan-soyledi-ve-hile-yapti-967569.html": 1797999633.0631118,
 "https://www.trthaber.com/haber/dunya/arap-koalisyonu-husilerin-suudi-arabistana-firlattigi-balistik-fuze-imha-edildi-967693.html": 1798080035.4440355,
 "https://www.trthaber.com/haber/dunya/avrupa-piyasalari-2027ye-siyasi-ve-ekonomik-belirsizliklerin-golgesinde-giriyor-967599.html": 1798014033.1053135,
 "https://www.trthaber.com/haber/dunya/avrupa-ve-kanadada-72-saatlik-siber-kriz-alarmi-967811.html": 1798145437.2818375,
@@ -3516,7 +3505,6 @@
 "https://www.trthaber.com/haber/dunya/ekvadorda-heyelan-17-kisi-hayatini-kaybetti-967947.html": 1798263044.0819876,
 "https://www.trthaber.com/haber/dunya/el-nino-alarmi-dunya-genelinde-gida-fiyatlarini-yukseltiyor-967604.html": 1798015231.838123,
 "https://www.trthaber.com/haber/dunya/el-nino-hava-olayi-2026da-rekor-sicakliklar-ve-afetlerle-etkisini-gosterdi-967857.html": 1798187444.2272387,
-"https://www.trthaber.com/haber/dunya/el-nino-ocakta-zirve-yapacak-ve-aylarca-cok-guclu-kalacak-967570.html": 1797999633.0631118,
 "https://www.trthaber.com/haber/dunya/endonezyada-55-buyuklugunde-deprem-967941.html": 1798245047.0286992,
 "https://www.trthaber.com/haber/dunya/finlandiya-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi-967902.html": 1798210875.5614877,
 "https://www.trthaber.com/haber/dunya/finlandiya-hava-sahasina-giren-ihayi-dusurdu-967637.html": 1798028188.5322776,
@@ -3799,7 +3787,6 @@
 "https://www.trthaber.com/haber/kultur-sanat/sinema-salonlari-yeniden-canlandi-2026-gisede-son-on-yilin-en-iyi-yili-oldu-967835.html": 1798174854.2099268,
 "https://www.trthaber.com/haber/kultur-sanat/turk-diplomasi-tarihi-sergisi-millet-kutuphenesinde-acildi-967583.html": 1798010435.3184056,
 "https://www.trthaber.com/haber/saglik/ankarada-bir-yilda-76-milyon-muayene-gerceklestirildi-967966.html": 1798275671.5605097,
-"https://www.trthaber.com/haber/saglik/bitki-caylari-gercekten-faydali-mi-uzmanlar-degerlendirdi-967568.html": 1797999033.9242854,
 "https://www.trthaber.com/haber/saglik/erken-baslayan-grip-dalgasina-karsi-el-hijyeni-maske-ve-asi-uyarisi-967968.html": 1798277445.569176,
 "https://www.trthaber.com/haber/saglik/grip-vakalarindaki-artis-bu-yil-erken-basladi-967750.html": 1798101047.588521,
 "https://www.trthaber.com/haber/saglik/kirgiz-hastanin-tumorlu-dokulari-antalyada-ameliyatla-temizlendi-967654.html": 1798033103.1618414,
@@ -3902,7 +3889,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 28,
+"sayi": 29,
 "tarih": "2026-12-27"
 },
 "hatalar": {

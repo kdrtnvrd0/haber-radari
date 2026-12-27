@@ -2,49 +2,6 @@
 "basliklar": [
 [
 [
-"almad",
-"cekil",
-"den",
-"eisen",
-"ele",
-"isgal",
-"mesaj",
-"savun",
-"surec",
-"suriy",
-"trump",
-"verdi"
-],
-1798306832.2493718
-],
-[
-[
-"atesk",
-"bitis",
-"bomba",
-"den",
-"fuze",
-"hemen",
-"saldi",
-"sonra",
-"tepki",
-"yagdi",
-"zelen"
-],
-1798306832.2493718
-],
-[
-[
-"darbe",
-"israi",
-"noel",
-"sonra",
-"yasag"
-],
-1798306832.2493718
-],
-[
-[
 "bakan",
 "degis",
 "disis",
@@ -1215,6 +1172,7 @@
 "https://dogruhaber.com.tr/bosna-hersekte-restoran-yangini-cok-sayida-olu-ve-yarali-var": 1798209045.9982793,
 "https://dogruhaber.com.tr/brent-petrolun-varili-ne-kadar-27": 1798098322.4600646,
 "https://dogruhaber.com.tr/bu-da-oldu-uyusturucu-sevkiyatinda-yeni-deneme": 1798269644.6430414,
+"https://dogruhaber.com.tr/bu-nobet-zulme-karsi-bir-vicdan-durusudur": 1798393236.4312863,
 "https://dogruhaber.com.tr/bu-yil-795-arkeolojik-kazi-ve-arastirma-yapildi": 1798360246.822453,
 "https://dogruhaber.com.tr/bu-yil-yuzlerce-arkeolojik-kazi-ve-arastirma-yapildi": 1798360852.001577,
 "https://dogruhaber.com.tr/bursanin-manevi-simgelerinden-uftade-turbesinde-tepki-ceken-yikim": 1798126849.360629,
@@ -2003,6 +1961,7 @@
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-suc-orgutu-elebasi-camgozun-turkiyeye-iadesine-iliskin-tesekkur-mesaji/4169402": 1798097446.5590692,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama/4172447": 1798373340.9196563,
 "https://www.aa.com.tr/tr/gundem/bakan-fidan-ukrayna-dis-istihbarat-servisi-baskani-umerov-ile-ankarada-bir-araya-geldi/4170166": 1798123833.8872657,
+"https://www.aa.com.tr/tr/gundem/bakan-goktas-hedefimiz-cocuklarin-dijital-dunyadan-guvenle-yararlanmalarini-saglamak/4172645": 1798393236.4312863,
 "https://www.aa.com.tr/tr/gundem/bakan-guler-kuvvet-komutanliklarimizin-ulastigi-ustun-seviye-musterek-harekat-kabiliyetimize-de-basariyla-yansimakta/4170185": 1798125044.2401009,
 "https://www.aa.com.tr/tr/gundem/bakan-gurlek-yargida-birlik-dernegini-ziyaret-etti/4169149": 1798056054.3837926,
 "https://www.aa.com.tr/tr/gundem/bakan-kurum-izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylarini-paylasti/4171779": 1798288833.2522933,
@@ -3076,7 +3035,6 @@
 "https://www.milatgazetesi.com/teror-finansmanina-darbe-9-kisi-ve-11-kurulusun-mal-varligi-donduruldu": 1798269644.6430414,
 "https://www.milatgazetesi.com/toki-bu-yil-200-bine-yakin-konutu-sahiplerine-teslim-etti": 1798191633.641072,
 "https://www.milatgazetesi.com/trumptan-gronland-cikisi-tam-kontrol-bizde": 1798186239.0700288,
-"https://www.milatgazetesi.com/trumptan-isgal-tehdidi-ve-turkiye-detayi": 1798047634.647001,
 "https://www.milatgazetesi.com/trumptan-kuba-aciklamasi": 1798146057.1499639,
 "https://www.milatgazetesi.com/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi": 1798198255.2483802,
 "https://www.milatgazetesi.com/turkakimda-kritik-dava-sonuclandi": 1798057849.567695,
@@ -3209,7 +3167,6 @@
 "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-bati-seriada-14-filistinliyi-gozaltina-aldi-968038.html": 1798371635.933414,
 "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bati-seriada-filistinlilere-saldirdi-967923.html": 1798227634.2520652,
 "https://www.trthaber.com/haber/dunya/ispanya-israilin-katilimi-nedeniyle-2027-eurovision-sarki-yarismasina-katilmayacak-967705.html": 1798085435.2270586,
-"https://www.trthaber.com/haber/dunya/israil-baglantili-dinleme-skandalinda-yunanistan-basbakani-micotakisin-yegenine-gozalti-karari-967673.html": 1798047634.647001,
 "https://www.trthaber.com/haber/dunya/israilli-eski-bakan-ve-milletvekilleri-asiri-sagcilarin-israil-vatandasi-filistinlilere-saldirilarini-kinadi-967913.html": 1798220454.3510094,
 "https://www.trthaber.com/haber/dunya/italyada-bir-haftada-yaklasik-835-bin-solunum-yolu-enfeksiyonu-vakasi-bildirildi-967860.html": 1798188631.3137953,
 "https://www.trthaber.com/haber/dunya/kaan-yunan-basininda-mansetlerde-turkiyenin-gorunmez-ucagi-ucusa-gecti-967889.html": 1798201844.705612,
@@ -3371,7 +3328,6 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967988.html": 1798296033.6418002,
 "https://www.trthaber.com/haber/gundem/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-putin-ile-gorustu-967872.html": 1798192856.6677048,
 "https://www.trthaber.com/haber/gundem/duran-turkiye-uluslararasi-sistemde-kurucu-bir-rol-ustleniyor-967896.html": 1798206032.9862313,
-"https://www.trthaber.com/haber/gundem/ekrem-imamoglu-ile-3-sanigin-yargilandigi-casusluk-davasi-967674.html": 1798047634.647001,
 "https://www.trthaber.com/haber/gundem/erdogan-turkiye-maruz-kaldigi-onca-saldiriya-ragmen-guven-ve-istikrarini-korudu-967988.html": 1798297850.4041822,
 "https://www.trthaber.com/haber/gundem/galata-koprusundeki-tarihi-bulusma-icin-hazirlanan-sarki-yayimlandi-967906.html": 1798215054.0951893,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi-967896.html": 1798205422.962175,
@@ -3485,6 +3441,7 @@
 "https://www.trthaber.com/haber/turkiye/izmir-aciklarinda-40-duzensiz-gocmen-yakalandi-967823.html": 1798167034.2436998,
 "https://www.trthaber.com/haber/turkiye/izmirde-11-ton-kacak-akaryakit-ele-gecirildi-968019.html": 1798358464.833046,
 "https://www.trthaber.com/haber/turkiye/izmirde-kacak-kazi-yapan-7-supheli-gozaltina-alindi-967839.html": 1798179634.0275998,
+"https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-durdu-968053.html": 1798393236.4312863,
 "https://www.trthaber.com/haber/turkiye/kahramanmarasta-iki-otomobil-carpisti-7-yarali-967942.html": 1798247435.9443293,
 "https://www.trthaber.com/haber/turkiye/kaza-yapan-alkollu-surucunun-ehliyetine-6-ay-el-konuldu-968005.html": 1798330235.0035641,
 "https://www.trthaber.com/haber/turkiye/kerem-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi-967779.html": 1798119468.2920187,

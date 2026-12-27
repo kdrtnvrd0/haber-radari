@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"asker",
-"duyul",
-"guney",
-"israi",
-"nin",
-"nokta",
-"ordus",
-"sesle",
-"silah",
-"suriy",
-"yakin"
-],
-1798327843.2252169
-],
-[
-[
 "agir",
 "binan",
 "gelen",
@@ -1559,7 +1543,6 @@
 "https://dogruhaber.com.tr/sular-yukseliyor-alarm-buyuyor-paraguayda-iklim-felaketi-ilan-edildi": 1798088457.3064272,
 "https://dogruhaber.com.tr/suudi-arabistan-aciklarinda-tanker-saldirisi": 1798385445.354416,
 "https://dogruhaber.com.tr/tapu-sahiplerini-ilgilendiriyor-yeni-duzenleme-geldi": 1798278032.608942,
-"https://dogruhaber.com.tr/tarihte-bugun-24-aralik-1": 1798068645.3123085,
 "https://dogruhaber.com.tr/tarihte-bugun-26-aralik-2": 1798239663.393673,
 "https://dogruhaber.com.tr/tarimda-2026nin-bilancosu-rekor-yagis-rekor-uretim-271-milyar-dolarlik-ihracat": 1798359634.0604565,
 "https://dogruhaber.com.tr/tbmm-ara-verdi-genel-kurul-5-ocakta-yeniden-toplanacak": 1798087233.1569152,
@@ -2076,6 +2059,7 @@
 "https://www.aa.com.tr/tr/gundem/anadoludaki-saga-cekirgelerinin-gecmisi-20-milyon-yil-oncesine-uzaniyor/4171581": 1798275032.4427614,
 "https://www.aa.com.tr/tr/gundem/ankara-barajlarina-gelen-yillik-su-miktari-son-10-yilin-en-yuksek-seviyesine-ulasti/4171538": 1798273238.0927556,
 "https://www.aa.com.tr/tr/gundem/ankara-emniyet-muduru-yuksek-yilbasi-oncesi-guvenlik-uygulamalarini-denetledi/4172040": 1798313448.1886628,
+"https://www.aa.com.tr/tr/gundem/ankarada-duzenlenen-cocuklarin-dijital-guvenligi-toplantisi-bm-raporunda-kuresel-donum-noktasi-olarak-gosterildi/4172813": 1798414247.8416934,
 "https://www.aa.com.tr/tr/gundem/ankarada-uyusturucu-operasyonlarinda-31-supheli-tutuklandi/4172590": 1798387265.9963243,
 "https://www.aa.com.tr/tr/gundem/ankarada-yil-boyunca-76-milyon-muayene-gerceklestirildi/4171548": 1798275032.4427614,
 "https://www.aa.com.tr/tr/gundem/ankaranin-kizilcahamam-ilcesinde-bazi-alanlar-turkiye-saglik-vadisi-endustri-bolgesi-ilan-edildi/4169347": 1798094437.838394,
@@ -2468,6 +2452,7 @@
 "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election": 1798290636.4260578,
 "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable": 1798376452.7716928,
 "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet": 1798337453.9336247,
+"https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms": 1798414247.8416934,
 "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions": 1798401034.2059848,
 "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz": 1798404632.6252975,
 "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict": 1798339232.7446024,
@@ -2532,7 +2517,6 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine": 1798144831.8712046,
 "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips": 1798312539.5283732,
 "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control": 1798401915.7116494,
-"https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226": 1798068645.3123085,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire": 1798069237.5955522,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya": 1798084243.624776,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader": 1798074053.2366028,
@@ -3321,6 +3305,7 @@
 "https://www.trthaber.com/haber/dunya/suudi-arabistanin-cidde-kentindeki-elektrik-santrali-husilerce-hedef-alindi-968046.html": 1798381845.666657,
 "https://www.trthaber.com/haber/dunya/tarihi-arsivlere-yapay-zeka-ablukasi-ingilterede-muze-ve-kutuphane-siteleri-cokuyor-967812.html": 1798147846.6397374,
 "https://www.trthaber.com/haber/dunya/taylandda-mahsur-kalan-iranli-yolcular-alternatif-guzergahlardan-ulkelerine-dondurulecek-967908.html": 1798227045.704174,
+"https://www.trthaber.com/haber/dunya/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalamayacak-968063.html": 1798414247.8416934,
 "https://www.trthaber.com/haber/dunya/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalayacagini-belirtti-967844.html": 1798181434.6260097,
 "https://www.trthaber.com/haber/dunya/trump-gelismis-ciplerin-ihracatini-kisitlayan-yasa-tasarisini-imzalayacagini-soyledi-967830.html": 1798171254.7215233,
 "https://www.trthaber.com/haber/dunya/trump-hurmuz-bogazindan-iranla-savasin-oncesine-kiyasla-daha-cok-petrol-elde-ettiklerini-savundu-967723.html": 1798094437.838394,

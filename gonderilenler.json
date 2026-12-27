@@ -2,17 +2,6 @@
 "basliklar": [
 [
 [
-"cikti",
-"diyar",
-"iscil",
-"kaldi",
-"konte",
-"yangi"
-],
-1798304912.4389946
-],
-[
-[
 "asker",
 "boko",
 "cad",
@@ -1157,6 +1146,16 @@
 "siber"
 ],
 1798390857.4426224
+],
+[
+[
+"gozal",
+"olu",
+"saldi",
+"silah",
+"stock"
+],
+1798391321.972085
 ]
 ],
 "gorulen": {
@@ -1196,6 +1195,7 @@
 "https://dogruhaber.com.tr/anadolu-otoyolunda-serit-daraltilacak": 1798112434.2055151,
 "https://dogruhaber.com.tr/ankarada-bir-yilda-76-milyon-muayene-gerceklestirildi": 1798276834.7173445,
 "https://dogruhaber.com.tr/ankarada-sanal-tetik-operasyonlari-11-supheli-gozaltina-alindi": 1798263634.0114048,
+"https://dogruhaber.com.tr/ankarada-uyusturucu-operasyonu-2": 1798391321.972085,
 "https://dogruhaber.com.tr/antalyada-2-bina-bosaltildi": 1798390857.4426224,
 "https://dogruhaber.com.tr/antalyada-20-adrese-es-zamanli-uyusturucu-operasyonu": 1798224052.7312858,
 "https://dogruhaber.com.tr/antalyada-saganak-yagis-etkili-oldu": 1798369255.9722993,
@@ -1291,7 +1291,6 @@
 "https://dogruhaber.com.tr/faizsiz-evlilik-kredisi-ne-kadar-oldu-basvuru-sartlari-nedir": 1798368034.607384,
 "https://dogruhaber.com.tr/filistin-meclisi-istanbulda-toplandi": 1798290636.4260578,
 "https://dogruhaber.com.tr/finlandiya-acikladi-ulkenin-hava-sahasinda-dusurulen-fuze-rus-menseli": 1798212644.828395,
-"https://dogruhaber.com.tr/finlandiya-hava-sahasina-giren-iha-imha-edildiu": 1798045262.2448163,
 "https://dogruhaber.com.tr/finlandiya-hava-sahasinda-rusya-alarmi": 1798303232.7153382,
 "https://dogruhaber.com.tr/finlandiyada-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi": 1798216836.9469285,
 "https://dogruhaber.com.tr/firsatcilarin-zam-yarisi-denetimler-havada-kaldi": 1798329644.4387596,
@@ -1373,7 +1372,6 @@
 "https://dogruhaber.com.tr/iranli-general-rizai-abd-iran-ve-irak-arasinda-anlasmazlik-cikarmak-icin-komplolar-kuruyor": 1798369255.9722993,
 "https://dogruhaber.com.tr/is-yeri-disinda-kurulan-sozlesmelerin-parasal-siniri-yukseltildi": 1798180246.165277,
 "https://dogruhaber.com.tr/isbak-istanbul-bilisim-ve-akilli-kent-teknolojileri-as": 1798059674.0141664,
-"https://dogruhaber.com.tr/isci-servisi-devrildi-14-yarali-var": 1798045262.2448163,
 "https://dogruhaber.com.tr/isgal-polisinin-baygin-halde-fotografini-cekip-alay-ettigi-filistinli-yasli-kadin-yasadiklarini-anlatti": 1798218634.4303787,
 "https://dogruhaber.com.tr/isgal-rejimin-yeni-hedefi-artik-misir": 1798289434.4275215,
 "https://dogruhaber.com.tr/isgal-rejiminden-6-milyon-dolarlik-dijital-gasp": 1798150234.9765995,
@@ -1406,6 +1404,7 @@
 "https://dogruhaber.com.tr/kisin-faturasi-agir-oluyor-oto-tamir-ustasindan-suruculere-uyari": 1798380807.2079475,
 "https://dogruhaber.com.tr/kolombiya-cumhurbaskani-acikladi-trump-ile-harika-bir-gorusme-yapildi": 1798350631.1291869,
 "https://dogruhaber.com.tr/komsu-alarma-gecti-grip-ve-kovid-19-icin-hastaneler-alarma-gecti": 1798197398.7492387,
+"https://dogruhaber.com.tr/komsu-ulkede-grip-vakalari-artti-hastanelerde-yogunluk": 1798391321.972085,
 "https://dogruhaber.com.tr/komsu-ulkede-grip-ve-kovid-19-alarmi": 1798260634.5084722,
 "https://dogruhaber.com.tr/kongoda-ebola-salgininda-can-kaybi-7-bini-asti": 1798314035.1278121,
 "https://dogruhaber.com.tr/konyada-coken-bina-hakkinda-sicak-gelisme": 1798215054.0951893,
@@ -1495,6 +1494,7 @@
 "https://dogruhaber.com.tr/son-gunesli-gun-meteoroloji-yetkilileri-istanbullulari-bilgilendirdi-4-derece-birden-dusuyor": 1798098634.869824,
 "https://dogruhaber.com.tr/soykirimci-israil-yakit-girisini-engelledi-rantisi-hastanesinde-12-cocuk-olum-riskiyle-karsi-karsiya": 1798128057.0927596,
 "https://dogruhaber.com.tr/soykirimci-netanyahudan-turkiye-aciklamasi": 1798142453.2641633,
+"https://dogruhaber.com.tr/stockholmde-silahli-saldiri-2-olu-2-gozalti": 1798391321.972085,
 "https://dogruhaber.com.tr/su-urunleri-denetimlerinde-15-milyon-lira-ceza": 1798171850.6381402,
 "https://dogruhaber.com.tr/sudan-ordusu-hdknin-etiyopya-sinirindan-sizma-girisimini-engelledik": 1798192235.7523687,
 "https://dogruhaber.com.tr/sudanda-yerinden-edilenlerin-sayisi-378-bini-asti": 1798222161.3004675,
@@ -2321,7 +2321,6 @@
 "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats": 1798056054.3837926,
 "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays": 1798063254.7310038,
 "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire": 1798059674.0141664,
-"https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem": 1798045262.2448163,
 "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing": 1798056054.3837926,
 "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026": 1798052470.7749474,
 "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment": 1798139435.306264,
@@ -2487,7 +2486,6 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips": 1798312539.5283732,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226": 1798068645.3123085,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226": 1798056054.3837926,
-"https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures": 1798045262.2448163,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire": 1798060481.9095747,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice": 1798063832.204901,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests": 1798053651.6887627,
@@ -2612,6 +2610,7 @@
 "https://www.haksozhaber.net/azerbaycanli-bahtiyar-iskandarov-serbest-birakildi-1252611h.htm": 1798295448.61783,
 "https://www.haksozhaber.net/banglades-bassavcisi-hasina-donerse-derhal-tutuklanacak-1252637h.htm": 1798366832.6881175,
 "https://www.haksozhaber.net/barbar-israilli-polis-filistinli-yasli-kadini-darbettikten-sonra-fotografini-ovunerek-sosyal-medyada-paylasti-1252562h.htm": 1798181434.6260097,
+"https://www.haksozhaber.net/basaksehir-ozgur-der-de-kotulukler-karsisinda-muslumanlarin-tavri-muzakere-edildi-1252645h.htm": 1798391321.972085,
 "https://www.haksozhaber.net/bbc-gazze-yi-haber-yapsa-bile-israil-in-soykirimini-ortbas-ediyor-1252599h.htm": 1798269644.6430414,
 "https://www.haksozhaber.net/belcika-nin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi-1252553h.htm": 1798147846.6397374,
 "https://www.haksozhaber.net/berlin-de-filistin-e-destek-gosterisi-duzenlendi-2-1252493h.htm": 1798063832.204901,
@@ -3000,7 +2999,6 @@
 "https://www.milatgazetesi.com/foto-galeri/israilli-teroristler-camiyi-kundakladi": 1798195832.2572722,
 "https://www.milatgazetesi.com/foto-galeri/marmariste-baskan-erdogani-hedef-alan-feto-izleri": 1798195832.2572722,
 "https://www.milatgazetesi.com/foto-galeri/turkiyede-ramazanin-gelisi-coskuyla-kutlaniyor": 1798195832.2572722,
-"https://www.milatgazetesi.com/fransada-cumhurbaskani-secim-tarihleri-netlesti": 1798045262.2448163,
 "https://www.milatgazetesi.com/g": 1798377633.840953,
 "https://www.milatgazetesi.com/galata-koprusundeki-tarihi-bulusma-icin-hazirlanan-sarki-yayimlandi": 1798216836.9469285,
 "https://www.milatgazetesi.com/galatasaray-mussporu-maglup-etti": 1798054245.8615026,
@@ -3508,7 +3506,6 @@
 "https://www.trthaber.com/haber/turkiye/corumda-otomobil-tirin-altina-girdi-967694.html": 1798082447.5532131,
 "https://www.trthaber.com/haber/turkiye/depremde-hasar-goren-sanliurfa-ulu-camii-yeniden-ibadete-hazirlaniyor-967965.html": 1798275032.4427614,
 "https://www.trthaber.com/haber/turkiye/diyarbakirda-iscilerin-kaldigi-konteynerde-yangin-cikti-967991.html": 1798304912.4389946,
-"https://www.trthaber.com/haber/turkiye/edirnede-isci-servisi-devrildi-14-yarali-967667.html": 1798045262.2448163,
 "https://www.trthaber.com/haber/turkiye/guterres-isgal-altindaki-filistin-topraklari-buyuk-acilara-sahne-olmaya-devam-ediyor-967676.html": 1798048234.2407446,
 "https://www.trthaber.com/haber/turkiye/hafta-sonu-yagisli-gececek-iste-bolge-bolge-hava-durumu-967707.html": 1798086036.1534574,
 "https://www.trthaber.com/haber/turkiye/hastanenin-canli-rehberi-20-yillik-tecrube-3-bin-kisilik-dev-hafiza-967886.html": 1798201238.172979,
@@ -3564,7 +3561,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 113,
+"sayi": 114,
 "tarih": "2026-12-27"
 },
 "hatalar": {

@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"agir",
-"binan",
-"gelen",
-"giris",
-"meyda",
-"patla",
-"pendi",
-"yaral"
-],
-1798329033.131062
-],
-[
-[
 "depre",
 "deste",
 "ekipl",
@@ -1229,6 +1216,22 @@
 "yonel"
 ],
 1798414835.423131
+],
+[
+[
+"abd",
+"diazc",
+"gerek",
+"hakli",
+"hicbi",
+"kuba",
+"nin",
+"olama",
+"olasi",
+"saldi",
+"yonel"
+],
+1798415433.928262
 ]
 ],
 "gorulen": {
@@ -1783,6 +1786,7 @@
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-gucleri-yemenin-sana-ve-taiz-kentlerine-saldiri-duzenledi/4172224": 1798357839.219722,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-yemendeki-salif-limanina-hava-saldirilari-duzenledi/4171662": 1798282236.7411416,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-dogusunda-saudi-aramcoya-ait-shedgum-gaz-tesisini-hedef-aldik/4169746": 1798108246.0421107,
+"https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-1-cocuk-hayatini-kaybetti-4-kisi-yaralandi/4172821": 1798415433.928262,
 "https://www.aa.com.tr/tr/dunya/husilerin-baskent-riyada-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi/4171886": 1798296633.8699858,
 "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticareti-operasyonlari-hurmuz-bogazinda-bir-tanker-belirsiz-muhimmatla-vuruldu/4172750": 1798408248.1649804,
 "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticareti-operasyonlari-umman-kiyilarinda-bir-tankerin-vuruldugunu-duyurdu/4169541": 1798102234.8315496,
@@ -2485,6 +2489,7 @@
 "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict": 1798339232.7446024,
 "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon": 1798386053.6118004,
 "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug": 1798368633.611686,
+"https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return": 1798415433.928262,
 "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment": 1798330849.27692,
 "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo": 1798395035.1401975,
 "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know": 1798370431.8564756,
@@ -2544,7 +2549,6 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine": 1798144831.8712046,
 "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips": 1798312539.5283732,
 "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control": 1798401915.7116494,
-"https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire": 1798069237.5955522,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya": 1798084243.624776,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader": 1798074053.2366028,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar": 1798156234.0854504,
@@ -3258,6 +3262,7 @@
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8951-dolardan-islem-goruyor-967729.html": 1798096235.6873884,
 "https://www.trthaber.com/haber/dunya/cadda-teror-orgutu-boko-haramin-duzenledigi-saldirida-56-asker-hayatini-kaybetti-967993.html": 1798307436.9872875,
 "https://www.trthaber.com/haber/dunya/cinde-yapay-zeka-hamlesi-sosyal-bilimler-ve-sanat-bolumlerini-kapatiyor-967983.html": 1798289434.4275215,
+"https://www.trthaber.com/haber/dunya/diaz-canel-abdnin-kubaya-yonelik-olasi-saldirisinin-hicbir-hakli-gerekcesi-olamaz-968065.html": 1798415433.928262,
 "https://www.trthaber.com/haber/dunya/dunyanin-mevsim-takvimi-sanilandan-cok-daha-karmasik-cikti-967956.html": 1798268456.0770624,
 "https://www.trthaber.com/haber/dunya/ekvadorda-heyelan-17-kisi-hayatini-kaybetti-967947.html": 1798263044.0819876,
 "https://www.trthaber.com/haber/dunya/el-nino-hava-olayi-2026da-rekor-sicakliklar-ve-afetlerle-etkisini-gosterdi-967857.html": 1798187444.2272387,
@@ -3605,7 +3610,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 13,
+"sayi": 14,
 "tarih": "2026-12-28"
 },
 "hatalar": {

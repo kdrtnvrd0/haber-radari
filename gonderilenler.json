@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"alind",
-"baske",
-"gozal",
-"opera",
-"sanal",
-"suphe",
-"tetik"
-],
-1798262433.1851952
-],
-[
-[
 "ekvad",
 "hayat",
 "heyel",
@@ -1551,6 +1539,7 @@
 "https://dogruhaber.com.tr/kredi-karti-limitlerine-yeni-duzenleme": 1798218054.2559009,
 "https://dogruhaber.com.tr/kredi-karti-limitlerine-yeni-duzenleme-bddk-duyurdu": 1798173632.6286879,
 "https://dogruhaber.com.tr/kuba-aciklarinda-kritik-gelisme-abd-gemisi-goruntulendi": 1798297257.317884,
+"https://dogruhaber.com.tr/kubadan-abdye-mudahale-uyarisi-ne-teslimiyet-ne-de-surpriz-olacak": 1798348835.2864738,
 "https://dogruhaber.com.tr/kubaya-askeri-mudahale-sinyali": 1798030859.6236987,
 "https://dogruhaber.com.tr/kuskusuz-allah-iyilik-yapanlarin-yanindadir": 1798070462.1897721,
 "https://dogruhaber.com.tr/kuzey-egede-hafta-sonu-firtina-alarmi": 1798210875.5614877,
@@ -2560,7 +2549,6 @@
 "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting": 1798021502.212656,
 "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing": 1798056054.3837926,
 "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean": 1798009275.2951987,
-"https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation": 1798003231.0878983,
 "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash": 1798027836.6880875,
 "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026": 1798052470.7749474,
 "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment": 1798139435.306264,
@@ -2807,6 +2795,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria": 1798345237.2106245,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2": 1798343436.731326,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film": 1798345237.2106245,
+"https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been": 1798348835.2864738,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat": 1798047044.6428614,
 "https://www.haksozhaber.net/2027-de-yemen-de-yerinden-edilenlerin-sayisi-800-bini-asabilir-1252512h.htm": 1798103431.9171627,
 "https://www.haksozhaber.net/80-yasinda-harvardli-akademisyen-musluman-oldu-1252571h.htm": 1798195236.602897,
@@ -2983,6 +2972,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/hegseth-denies-pushing-new-iran-strikes-pay-mortgage-tennessee-home": 1798059034.199428,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-confirms-chief-staff-bilal-abou-issa-killed-israeli-strike": 1798346432.722482,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-airport-roads-protests-resume": 1798305038.862926,
+"https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-suspend-airport-blockade-chief-staffs-funeral": 1798348835.2864738,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-damage-121-houses-yemens-taiz-october": 1798223445.8605154,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-wound-14-civilians-including-six-children-yemens-taiz": 1798066247.042324,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port": 1798231835.1250758,
@@ -3700,14 +3690,12 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-daha-da-buyutecegiz-967988.html": 1798297257.317884,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yarisi-bizden-kampanyamizi-izmirde-de-baslatiyoruz-967977.html": 1798284645.8838122,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi-968000.html": 1798317042.2777455,
-"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-taziye-mesaji-967579.html": 1798003231.0878983,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967632.html": 1798026634.012089,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967977.html": 1798282236.7411416,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967988.html": 1798296033.6418002,
 "https://www.trthaber.com/haber/gundem/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak-967665.html": 1798039496.0536957,
 "https://www.trthaber.com/haber/gundem/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-putin-ile-gorustu-967872.html": 1798192856.6677048,
 "https://www.trthaber.com/haber/gundem/duran-turkiye-uluslararasi-sistemde-kurucu-bir-rol-ustleniyor-967896.html": 1798206032.9862313,
-"https://www.trthaber.com/haber/gundem/ege-denizinde-deprem-izmirde-de-hissedildi-967578.html": 1798002637.499763,
 "https://www.trthaber.com/haber/gundem/ekrem-imamoglu-ile-3-sanigin-yargilandigi-casusluk-davasi-967674.html": 1798047634.647001,
 "https://www.trthaber.com/haber/gundem/erdogan-turkiye-maruz-kaldigi-onca-saldiriya-ragmen-guven-ve-istikrarini-korudu-967988.html": 1798297850.4041822,
 "https://www.trthaber.com/haber/gundem/erdogan-turkiyeyi-dislamaya-calisan-hicbir-girisimin-basarili-olma-sansi-yoktur-967632.html": 1798028188.5322776,

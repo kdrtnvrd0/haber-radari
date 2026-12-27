@@ -1155,6 +1155,23 @@
 "yol"
 ],
 1798404632.6252975
+],
+[
+[
+"abd",
+"aviv",
+"basin",
+"daki",
+"isik",
+"israi",
+"lubna",
+"suika",
+"tel",
+"yakti",
+"yesil",
+"yonet"
+],
+1798406436.131926
 ]
 ],
 "gorulen": {
@@ -1325,7 +1342,6 @@
 "https://dogruhaber.com.tr/gida-skandalinda-sahtekarlara-goz-yumulmuyor-ifsa-listesine-37-urun-daha-eklendi-skandala-alet-olan-ilceler-soyle": 1798366832.6881175,
 "https://dogruhaber.com.tr/guncellenen-asgari-ucrete-gore-emeklilik-maasi-ne-tutarda-belirlenir": 1798186239.0700288,
 "https://dogruhaber.com.tr/gunluk-elektrik-uretim-ve-tuketim-verileri-51": 1798270245.3805184,
-"https://dogruhaber.com.tr/guterresin-yerine-catherine-pollard-gecici-genel-sekreter-olarak-atandi": 1798060234.4826565,
 "https://dogruhaber.com.tr/hakikat-yeni-tehditlerle-karsi-karsiya-iletisim-baskanligindan-kritik-mesaj": 1798209636.566394,
 "https://dogruhaber.com.tr/haksiad-genel-baskani-turguttan-genc-is-insanlarina-cagri": 1798284645.8838122,
 "https://dogruhaber.com.tr/hamasin-lubnan-temsilcisi-abdulhadi-siyonist-rejim-sunni-sii-fitnesini-korukluyor": 1798225848.4559875,
@@ -1478,7 +1494,6 @@
 "https://dogruhaber.com.tr/rusyadan-ukraynaya-ateskes-suclamasi": 1798285835.838998,
 "https://dogruhaber.com.tr/samda-patlama-3-olu-7-yarali-var": 1798129247.2980719,
 "https://dogruhaber.com.tr/saraybosnada-restoran-yangini-3-kisi-hayatini-kaybetti": 1798212644.828395,
-"https://dogruhaber.com.tr/sarp-gumruk-kapisinda-gecislerin-hizlandirilmasi-icin-degerlendirme": 1798060234.4826565,
 "https://dogruhaber.com.tr/savasan-ulkelerdeki-fiyat-artisi-turkiyenin-gerisinde-kaldi-simsekten-enflasyon-savunmasi": 1798176587.280221,
 "https://dogruhaber.com.tr/sednaydaki-iskenceci-general-icin-idam-karari": 1798090048.5634007,
 "https://dogruhaber.com.tr/siber-saldirilarla-baslari-belada-72-saatlik-siber-kriz-alarmi": 1798149653.139434,
@@ -1750,6 +1765,7 @@
 "https://www.aa.com.tr/tr/dunya/iranli-yetkiliden-iraka-abdye-guvenmek-kagittan-bir-duvara-yaslanmak-gibidir-mesaji/4171838": 1798293034.9213765,
 "https://www.aa.com.tr/tr/dunya/israil-6-milyon-dolari-askin-varlik-barindiran-53-dijital-cuzdana-el-koyma-karari-aldi/4169706": 1798105855.6281538,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkottan-gazze-ve-lubnanda-saldirilarin-surecegi-mesaji/4172361": 1798365654.3643534,
+"https://www.aa.com.tr/tr/dunya/israil-basini-abd-lubnandaki-suikast-icin-tel-aviv-yonetimine-yesil-isik-yakti/4172781": 1798406436.131926,
 "https://www.aa.com.tr/tr/dunya/israil-basini-openai-ceosu-altman-ocakta-is-ziyareti-kapsaminda-ilk-kez-israili-ziyaret-edecek/4169422": 1798098322.4600646,
 "https://www.aa.com.tr/tr/dunya/israil-bati-seriada-44-donum-araziye-el-koyma-karari-aldi/4172082": 1798317042.2777455,
 "https://www.aa.com.tr/tr/dunya/israil-devlet-televizyonu-eisenkot-iranin-kimyasal-silah-programini-oncelikli-tehdit-olarak-gormuyor/4171731": 1798285835.838998,
@@ -2470,7 +2486,6 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips": 1798312539.5283732,
 "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control": 1798401915.7116494,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226": 1798068645.3123085,
-"https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire": 1798060481.9095747,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice": 1798063832.204901,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal": 1798064115.9181623,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire": 1798069237.5955522,
@@ -2951,7 +2966,6 @@
 "https://www.milatgazetesi.com/duran-mehmet-akif-ersoy-tarihimize-silinmez-bir-muhur-vurmustur": 1798379434.2736025,
 "https://www.milatgazetesi.com/durandan-abd-mesaji-s-400-f-35-ve-caatsada-kritik-asama": 1798205422.962175,
 "https://www.milatgazetesi.com/eisenkottan-suriye-aciklamasi": 1798311033.4766476,
-"https://www.milatgazetesi.com/eisenkottan-trump-aciklamasi": 1798060481.9095747,
 "https://www.milatgazetesi.com/ekonomi-koordinasyon-kurulu-yarin-toplanacak": 1798371635.933414,
 "https://www.milatgazetesi.com/ekvadorda-heyelan-17-kisi-hayatini-kaybetti": 1798267245.3738663,
 "https://www.milatgazetesi.com/el-nino-hava-olayi-2026da-rekor-sicakliklar-ve-afetlerle-etkisini-gosterdi": 1798190435.9724176,
@@ -3182,8 +3196,6 @@
 "https://www.trthaber.com/haber/dunya/belcikanin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi-967824.html": 1798168834.4863439,
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-anne-karninin-sanildigi-kadar-karanlik-olmadigini-ortaya-koydu-967754.html": 1798102234.8315496,
 "https://www.trthaber.com/haber/dunya/bitcoin-yeniden-50-bin-dolar-sinirina-yaklasti-967854.html": 1798186239.0700288,
-"https://www.trthaber.com/haber/dunya/bm-genel-kurulu-gecici-genel-sekreter-olarak-catherine-pollardi-atadi-967686.html": 1798060835.3877945,
-"https://www.trthaber.com/haber/dunya/bmgk-gecici-genel-sekreter-olarak-catherine-pollardi-atadi-967686.html": 1798060234.4826565,
 "https://www.trthaber.com/haber/dunya/brent-petrol-noel-tatili-nedeniyle-9059-dolarda-sabit-kaldi-967840.html": 1798180246.165277,
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8951-dolardan-islem-goruyor-967729.html": 1798096235.6873884,
 "https://www.trthaber.com/haber/dunya/cadda-teror-orgutu-boko-haramin-duzenledigi-saldirida-56-asker-hayatini-kaybetti-967993.html": 1798307436.9872875,
@@ -3533,7 +3545,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 0,
+"sayi": 1,
 "tarih": "2026-12-28"
 },
 "hatalar": {

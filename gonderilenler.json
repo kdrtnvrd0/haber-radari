@@ -1247,6 +1247,22 @@
 "yonel"
 ],
 1798380635.9121382
+],
+[
+[
+"bakim",
+"derin",
+"elekt",
+"engel",
+"gazze",
+"giris",
+"hasta",
+"israi",
+"krizi",
+"malze",
+"yakit"
+],
+1798380807.2079475
 ]
 ],
 "gorulen": {
@@ -1499,6 +1515,7 @@
 "https://dogruhaber.com.tr/kiev-belediye-baskani-klicko-rusyanin-baskente-fuzeli-saldiri-duzenledigini-belirtti": 1798283437.0345533,
 "https://dogruhaber.com.tr/kilicdaroglundan-imamogluna-sert-yanit-siyaseti-birakmasi-lazim": 1798297850.4041822,
 "https://dogruhaber.com.tr/kis-virusleri-avrupayi-vurdu-grip-ve-covid-19-ayni-anda-yukseliste": 1798085435.2270586,
+"https://dogruhaber.com.tr/kisin-faturasi-agir-oluyor-oto-tamir-ustasindan-suruculere-uyari": 1798380807.2079475,
 "https://dogruhaber.com.tr/kolombiya-cumhurbaskani-acikladi-trump-ile-harika-bir-gorusme-yapildi": 1798350631.1291869,
 "https://dogruhaber.com.tr/komsu-alarma-gecti-grip-ve-kovid-19-icin-hastaneler-alarma-gecti": 1798197398.7492387,
 "https://dogruhaber.com.tr/komsu-ulkede-grip-ve-kovid-19-alarmi": 1798260634.5084722,
@@ -1872,6 +1889,7 @@
 "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-5-filistinli-hayatini-kaybetti/4171605": 1798288246.4958544,
 "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-6-filistinli-hayatini-kaybetti/4169822": 1798109435.5963538,
 "https://www.aa.com.tr/tr/dunya/israilin-gazze-seridine-saldirilarinda-hayatini-kaybedenlerin-sayisi-8e-yukseldi-/4169085": 1798050645.4763699,
+"https://www.aa.com.tr/tr/dunya/israilin-gazzeye-bakim-malzemesi-ve-yakit-girisini-engellemesi-hastanelerde-elektrik-krizini-derinlestiriyor/4172536": 1798380807.2079475,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirilarda-biri-cocuk-3-filistinli-hayatini-kaybetti/4172231": 1798358464.833046,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-yonelik-saldirilarinda-3-filistinli-hayatini-kaybetti/4170213": 1798126257.8715818,
 "https://www.aa.com.tr/tr/dunya/israilin-hamasin-silahsizlandirilmasi-icin-15-nisan-2027ye-kadar-sure-verdigi-iddiasi/4171456": 1798239663.393673,
@@ -3662,7 +3680,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 94,
+"sayi": 95,
 "tarih": "2026-12-27"
 },
 "hatalar": {

@@ -1203,6 +1203,32 @@
 "nde"
 ],
 1798411237.9408443
+],
+[
+[
+"beyru",
+"bolge",
+"dahiy",
+"duyul",
+"hizbu",
+"kales",
+"patla",
+"sesle"
+],
+1798414835.423131
+],
+[
+[
+"arabi",
+"cocuk",
+"hayat",
+"kaybe",
+"saldi",
+"suudi",
+"yemen",
+"yonel"
+],
+1798414835.423131
 ]
 ],
 "gorulen": {
@@ -1718,6 +1744,7 @@
 "https://www.aa.com.tr/tr/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi/4169933": 1798114680.363504,
 "https://www.aa.com.tr/tr/dunya/belcikanin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi/4170470": 1798146057.1499639,
 "https://www.aa.com.tr/tr/dunya/beyrutta-hizbullah-destekcisi-gostericilerin-attigi-bomba-sonucu-8-guvenlik-gorevlisi-yaralandi/4172786": 1798407635.4383693,
+"https://www.aa.com.tr/tr/dunya/beyrutta-hizbullahin-kalesi-dahiye-bolgesinde-patlama-sesleri-duyuldu/4172817": 1798414835.423131,
 "https://www.aa.com.tr/tr/dunya/beytullahimde-noel-israil-saldirilarinin-golgesinde-baris-mesajlariyla-kutlaniyor/4170512": 1798153254.6438067,
 "https://www.aa.com.tr/tr/dunya/bm-sudanin-mavi-nil-eyaletinde-yerinden-edilenlerin-sayisi-378-bini-asti/4171100": 1798208450.674752,
 "https://www.aa.com.tr/tr/dunya/bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-olumunun-42-yilinda-kircaalide-anildi/4172080": 1798316433.052118,
@@ -2865,6 +2892,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/three-indian-crew-members-injured-two-missing-tanker-attack-oman": 1798120857.0446966,
 "https://www.middleeasteye.net/live-blog/live-blog-update/three-killed-after-vehicle-explodes-syrian-capital-damascus": 1798131655.094083,
 "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says": 1798218054.2559009,
+"https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-liked-and-signed-killing-hezbollah-commander-report-says": 1798414835.423131,
 "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report": 1798339835.962732,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-catch-fire-after-hitting-naval-mines-iran-says": 1798356646.2648263,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-mines-east-hormuz-iranian-navy-says": 1798237850.4043396,
@@ -3303,6 +3331,7 @@
 "https://www.trthaber.com/haber/dunya/suriyede-devrik-rejimin-savunma-bakan-yardimcisi-talal-tlas-ve-oglu-yakalandi-967916.html": 1798221653.6280138,
 "https://www.trthaber.com/haber/dunya/suudi-arabistanda-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi-967691.html": 1798074635.3677955,
 "https://www.trthaber.com/haber/dunya/suudi-arabistanin-cidde-kentindeki-elektrik-santrali-husilerce-hedef-alindi-968046.html": 1798381845.666657,
+"https://www.trthaber.com/haber/dunya/suudi-arabistanin-yemene-yonelik-saldirilarinda-1-cocuk-hayatini-kaybetti-968064.html": 1798414835.423131,
 "https://www.trthaber.com/haber/dunya/tarihi-arsivlere-yapay-zeka-ablukasi-ingilterede-muze-ve-kutuphane-siteleri-cokuyor-967812.html": 1798147846.6397374,
 "https://www.trthaber.com/haber/dunya/taylandda-mahsur-kalan-iranli-yolcular-alternatif-guzergahlardan-ulkelerine-dondurulecek-967908.html": 1798227045.704174,
 "https://www.trthaber.com/haber/dunya/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalamayacak-968063.html": 1798414247.8416934,
@@ -3576,7 +3605,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 11,
+"sayi": 13,
 "tarih": "2026-12-28"
 },
 "hatalar": {

@@ -2,53 +2,6 @@
 "basliklar": [
 [
 [
-"arabi",
-"dusme",
-"fuze",
-"kadin",
-"mudur",
-"riyad",
-"saldi",
-"sarap",
-"savun",
-"sivil",
-"sonuc",
-"suudi"
-],
-1798295448.61783
-],
-[
-[
-"banka",
-"binde",
-"dijit",
-"fazla",
-"muste",
-"olabi",
-"saldi",
-"siber",
-"sizdi",
-"veril",
-"yunan"
-],
-1798295448.61783
-],
-[
-[
-"disi",
-"edild",
-"genel",
-"icki",
-"imala",
-"opera",
-"tespi",
-"yasa",
-"yurt"
-],
-1798295448.61783
-],
-[
-[
 "bakan",
 "basba",
 "deste",
@@ -1489,7 +1442,6 @@
 "https://dogruhaber.com.tr/isgal-rejimin-yeni-hedefi-artik-misir": 1798289434.4275215,
 "https://dogruhaber.com.tr/isgal-rejiminden-6-milyon-dolarlik-dijital-gasp": 1798150234.9765995,
 "https://dogruhaber.com.tr/isgalciler-el-halilde-ciftcilere-ve-evlere-saldirdi": 1798057234.8387845,
-"https://dogruhaber.com.tr/isgalciler-suriye-kirsalina-sizarak-5-kisiyi-kacirdi": 1798036836.6405904,
 "https://dogruhaber.com.tr/isgalcilerden-alcak-adim-bati-seriada-44-donum-araziye-el-koyuldu": 1798348233.4708483,
 "https://dogruhaber.com.tr/ispanya-hamasi-finanse-etmekle-suclanan-4-stk-calisanini-gozaltina-aldi": 1798150435.1456976,
 "https://dogruhaber.com.tr/isparta-merkezli-6-ilde-operasyon-11i-doktor-21-kisi-yakalandi": 1798301433.7564938,
@@ -1855,8 +1807,6 @@
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi/4171584": 1798275032.4427614,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi/4170340": 1798135834.559025,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nin-batisinda-mayina-carpan-2-petrol-tankerinde-daha-patlama-meydana-geldi/4171376": 1798231835.1250758,
-"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemi-mayina-carparak-alev-aldi/4168841": 1798036836.6405904,
-"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemide-mayina-carpma-sonucu-patlama-meydana-geldi/4168841": 1798036246.062133,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4172200": 1798356034.7524397,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi/4171376": 1798229441.8192835,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-sozcusu-gorunuse-gore-kisa-surede-en-azindan-muzakere-ve-anlasma-konusu-da-ortadan-kalkti/4171768": 1798288833.2522933,
@@ -2282,6 +2232,7 @@
 "https://www.aa.com.tr/tr/gundem/turkiyede-2026-boyle-gecti/4169476": 1798101633.6943614,
 "https://www.aa.com.tr/tr/gundem/turkiyede-gecen-ay-114-meteorolojik-afet-meydana-geldi/4169524": 1798100434.001048,
 "https://www.aa.com.tr/tr/gundem/turkiyede-universite-ogrencisi-sayisi-6-milyon-823-bin-773e-ulasti/4170155": 1798123238.3554711,
+"https://www.aa.com.tr/tr/gundem/turkiyenin-acil-saglik-filosuna-600-yeni-arac-katilacak/4172554": 1798382454.1243455,
 "https://www.aa.com.tr/tr/gundem/uc-tup-kan-kok-hucre-nakli-bekleyen-hastalarin-yasam-umudunu-artiriyor/4172109": 1798329644.4387596,
 "https://www.aa.com.tr/tr/gundem/ulke-geneli-1-donem-2-ortak-yazili-sinavlar-kilavuzu-yayimlandi/4171058": 1798205422.962175,
 "https://www.aa.com.tr/tr/gundem/uludagda-arizalanan-telesiyejde-mahsur-kalan-64-kisi-kurtarildi/4171625": 1798286787.49947,
@@ -2293,7 +2244,6 @@
 "https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenenler-icin-psikososyal-destek-ekipleri-sahada/4172107": 1798329644.4387596,
 "https://www.aa.com.tr/tr/gundem/vanda-depremlerden-etkilenen-aileler-konteynerlere-yerlestiriliyor/4169466": 1798102234.8315496,
 "https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956": 1798299635.302576,
-"https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremlerin-ardindan-hasar-tespit-calismalari-suruyor/4168794": 1798036246.062133,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-egitime-4-gun-ara-verildi/4172008": 1798306247.0924342,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-konteynerlerin-kurulumu-suruyor-/4172393": 1798370431.8564756,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak/4168944": 1798041035.1884303,
@@ -2307,7 +2257,6 @@
 "https://www.aa.com.tr/tr/kultur/7-skyroad-ile-kesfet-fotograf-yarismasinda-oduller-sahiplerini-buldu/4169993": 1798116032.599319,
 "https://www.aa.com.tr/tr/kultur/bakan-ersoy-mehmet-akifin-mirasi-gelecek-nesillere-aktarilmasi-acisindan-buyuk-onem-tasimaktadir/4169914": 1798113033.6418743,
 "https://www.aa.com.tr/tr/kultur/bati-karadenizin-7-ili-ortak-turizm-rotasinda-bulusacak/4169810": 1798109435.5963538,
-"https://www.aa.com.tr/tr/kultur/belaruslu-sarkici-max-korzh-3-temmuz-2027de-istanbulda-konser-verecek/4167751": 1798036836.6405904,
 "https://www.aa.com.tr/tr/kultur/cumhurbaskanligi-senfoni-orkestrasi-cso-ada-ankarada-yeni-yil-ozel-konseri-verdi/4171346": 1798230644.4156096,
 "https://www.aa.com.tr/tr/kultur/dil-edebiyat-ve-dusunce-ekseninde-mehmet-akif-ersoy-paneli-ankarada-duzenlendi/4169914": 1798114233.323106,
 "https://www.aa.com.tr/tr/kultur/disisleri-bakani-fidan-turk-diplomasi-tarihi-sergisini-ziyaret-etti/4169076": 1798049935.097826,
@@ -2579,7 +2528,6 @@
 "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban": 1798039496.0536957,
 "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler": 1798053038.5806248,
 "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling": 1798052470.7749474,
-"https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives": 1798036836.6405904,
 "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match": 1798054245.8615026,
 "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win": 1798114233.323106,
 "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0": 1798136432.672924,
@@ -2610,7 +2558,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226": 1798068645.3123085,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226": 1798056054.3837926,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament": 1798038633.785737,
-"https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza": 1798036836.6405904,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures": 1798045262.2448163,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire": 1798060481.9095747,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice": 1798063832.204901,
@@ -3364,7 +3311,6 @@
 "https://www.trthaber.com/haber/dunya/iran-iran-abd-tahkim-divani-abdyi-200-milyon-dolardan-fazla-tazminat-odemeye-mahkum-etti-967809.html": 1798144245.6086993,
 "https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html": 1798371635.933414,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-deniz-mayinlarina-carpan-4-petrol-tankeri-alev-aldi-967715.html": 1798092635.1696699,
-"https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-dogal-gaz-tasiyan-gemide-mayina-carpma-sonucu-patlama-meydana-geldi-967661.html": 1798036836.6405904,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi-967802.html": 1798137634.6471126,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi-967969.html": 1798277445.569176,
 "https://www.trthaber.com/haber/dunya/irandan-abdye-yapay-zeka-tehdidi-967899.html": 1798207256.5484626,
@@ -3376,7 +3322,6 @@
 "https://www.trthaber.com/haber/dunya/israil-baglantili-dinleme-skandalinda-yunanistan-basbakani-micotakisin-yegenine-gozalti-karari-967673.html": 1798047634.647001,
 "https://www.trthaber.com/haber/dunya/israilli-eski-bakan-ve-milletvekilleri-asiri-sagcilarin-israil-vatandasi-filistinlilere-saldirilarini-kinadi-967913.html": 1798220454.3510094,
 "https://www.trthaber.com/haber/dunya/italyada-bir-haftada-yaklasik-835-bin-solunum-yolu-enfeksiyonu-vakasi-bildirildi-967860.html": 1798188631.3137953,
-"https://www.trthaber.com/haber/dunya/italyada-influenza-ve-kovid-vakalarinda-hizli-artis-yasaniyor-967660.html": 1798036836.6405904,
 "https://www.trthaber.com/haber/dunya/kaan-yunan-basininda-mansetlerde-turkiyenin-gorunmez-ucagi-ucusa-gecti-967889.html": 1798201844.705612,
 "https://www.trthaber.com/haber/dunya/kaanin-basarisi-dunya-basininda-yanki-uyandirdi-967828.html": 1798170035.04245,
 "https://www.trthaber.com/haber/dunya/kamerunda-konserde-cikan-izdihamda-en-az-10-kisi-oldu-968021.html": 1798359634.0604565,

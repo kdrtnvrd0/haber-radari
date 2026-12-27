@@ -1304,6 +1304,17 @@
 "saldi"
 ],
 1798367448.8153243
+],
+[
+[
+"basvu",
+"evlil",
+"faizs",
+"kredi",
+"nedir",
+"sartl"
+],
+1798368034.607384
 ]
 ],
 "gorulen": {
@@ -1325,7 +1336,6 @@
 "https://dogruhaber.com.tr/abd-ve-abden-turkiyeye-uclu-kiskac-1": 1798056632.4761086,
 "https://dogruhaber.com.tr/abdde-200den-fazla-ucus-iptal-edildi": 1798138234.1918914,
 "https://dogruhaber.com.tr/abdde-carpici-anket-genclerin-cogu-yapay-zeka-iceriklerini-istemiyor": 1798026634.012089,
-"https://dogruhaber.com.tr/abdye-ait-bir-ihayi-dusuruldu": 1798021849.7957551,
 "https://dogruhaber.com.tr/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor": 1798054072.3998234,
 "https://dogruhaber.com.tr/afganistandan-pakistana-misilleme-istihbarat-tesisi-vuruldu": 1798112434.2055151,
 "https://dogruhaber.com.tr/ailede-huzurun-anahtari-kuran-ve-sunnetin-rehberliginde-sakli": 1798025468.0662065,
@@ -1440,6 +1450,7 @@
 "https://dogruhaber.com.tr/etiyopyadan-misira-225-milyar-dolarlik-tazminat-talebi": 1798104032.7857292,
 "https://dogruhaber.com.tr/ey-rabbimiz-uzerimize-sabir-yagdir-1": 1798243260.1358407,
 "https://dogruhaber.com.tr/fahis-fiyat-denetimleri-devam-ediyor": 1798198255.2483802,
+"https://dogruhaber.com.tr/faizsiz-evlilik-kredisi-ne-kadar-oldu-basvuru-sartlari-nedir": 1798368034.607384,
 "https://dogruhaber.com.tr/filistin-meclisi-istanbulda-toplandi": 1798290636.4260578,
 "https://dogruhaber.com.tr/finlandiya-acikladi-ulkenin-hava-sahasinda-dusurulen-fuze-rus-menseli": 1798212644.828395,
 "https://dogruhaber.com.tr/finlandiya-hava-sahasina-giren-iha-imha-edildiu": 1798045262.2448163,
@@ -1490,6 +1501,7 @@
 "https://dogruhaber.com.tr/huda-par-van-il-baskani-saygin-depremzedeler-eksi-20-derecede-hayatta-kalma-mucadelesi-veriyor": 1798050645.4763699,
 "https://dogruhaber.com.tr/hukuk-davalarinda-2027-yili-gider-avansi-ve-tanik-ucretleri-belirlendi": 1798269050.095996,
 "https://dogruhaber.com.tr/hurmuz-bogazinda-4-petrol-tankerinde-yangin-cikti": 1798269644.6430414,
+"https://dogruhaber.com.tr/hurmuzde-hareketlilik-2-tanker-mayina-carpti": 1798368034.607384,
 "https://dogruhaber.com.tr/hurmuzde-iki-tankerde-patlama-meydana-geldi": 1798187444.2272387,
 "https://dogruhaber.com.tr/huzurevinde-yangin-cikti-14-kisi-hayatini-kaybetti": 1798266645.299512,
 "https://dogruhaber.com.tr/ibb-davasinda-milyarlarca-liralik-para-trafigi": 1798269050.095996,
@@ -1645,6 +1657,7 @@
 "https://dogruhaber.com.tr/sirbistanda-halk-yarin-sandik-basina-gidecek": 1798282236.7411416,
 "https://dogruhaber.com.tr/sisli-belediye-baskanligi-6": 1798318855.2357821,
 "https://dogruhaber.com.tr/sivil-havacilik-genel-muduru-gorevden-alindi": 1798233632.253683,
+"https://dogruhaber.com.tr/siyonist-elebasi-eisenkottan-gazze-ve-lubnan-icin-saldirilara-devam-mesaji": 1798368034.607384,
 "https://dogruhaber.com.tr/siyonist-hahamdan-fransada-katliam-onerisi": 1798231235.2032785,
 "https://dogruhaber.com.tr/sobadan-sizan-gaz-olume-yol-acti": 1798054831.7850833,
 "https://dogruhaber.com.tr/son-gunesli-gun-meteoroloji-yetkilileri-istanbullulari-bilgilendirdi-4-derece-birden-dusuyor": 1798098634.869824,
@@ -1736,7 +1749,6 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/altinay-teknoloji-grubu-yonetim-kurulu-baskani-altinay-2027-yilinin-sonuna-dogru-turk-kamuoyuyla-h01i-bulusturacagiz/4170807": 1798191633.641072,
 "https://www.aa.com.tr/tr/bilim-teknoloji/amazon-avustralyada-yapay-zeka-destekli-bazi-oyuncaklari-satistan-kaldirmaya-basladi/4169394": 1798097446.5590692,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anket-abdde-z-kusaginin-yarisindan-fazlasi-yapay-zekadan-yararlanilan-icerikleri-tuketmek-istemiyor/4168528": 1798026634.012089,
-"https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-guncellenen-guvenlik-kurallariyla-claudeun-insan-denetimi-disinda-calismasini-onlemeyi-hedefliyor/4168425": 1798021849.7957551,
 "https://www.aa.com.tr/tr/bilim-teknoloji/arastirmaya-gore-bilimsel-yayinlarda-yapay-zeka-kaynakli-hayali-atiflar-hizla-artiyor/4169811": 1798109435.5963538,
 "https://www.aa.com.tr/tr/bilim-teknoloji/aselsanin-yarim-asirlik-birikimi-uzayda-gokbagina-donusuyor/4168247": 1798023035.2562752,
 "https://www.aa.com.tr/tr/bilim-teknoloji/avustralyada-giyim-markasina-yonelik-siber-saldirida-binlerce-musterinin-kart-bilgileri-ele-gecirildi/4170586": 1798182634.2917857,
@@ -3724,6 +3736,7 @@
 "https://www.trthaber.com/haber/turkiye/ankarada-uyusturucu-operasyonu-4-gozalti-967783.html": 1798121444.1368122,
 "https://www.trthaber.com/haber/turkiye/ankarada-yarin-bazi-yollar-trafige-kapatilacak-967981.html": 1798288246.4958544,
 "https://www.trthaber.com/haber/turkiye/antalyada-dereye-dusen-10-yasindaki-murattan-aci-haber-967795.html": 1798129377.2010005,
+"https://www.trthaber.com/haber/turkiye/antalyayi-saganak-vurdu-yollar-suyla-kaplandi-sokaklar-bosaldi-968034.html": 1798368034.607384,
 "https://www.trthaber.com/haber/turkiye/artvinde-otel-insaatinda-iskele-coktu-2-olu-967769.html": 1798113033.6418743,
 "https://www.trthaber.com/haber/turkiye/babaannenin-oksurugu-6-kisilik-aileyi-olumden-kurtardi-967631.html": 1798026634.012089,
 "https://www.trthaber.com/haber/turkiye/bolu-belediyesine-yonelik-irtikap-davasinda-gerekceli-karar-aciklandi-967862.html": 1798188631.3137953,
@@ -3738,7 +3751,6 @@
 "https://www.trthaber.com/haber/turkiye/hafta-sonu-yagisli-gececek-iste-bolge-bolge-hava-durumu-967707.html": 1798086036.1534574,
 "https://www.trthaber.com/haber/turkiye/hastanenin-canli-rehberi-20-yillik-tecrube-3-bin-kisilik-dev-hafiza-967886.html": 1798201238.172979,
 "https://www.trthaber.com/haber/turkiye/hatayda-sobadan-sizan-gaz-can-aldi-967682.html": 1798053651.6887627,
-"https://www.trthaber.com/haber/turkiye/hatayda-trafodan-kablo-calan-hirsizlar-16-mahalleyi-elektriksiz-birakti-967622.html": 1798021849.7957551,
 "https://www.trthaber.com/haber/turkiye/hes-kanalina-dusen-traktor-surucusunu-arama-calismasi-baslatildi-967711.html": 1798089033.8736203,
 "https://www.trthaber.com/haber/turkiye/hijyen-kurallarina-aykiri-tasinan-1-ton-sakatat-imha-edildi-967734.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-12-il-icin-sari-kodlu-uyari-967834.html": 1798173044.992639,
@@ -3792,7 +3804,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 63,
+"sayi": 64,
 "tarih": "2026-12-27"
 },
 "hatalar": {

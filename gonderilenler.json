@@ -1288,6 +1288,16 @@
 "yaral"
 ],
 1798341035.1381977
+],
+[
+[
+"israi",
+"karis",
+"netan",
+"soyki",
+"yanda"
+],
+1798343436.731326
 ]
 ],
 "gorulen": {
@@ -2831,6 +2841,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya": 1798299049.8254418,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews": 1798331445.5253801,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel": 1798336857.0869865,
+"https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2": 1798343436.731326,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat": 1798047044.6428614,
 "https://www.haksozhaber.net/2027-de-yemen-de-yerinden-edilenlerin-sayisi-800-bini-asabilir-1252512h.htm": 1798103431.9171627,
 "https://www.haksozhaber.net/80-yasinda-harvardli-akademisyen-musluman-oldu-1252571h.htm": 1798195236.602897,
@@ -3449,7 +3460,6 @@
 "https://www.trthaber.com/haber/dunya/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi-967688.html": 1798074635.3677955,
 "https://www.trthaber.com/haber/dunya/abd-baskani-trump-gronlandda-tam-kontrol-sagladiklarini-savundu-967852.html": 1798183849.8761914,
 "https://www.trthaber.com/haber/dunya/abd-donanmasina-ait-savas-gemisinin-24-aralikta-kubaya-dogru-seyrettigi-iddiasi-967949.html": 1798267245.3738663,
-"https://www.trthaber.com/haber/dunya/abd-ile-kuba-arasindaki-gerilim-neden-tirmaniyor-967566.html": 1797997831.441992,
 "https://www.trthaber.com/haber/dunya/abd-ordusunu-hedef-alan-iran-ihalarinda-nvidia-ciplerinin-kullanildigi-iddia-edildi-967587.html": 1798009275.2951987,
 "https://www.trthaber.com/haber/dunya/abd-ve-cin-busan-mutabakatini-uzatma-konusunda-anlasti-967692.html": 1798075845.586045,
 "https://www.trthaber.com/haber/dunya/abdde-binlerce-hemsire-yapay-zeka-kullanimina-karsi-greve-gitti-967740.html": 1798098634.869824,
@@ -3566,7 +3576,6 @@
 "https://www.trthaber.com/haber/dunya/kuveyt-icisleri-bakanligi-ulkede-kritik-bir-tesise-yonelik-saldiri-planinin-engellendigini-acikladi-967669.html": 1798045832.6382203,
 "https://www.trthaber.com/haber/dunya/kuveyt-iha-saldirisinin-iraktaki-silahli-milislerden-kaynaklandigini-acikladi-967914.html": 1798220454.3510094,
 "https://www.trthaber.com/haber/dunya/lukasenko-pasinyanin-elestirileri-uzerine-ermenistandan-ozur-diledi-967596.html": 1798012854.9906495,
-"https://www.trthaber.com/haber/dunya/maradonanin-saglik-ekibinden-alti-kisi-taksirle-oldurmekten-suclu-bulundu-967567.html": 1797997831.441992,
 "https://www.trthaber.com/haber/dunya/myanmar-hukumetinden-noel-icin-36-saatlik-tek-tarafli-ateskes-ilani-967678.html": 1798048234.2407446,
 "https://www.trthaber.com/haber/dunya/nato-genel-sekreteri-rutte-biz-cok-daha-gucluyuz-ve-putin-bunu-biliyor-967629.html": 1798025468.0662065,
 "https://www.trthaber.com/haber/dunya/nijeryada-difteri-nedeniyle-118-kisi-hayatini-kaybetti-967938.html": 1798239032.5827694,
@@ -3591,6 +3600,7 @@
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-ordusunun-verileri-gazzeye-yardimlarin-engellendigini-gosterdi-967827.html": 1798170035.04245,
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-saldirisinda-evini-kaybeden-gazzeli-kadin-sadece-bir-cadir-istedi-967601.html": 1798014652.8220947,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilde-hukumet-karsiti-gosterilerde-katil-netanyahu-destekcisi-14-kisi-gozaltina-alindi-967696.html": 1798082738.0187116,
+"https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-yandaslari-israili-karistirdi-968007.html": 1798343436.731326,
 "https://www.trthaber.com/haber/dunya/spacex-ukraynada-starlinkin-kotuye-kullanimini-onlemek-icin-hiz-siniri-uyguladigini-acikladi-967697.html": 1798083045.9337788,
 "https://www.trthaber.com/haber/dunya/suriyede-devrik-rejimin-savunma-bakan-yardimcisi-talal-tlas-ve-oglu-yakalandi-967916.html": 1798221653.6280138,
 "https://www.trthaber.com/haber/dunya/suudi-arabistanda-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi-967691.html": 1798074635.3677955,
@@ -3607,7 +3617,6 @@
 "https://www.trthaber.com/haber/dunya/ukmto-umman-aciklarinda-bir-petrol-tankeri-vuruldu-can-kaybi-ve-yaralanmalar-var-967758.html": 1798104644.5875,
 "https://www.trthaber.com/haber/dunya/ukrayna-ile-rusya-arasinda-iki-gunluk-noel-ateskesi-basladi-967700.html": 1798083634.0705066,
 "https://www.trthaber.com/haber/dunya/uluslararasi-uzay-istasyonundaki-uzay-yuruyusu-sorunlu-baglanti-parcasi-nedeniyle-aksadi-967825.html": 1798169046.1488345,
-"https://www.trthaber.com/haber/dunya/usta-oyuncu-ve-yonetmen-clint-eastwood-96-yasinda-hayatini-kaybetti-967565.html": 1797997234.9221716,
 "https://www.trthaber.com/haber/dunya/uzayli-ararken-45-araci-bicti-967727.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/dunya/vietnamda-emniyet-teskilati-yapay-zeka-destekli-robotu-polis-olarak-gorevlendirdi-967743.html": 1798099837.136683,
 "https://www.trthaber.com/haber/dunya/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu-967652.html": 1798033103.1618414,
@@ -3867,12 +3876,12 @@
 "https://www.trthaber.com/haber/turkiye/konyada-enkaz-altindayken-ekipleri-yonlendiren-7-yasindaki-mehmet-yasadiklarini-anlatti-967892.html": 1798203034.763533,
 "https://www.trthaber.com/haber/turkiye/kulaklariyla-dinliyor-elleriyle-goruyor-24-yildir-gormeden-tamir-yapiyor-967641.html": 1798029047.4824483,
 "https://www.trthaber.com/haber/turkiye/kuzey-marmara-otoyolunda-ters-yonde-ilerleyen-surucunun-ehliyetine-el-konuldu-967994.html": 1798308637.3689826,
+"https://www.trthaber.com/haber/turkiye/muglada-kontrolden-cikan-otomobil-is-yerine-daldi-968008.html": 1798343436.731326,
 "https://www.trthaber.com/haber/turkiye/park-halindeki-kamyona-carpan-otomobildeki-1-kisi-oldu-967815.html": 1798152634.0141995,
 "https://www.trthaber.com/haber/turkiye/patikayi-yol-sanan-alkollu-surucu-5-metrelik-kanala-dustu-967702.html": 1798084243.624776,
 "https://www.trthaber.com/haber/turkiye/rektor-unuvar-ve-ankara-universitesi-ogrencileri-tbmmyi-ziyaret-etti-967980.html": 1798287032.3564289,
 "https://www.trthaber.com/haber/turkiye/sehit-eren-bulbul-ve-annesine-hakaret-icerikli-paylasim-yapan-kisi-yakalandi-967821.html": 1798163442.9299605,
 "https://www.trthaber.com/haber/turkiye/sinopta-tedbir-amacli-tahliye-edilen-ev-sayisi-20ye-yukseldi-967762.html": 1798108852.3626225,
-"https://www.trthaber.com/haber/turkiye/soluk-borusuna-yiyecek-kacan-ogrenci-heimlich-manevrasiyla-kurtuldu-967550.html": 1797997234.9221716,
 "https://www.trthaber.com/haber/turkiye/tarladan-markete-davasinda-41-sanik-hakim-karsisina-cikiyor-967985.html": 1798293034.9213765,
 "https://www.trthaber.com/haber/turkiye/telesiyejde-mahsur-kalan-64-kisi-kurtarildi-967974.html": 1798288246.4958544,
 "https://www.trthaber.com/haber/turkiye/turkiye-kasim-ayinda-114-meteorolojik-afetle-karsi-karsiya-kaldi-967759.html": 1798105234.8040485,
@@ -3892,7 +3901,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 25,
+"sayi": 27,
 "tarih": "2026-12-27"
 },
 "hatalar": {

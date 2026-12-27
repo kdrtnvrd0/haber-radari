@@ -1262,6 +1262,29 @@
 "yaral"
 ],
 1798329033.131062
+],
+[
+[
+"depre",
+"deste",
+"ekipl",
+"etkil",
+"psiko",
+"sahad",
+"van"
+],
+1798329644.4387596
+],
+[
+[
+"denet",
+"firsa",
+"havad",
+"kaldi",
+"yaris",
+"zam"
+],
+1798329644.4387596
 ]
 ],
 "gorulen": {
@@ -1422,6 +1445,7 @@
 "https://dogruhaber.com.tr/finlandiya-hava-sahasina-giren-iha-imha-edildiu": 1798045262.2448163,
 "https://dogruhaber.com.tr/finlandiya-hava-sahasinda-rusya-alarmi": 1798303232.7153382,
 "https://dogruhaber.com.tr/finlandiyada-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi": 1798216836.9469285,
+"https://dogruhaber.com.tr/firsatcilarin-zam-yarisi-denetimler-havada-kaldi": 1798329644.4387596,
 "https://dogruhaber.com.tr/foto-galeri/altin-borcu-olanlar-sevinecek-gram-altin-6-bin-tlnin-altina-dusmek-uzere": 1798195832.2572722,
 "https://dogruhaber.com.tr/foto-galeri/altin-cakildi-gram-altin-5-bin-740-lira-seviyesinde": 1798195832.2572722,
 "https://dogruhaber.com.tr/foto-galeri/diyanet-vakfi-gazzede-1200-ogrenci-kapasiteli-okul-acti": 1798195832.2572722,
@@ -2370,6 +2394,7 @@
 "https://www.aa.com.tr/tr/gundem/turkiyede-2026-boyle-gecti/4169476": 1798101633.6943614,
 "https://www.aa.com.tr/tr/gundem/turkiyede-gecen-ay-114-meteorolojik-afet-meydana-geldi/4169524": 1798100434.001048,
 "https://www.aa.com.tr/tr/gundem/turkiyede-universite-ogrencisi-sayisi-6-milyon-823-bin-773e-ulasti/4170155": 1798123238.3554711,
+"https://www.aa.com.tr/tr/gundem/uc-tup-kan-kok-hucre-nakli-bekleyen-hastalarin-yasam-umudunu-artiriyor/4172109": 1798329644.4387596,
 "https://www.aa.com.tr/tr/gundem/ulke-geneli-1-donem-2-ortak-yazili-sinavlar-kilavuzu-yayimlandi/4171058": 1798205422.962175,
 "https://www.aa.com.tr/tr/gundem/uludagda-arizalanan-telesiyejde-mahsur-kalan-64-kisi-kurtarildi/4171625": 1798286787.49947,
 "https://www.aa.com.tr/tr/gundem/uludagda-arizalanan-telesiyejde-mahsur-kalanlar-icin-kurtarma-calismasi-baslatildi/4171625": 1798279798.2631605,
@@ -2378,6 +2403,7 @@
 "https://www.aa.com.tr/tr/gundem/uzmanlardan-siber-dolandiriciliga-karsi-telefon-ve-bilgisayarlarinizi-guncel-tutun-cagrisi/4171545": 1798274434.722346,
 "https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenen-aileler-konteynerlere-yerlesiyor/4170729": 1798190435.9724176,
 "https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenenler-icin-barinma-ve-altyapi-calismalari-suruyor/4168043": 1798012250.5507867,
+"https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenenler-icin-psikososyal-destek-ekipleri-sahada/4172107": 1798329644.4387596,
 "https://www.aa.com.tr/tr/gundem/vanda-depremlerden-etkilenen-aileler-konteynerlere-yerlestiriliyor/4169466": 1798102234.8315496,
 "https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956": 1798299635.302576,
 "https://www.aa.com.tr/tr/gundem/vandaki-depremlerin-ardindan-uzmanlardan-yapi-stoku-uyarisi/4168147": 1798014652.8220947,
@@ -3871,7 +3897,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 12,
+"sayi": 14,
 "tarih": "2026-12-27"
 },
 "hatalar": {

@@ -1570,6 +1570,7 @@
 "https://dogruhaber.com.tr/mescid-i-aksa-siradan-bir-mescit-degil": 1798285835.838998,
 "https://dogruhaber.com.tr/metanin-akilli-gozluklerine-satis-yasagi": 1798190435.9724176,
 "https://dogruhaber.com.tr/meteoroloji-uyardi-saganak-geri-donuyor": 1798089632.457675,
+"https://dogruhaber.com.tr/meteoroloji-uyardi-saganak-kar-buzlanma-ve-kuvvetli-ruzgar-geliyor": 1798347654.882318,
 "https://dogruhaber.com.tr/meteorolojiden-5-il-icin-uyari-1": 1798278032.608942,
 "https://dogruhaber.com.tr/meteorolojiden-cuma-gunune-dikkat-uyarisi-soguklar-ve-yagis-geri-mi-geliyor": 1798011650.5234988,
 "https://dogruhaber.com.tr/meteorolojiden-kuvvetli-yagis-uyarisi-46": 1798107633.2589145,
@@ -3031,6 +3032,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-rabbi-proposes-horrific-massacre-french-people-drive-islam-out": 1798119068.41631,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-attack-palestinian-farmer-ploughing-his-land-occupied": 1798227045.704174,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldier-faces-war-crimes-complaint-argentina-over-southern": 1798246852.6891441,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-child-wounds-several-others": 1798347654.882318,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-kill-two-palestinians-khan-younis-rafah": 1798053651.6887627,
 "https://www.middleeasteye.net/live-blog/live-blog-update/least-five-killed-attack-kataib-hezbollah-vehicles-iraq-sources-say": 1798148437.7778783,
 "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit": 1798330849.27692,
@@ -3863,7 +3865,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 30,
+"sayi": 31,
 "tarih": "2026-12-27"
 },
 "hatalar": {

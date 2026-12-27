@@ -2822,6 +2822,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death": 1798294241.1508958,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya": 1798299049.8254418,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews": 1798331445.5253801,
+"https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel": 1798336857.0869865,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat": 1798047044.6428614,
 "https://www.haksozhaber.net/2027-de-yemen-de-yerinden-edilenlerin-sayisi-800-bini-asabilir-1252512h.htm": 1798103431.9171627,
 "https://www.haksozhaber.net/80-yasinda-harvardli-akademisyen-musluman-oldu-1252571h.htm": 1798195236.602897,
@@ -3460,7 +3461,6 @@
 "https://www.trthaber.com/haber/dunya/anthropic-yapay-zekayi-daha-iyi-denetlemek-icin-claudeun-kurallarini-guncelledi-967577.html": 1798002056.7556908,
 "https://www.trthaber.com/haber/dunya/anthropicin-yapay-zeka-ajanlari-sirketin-bildiginden-daha-fazla-yalan-soyledi-ve-hile-yapti-967569.html": 1797999633.0631118,
 "https://www.trthaber.com/haber/dunya/arap-koalisyonu-husilerin-suudi-arabistana-firlattigi-balistik-fuze-imha-edildi-967693.html": 1798080035.4440355,
-"https://www.trthaber.com/haber/dunya/arap-koalisyonu-suudi-arabistanin-batisina-yonelik-fuze-ve-iha-saldirilari-engellendi-967553.html": 1797991254.2859588,
 "https://www.trthaber.com/haber/dunya/avrupa-piyasalari-2027ye-siyasi-ve-ekonomik-belirsizliklerin-golgesinde-giriyor-967599.html": 1798014033.1053135,
 "https://www.trthaber.com/haber/dunya/avrupa-ve-kanadada-72-saatlik-siber-kriz-alarmi-967811.html": 1798145437.2818375,
 "https://www.trthaber.com/haber/dunya/avrupanin-hizli-tren-isletmecisi-eurostarin-yolcularina-sahte-rezervasyon-iptal-e-postalari-gonderildi-967799.html": 1798132249.8975983,
@@ -3548,7 +3548,6 @@
 "https://www.trthaber.com/haber/dunya/kaan-yunan-basininda-mansetlerde-turkiyenin-gorunmez-ucagi-ucusa-gecti-967889.html": 1798201844.705612,
 "https://www.trthaber.com/haber/dunya/kaanin-basarisi-dunya-basininda-yanki-uyandirdi-967828.html": 1798170035.04245,
 "https://www.trthaber.com/haber/dunya/kanadada-havalimaninda-ucaklar-carpisti-ucus-iptal-edildi-967831.html": 1798171850.6381402,
-"https://www.trthaber.com/haber/dunya/katil-israil-lubnanin-guneyinde-bint-cubeyli-bombaladi-967554.html": 1797991254.2859588,
 "https://www.trthaber.com/haber/dunya/katil-israil-ordusu-bati-seriada-filistinli-ailenin-evini-yikarak-15-kisiyi-evsiz-birakti-967768.html": 1798113033.6418743,
 "https://www.trthaber.com/haber/dunya/katil-israil-ordusunun-gazzede-bir-eve-duzenledigi-saldirida-filistinli-bir-cift-hayatini-kaybetti-967709.html": 1798087831.6089854,
 "https://www.trthaber.com/haber/dunya/katil-israil-ordusunun-gazzenin-merkezine-duzenledigi-saldirilarda-3-kisi-hayatini-kaybetti-967591.html": 1798011042.771169,
@@ -3889,7 +3888,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 17,
+"sayi": 18,
 "tarih": "2026-12-27"
 },
 "hatalar": {

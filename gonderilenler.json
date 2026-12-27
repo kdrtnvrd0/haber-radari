@@ -1216,6 +1216,21 @@
 "yakit"
 ],
 1798380807.2079475
+],
+[
+[
+"balis",
+"biles",
+"duzen",
+"fuzel",
+"hiper",
+"rusya",
+"saldi",
+"tesis",
+"ukray",
+"urete"
+],
+1798383032.7371821
 ]
 ],
 "gorulen": {
@@ -1395,6 +1410,7 @@
 "https://dogruhaber.com.tr/hamastan-siyonist-sevicisi-arjantin-devlet-baskanina-tepki": 1798131032.5917606,
 "https://dogruhaber.com.tr/hamastan-son-dakika-aciklamasi-geldi-gazzedeki-soykirim-durmadi": 1798046679.983674,
 "https://dogruhaber.com.tr/hapishanede-isyan-1-olu-32-yarali-oldugunu-duyurdular": 1798048856.969462,
+"https://dogruhaber.com.tr/hastanenin-ana-jeneratoru-devre-disi-kaldi-acil-mudahale-cagrisi-yapildi": 1798383032.7371821,
 "https://dogruhaber.com.tr/hazine-ve-maliye-bakanliginda-ust-duzey-atamalar-resmi-gazetede": 1798086036.1534574,
 "https://dogruhaber.com.tr/haziriz-deyip-ilan-ettiler-trumpi-cildirtacak-duyuru": 1798224635.4945498,
 "https://dogruhaber.com.tr/hindistanda-kus-gribi-panigi-onlarca-satis-noktasi-21-gun-kapali-kalacak": 1798350034.6346798,
@@ -3370,6 +3386,7 @@
 "https://www.trthaber.com/haber/dunya/ucakta-koltugunu-yatiran-yolcuya-yumruk-atan-kisiye-hapis-cezasi-967704.html": 1798084243.624776,
 "https://www.trthaber.com/haber/dunya/ukmto-umman-aciklarinda-bir-petrol-tankeri-vuruldu-can-kaybi-ve-yaralanmalar-var-967758.html": 1798104644.5875,
 "https://www.trthaber.com/haber/dunya/ukrayna-ile-rusya-arasinda-iki-gunluk-noel-ateskesi-basladi-967700.html": 1798083634.0705066,
+"https://www.trthaber.com/haber/dunya/ukrayna-rusyada-balistik-ve-hipersonik-fuzeler-icin-bilesenler-ureten-tesise-saldiri-duzenledik-968047.html": 1798383032.7371821,
 "https://www.trthaber.com/haber/dunya/uluslararasi-uzay-istasyonundaki-uzay-yuruyusu-sorunlu-baglanti-parcasi-nedeniyle-aksadi-967825.html": 1798169046.1488345,
 "https://www.trthaber.com/haber/dunya/uzayli-ararken-45-araci-bicti-967727.html": 1798097446.5590692,
 "https://www.trthaber.com/haber/dunya/vietnamda-emniyet-teskilati-yapay-zeka-destekli-robotu-polis-olarak-gorevlendirdi-967743.html": 1798099837.136683,
@@ -3630,7 +3647,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 95,
+"sayi": 96,
 "tarih": "2026-12-27"
 },
 "hatalar": {

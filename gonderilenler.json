@@ -2,56 +2,6 @@
 "basliklar": [
 [
 [
-"buros",
-"cezir",
-"islam",
-"kapat",
-"nin",
-"pakis"
-],
-1798313448.1886628
-],
-[
-[
-"cocuk",
-"eglen",
-"gazze",
-"kapil",
-"olurk",
-"yilba"
-],
-1798313448.1886628
-],
-[
-[
-"afgan",
-"agir",
-"bedel",
-"cocuk",
-"mayin",
-"oduyo"
-],
-1798313448.1886628
-],
-[
-[
-"basli",
-"den",
-"dort",
-"hamas",
-"ihh",
-"kerva",
-"kurul",
-"sucla",
-"tamam",
-"turki",
-"umut",
-"yardi"
-],
-1798313448.1886628
-],
-[
-[
 "ailel",
 "baska",
 "filis",
@@ -1137,6 +1087,30 @@
 "yerle"
 ],
 1798399846.7930605
+],
+[
+[
+"cikti",
+"kars",
+"ogret",
+"yangi"
+],
+1798400438.3079145
+],
+[
+[
+"gaz",
+"haber",
+"hayat",
+"kaybe",
+"mardi",
+"nine",
+"sizdi",
+"sobad",
+"torun",
+"uzucu"
+],
+1798400438.3079145
 ]
 ],
 "gorulen": {
@@ -1404,6 +1378,7 @@
 "https://dogruhaber.com.tr/maduro-gitti-abdnin-golgesindeki-yonetim-kaldi": 1798105855.6281538,
 "https://dogruhaber.com.tr/maldivlerden-siyonist-rejime-tarihi-karar-siyonistlere-giris-yasagi": 1798302646.0253758,
 "https://dogruhaber.com.tr/mandalinanin-beyaz-lifli-tabaka-kisimlarinin-faydalari-nelerdir-cope-atmak-dogru-mu": 1798305636.7691724,
+"https://dogruhaber.com.tr/mardinde-uzucu-haber-sobadan-gaz-sizdi-nine-ve-torunu-hayatini-kaybetti": 1798400438.3079145,
 "https://dogruhaber.com.tr/marketler-cildirdi-zamli-maas-subatta-etiket-artisi-aralikta": 1798266031.6358776,
 "https://dogruhaber.com.tr/mebden-yariyil-tatili-aciklamasi-ramazan-icin-takvim-degisecek-mi": 1798172432.0750241,
 "https://dogruhaber.com.tr/mehmet-akif-ersoy-vefatinin-90inci-yilinda-kabri-basinda-anildi": 1798360852.001577,
@@ -1469,7 +1444,6 @@
 "https://dogruhaber.com.tr/sivil-havacilik-genel-muduru-gorevden-alindi": 1798233632.253683,
 "https://dogruhaber.com.tr/siyonist-elebasi-eisenkottan-gazze-ve-lubnan-icin-saldirilara-devam-mesaji": 1798368034.607384,
 "https://dogruhaber.com.tr/siyonist-hahamdan-fransada-katliam-onerisi": 1798231235.2032785,
-"https://dogruhaber.com.tr/sobadan-sizan-gaz-olume-yol-acti": 1798054831.7850833,
 "https://dogruhaber.com.tr/son-10-yilin-en-yogun-kar-yagisi-10-kisi-hayatini-kaybetti": 1798387265.9963243,
 "https://dogruhaber.com.tr/son-gunesli-gun-meteoroloji-yetkilileri-istanbullulari-bilgilendirdi-4-derece-birden-dusuyor": 1798098634.869824,
 "https://dogruhaber.com.tr/soykirimci-israil-yakit-girisini-engelledi-rantisi-hastanesinde-12-cocuk-olum-riskiyle-karsi-karsiya": 1798128057.0927596,
@@ -1698,7 +1672,6 @@
 "https://www.aa.com.tr/tr/dunya/husilerin-baskent-riyada-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi/4171886": 1798296633.8699858,
 "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticareti-operasyonlari-umman-kiyilarinda-bir-tankerin-vuruldugunu-duyurdu/4169541": 1798102234.8315496,
 "https://www.aa.com.tr/tr/dunya/ingilterede-kovid-19-vakalari-gecen-yilin-iki-katindan-fazla/4170942": 1798202436.647138,
-"https://www.aa.com.tr/tr/dunya/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-kullanilmasina-izin-vermeyecegiz/4169144": 1798054831.7850833,
 "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-sinirlarin-korunmasi-yalnizca-federal-hukumetin-yetki-ve-sorumlulugunda/4169471": 1798099837.136683,
 "https://www.aa.com.tr/tr/dunya/irak-basini-curf-es-saharda-ketaib-hizbullaha-ait-araclara-hava-saldirisi-duzenlendi/4170387": 1798139435.306264,
 "https://www.aa.com.tr/tr/dunya/irak-cumhurbaskani-amedi-katar-ile-bolgesel-konularda-diplomatik-koordinasyonun-onemini-vurguladi/4169701": 1798105234.8040485,
@@ -1812,7 +1785,6 @@
 "https://www.aa.com.tr/tr/dunya/saraybosnadaki-restoran-yangininda-2si-turk-vatandasi-3-kisi-hayatini-kaybetti/4170926": 1798198835.6048002,
 "https://www.aa.com.tr/tr/dunya/singapurda-saglik-kurulusunun-sistemine-siber-saldirida-1-1-milyon-kisinin-verileri-ele-gecirildi/4170060": 1798118445.96803,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-halk-erken-cumhurbaskani-secimi-icin-yarin-sandik-basina-gidecek/4171655": 1798281652.7186086,
-"https://www.aa.com.tr/tr/dunya/sirbistanda-hukumet-kurma-gorevi-akademisyen-soskice-verildi/4169139": 1798054831.7850833,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-meydanlardan-meclise-uzanan-ogrenci-hareketinin-yeni-hedefi-cumhurbaskanligi/4170719": 1798187444.2272387,
 "https://www.aa.com.tr/tr/dunya/sirbistandaki-erken-cumhurbaskani-seciminde-oy-verme-islemi-basladi/4172185": 1798358464.833046,
 "https://www.aa.com.tr/tr/dunya/soykirim-uzmani-israilin-gazzedeki-soykirimi-terorle-mucadele-soylemiyle-ortbas-etmeye-calistigini-yazdi/4169636": 1798104032.7857292,
@@ -2122,7 +2094,6 @@
 "https://www.aa.com.tr/tr/gundem/roman-cocuklar-yuzme-ve-robotik-kodlama-egitimleriyle-gelecege-hazirlaniyor/4172320": 1798363844.3150773,
 "https://www.aa.com.tr/tr/gundem/rusya-adli-makamlarinca-uluslararasi-seviyede-aranan-sergey-magin-antalyada-yakalandi/4171656": 1798281652.7186086,
 "https://www.aa.com.tr/tr/gundem/saglik-bakanligindan-grip-vakalarina-iliskin-aciklama/4169969": 1798115456.871501,
-"https://www.aa.com.tr/tr/gundem/sakaryada-duzenlenen-seminerde-dijital-diplomasi-ele-alindi/4169125": 1798054831.7850833,
 "https://www.aa.com.tr/tr/gundem/sgknin-geri-odeme-listesine-66-ilac-daha-eklendi/4170604": 1798183236.8122063,
 "https://www.aa.com.tr/tr/gundem/sinopta-heyelan-nedeniyle-tedbir-amacli-tahliye-edilen-ev-sayisi-20ye-yukseldi/4169785": 1798108246.0421107,
 "https://www.aa.com.tr/tr/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi/4171448": 1798234833.0889797,
@@ -2723,6 +2694,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/gulf-states-condemn-riyadh-missile-attack-killed-two-women": 1798309846.9663115,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hegseth-denies-pushing-new-iran-strikes-pay-mortgage-tennessee-home": 1798059034.199428,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-confirms-chief-staff-bilal-abou-issa-killed-israeli-strike": 1798346432.722482,
+"https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-commanders-killing-will-have-dangerous-consequences": 1798400438.3079145,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-airport-roads-protests-resume": 1798305038.862926,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-suspend-airport-blockade-chief-staffs-funeral": 1798348835.2864738,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-damage-121-houses-yemens-taiz-october": 1798223445.8605154,
@@ -3035,6 +3007,7 @@
 "https://www.milatgazetesi.com/kizilaydan-israilin-yeni-hukumetine-cagri": 1798125634.4849517,
 "https://www.milatgazetesi.com/komsuyu-sel-vurdu-giritte-kirmizi-alarm": 1798387265.9963243,
 "https://www.milatgazetesi.com/konyada-coken-binayla-ilgili-1-supheli-tutuklandi": 1798216836.9469285,
+"https://www.milatgazetesi.com/konyada-egitime-kar-engeli": 1798400438.3079145,
 "https://www.milatgazetesi.com/konyada-enkaz-altindayken-ekipleri-yonlendiren-7-yasindaki-mehmet-yasadiklarini-anlatti": 1798204835.4391594,
 "https://www.milatgazetesi.com/kurtulmus-bazi-dijital-platformlar-turkiye-icin-milli-guvenlik-sorunu": 1798125044.2401009,
 "https://www.milatgazetesi.com/kurtulmus-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi": 1798356646.2648263,
@@ -3072,7 +3045,6 @@
 "https://www.milatgazetesi.com/seyh-hamdullahin-hattiyla-hazirlanan-eserin-tipkibasimi-erdogana-takdim-edildi": 1798192235.7523687,
 "https://www.milatgazetesi.com/sgk-66-ilaci-daha-geri-odeme-listesine-ekledi": 1798185657.8380466,
 "https://www.milatgazetesi.com/sinopta-tedbir-amacli-tahliye-edilen-ev-sayisi-20ye-yukseldi": 1798108852.3626225,
-"https://www.milatgazetesi.com/sirbistanda-hukumet-kurma-gorevi-soskice-verildi": 1798054831.7850833,
 "https://www.milatgazetesi.com/soykirimci-netanyahu-yandaslari-israili-karistirdi": 1798354853.3174694,
 "https://www.milatgazetesi.com/suriyede-devrik-rejimin-eski-bakan-yardimcisi-yakalandi": 1798222837.8399992,
 "https://www.milatgazetesi.com/suudi-arabistandan-yemene-hava-saldirisi-sana-ve-ras-isa-limani-hedef-alindi": 1798267245.3738663,
@@ -3471,6 +3443,7 @@
 "https://www.trthaber.com/haber/turkiye/imamoglu-davasinin-mutalaasinda-orgutun-sisli-belediyesindeki-yapilanmasi-anlatildi-967775.html": 1798117835.1651382,
 "https://www.trthaber.com/haber/turkiye/inegolde-uyusturucu-operasyonunda-2-supheli-yakalandi-967837.html": 1798179035.863318,
 "https://www.trthaber.com/haber/turkiye/iskeleden-denize-dusen-kisi-kurtarildi-967820.html": 1798163442.9299605,
+"https://www.trthaber.com/haber/turkiye/isparta-ve-konyanin-bazi-ilcelerinde-egitime-kar-engeli-968057.html": 1798400438.3079145,
 "https://www.trthaber.com/haber/turkiye/istanbul-bogazinda-gemi-trafigi-acildi-967917.html": 1798221653.6280138,
 "https://www.trthaber.com/haber/turkiye/istanbul-bogazinda-gemi-trafigi-askiya-alindi-967898.html": 1798206633.966268,
 "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-binada-yangin-967819.html": 1798159831.9999342,
@@ -3488,6 +3461,7 @@
 "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-durdu-968053.html": 1798393236.4312863,
 "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html": 1798393853.948068,
 "https://www.trthaber.com/haber/turkiye/kahramanmarasta-iki-otomobil-carpisti-7-yarali-967942.html": 1798247435.9443293,
+"https://www.trthaber.com/haber/turkiye/karsta-ogretmenevinde-yangin-cikti-968049.html": 1798400438.3079145,
 "https://www.trthaber.com/haber/turkiye/kaza-yapan-alkollu-surucunun-ehliyetine-6-ay-el-konuldu-968005.html": 1798330235.0035641,
 "https://www.trthaber.com/haber/turkiye/kerem-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi-967779.html": 1798119468.2920187,
 "https://www.trthaber.com/haber/turkiye/kisisel-gelisim-ve-istihdam-saglayan-halk-egitim-merkezlerine-ilgi-yogun-967755.html": 1798102234.8315496,
@@ -3517,7 +3491,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 125,
+"sayi": 127,
 "tarih": "2026-12-27"
 },
 "hatalar": {

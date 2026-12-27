@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"acikl",
-"arast",
-"hatip",
-"iki",
-"imam",
-"merke",
-"nin",
-"rapor"
-],
-1798300231.9035146
-],
-[
-[
 "dokto",
 "ilde",
 "ispar",
@@ -1155,6 +1142,19 @@
 "saldi"
 ],
 1798386053.6118004
+],
+[
+[
+"afgan",
+"cozul",
+"edile",
+"geril",
+"kabul",
+"pakis",
+"talep",
+"yonel"
+],
+1798386637.1063144
 ]
 ],
 "gorulen": {
@@ -1648,6 +1648,7 @@
 "https://www.aa.com.tr/tr/dunya/abdnin-beyrut-buyukelcisi-lubnana-olasi-askeri-mudahaleye-iliskin-konustu-/4170934": 1798199435.171993,
 "https://www.aa.com.tr/tr/dunya/abdnin-cesitli-kesimlerinde-siddetli-firtina-hayati-olumsuz-etkiledi/4170775": 1798189840.1993926,
 "https://www.aa.com.tr/tr/dunya/abdnin-kuba-harekati-iddialarinin-yogun-oldugu-donemde-floridadaki-hava-hareketliligi-dikkati-cekti-/4172005": 1798306247.0924342,
+"https://www.aa.com.tr/tr/dunya/afganistan-pakistanin-gerilimin-cozulmesine-yonelik-talepleri-kabul-edilemez/4172580": 1798386637.1063144,
 "https://www.aa.com.tr/tr/dunya/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-filistinli-hastalari-ve-aileleri-ziyaret-etti/4172055": 1798315253.9362206,
 "https://www.aa.com.tr/tr/dunya/alman-hukumetinin-silahlanma-adimlari-muhalefetten-ve-toplumdan-elestirilerle-karsilasiyor/4170710": 1798187444.2272387,
 "https://www.aa.com.tr/tr/dunya/almanyada-afd-partisi-saksonya-anhalttaki-asiri-sagci-tanimini-degistirmek-istiyor/4171217": 1798215632.6325586,
@@ -1694,7 +1695,6 @@
 "https://www.aa.com.tr/tr/dunya/filistinli-uzmanlara-gore-netanyahu-gorevden-ayrilsa-da-abd-korumasi-surebilir/4170712": 1798188036.6156168,
 "https://www.aa.com.tr/tr/dunya/finlandiya-cumhurbaskani-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi/4171158": 1798210875.5614877,
 "https://www.aa.com.tr/tr/dunya/fransa-da-icisleri-bakanliginin-bilisim-sistemi-siber-saldiriya-ugradi/4170006": 1798117259.029678,
-"https://www.aa.com.tr/tr/dunya/fransada-cumhurbaskani-seciminin-yeni-tarihleri-11-ve-25-nisan-olarak-belirlendi/4168940": 1798041035.1884303,
 "https://www.aa.com.tr/tr/dunya/fransada-on-binlerce-gazetecinin-verilerinin-calindigi-siber-saldiriyla-ilgili-bir-supheli-yakalandi/4169577": 1798103431.9171627,
 "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-tehdidine-karsi-20-uygulama-devre-disi-birakilacak/4169896": 1798111847.5236268,
 "https://www.aa.com.tr/tr/dunya/fransada-trafik-cezasi-odeme-sistemi-siber-saldiri-suphesiyle-devre-disi-birakildi/4170808": 1798193433.3330846,
@@ -2181,7 +2181,6 @@
 "https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956": 1798299635.302576,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-egitime-4-gun-ara-verildi/4172008": 1798306247.0924342,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-konteynerlerin-kurulumu-suruyor-/4172393": 1798370431.8564756,
-"https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-merkez-mahallelere-7-konteyner-kent-kurulacak/4168944": 1798041035.1884303,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesindeki-depremlerin-ardindan-hasar-tespit-calismalari-tamamlandi/4172287": 1798361435.258694,
 "https://www.aa.com.tr/tr/gundem/yagislar-ve-altyapi-calismalariyla-sivas-4-eylul-barajinin-doluluk-orani-bir-yilda-13-kat-artti/4170727": 1798191043.9716797,
 "https://www.aa.com.tr/tr/gundem/yavru-fok-aydinda-balikcilarin-agina-takildi/4171652": 1798281045.899267,
@@ -2673,7 +2672,6 @@
 "https://www.haksozhaber.net/isgalci-cin-dogu-turkistan-da-uygur-turkcesini-yasakliyor-1252627h.htm": 1798318855.2357821,
 "https://www.haksozhaber.net/isgalci-israil-bati-seria-da-iki-haftada-900-filistinliyi-gozaltina-aldi-1252488h.htm": 1798050645.4763699,
 "https://www.haksozhaber.net/isgalci-israil-filistin-topraklarini-gasbetmeyi-1047-yasa-disi-konut-planiyla-genisletiyor-1252587h.htm": 1798218634.4303787,
-"https://www.haksozhaber.net/isgalci-israil-ordusu-suriye-nin-kuneytra-ilinde-tarlalarini-suren-5-ciftciyi-alikoydu-1252483h.htm": 1798041035.1884303,
 "https://www.haksozhaber.net/islahat-ve-direnis-onculerimiz-birikimimizdir-1252591yy.htm": 1798227045.704174,
 "https://www.haksozhaber.net/islahatci-bir-kur-an-sairi-olarak-mehmet-akif-ersoy-1252636h.htm": 1798364434.4585936,
 "https://www.haksozhaber.net/ispanya-israil-in-katilimi-nedeniyle-2027-eurovision-sarki-yarismasi-na-katilmayacak-1252505h.htm": 1798090048.5634007,
@@ -2986,6 +2984,7 @@
 "https://www.milatgazetesi.com/erdogan-aliyev-ile-gorustu-2": 1798108852.3626225,
 "https://www.milatgazetesi.com/erdogan-enerji-faturasi-azalacak-finansman-iyilesecek": 1798298432.7339869,
 "https://www.milatgazetesi.com/erdogan-guterres-ile-gorustu": 1798219850.5009315,
+"https://www.milatgazetesi.com/erdogan-milli-sair-mehmet-akif-ersoyu-andi": 1798386637.1063144,
 "https://www.milatgazetesi.com/erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek": 1798138855.0242255,
 "https://www.milatgazetesi.com/erdogandan-cemil-tugayin-makaminda-ziyaret": 1798302033.327068,
 "https://www.milatgazetesi.com/erdogandan-turkan-bebek-paylasimi": 1798319230.3385704,
@@ -3565,7 +3564,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 106,
+"sayi": 107,
 "tarih": "2026-12-27"
 },
 "hatalar": {

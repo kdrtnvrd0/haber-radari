@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"akary",
-"benzi",
-"durum",
-"fiyat",
-"motor",
-"var",
-"zam"
-],
-1798265436.8839056
-],
-[
-[
 "mugla",
 "opera",
 "uyust"
@@ -1251,6 +1239,22 @@
 "yanda"
 ],
 1798343436.731326
+],
+[
+[
+"ali",
+"asker",
+"duyur",
+"hayat",
+"hizbu",
+"israi",
+"kaybe",
+"komut",
+"muham",
+"saldi",
+"seref"
+],
+1798351837.7407873
 ]
 ],
 "gorulen": {
@@ -1345,7 +1349,6 @@
 "https://dogruhaber.com.tr/bddkdan-kredi-karti-limitleri-icin-yeni-karar": 1798143033.4428916,
 "https://dogruhaber.com.tr/belcikadan-kieve-10-f-16-imzasi": 1798217431.1027467,
 "https://dogruhaber.com.tr/belcikali-telekom-devi-proximusa-siber-saldiri-musteri-bilgileri-tehlikede": 1798179035.863318,
-"https://dogruhaber.com.tr/belgrad-belediye-baskani-gozaltina-alindi": 1798006235.2471397,
 "https://dogruhaber.com.tr/benzine-gelen-zam-sonrasi-akaryakit-fiyatlari": 1798177233.3197415,
 "https://dogruhaber.com.tr/benzine-ve-motorine-zam-var-mi-akaryakit-fiyatlarinda-son-durum": 1798265436.8839056,
 "https://dogruhaber.com.tr/benzine-zam-geldi-guncel-akaryakit-fiyatlari-2": 1798128634.6476643,
@@ -1703,7 +1706,6 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/amazon-avustralyada-yapay-zeka-destekli-bazi-oyuncaklari-satistan-kaldirmaya-basladi/4169394": 1798097446.5590692,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anket-abdde-z-kusaginin-yarisindan-fazlasi-yapay-zekadan-yararlanilan-icerikleri-tuketmek-istemiyor/4168528": 1798026634.012089,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-guncellenen-guvenlik-kurallariyla-claudeun-insan-denetimi-disinda-calismasini-onlemeyi-hedefliyor/4168425": 1798021849.7957551,
-"https://www.aa.com.tr/tr/bilim-teknoloji/anthropicin-yapay-zeka-ajanlari-sanilandan-daha-fazla-yalana-ve-hileye-basvurdu/4167982": 1798006235.2471397,
 "https://www.aa.com.tr/tr/bilim-teknoloji/arastirmaya-gore-bilimsel-yayinlarda-yapay-zeka-kaynakli-hayali-atiflar-hizla-artiyor/4169811": 1798109435.5963538,
 "https://www.aa.com.tr/tr/bilim-teknoloji/aselsanin-yarim-asirlik-birikimi-uzayda-gokbagina-donusuyor/4168247": 1798023035.2562752,
 "https://www.aa.com.tr/tr/bilim-teknoloji/avustralya-siber-saldirilarda-cin-menseli-yapay-zeka-destekli-yazilimin-kullanildigini-degerlendiriyor/4168099": 1798013433.4054615,
@@ -1850,6 +1852,7 @@
 "https://www.aa.com.tr/tr/dunya/guterres-isgal-altindaki-filistin-topraklari-buyuk-acilara-sahne-olmaya-devam-ediyor/4168934": 1798040434.751854,
 "https://www.aa.com.tr/tr/dunya/hamas-ateskes-anlasmasina-ve-israildeki-hukumet-degisikligine-ragmen-gazzedeki-soykirim-durmadi/4169020": 1798046433.7136445,
 "https://www.aa.com.tr/tr/dunya/hamas-avrupanin-israille-iliskilerini-normallestirmesi-israilin-suclarini-odullendirmek-anlamina-gelir/4169126": 1798053651.6887627,
+"https://www.aa.com.tr/tr/dunya/hizbullah-askeri-komutani-muhammed-ali-serefin-israil-saldirisinda-hayatini-kaybettigini-duyurdu/4172147": 1798351837.7407873,
 "https://www.aa.com.tr/tr/dunya/hizbullahtan-lubnandaki-hukumet-karsiti-gosterilerine-noel-arasi/4169491": 1798099837.136683,
 "https://www.aa.com.tr/tr/dunya/hollandada-inanclilarin-orani-azalirken-kilise-ve-camiye-duzenli-gidenlerinki-artti/4169869": 1798111231.7148974,
 "https://www.aa.com.tr/tr/dunya/hollandada-metanin-akilli-gozlugunun-satisi-yasaklandi/4170014": 1798117259.029678,
@@ -2105,7 +2108,6 @@
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-noel-tatili-oncesi-pozitif-seyrediyor/4169323": 1798093232.2381406,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-tatil-havasinda/4170551": 1798179035.863318,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gelecek-hafta-abd-merkez-bankasinin-toplanti-tutanaklari-takip-edilecek/4171560": 1798273843.0547934,
-"https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-kritik-abd-verilerinde/4167980": 1798006235.2471397,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-ruzgar-enerjisi-sektorunde-2030a-kadar-682-bin-teknisyene-ihtiyac-olacak/4169513": 1798100434.001048,
 "https://www.aa.com.tr/tr/ekonomi/kuresel-veri-merkezi-sogutma-pazarinda-2033-buyume-ongorusu-37-62-milyar-dolar/4168141": 1798030859.6236987,
 "https://www.aa.com.tr/tr/ekonomi/kuru-yemis-alisverisinin-vazgecilmez-uclusu-cekirdek-leblebi-ve-fistik-oldu/4171578": 1798275032.4427614,
@@ -2413,7 +2415,6 @@
 "https://www.aa.com.tr/tr/spor/91-buyuk-ataturk-kosusu-27-aralikta-gerceklestirilecek/4169795": 1798108852.3626225,
 "https://www.aa.com.tr/tr/spor/a-milli-satranc-takiminda-antrenorluge-gm-ramesh-getirildi/4169151": 1798055433.1001782,
 "https://www.aa.com.tr/tr/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu/4169078": 1798055433.1001782,
-"https://www.aa.com.tr/tr/spor/ankara-keciorengucu-ziraat-turkiye-kupasinda-yarin-kocaelisporu-agirlayacak/4167981": 1798006235.2471397,
 "https://www.aa.com.tr/tr/spor/aston-villa-emiliano-buendianin-sozlesmesini-uzatti/4170941": 1798200058.436809,
 "https://www.aa.com.tr/tr/spor/bahcesehir-koleji-trabzonsporu-101-79-maglup-etti/4171291": 1798222161.3004675,
 "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-sezonun-ilk-yarisi-tamamlandi/4169616": 1798102857.9183655,
@@ -2848,7 +2849,6 @@
 "https://www.haksozhaber.net/halep-te-toplu-mezar-bulundu-insan-kalintilari-cikarildi-1252621h.htm": 1798309846.9663115,
 "https://www.haksozhaber.net/hamas-ateskes-anlasmasina-ve-israil-deki-hukumet-degisikligine-ragmen-gazze-deki-soykirim-durmadi-1252489h.htm": 1798053651.6887627,
 "https://www.haksozhaber.net/hamas-avrupa-nin-israil-le-iliskilerini-normallestirmesi-israil-in-suclarini-odullendirmek-anlamina-gelir-1252494h.htm": 1798062033.3275592,
-"https://www.haksozhaber.net/hayir-onlarin-kalpleri-bu-hususta-tam-bir-gaflet-icindedir-1252464h.htm": 1798006235.2471397,
 "https://www.haksozhaber.net/hizbullah-milletvekili-musavi-hukumet-karsiti-gosterilerin-artarak-surecegini-soyledi-1252498h.htm": 1798087831.6089854,
 "https://www.haksozhaber.net/husilerin-baskent-riyad-a-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi-1252614h.htm": 1798299635.302576,
 "https://www.haksozhaber.net/iffetin-olmadigi-yerde-hakikat-de-barinamaz-2-1252582h.htm": 1798207850.8130004,
@@ -2942,6 +2942,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-hit-yemeni-capital-sanaa": 1798283437.0345533,
 "https://www.middleeasteye.net/live-blog/live-blog-update/al-jazeera-condemns-pakistan-ban-serious-escalation": 1798249831.1785498,
 "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us": 1798267245.3738663,
+"https://www.middleeasteye.net/live-blog/live-blog-update/assassinations-wont-break-will-palestinians-hamas-condemns-top-fighters": 1798351837.7407873,
 "https://www.middleeasteye.net/live-blog/live-blog-update/british-doctor-suspended-over-not-enough-palestinian-baby-killing": 1798269644.6430414,
 "https://www.middleeasteye.net/live-blog/live-blog-update/burnham-and-eisenkot-commit-more-constructive-collaborative-uk-israel": 1798116634.4556167,
 "https://www.middleeasteye.net/live-blog/live-blog-update/conditions-gaza-are-hell-earth-says-former-world-food-programme-head": 1798061444.6047697,
@@ -3102,7 +3103,6 @@
 "https://www.milatgazetesi.com/2026-yilinin-kelimesini-halk-sececek-iste-tdknin-belirledigi-5-aday": 1798032648.0390012,
 "https://www.milatgazetesi.com/2027-yili-bilirkisilik-ucretleri-belli-oldu": 1798269644.6430414,
 "https://www.milatgazetesi.com/2027-yili-taniklik-ucret-tarifesi-ne-kadar-oldu": 1798008041.54962,
-"https://www.milatgazetesi.com/23-aralik-2026-dolar-kuru-ne-kadar-oldu": 1798006235.2471397,
 "https://www.milatgazetesi.com/24-aralik-2026-dolar-kuru-ne-kadar-oldu": 1798092635.1696699,
 "https://www.milatgazetesi.com/25-aralik-2026-dolar-kuru-ne-kadar-oldu": 1798179634.0275998,
 "https://www.milatgazetesi.com/30-yillik-bir-iyilik-hikayesi-mehir-vakfi-yuva-kurma-vesile-oluyor": 1798019435.118395,
@@ -3245,7 +3245,6 @@
 "https://www.milatgazetesi.com/ikinci-el-arac-satisinda-yeni-donem-6-bin-kilometre-sarti-kaldirildi": 1798180246.165277,
 "https://www.milatgazetesi.com/iletisim-baskanligi-turkiye-marka-izleme-sistemi-verilerini-paylasti": 1798020054.9559588,
 "https://www.milatgazetesi.com/imalat-sektorundeki-isverenlerin-faydalandigi-prim-indiriminin-suresi-uzatildi": 1798113033.6418743,
-"https://www.milatgazetesi.com/imamoglu-cikar-amacli-suc-orgutu-davasinda-milyonluk-kamu-zarari": 1798006235.2471397,
 "https://www.milatgazetesi.com/imamoglu-davasinin-mutalaasinda-orgutun-sisli-belediyesindeki-yapilanmasi-anlatildi": 1798118445.96803,
 "https://www.milatgazetesi.com/imamoglu-davasinin-mutalaasinda-rusvet-ve-irtikap-eylemlerinin-detaylari-anlatildi": 1798219850.5009315,
 "https://www.milatgazetesi.com/imamoglu-hakim-karsisinda-7-yil-hapsi-isteniyor": 1798201238.172979,
@@ -3831,7 +3830,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 31,
+"sayi": 33,
 "tarih": "2026-12-27"
 },
 "hatalar": {

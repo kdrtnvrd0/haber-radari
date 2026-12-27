@@ -1217,6 +1217,36 @@
 "sehit"
 ],
 1798372241.470545
+],
+[
+[
+"ailel",
+"bakan",
+"depre",
+"etkil",
+"van",
+"yumak",
+"ziyar"
+],
+1798372853.0587819
+],
+[
+[
+"2027",
+"almak",
+"araba",
+"asgar",
+"buluy",
+"cekic",
+"dikka",
+"hesap",
+"iste",
+"kac",
+"seney",
+"telef",
+"ucret"
+],
+1798372853.0587819
 ]
 ],
 "gorulen": {
@@ -1225,6 +1255,7 @@
 "https://dogruhaber.com.tr/11-kurulus-ve-9-kisinin-mal-varliklari-donduruldu": 1798234248.5215697,
 "https://dogruhaber.com.tr/2-petrol-tankeri-daha-alev-aldi": 1798231235.2032785,
 "https://dogruhaber.com.tr/2026-yilinin-kelimesini-halk-sececek-iste-tdknin-belirledigi-5-aday": 1798031433.311632,
+"https://dogruhaber.com.tr/2027-asgari-ucretiyle-telefon-araba-ve-ev-almak-kac-seneyi-buluyor-iste-dikkat-cekici-hesaplama": 1798372853.0587819,
 "https://dogruhaber.com.tr/2027-yili-taniklik-ucretleri-belli-oldu-yol-konaklama-ve-beslenme-giderleri-karsilanacak": 1798042832.394164,
 "https://dogruhaber.com.tr/2027-yilinda-uygulanacak-dogal-gaz-lisans-ve-sertifika-bedelleri-belli-oldu": 1798353047.5696783,
 "https://dogruhaber.com.tr/2027de-milyonlari-ilgilendiren-degisiklikler-asgari-ucretten-arac-satisina-elektrik-faturasindan-dogum-yardimina": 1798306247.0924342,
@@ -1383,6 +1414,7 @@
 "https://dogruhaber.com.tr/gazzeli-gaziden-islam-dunyasina-cagri-filistinin-size-ihtiyaci-var": 1798206633.966268,
 "https://dogruhaber.com.tr/gazzeye-ragmen-bu-kimin-bayrami-bu-neyin-hazirligi-1": 1798225253.9248927,
 "https://dogruhaber.com.tr/gazzeye-uluslararasi-guc-subat-ayinda-konuslandirilacak": 1798099254.461388,
+"https://dogruhaber.com.tr/genc-haksiad-yeni-donem-hedeflerini-acikladi": 1798372853.0587819,
 "https://dogruhaber.com.tr/genc-haksiadin-genclik-kampi-istanbulda-basladi": 1798267844.2750013,
 "https://dogruhaber.com.tr/gida-denetimlerinde-2-milyar-370-milyon-lira-ceza-uygulandi": 1798118445.96803,
 "https://dogruhaber.com.tr/gida-skandalinda-sahtekarlara-goz-yumulmuyor-ifsa-listesine-37-urun-daha-eklendi-skandala-alet-olan-ilceler-soyle": 1798366832.6881175,
@@ -3526,6 +3558,7 @@
 "https://www.trthaber.com/haber/gundem/bakan-kurum-vanda-41-bagimsiz-bolumun-yikildigini-tespit-ettik-967763.html": 1798107633.2589145,
 "https://www.trthaber.com/haber/gundem/bakan-kurumdan-gaziantep-kuzeysehirdeki-afet-konutlarina-iliskin-paylasim-967919.html": 1798223445.8605154,
 "https://www.trthaber.com/haber/gundem/bakan-memisoglu-turkiyenin-saglik-endustrilerindeki-gucunu-ileriye-tasiyoruz-967741.html": 1798099254.461388,
+"https://www.trthaber.com/haber/gundem/bakan-yumakli-vanda-depremden-etkilenen-aileleri-ziyaret-etti-968041.html": 1798372853.0587819,
 "https://www.trthaber.com/haber/gundem/bir-hayalden-ilk-ucusa-kaan-1-gokyuzunde-967846.html": 1798183236.8122063,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-anayasa-mahkemesi-baskani-inceyi-kabul-etti-967797.html": 1798131655.094083,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-967764.html": 1798109435.5963538,
@@ -3692,7 +3725,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 75,
+"sayi": 77,
 "tarih": "2026-12-27"
 },
 "hatalar": {

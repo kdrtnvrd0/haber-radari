@@ -1255,6 +1255,20 @@
 "seref"
 ],
 1798351837.7407873
+],
+[
+[
+"acikl",
+"bakan",
+"disis",
+"felak",
+"gelen",
+"ilisk",
+"meyda",
+"parag",
+"sel"
+],
+1798353637.4673624
 ]
 ],
 "gorulen": {
@@ -1386,6 +1400,7 @@
 "https://dogruhaber.com.tr/devrim-muhafizlarindan-abdnin-iraktaki-suikastlarina-sert-tepki": 1798011650.5234988,
 "https://dogruhaber.com.tr/dikkat-ceken-iddia-hedef-kuba-mi": 1798272635.4018664,
 "https://dogruhaber.com.tr/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak": 1798039235.9488642,
+"https://dogruhaber.com.tr/disisleri-bakanligindan-paraguay-icin-taziye-mesaji": 1798353637.4673624,
 "https://dogruhaber.com.tr/diyarbakir-osbde-silahli-kavga-olu-ve-yaralilar-var": 1798290636.4260578,
 "https://dogruhaber.com.tr/dolar-ve-euro-gune-yukselisle-basladi-1": 1798009833.514458,
 "https://dogruhaber.com.tr/dsoden-beklenen-covid-19-uyarisi-geldi": 1798062033.3275592,
@@ -1502,6 +1517,7 @@
 "https://dogruhaber.com.tr/izmire-ozel-kentsel-donusum-destegi": 1798264852.9142814,
 "https://dogruhaber.com.tr/japonya-yaklasik-83-milyar-dolarlik-savunma-butcesini-onayladi": 1798272053.429043,
 "https://dogruhaber.com.tr/japonyada-fuji-dagi-karari-mahsur-kalanlar-kurtarma-ucretini-odeyecek": 1798050645.4763699,
+"https://dogruhaber.com.tr/japonyada-yogun-kar-yagisi-yuzlerce-ucus-iptal-edildi": 1798353637.4673624,
 "https://dogruhaber.com.tr/japonyadan-abd-askerlerine-10-milyar-dolarlik-destek": 1798194052.015479,
 "https://dogruhaber.com.tr/kabus-geri-dondu-tehlike-buyuyor-yogun-bakimlar-yuzde-100-dolu": 1798024236.6551478,
 "https://dogruhaber.com.tr/kacis-yolu-kalmadi-cocuklarin-sosyal-medya-hesaplari-icin-geri-sayim-basladi": 1798011042.771169,
@@ -1930,6 +1946,7 @@
 "https://www.aa.com.tr/tr/dunya/italyada-meloni-hukumeti-2026yi-sinamalarla-gecirdi-gozler-2027-secimlerinde/4170736": 1798187444.2272387,
 "https://www.aa.com.tr/tr/dunya/japonya-guney-korenin-dogu-denizindeki-tartismali-adaciklarin-yakinindaki-tatbikatina-tepki-gosterdi/4169506": 1798101047.588521,
 "https://www.aa.com.tr/tr/dunya/japonyada-yaklasik-300-bin-kisinin-bilgilerinin-sizdirilmis-olabilecegi-belirtildi/4170732": 1798187444.2272387,
+"https://www.aa.com.tr/tr/dunya/japonyada-yogun-kar-yagisi-nedeniyle-200den-fazla-ucus-iptal-edildi/4172163": 1798353637.4673624,
 "https://www.aa.com.tr/tr/dunya/ketaib-hizbullah-tan-irak-basbakani-zeydi-ye-yonelik-tehdit-iceren-aciklama/4171735": 1798286469.9273033,
 "https://www.aa.com.tr/tr/dunya/kiev-belediye-baskani-klicko-rusyanin-baskente-fuzeli-saldiri-duzenledigini-belirtti/4171664": 1798282236.7411416,
 "https://www.aa.com.tr/tr/dunya/kirgizistan-da-cumhurbaskanligi-secimi-kampanya-sureci-basladi/4168108": 1798013433.4054615,
@@ -2246,6 +2263,7 @@
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-bazi-buyukelcilikler-icin-yeni-gorevleri-teblig-etti/4169012": 1798045832.6382203,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-eski-kktc-basbakani-ustel-ile-ankarada-bir-araya-geldi/4168591": 1798029047.4824483,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-suriyedeki-bombali-saldiriyi-en-guclu-sekilde-kinadi/4170938": 1798199435.171993,
+"https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-paraguayda-meydana-gelen-sel-felaketine-iliskin-aciklama/4172167": 1798353637.4673624,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-peruda-meydana-gelen-heyelanlara-iliskin-aciklama/4169174": 1798056845.5137043,
 "https://www.aa.com.tr/tr/gundem/dogu-anadoluda-sulak-alanlar-buzla-kaplandi/4168049": 1798011042.771169,
 "https://www.aa.com.tr/tr/gundem/edirne-ve-kirklarelinde-saganak-etkili-oluyor/4170559": 1798180834.8144178,
@@ -3823,7 +3841,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 33,
+"sayi": 34,
 "tarih": "2026-12-27"
 },
 "hatalar": {

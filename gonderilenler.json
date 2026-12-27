@@ -2,17 +2,6 @@
 "basliklar": [
 [
 [
-"dokto",
-"ilde",
-"ispar",
-"merke",
-"opera",
-"yakal"
-],
-1798301433.7564938
-],
-[
-[
 "cemil",
 "dan",
 "erdog",
@@ -1396,6 +1385,7 @@
 "https://dogruhaber.com.tr/iran-egemenligimize-yonelik-her-turlu-saldiriya-karsilik-verecegiz": 1798128057.0927596,
 "https://dogruhaber.com.tr/iran-ve-kuba-disisleri-bakanlari-gorustu": 1798362631.1933908,
 "https://dogruhaber.com.tr/irandan-abdye-yapay-zeka-tehdidi": 1798207850.8130004,
+"https://dogruhaber.com.tr/irandan-abdyi-cildirtacak-hamle-pezeskiyan-duyurdu": 1798387841.4081812,
 "https://dogruhaber.com.tr/irandan-iraktaki-gelismelere-iliskin-itidal-cagrisi": 1798315843.5785768,
 "https://dogruhaber.com.tr/irandan-nukleer-faaliyet-hamlesi": 1798385445.354416,
 "https://dogruhaber.com.tr/irandan-siyonist-rejimin-beyruta-yonelik-saldirisina-kinama": 1798375838.6646886,
@@ -1790,7 +1780,6 @@
 "https://www.aa.com.tr/tr/dunya/israil-guvenlik-kabinesi-basbakan-eisenkot-liderliginde-toplandi/4170426": 1798142453.2641633,
 "https://www.aa.com.tr/tr/dunya/israil-iki-haftada-bati-seriada-yaklasik-900-gozalti-ve-saha-sorgusu-gerceklestirdi/4168974": 1798042832.394164,
 "https://www.aa.com.tr/tr/dunya/israil-isgal-altindaki-bati-seriada-31-donumden-fazla-araziye-el-koyma-karari-aldi/4171577": 1798274434.722346,
-"https://www.aa.com.tr/tr/dunya/israil-maliye-bakani-bati-seriadaki-yasa-disi-yerlesimlerin-guvenligi-icin-30-milyon-dolar-odenegi-onayladi/4168959": 1798042234.737374,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-hava-saldirilarini-surdurdu/4170795": 1798191043.9716797,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-bati-seriada-filistinli-ailenin-evini-yikarak-15-kisiyi-evsiz-birakti/4169771": 1798107633.2589145,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-gazzeye-duzenledigi-hava-saldirilarinda-esir-askerini-oldurdugunu-itiraf-etti/4170791": 1798191043.9716797,
@@ -2081,7 +2070,6 @@
 "https://www.aa.com.tr/tr/gundem/bakan-kurum-tokinin-tuzlada-insa-ettigi-sosyal-konutlari-paylasti/4172508": 1798380051.3332615,
 "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-kizilcahamamda-65-milyon-metrekarelik-alan-turkiye-saglik-vadisi-endustri-bolgesi-ilan-edildi/4170162": 1798125044.2401009,
 "https://www.aa.com.tr/tr/gundem/bakan-tekin-son-3-yilda-izmirde-yapilan-155-okulun-acilisini-yapiyoruz/4171764": 1798288246.4958544,
-"https://www.aa.com.tr/tr/gundem/bakan-uraloglu-kalkinma-yolu-projesinde-calismalara-gelecek-yilin-ilk-aylarinda-baslamayi-hedefliyoruz/4168898": 1798042234.737374,
 "https://www.aa.com.tr/tr/gundem/bartinda-maden-ocagindaki-gocukte-yaralanan-1-kisi-daha-hayatini-kaybetti/4171511": 1798270832.3981218,
 "https://www.aa.com.tr/tr/gundem/baskentte-sanal-tetik-operasyonlarinda-11-supheli-gozaltina-alindi/4171467": 1798262433.1851952,
 "https://www.aa.com.tr/tr/gundem/bazi-atama-ve-gorevden-alma-kararlari-resmi-gazetede/4169307": 1798090834.1949246,
@@ -2352,7 +2340,6 @@
 "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports": 1798056632.4761086,
 "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official": 1798063832.204901,
 "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know": 1798063254.7310038,
-"https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry": 1798042234.737374,
 "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue": 1798070923.5188816,
 "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats": 1798056054.3837926,
 "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays": 1798063254.7310038,
@@ -2712,7 +2699,6 @@
 "https://www.haksozhaber.net/israil-in-artan-silah-ihracati-dunyanin-soykirima-ortak-oldugunu-ortaya-koyuyor-1252598h.htm": 1798269644.6430414,
 "https://www.haksozhaber.net/israilli-eski-bakan-ve-milletvekilleri-asiri-sagcilarin-israil-vatandasi-filistinlilere-saldirilarini-kinadi-1252601h.htm": 1798278032.608942,
 "https://www.haksozhaber.net/kadin-istihdami-ile-aile-politikalari-arasindaki-celiski-1252641h.htm": 1798374033.0429518,
-"https://www.haksozhaber.net/kadirov-un-iskenceci-komutani-calayev-in-istanbul-da-ne-isi-var-1252484h.htm": 1798042234.737374,
 "https://www.haksozhaber.net/karsi-devrim-arap-dunyasina-istikrar-degil-yikim-getirdi-1252524h.htm": 1798113033.6418743,
 "https://www.haksozhaber.net/kisin-karanliginda-cocukluk-anlari-olusturmak-1252565h.htm": 1798183236.8122063,
 "https://www.haksozhaber.net/kvkk-ya-yapilan-basvurularin-yuzde-95-i-sonuclandirildi-1252600h.htm": 1798278032.608942,
@@ -2781,6 +2767,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza-0": 1798110055.6166348,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations": 1798238435.390699,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-praises-trumps-unwavering-support-israel-us-partnership": 1798048856.969462,
+"https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports": 1798387841.4081812,
 "https://www.middleeasteye.net/live-blog/live-blog-update/former-israeli-lawmakers-say-anti-arab-pogroms-not-protected-freedom": 1798244438.3515015,
 "https://www.middleeasteye.net/live-blog/live-blog-update/four-drones-intercepted-and-destroyed-over-riyadh-saudi-led-coalition": 1798058449.049228,
 "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-newborns-imminent-risk-after-generators-fail-sole-pediatric": 1798122037.0875597,
@@ -3122,7 +3109,6 @@
 "https://www.milatgazetesi.com/mitten-siber-suclarin-finansal-altyapisina-operasyon": 1798322818.247165,
 "https://www.milatgazetesi.com/mkeden-15-milyar-dolarlik-hamle-muhimmatta-disa-bagimlilik-bitiyor": 1798277445.569176,
 "https://www.milatgazetesi.com/msbden-s-400-aciklamasi-sureci-baslattik": 1798103431.9171627,
-"https://www.milatgazetesi.com/muradiyede7-konteyner-kent-kurulacak": 1798042234.737374,
 "https://www.milatgazetesi.com/muzelere-bu-yil-11-bin-300-eser-daha-kazandirildi": 1798366832.6881175,
 "https://www.milatgazetesi.com/netanyahudan-erdogan-itirafi": 1798144831.8712046,
 "https://www.milatgazetesi.com/noel-yasagindan-sonra-bir-darbe-de-israile": 1798306832.2493718,
@@ -3598,7 +3584,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 107,
+"sayi": 108,
 "tarih": "2026-12-27"
 },
 "hatalar": {

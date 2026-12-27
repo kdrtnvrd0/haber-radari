@@ -1236,6 +1236,22 @@
 "vakfi"
 ],
 1798378836.606258
+],
+[
+[
+"arap",
+"biri",
+"cidde",
+"deki",
+"elekt",
+"husil",
+"koali",
+"saldi",
+"santr",
+"trans",
+"ugrad"
+],
+1798379434.2736025
 ]
 ],
 "gorulen": {
@@ -1738,6 +1754,7 @@
 "https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934": 1798299049.8254418,
 "https://www.aa.com.tr/tr/dunya/anket-abdde-secmenlerin-yuzde-40i-yapay-zeka-kullanmadigini-belirten-baskan-adayini-tercih-ediyor/4170085": 1798120232.779083,
 "https://www.aa.com.tr/tr/dunya/arap-birligi-ve-iitden-israili-savunan-arjantin-devlet-baskani-mileiye-sozlerini-geri-alma-cagrisi/4171855": 1798294222.464026,
+"https://www.aa.com.tr/tr/dunya/arap-koalisyonu-ciddedeki-elektrik-santralindeki-transformatorlerden-biri-husilerin-saldirisina-ugradi/4172511": 1798379434.2736025,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistana-4-iha-ile-duzenledigi-saldirilarin-engellendigini-acikladi/4169184": 1798057849.567695,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistanin-riyad-bolgesine-duzenledigi-iha-saldirisi-engellendi/4170659": 1798186239.0700288,
 "https://www.aa.com.tr/tr/dunya/avrupali-liderlerden-ukraynada-8-ocaka-kadar-kesintisiz-ateskes-cagrisi/4169590": 1798103431.9171627,
@@ -3066,6 +3083,7 @@
 "https://www.milatgazetesi.com/diyarbakirda-iscilerin-kaldigi-konteynerde-yangin": 1798311666.6093419,
 "https://www.milatgazetesi.com/dogum-yardimi-odemeleri-hesaplara-yatirildi-8": 1798095657.8554194,
 "https://www.milatgazetesi.com/dr-siyami-ersek-gogus-kalp-ve-damar-cerrahisi-e-a-h": 1798232455.5031135,
+"https://www.milatgazetesi.com/duran-mehmet-akif-ersoy-tarihimize-silinmez-bir-muhur-vurmustur": 1798379434.2736025,
 "https://www.milatgazetesi.com/durandan-abd-mesaji-s-400-f-35-ve-caatsada-kritik-asama": 1798205422.962175,
 "https://www.milatgazetesi.com/edirnede-isci-servisi-devrildi-14-yarali": 1798045832.6382203,
 "https://www.milatgazetesi.com/eisenkottan-suriye-aciklamasi": 1798311033.4766476,
@@ -3662,7 +3680,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 89,
+"sayi": 90,
 "tarih": "2026-12-27"
 },
 "hatalar": {

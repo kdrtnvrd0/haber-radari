@@ -1067,6 +1067,32 @@
 "yasa"
 ],
 1798396267.3576925
+],
+[
+[
+"avust",
+"cevri",
+"daki",
+"elect",
+"ici",
+"magaz",
+"saldi",
+"siber"
+],
+1798398052.955196
+],
+[
+[
+"cikti",
+"evde",
+"fatih",
+"klima",
+"patla",
+"sonuc",
+"unite",
+"yangi"
+],
+1798398052.955196
 ]
 ],
 "gorulen": {
@@ -1600,6 +1626,7 @@
 "https://www.aa.com.tr/tr/dunya/eisenkot-trump-ile-yaptigi-gorusmenin-detaylari-hakkinda-netanyahuyu-bilgilendirdi-/4170902": 1798196472.8425148,
 "https://www.aa.com.tr/tr/dunya/eisenkot-trump-ile-yaptigi-gorusmenin-detaylari-hakkinda-netanyahuyu-bilgilendirecek/4170269": 1798132728.0616434,
 "https://www.aa.com.tr/tr/dunya/eisenkot-trumpla-suriye-den-cekilmeyi-ele-almadiklarini-savunarak-isgalin-surecegi-mesajini-verdi/4172010": 1798306832.2493718,
+"https://www.aa.com.tr/tr/dunya/electroluxun-avustralyadaki-cevrim-ici-magazalarina-siber-saldiri/4172683": 1798398052.955196,
 "https://www.aa.com.tr/tr/dunya/endonezyada-5-5-buyuklugunde-deprem/4171461": 1798244438.3515015,
 "https://www.aa.com.tr/tr/dunya/fetih-merkez-komitesi-genel-sekreteri-eisenkotun-netanyahu-politikalariyla-sinav-verdigini-soyledi-/4170788": 1798190435.9724176,
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-filistinlilere-saldirdi/4171323": 1798224052.7312858,
@@ -2011,6 +2038,7 @@
 "https://www.aa.com.tr/tr/gundem/ipard-projelerinde-ortopedik-engelli-yatirimcilara-pozitif-ayrimcilik-donemi/4172295": 1798362078.5229528,
 "https://www.aa.com.tr/tr/gundem/iran-ordusu-hurmuz-bogazinda-deniz-mayinlarina-carpan-4-petrol-tankeri-alev-aldi-/4169310": 1798091437.1534634,
 "https://www.aa.com.tr/tr/gundem/isim-benzerligi-nedeniyle-bulgaristanda-3-ay-tutuklu-kalan-gurbetci-turkiyeye-getirildi/4170438": 1798144245.6086993,
+"https://www.aa.com.tr/tr/gundem/ispartanin-sutculer-ilcesinde-iki-koyde-egitime-ara-verildi/4172679": 1798398052.955196,
 "https://www.aa.com.tr/tr/gundem/istanbul-bogazinda-gemi-trafigi-cift-yonlu-askiya-alindi/4171007": 1798203658.5333903,
 "https://www.aa.com.tr/tr/gundem/istanbul-bolge-adliye-mahkemesi-2026da-354-bin-447-dosyayi-karara-bagladi/4171526": 1798272635.4018664,
 "https://www.aa.com.tr/tr/gundem/istanbul-emniyet-muduru-yildiz-yilbasi-oncesi-guvenlik-uygulamalarini-denetledi/4171310": 1798228853.2593331,
@@ -2888,6 +2916,7 @@
 "https://www.milatgazetesi.com/eyyubiler-ve-melik-efdal-sempozyumu-icin-akademik-istisare": 1798140033.8683414,
 "https://www.milatgazetesi.com/eyyup-azlaldan-yeni-deneme-kitabi-hur-fikrin-kalesinde": 1798322457.7202978,
 "https://www.milatgazetesi.com/fatih-sultan-mehmedin-defterindeki-yunanistanda-turk-koyu": 1798390234.7854567,
+"https://www.milatgazetesi.com/fatihte-klima-unitesi-patladi": 1798398052.955196,
 "https://www.milatgazetesi.com/feto-elebasinin-yegeninden-kan-donduran-itiraflar-cocuklari-zincirleyip-kirbaclardi": 1798202436.647138,
 "https://www.milatgazetesi.com/finlandiya-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi": 1798211971.0907402,
 "https://www.milatgazetesi.com/foto-galeri/efes-2026-tatbikatindan-nefes-kesen-goruntuler": 1798195832.2572722,
@@ -3398,6 +3427,7 @@
 "https://www.trthaber.com/haber/turkiye/corumda-otomobil-tirin-altina-girdi-967694.html": 1798082447.5532131,
 "https://www.trthaber.com/haber/turkiye/depremde-hasar-goren-sanliurfa-ulu-camii-yeniden-ibadete-hazirlaniyor-967965.html": 1798275032.4427614,
 "https://www.trthaber.com/haber/turkiye/diyarbakirda-iscilerin-kaldigi-konteynerde-yangin-cikti-967991.html": 1798304912.4389946,
+"https://www.trthaber.com/haber/turkiye/fatihte-klima-unitesinin-patlamasi-sonucu-evde-yangin-cikti-968055.html": 1798398052.955196,
 "https://www.trthaber.com/haber/turkiye/hafta-sonu-yagisli-gececek-iste-bolge-bolge-hava-durumu-967707.html": 1798086036.1534574,
 "https://www.trthaber.com/haber/turkiye/hastanenin-canli-rehberi-20-yillik-tecrube-3-bin-kisilik-dev-hafiza-967886.html": 1798201238.172979,
 "https://www.trthaber.com/haber/turkiye/hatayda-sobadan-sizan-gaz-can-aldi-967682.html": 1798053651.6887627,
@@ -3453,7 +3483,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 119,
+"sayi": 121,
 "tarih": "2026-12-27"
 },
 "hatalar": {

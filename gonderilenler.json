@@ -2,27 +2,6 @@
 "basliklar": [
 [
 [
-"bati",
-"edili",
-"ilhak",
-"seria"
-],
-1798321239.4534204
-],
-[
-[
-"arabi",
-"den",
-"saldi",
-"suudi",
-"tepki",
-"turki",
-"yonel"
-],
-1798321833.3738441
-],
-[
-[
 "binad",
 "istan",
 "patla"
@@ -1186,6 +1165,43 @@
 "yaral"
 ],
 1798407635.4383693
+],
+[
+[
+"belir",
+"bogaz",
+"deniz",
+"hurmu",
+"ingil",
+"muhim",
+"nda",
+"opera",
+"tanke",
+"ticar",
+"vurul"
+],
+1798408248.1649804
+],
+[
+[
+"alarm",
+"birbi",
+"caldi",
+"girdi",
+"israi",
+"savas",
+"siyon",
+"soyki"
+],
+1798408248.1649804
+],
+[
+[
+"katle",
+"sivil",
+"yemen"
+],
+1798408248.1649804
 ]
 ],
 "gorulen": {
@@ -1496,7 +1512,6 @@
 "https://dogruhaber.com.tr/resmi-gazetede-yayimlandi-ikinci-el-oto-satisinda-yeni-donem": 1798172432.0750241,
 "https://dogruhaber.com.tr/robotlara-ilk-kez-ortak-bir-kimlik-sistemi-geliyor-peki-ne-zaman-devreye-alinacak": 1798306247.0924342,
 "https://dogruhaber.com.tr/rum-kilisesi-baspiskoposu-yeoryiostan-turkiye-urunlerine-boykot-cagrisi": 1798185035.1195219,
-"https://dogruhaber.com.tr/rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi-1": 1798062636.278852,
 "https://dogruhaber.com.tr/rusya-ile-ukrayna-arasindaki-ateskes-sona-erdi": 1798260035.5958602,
 "https://dogruhaber.com.tr/rusya-ukrayna-gecici-ateskesi-346-kez-ihlal-etti": 1798116032.599319,
 "https://dogruhaber.com.tr/rusya-ukraynadaki-ateskesin-uzatilmasina-yonelik-gorusme-yok": 1798109435.5963538,
@@ -1742,6 +1757,7 @@
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-yemendeki-salif-limanina-hava-saldirilari-duzenledi/4171662": 1798282236.7411416,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-dogusunda-saudi-aramcoya-ait-shedgum-gaz-tesisini-hedef-aldik/4169746": 1798108246.0421107,
 "https://www.aa.com.tr/tr/dunya/husilerin-baskent-riyada-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi/4171886": 1798296633.8699858,
+"https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticareti-operasyonlari-hurmuz-bogazinda-bir-tanker-belirsiz-muhimmatla-vuruldu/4172750": 1798408248.1649804,
 "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticareti-operasyonlari-umman-kiyilarinda-bir-tankerin-vuruldugunu-duyurdu/4169541": 1798102234.8315496,
 "https://www.aa.com.tr/tr/dunya/ingilterede-kovid-19-vakalari-gecen-yilin-iki-katindan-fazla/4170942": 1798202436.647138,
 "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-sinirlarin-korunmasi-yalnizca-federal-hukumetin-yetki-ve-sorumlulugunda/4169471": 1798099837.136683,
@@ -1856,6 +1872,7 @@
 "https://www.aa.com.tr/tr/dunya/samda-bir-aracta-meydana-gelen-patlama-sonucu-3-kisi-hayatini-kaybetti/4170201": 1798134031.423386,
 "https://www.aa.com.tr/tr/dunya/saraybosnadaki-restoran-yangininda-2si-turk-vatandasi-3-kisi-hayatini-kaybetti/4170926": 1798198835.6048002,
 "https://www.aa.com.tr/tr/dunya/singapurda-saglik-kurulusunun-sistemine-siber-saldirida-1-1-milyon-kisinin-verileri-ele-gecirildi/4170060": 1798118445.96803,
+"https://www.aa.com.tr/tr/dunya/sirbistanda-eski-cumhurbaskani-vucic-partisi-snsnin-yakin-zamanda-gosteriler-duzenleyecegini-belirtti/4172792": 1798408248.1649804,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-halk-erken-cumhurbaskani-secimi-icin-yarin-sandik-basina-gidecek/4171655": 1798281652.7186086,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-meydanlardan-meclise-uzanan-ogrenci-hareketinin-yeni-hedefi-cumhurbaskanligi/4170719": 1798187444.2272387,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-ogrenci-listesinin-adayi-saicic-cumhurbaskani-seciminde-zaferini-ilan-etti/4172771": 1798404632.6252975,
@@ -2686,6 +2703,7 @@
 "https://www.haksozhaber.net/islahatci-bir-kur-an-sairi-olarak-mehmet-akif-ersoy-1252636h.htm": 1798364434.4585936,
 "https://www.haksozhaber.net/ispanya-israil-in-katilimi-nedeniyle-2027-eurovision-sarki-yarismasi-na-katilmayacak-1252505h.htm": 1798090048.5634007,
 "https://www.haksozhaber.net/israil-baglantili-dinleme-skandalinda-micotakis-in-yegenine-gozalti-karari-1252501h.htm": 1798089033.8736203,
+"https://www.haksozhaber.net/israil-basini-abd-lubnan-daki-suikast-icin-tel-aviv-yonetimine-yesil-isik-yakti-1252655h.htm": 1798408248.1649804,
 "https://www.haksozhaber.net/israil-canli-kalkan-masaliyla-kendi-sucunu-hamas-a-nasil-yukluyor-1252513h.htm": 1798104223.098619,
 "https://www.haksozhaber.net/israil-e-askeri-yardimi-kesme-vaadinin-ardindaki-hesap-1252635h.htm": 1798368633.611686,
 "https://www.haksozhaber.net/israil-in-artan-silah-ihracati-dunyanin-soykirima-ortak-oldugunu-ortaya-koyuyor-1252598h.htm": 1798269644.6430414,
@@ -2717,6 +2735,7 @@
 "https://www.haksozhaber.net/siyonist-israil-bati-seria-da-44-donum-araziye-el-koyma-karari-aldi-1252634h.htm": 1798360852.001577,
 "https://www.haksozhaber.net/siyonist-israil-in-han-yunus-a-saldirisinda-evli-bir-cift-sehit-oldu-1252527h.htm": 1798117259.029678,
 "https://www.haksozhaber.net/soykirimci-israil-de-gosterilerde-katil-netanyahu-destekcisi-14-kisi-gozaltina-alindi-1252504h.htm": 1798090048.5634007,
+"https://www.haksozhaber.net/soykirimci-israil-de-siyonistler-birbirine-girdi-ic-savas-alarmi-caldilar-1252654h.htm": 1798408248.1649804,
 "https://www.haksozhaber.net/soykirimci-israil-ordusunun-verileri-gazze-ye-yardimlarin-engellendigini-gosterdi-1252563h.htm": 1798182052.300416,
 "https://www.haksozhaber.net/soykirimci-israil-uc-gazzeliyi-daha-katletti-1252534h.htm": 1798130434.3024955,
 "https://www.haksozhaber.net/soykirimci-netanyahu-cetesi-araplara-olum-sloganlariyla-alanlara-indi-1252558h.htm": 1798151445.8562365,
@@ -2798,6 +2817,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza": 1798271436.4809945,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-ten-palestinians-gaza-dawn": 1798306247.0924342,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-three-palestinians-gaza-wound-11": 1798120232.779083,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-killed-4397-killed-lebanon-last-march-report-says": 1798408248.1649804,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-bombardment-gaza-targeted-area-near-church-christian-worshippers": 1798217431.1027467,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-minister-seeks-probe-netanyahus-last-minute-iran-attack": 1798261833.233658,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-attack-wounds-six-palestinians-gaza-city": 1798126257.8715818,
@@ -3164,6 +3184,7 @@
 "https://www.milatgazetesi.com/yasa-disi-cinsiyet-degistirme-operasyonunda-sok-ifade": 1798396267.3576925,
 "https://www.milatgazetesi.com/yemen-ordusu-taizdeki-catismalarda-325-husi-olduruldu": 1798217431.1027467,
 "https://www.milatgazetesi.com/yemende-3-kisi-daha-katledildi": 1798315253.9362206,
+"https://www.milatgazetesi.com/yemende-5-sivil-daha-katledildi": 1798408248.1649804,
 "https://www.milatgazetesi.com/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi": 1798282236.7411416,
 "https://www.milatgazetesi.com/yunan-basininda-gundem-kaan-turkler-dengeleri-degistiriyor": 1798218634.4303787,
 "https://www.milatgazetesi.com/yunanistanda-bankalara-siber-saldiri": 1798125634.4849517,
@@ -3553,7 +3574,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 3,
+"sayi": 7,
 "tarih": "2026-12-28"
 },
 "hatalar": {

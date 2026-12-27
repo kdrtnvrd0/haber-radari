@@ -2,28 +2,6 @@
 "basliklar": [
 [
 [
-"ailel",
-"baska",
-"filis",
-"genel",
-"hasta",
-"misir",
-"parti",
-"yalci",
-"yardi",
-"ziyar"
-],
-1798315253.9362206
-],
-[
-[
-"katle",
-"yemen"
-],
-1798315253.9362206
-],
-[
-[
 "bebek",
 "bulga",
 "cumhu",
@@ -1252,6 +1230,7 @@
 "https://dogruhaber.com.tr/bu-nobet-zulme-karsi-bir-vicdan-durusudur": 1798393236.4312863,
 "https://dogruhaber.com.tr/bu-yil-795-arkeolojik-kazi-ve-arastirma-yapildi": 1798360246.822453,
 "https://dogruhaber.com.tr/bu-yil-yuzlerce-arkeolojik-kazi-ve-arastirma-yapildi": 1798360852.001577,
+"https://dogruhaber.com.tr/bulasik-makinesinde-yer-alan-uc-bolmenin-gorevi-nedir": 1798401915.7116494,
 "https://dogruhaber.com.tr/bursanin-manevi-simgelerinden-uftade-turbesinde-tepki-ceken-yikim": 1798126849.360629,
 "https://dogruhaber.com.tr/cadda-saldiri-56-asker-oldu-145-asker-yaralandi-disislerinden-taziye-mesaji": 1798304455.3953068,
 "https://dogruhaber.com.tr/cekmekoyde-cuma-mescidi-bulunmayan-okul-kalmadi": 1798133448.611709,
@@ -1359,7 +1338,6 @@
 "https://dogruhaber.com.tr/ilk-arabasini-alacaklari-ilgilendiriyor-uygun-fiyatli-togg-ne-zaman-uretiliyor-kimler-yararlanabilecek": 1798401653.0436337,
 "https://dogruhaber.com.tr/imar-yonetmeligi-degisti-cam-balkon-pencere-ve-ic-mekan-tadilatlarinda-ruhsat-sartlari-yeniden-belirlendi": 1798085435.2270586,
 "https://dogruhaber.com.tr/irak-basbakani-ordunun-ulke-genelinde-konuslandirilacagini-acikladi": 1798208450.674752,
-"https://dogruhaber.com.tr/irak-basbakani-topraklarimizin-kullanilmasina-izin-vermeyecegiz": 1798056054.3837926,
 "https://dogruhaber.com.tr/irak-basbakani-zeydiden-onemli-mesaj-izin-vermeyecegiz": 1798086524.910304,
 "https://dogruhaber.com.tr/irak-basbakanindan-suikast-aciklamasi-beni-oldurmeyi-dusunuyorlar": 1798194175.6229725,
 "https://dogruhaber.com.tr/iran-disisleri-bakani-arakciden-ateskese-iliskin-aciklama": 1798273238.0927556,
@@ -1698,7 +1676,6 @@
 "https://www.aa.com.tr/tr/dunya/endonezyada-5-5-buyuklugunde-deprem/4171461": 1798244438.3515015,
 "https://www.aa.com.tr/tr/dunya/fetih-merkez-komitesi-genel-sekreteri-eisenkotun-netanyahu-politikalariyla-sinav-verdigini-soyledi-/4170788": 1798190435.9724176,
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-filistinlilere-saldirdi/4171323": 1798224052.7312858,
-"https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-el-halilde-ciftcilere-ve-evlere-saldirdi-/4169161": 1798056054.3837926,
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-nablusta-5-araci-atese-verdi/4170741": 1798188036.6156168,
 "https://www.aa.com.tr/tr/dunya/filistinden-israili-savunan-arjantin-devlet-baskani-mileiye-tepki/4171316": 1798223445.8605154,
 "https://www.aa.com.tr/tr/dunya/filistinli-uzmanlara-gore-netanyahu-gorevden-ayrilsa-da-abd-korumasi-surebilir/4170712": 1798188036.6156168,
@@ -2039,7 +2016,6 @@
 "https://www.aa.com.tr/tr/gundem/bakan-fidan-ukrayna-dis-istihbarat-servisi-baskani-umerov-ile-ankarada-bir-araya-geldi/4170166": 1798123833.8872657,
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-hedefimiz-cocuklarin-dijital-dunyadan-guvenle-yararlanmalarini-saglamak/4172645": 1798393236.4312863,
 "https://www.aa.com.tr/tr/gundem/bakan-guler-kuvvet-komutanliklarimizin-ulastigi-ustun-seviye-musterek-harekat-kabiliyetimize-de-basariyla-yansimakta/4170185": 1798125044.2401009,
-"https://www.aa.com.tr/tr/gundem/bakan-gurlek-yargida-birlik-dernegini-ziyaret-etti/4169149": 1798056054.3837926,
 "https://www.aa.com.tr/tr/gundem/bakan-kurum-izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylarini-paylasti/4171779": 1798288833.2522933,
 "https://www.aa.com.tr/tr/gundem/bakan-kurum-tokinin-tuzlada-insa-ettigi-sosyal-konutlari-paylasti/4172508": 1798380051.3332615,
 "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-kizilcahamamda-65-milyon-metrekarelik-alan-turkiye-saglik-vadisi-endustri-bolgesi-ilan-edildi/4170162": 1798125044.2401009,
@@ -2236,7 +2212,6 @@
 "https://www.aa.com.tr/tr/spor/fenerbahceli-futbolcu-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi/4170066": 1798119068.41631,
 "https://www.aa.com.tr/tr/spor/fenerbahcenin-en-istikrarli-ismi-milan-skriniar/4171533": 1798272635.4018664,
 "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoring-halkbank-kadinlar-turkiye-kupasinda-adini-finale-yazdirdi/4171200": 1798216246.1170893,
-"https://www.aa.com.tr/tr/spor/galatasaray-mussporu-farkli-yendi/4169158": 1798056054.3837926,
 "https://www.aa.com.tr/tr/spor/galatasaray-ziraat-turkiye-kupasinda-son-16-turuna-kaldi/4169158": 1798056632.4761086,
 "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-ve-sallai/4172291": 1798361435.258694,
 "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunun-en-golcusu-osimhen/4171527": 1798272635.4018664,
@@ -2311,10 +2286,8 @@
 "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official": 1798063832.204901,
 "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know": 1798063254.7310038,
 "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue": 1798070923.5188816,
-"https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats": 1798056054.3837926,
 "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays": 1798063254.7310038,
 "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire": 1798059674.0141664,
-"https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing": 1798056054.3837926,
 "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment": 1798139435.306264,
 "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan": 1798098634.869824,
 "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split": 1798080637.0352087,
@@ -2449,7 +2422,6 @@
 "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027": 1798270832.3981218,
 "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide": 1798356646.2648263,
 "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics": 1798356646.2648263,
-"https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup": 1798056054.3837926,
 "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win": 1798114233.323106,
 "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0": 1798136432.672924,
 "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status": 1798113671.4279258,
@@ -2477,8 +2449,8 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning": 1798059674.0141664,
 "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine": 1798144831.8712046,
 "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips": 1798312539.5283732,
+"https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control": 1798401915.7116494,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226": 1798068645.3123085,
-"https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226": 1798056054.3837926,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire": 1798060481.9095747,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice": 1798063832.204901,
 "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us": 1798057849.567695,
@@ -2829,7 +2801,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/three-indian-crew-members-injured-two-missing-tanker-attack-oman": 1798120857.0446966,
 "https://www.middleeasteye.net/live-blog/live-blog-update/three-killed-after-vehicle-explodes-syrian-capital-damascus": 1798131655.094083,
 "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says": 1798218054.2559009,
-"https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-eisenkot-netanyahu-iran": 1798056054.3837926,
 "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report": 1798339835.962732,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-catch-fire-after-hitting-naval-mines-iran-says": 1798356646.2648263,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-mines-east-hormuz-iranian-navy-says": 1798237850.4043396,
@@ -3007,7 +2978,6 @@
 "https://www.milatgazetesi.com/hafta-sonu-hava-nasil-olacak-53": 1798089632.457675,
 "https://www.milatgazetesi.com/hamasta-avrupaya-israil-tepkisi": 1798061444.6047697,
 "https://www.milatgazetesi.com/hastanenin-canli-rehberi-20-yillik-tecrube-3-bin-kisilik-dev-hafiza": 1798203658.5333903,
-"https://www.milatgazetesi.com/hatayda-soba-faciasi-1-kisi-oldu": 1798056054.3837926,
 "https://www.milatgazetesi.com/hes-kanalina-dusen-traktor-surucusunu-arama-calismasi-baslatildi": 1798089632.457675,
 "https://www.milatgazetesi.com/hijyen-kurallarina-aykiri-tasinan-1-ton-sakatat-imha-edildi": 1798098037.806075,
 "https://www.milatgazetesi.com/hizbullahtan-misilleme-saldiri-abd-ussu-vuruldu": 1798231235.2032785,
@@ -3545,7 +3515,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 132,
+"sayi": 133,
 "tarih": "2026-12-27"
 },
 "hatalar": {

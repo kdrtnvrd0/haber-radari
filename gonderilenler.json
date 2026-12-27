@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"banka",
-"edile",
-"gelec",
-"hafta",
-"kures",
-"merke",
-"piyas",
-"takip",
-"topla",
-"tutan"
-],
-1798273843.0547934
-],
-[
-[
 "aldi",
 "altin",
 "arazi",
@@ -1261,6 +1245,60 @@
 "yapti"
 ],
 1798359634.0604565
+],
+[
+[
+"binay",
+"bomba",
+"bulun",
+"dogus",
+"israi",
+"lubna",
+"ordus",
+"saldi",
+"tehdi"
+],
+1798360246.822453
+],
+[
+[
+"arz",
+"belir",
+"emtia",
+"endis",
+"faiz",
+"gelis",
+"hafta",
+"jeopo",
+"kures",
+"piyas",
+"riskl"
+],
+1798360246.822453
+],
+[
+[
+"ardin",
+"gazze",
+"hamas",
+"komut",
+"sehit",
+"surgu",
+"uyeyv",
+"zinda"
+],
+1798360246.822453
+],
+[
+[
+"acikl",
+"ilisk",
+"patla",
+"pendi",
+"teki",
+"valil"
+],
+1798360246.822453
 ]
 ],
 "gorulen": {
@@ -1362,6 +1400,7 @@
 "https://dogruhaber.com.tr/bosna-hersekte-restoran-yangini-cok-sayida-olu-ve-yarali-var": 1798209045.9982793,
 "https://dogruhaber.com.tr/brent-petrolun-varili-ne-kadar-27": 1798098322.4600646,
 "https://dogruhaber.com.tr/bu-da-oldu-uyusturucu-sevkiyatinda-yeni-deneme": 1798269644.6430414,
+"https://dogruhaber.com.tr/bu-yil-795-arkeolojik-kazi-ve-arastirma-yapildi": 1798360246.822453,
 "https://dogruhaber.com.tr/bursanin-manevi-simgelerinden-uftade-turbesinde-tepki-ceken-yikim": 1798126849.360629,
 "https://dogruhaber.com.tr/cadda-saldiri-56-asker-oldu-145-asker-yaralandi-disislerinden-taziye-mesaji": 1798304455.3953068,
 "https://dogruhaber.com.tr/cadirlarda-namaz-kilan-gazzeliler-camilerine-kavusmak-istiyor": 1798031433.311632,
@@ -1575,8 +1614,10 @@
 "https://dogruhaber.com.tr/papa-leodan-gazze-uyarisi": 1798282236.7411416,
 "https://dogruhaber.com.tr/pasinyandan-halkina-karabag-cikisi-surdurmeye-karar-verilirse-burada-yapacak-isim-kalmaz": 1798173044.992639,
 "https://dogruhaber.com.tr/pendikte-bir-binada-korkutan-patlama-1i-agir-4-kisi-yaralandi": 1798350631.1291869,
+"https://dogruhaber.com.tr/pendikteki-patlamaya-iliskin-valilikten-aciklama": 1798360246.822453,
 "https://dogruhaber.com.tr/peruda-toprak-kaymasi-sonucu-olenlerin-sayisi-yukseldi": 1798262267.8798149,
 "https://dogruhaber.com.tr/pezeskiyandan-azerbaycan-mesaji-dis-mudahaleler-iliskimize-zarar-veremez": 1798310455.3359458,
+"https://dogruhaber.com.tr/pezeskiyandan-fuze-ve-iha-aciklamasi-uretim-kesintisiz-surduruluyor": 1798360246.822453,
 "https://dogruhaber.com.tr/polonya-rusyanin-kesif-ucagini-onledigini-duyurdu": 1798314035.1278121,
 "https://dogruhaber.com.tr/prof-dr-nevzat-tarhan-su-andaki-kuresel-sistem-israfi-tesvik-ediyor": 1798190435.9724176,
 "https://dogruhaber.com.tr/putinden-2027-karari-286-bin-kisi-askere-alinacak": 1798228235.307311,
@@ -1901,6 +1942,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-gazzeye-duzenledigi-hava-saldirilarinda-esir-askerini-oldurdugunu-itiraf-etti/4170791": 1798191043.9716797,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-hizbullah-in-askeri-kanadinin-liderini-hedef-aldigini-ileri-surdu/4172072": 1798320654.8481562,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanda-ust-duzey-hizbullah-mensubunu-hava-saldirisiyla-hedef-aldigini-one-surdu/4172072": 1798317634.172184,
+"https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanin-dogusunda-saldiri-tehdidinde-bulundugu-binayi-bombaladi/4172266": 1798360246.822453,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-guneyindeki-israil-askeri-noktasi-yakinlarinda-silah-sesleri-duyuldu/4172126": 1798327843.2252169,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-kuneytra-ilinde-tarlalarini-suren-5-ciftciyi-alikoydu/4168820": 1798035035.5367525,
 "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzede-bir-eve-duzenledigi-saldirida-filistinli-bir-cift-hayatini-kaybetti/4169294": 1798087233.1569152,
@@ -2059,6 +2101,7 @@
 "https://www.aa.com.tr/tr/ekonomi/el-ninonun-kuresel-ekonomide-yol-acabilecegi-kayip-6-yilda-17-6-trilyon-dolari-bulabilir/4169498": 1798104032.7857292,
 "https://www.aa.com.tr/tr/ekonomi/elektrik-sayaclarindan-10-yilini-dolduranlarin-2027-yili-sonuna-kadar-muayenesi-veya-degisimi-gerekiyor/4169337": 1798093849.4315624,
 "https://www.aa.com.tr/tr/ekonomi/elektrikte-serbest-tuketici-limiti-2027de-300-kilovatsaat-olacak/4172155": 1798353047.5696783,
+"https://www.aa.com.tr/tr/ekonomi/emtia-piyasasinda-bu-hafta-faiz-endiseleri-jeopolitik-gelismeler-ve-kuresel-arz-riskleri-belirleyici-oldu/4172264": 1798360246.822453,
 "https://www.aa.com.tr/tr/ekonomi/enerji-ve-tabii-kaynaklar-bakanligi-63-yasinda/4171543": 1798273238.0927556,
 "https://www.aa.com.tr/tr/ekonomi/enerjide-2026-boyle-gecti/4170666": 1798186239.0700288,
 "https://www.aa.com.tr/tr/ekonomi/epdk-elektrik-piyasasinda-2027-icin-lisans-bedellerini-belirledi/4172153": 1798352434.3022313,
@@ -2081,6 +2124,7 @@
 "https://www.aa.com.tr/tr/ekonomi/iso-baskani-dalgakiran-avrupanin-da-turkiyeyi-rakip-degil-guclu-bir-cozum-ortagi-olarak-gormesi-gerekir/4169034": 1798050033.7247279,
 "https://www.aa.com.tr/tr/ekonomi/ito-2027-is-programinda-yapay-zekaya-hazir-bir-is-dunyasi-hedefliyor/4170634": 1798185657.8380466,
 "https://www.aa.com.tr/tr/ekonomi/izmir-is-dunyasi-toplantisi-yapildi/4171977": 1798302646.0253758,
+"https://www.aa.com.tr/tr/ekonomi/kalkinma-yolu-projesi-ile-turkiye-ve-korfez-ulkeleri-arasinda-ortak-yatirimlar-bekleniyor/4172265": 1798360246.822453,
 "https://www.aa.com.tr/tr/ekonomi/kalkinma-yolu-projesinin-insaat-ve-finansman-detaylarini-iceren-mutabakat-zapti-imzalandi/4169401": 1798099254.461388,
 "https://www.aa.com.tr/tr/ekonomi/kamulastirilmadan-agaclandirilan-ozel-araziler-2-b-ve-hazine-tasinmazlariyla-degistirilebilecek/4171510": 1798270245.3805184,
 "https://www.aa.com.tr/tr/ekonomi/kobiler-2025te-ihracatin-yuzde-33-8ini-ithalatin-yuzde-18-8ini-yapti/4169601": 1798102857.9183655,
@@ -2246,6 +2290,7 @@
 "https://www.aa.com.tr/tr/gundem/hukuk-muhakemelerindeki-gider-avansi-ve-taniklik-ucret-tarifeleri-resmi-gazetede/4171620": 1798282862.271564,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-terorsuz-turkiye-surecinin-her-asamasini-degerlendirecegiz/4168386": 1798021254.4770062,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4170537": 1798172432.0750241,
+"https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4172238": 1798360246.822453,
 "https://www.aa.com.tr/tr/gundem/igdirdaki-bazi-sulak-alanlar-dondu/4171699": 1798284645.8838122,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi/4171056": 1798206032.9862313,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-suriyedeki-bombali-saldiriyi-kinadi/4170965": 1798201238.172979,
@@ -2291,6 +2336,7 @@
 "https://www.aa.com.tr/tr/gundem/mebin-ogretmenlik-meslegi-kariyer-basamaklarinda-ilerlemeye-iliskin-kilavuzu-yayimlandi/4168520": 1798026034.4889948,
 "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351": 1798226436.9644163,
 "https://www.aa.com.tr/tr/gundem/mevsimsel-gribe-karsi-hijyen-ve-asi-cagrisi/4171546": 1798274434.722346,
+"https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-dunyaya-evrensel-baris-cagrisi/4172271": 1798360246.822453,
 "https://www.aa.com.tr/tr/gundem/milli-egitim-akademisi-sozlesmeli-egitim-personeli-sozlu-sinavina-katilacak-adaylar-aciklandi/4170261": 1798131655.094083,
 "https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-egitim-ogretimde-bircok-ulke-tarafindan-yakindan-takip-edilen-bir-ulke-haline-geldik/4168484": 1798024833.981412,
 "https://www.aa.com.tr/tr/gundem/milli-istihbarat-akademisi-ilk-mezunlarini-verdi/4170910": 1798197632.3584683,
@@ -2908,6 +2954,7 @@
 "https://www.haksozhaber.net/yunan-dijital-bankasina-siber-saldirida-20-binden-fazla-musterinin-verileri-sizdirilmis-olabilir-1252616h.htm": 1798304455.3953068,
 "https://www.haksozhaber.net/zeydi-kontrol-disi-silahlari-6-ayda-sona-erdirecegiz-1252567h.htm": 1798189840.1993926,
 "https://www.haksozhaber.net/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-1252466h.htm": 1798014652.8220947,
+"https://www.haksozhaber.net/zindan-ve-surgunun-ardindan-hamas-komutani-el-uyeyvi-gazze-de-sehit-oldu-1252633h.htm": 1798360246.822453,
 "https://www.middleeasteye.net/discover/butlerian-jihad-how-dune-explores-islam-ai-and-anti-imperialist-violence": 1798107807.489477,
 "https://www.middleeasteye.net/live-blog/live-blog-update/about-48-percent-gaza-households-went-bed-hungry-once-october-wfp-says": 1798249088.3836074,
 "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-hit-yemeni-capital-sanaa": 1798283437.0345533,
@@ -3796,7 +3843,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 45,
+"sayi": 49,
 "tarih": "2026-12-27"
 },
 "hatalar": {

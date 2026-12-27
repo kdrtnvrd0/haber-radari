@@ -1209,6 +1209,16 @@
 "tahra"
 ],
 1798410642.9796875
+],
+[
+[
+"buyuk",
+"deniz",
+"depre",
+"ege",
+"nde"
+],
+1798411237.9408443
 ]
 ],
 "gorulen": {
@@ -1894,6 +1904,7 @@
 "https://www.aa.com.tr/tr/dunya/suudi-arabistan-sivil-savunma-mudurlugu-riyada-fuze-saldirisinda-sarapnellerin-dusmesi-sonucu-2-kadin-oldu/4171886": 1798295448.61783,
 "https://www.aa.com.tr/tr/dunya/trump-abdnin-kubaya-olasi-askeri-mudahalesine-iliskin-kararin-birkac-hafta-icinde-netlesecegini-soyledi/4170447": 1798144831.8712046,
 "https://www.aa.com.tr/tr/dunya/trump-hurmuz-bogazindan-iranla-savasin-oncesine-kiyasla-daha-cok-petrol-elde-ettiklerini-savundu-/4169353": 1798095657.8554194,
+"https://www.aa.com.tr/tr/dunya/trump-kubanin-iha-ve-fuze-uretimiyle-ilgili-memnuniyetsizligini-belirtti/4172803": 1798411237.9408443,
 "https://www.aa.com.tr/tr/dunya/trumpin-gundeminde-olmadigini-soylemesine-ragmen-kuba-da-askeri-secenekleri-degerlendirdigi-iddiasi/4169559": 1798102234.8315496,
 "https://www.aa.com.tr/tr/dunya/ukmto-suudi-arabistan-aciklarinda-bir-tankere-muhimmat-isabet-etti/4171193": 1798213832.7051435,
 "https://www.aa.com.tr/tr/dunya/ukmto-suudi-arabistan-aciklarindaki-bir-tankere-muhimmat-isabet-etti/4172275": 1798360852.001577,
@@ -2118,6 +2129,7 @@
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-suriyedeki-bombali-saldiriyi-en-guclu-sekilde-kinadi/4170938": 1798199435.171993,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-paraguayda-meydana-gelen-sel-felaketine-iliskin-aciklama/4172167": 1798353637.4673624,
 "https://www.aa.com.tr/tr/gundem/edirne-ve-kirklarelinde-saganak-etkili-oluyor/4170559": 1798180834.8144178,
+"https://www.aa.com.tr/tr/gundem/ege-denizinde-5-buyuklugunde-deprem/4172804": 1798411237.9408443,
 "https://www.aa.com.tr/tr/gundem/ekrem-imamoglu-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-hakim-karsisina-cikacak/4169395": 1798099254.461388,
 "https://www.aa.com.tr/tr/gundem/ekrem-imamoglunun-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-yargilanmasina-baslandi/4170917": 1798198255.2483802,
 "https://www.aa.com.tr/tr/gundem/el-nino-hava-olayi-2026da-rekor-sicakliklar-ve-afetlerle-etkisini-gosterdi/4170706": 1798187444.2272387,
@@ -3575,7 +3587,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 9,
+"sayi": 10,
 "tarih": "2026-12-28"
 },
 "hatalar": {

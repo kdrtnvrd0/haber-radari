@@ -2,32 +2,6 @@
 "basliklar": [
 [
 [
-"belci",
-"eklen",
-"hedef",
-"iktid",
-"kurul",
-"kurum",
-"ortag",
-"saldi",
-"siber"
-],
-1798284049.587825
-],
-[
-[
-"basla",
-"bizde",
-"cumhu",
-"erdog",
-"izmir",
-"kampa",
-"yaris"
-],
-1798284645.8838122
-],
-[
-[
 "devle",
 "eisen",
 "gormu",
@@ -1268,6 +1242,18 @@
 "saatt"
 ],
 1798369645.5974958
+],
+[
+[
+"afgan",
+"cevhe",
+"cinko",
+"iran",
+"kursu",
+"sevki",
+"yapti"
+],
+1798371050.6322486
 ]
 ],
 "gorulen": {
@@ -1290,6 +1276,7 @@
 "https://dogruhaber.com.tr/abdde-200den-fazla-ucus-iptal-edildi": 1798138234.1918914,
 "https://dogruhaber.com.tr/abdde-carpici-anket-genclerin-cogu-yapay-zeka-iceriklerini-istemiyor": 1798026634.012089,
 "https://dogruhaber.com.tr/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor": 1798054072.3998234,
+"https://dogruhaber.com.tr/afganistan-irana-kursun-ve-cinko-cevheri-sevkiyati-yapti": 1798371050.6322486,
 "https://dogruhaber.com.tr/afganistandan-pakistana-misilleme-istihbarat-tesisi-vuruldu": 1798112434.2055151,
 "https://dogruhaber.com.tr/ailede-huzurun-anahtari-kuran-ve-sunnetin-rehberliginde-sakli": 1798025468.0662065,
 "https://dogruhaber.com.tr/ak-parti-sozcusu-celikten-kilicdarogluna-iftira-atmasi-kabul-edilemez": 1798124460.3001833,
@@ -2275,7 +2262,6 @@
 "https://www.aa.com.tr/tr/gundem/mevsimsel-gribe-karsi-hijyen-ve-asi-cagrisi/4171546": 1798274434.722346,
 "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-dunyaya-evrensel-baris-cagrisi/4172271": 1798360246.822453,
 "https://www.aa.com.tr/tr/gundem/milli-egitim-akademisi-sozlesmeli-egitim-personeli-sozlu-sinavina-katilacak-adaylar-aciklandi/4170261": 1798131655.094083,
-"https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-egitim-ogretimde-bircok-ulke-tarafindan-yakindan-takip-edilen-bir-ulke-haline-geldik/4168484": 1798024833.981412,
 "https://www.aa.com.tr/tr/gundem/milli-istihbarat-akademisi-ilk-mezunlarini-verdi/4170910": 1798197632.3584683,
 "https://www.aa.com.tr/tr/gundem/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-birakti/4171875": 1798295448.61783,
 "https://www.aa.com.tr/tr/gundem/msb-kaan-1in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-tarihi-bir-donum-noktasidir/4170428": 1798144831.8712046,
@@ -2583,6 +2569,7 @@
 "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment": 1798330849.27692,
 "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know": 1798370431.8564756,
 "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know": 1798365033.016633,
+"https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander": 1798371050.6322486,
 "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut": 1798341794.2231045,
 "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts": 1798345237.2106245,
 "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border": 1798360852.001577,
@@ -2725,6 +2712,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel": 1798336857.0869865,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria": 1798362078.5229528,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents": 1798368633.611686,
+"https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley": 1798371050.6322486,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria": 1798345237.2106245,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2": 1798343436.731326,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt": 1798356646.2648263,
@@ -3518,6 +3506,7 @@
 "https://www.trthaber.com/haber/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayiyi-sonuclari-aciklanacak-967963.html": 1798275032.4427614,
 "https://www.trthaber.com/haber/ekonomi/dhmi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak-967847.html": 1798182634.2917857,
 "https://www.trthaber.com/haber/ekonomi/dogum-yardimi-odemeleri-hesaplara-yatirildi-967725.html": 1798095035.8122478,
+"https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplanacak-968037.html": 1798371050.6322486,
 "https://www.trthaber.com/haber/ekonomi/elektrikte-serbest-tuketici-limiti-300-kilovatsaat-olacak-968013.html": 1798352129.5513752,
 "https://www.trthaber.com/haber/ekonomi/enerji-piyasalarinda-uygulanacak-cezalar-yeniden-belirlendi-967849.html": 1798182634.2917857,
 "https://www.trthaber.com/haber/ekonomi/hukuk-davalarinda-2027-yili-gider-avansi-ve-tanik-ucretleri-belirlendi-967951.html": 1798267245.3738663,
@@ -3744,7 +3733,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 70,
+"sayi": 73,
 "tarih": "2026-12-27"
 },
 "hatalar": {

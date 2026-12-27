@@ -2681,6 +2681,7 @@
 "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far": 1798278635.4423897,
 "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow": 1798253448.548425,
 "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election": 1798290636.4260578,
+"https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet": 1798337453.9336247,
 "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment": 1798330849.27692,
 "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz": 1798071036.3490443,
 "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz": 1798157362.4714735,
@@ -3120,6 +3121,7 @@
 "https://www.middleeasteye.net/news/rival-israeli-football-fans-unite-death-chants-against-palestinian-politician-ahmad-tibi": 1798032648.0390012,
 "https://www.middleeasteye.net/news/syrian-families-turn-argentina-their-search-disappeared": 1798028188.5322776,
 "https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus": 1798128634.6476643,
+"https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says": 1798337453.9336247,
 "https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees": 1798062033.3275592,
 "https://www.middleeasteye.net/news/us-judge-shields-americans-working-icc-and-francesca-albanese": 1798112434.2055151,
 "https://www.middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report": 1798139435.306264,
@@ -3660,7 +3662,6 @@
 "https://www.trthaber.com/haber/ekonomi/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek-967953.html": 1798267844.2750013,
 "https://www.trthaber.com/haber/ekonomi/ikinci-el-arac-ticaretinde-6-bin-kilometre-sarti-kaldirildi-967845.html": 1798182052.300416,
 "https://www.trthaber.com/haber/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-prim-indiriminin-suresi-uzatildi-967767.html": 1798112434.2055151,
-"https://www.trthaber.com/haber/ekonomi/imfden-ukraynaya-16-milyar-dolarlik-finansman-imkani-967555.html": 1797991832.5610309,
 "https://www.trthaber.com/haber/ekonomi/istanbul-havalimaninda-yilda-110-120-bin-esya-unutuluyor-967972.html": 1798278635.4423897,
 "https://www.trthaber.com/haber/ekonomi/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek-967948.html": 1798266645.299512,
 "https://www.trthaber.com/haber/ekonomi/kamulastirilmadan-agaclandirilan-araziye-es-deger-tasinmaz-verilecek-967959.html": 1798270548.0865014,
@@ -3888,7 +3889,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 18,
+"sayi": 19,
 "tarih": "2026-12-27"
 },
 "hatalar": {

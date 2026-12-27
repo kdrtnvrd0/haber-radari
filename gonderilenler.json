@@ -2,40 +2,6 @@
 "basliklar": [
 [
 [
-"gelir",
-"isine",
-"karis",
-"kimin",
-"pakis"
-],
-1798304455.3953068
-],
-[
-[
-"145",
-"asker",
-"cad",
-"disis",
-"mesaj",
-"nden",
-"saldi",
-"taziy",
-"yaral"
-],
-1798304455.3953068
-],
-[
-[
-"afyon",
-"carpi",
-"iki",
-"kamyo",
-"olu"
-],
-1798304455.3953068
-],
-[
-[
 "cikti",
 "diyar",
 "iscil",
@@ -1176,6 +1142,21 @@
 "konus"
 ],
 1798389043.0877452
+],
+[
+[
+"alman",
+"ccc",
+"gelen",
+"grubu",
+"hacke",
+"hedef",
+"nin",
+"onde",
+"saldi",
+"siber"
+],
+1798390857.4426224
 ]
 ],
 "gorulen": {
@@ -1215,6 +1196,7 @@
 "https://dogruhaber.com.tr/anadolu-otoyolunda-serit-daraltilacak": 1798112434.2055151,
 "https://dogruhaber.com.tr/ankarada-bir-yilda-76-milyon-muayene-gerceklestirildi": 1798276834.7173445,
 "https://dogruhaber.com.tr/ankarada-sanal-tetik-operasyonlari-11-supheli-gozaltina-alindi": 1798263634.0114048,
+"https://dogruhaber.com.tr/antalyada-2-bina-bosaltildi": 1798390857.4426224,
 "https://dogruhaber.com.tr/antalyada-20-adrese-es-zamanli-uyusturucu-operasyonu": 1798224052.7312858,
 "https://dogruhaber.com.tr/antalyada-saganak-yagis-etkili-oldu": 1798369255.9722993,
 "https://dogruhaber.com.tr/arac-kiralamada-yeni-donem-1-ocakta-basliyor": 1798143299.6503205,
@@ -1251,7 +1233,6 @@
 "https://dogruhaber.com.tr/balikci-tezgahlarinda-hangi-baliklar-ilgi-goruyor": 1798365033.016633,
 "https://dogruhaber.com.tr/banglades-cinden-savas-ucagi-almak-icin-imzalari-atti": 1798209045.9982793,
 "https://dogruhaber.com.tr/bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi": 1798125866.5841067,
-"https://dogruhaber.com.tr/bati-seriada-yaklasik-900-kisi-gozaltina-alindi": 1798044636.0720787,
 "https://dogruhaber.com.tr/batman-halkindan-sehrin-girisine-yapilan-195-milyonluk-tabelaya-tepki": 1798270832.3981218,
 "https://dogruhaber.com.tr/bddkdan-kredi-karti-limitleri-icin-yeni-karar": 1798143033.4428916,
 "https://dogruhaber.com.tr/belcikadan-kieve-10-f-16-imzasi": 1798217431.1027467,
@@ -1673,6 +1654,7 @@
 "https://www.aa.com.tr/tr/dunya/alman-hukumetinin-silahlanma-adimlari-muhalefetten-ve-toplumdan-elestirilerle-karsilasiyor/4170710": 1798187444.2272387,
 "https://www.aa.com.tr/tr/dunya/almanyada-afd-partisi-saksonya-anhalttaki-asiri-sagci-tanimini-degistirmek-istiyor/4171217": 1798215632.6325586,
 "https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934": 1798299049.8254418,
+"https://www.aa.com.tr/tr/dunya/almanyanin-onde-gelen-hacker-grubu-ccc-siber-saldirinin-hedefi-oldu/4172631": 1798390857.4426224,
 "https://www.aa.com.tr/tr/dunya/anket-abdde-secmenlerin-yuzde-40i-yapay-zeka-kullanmadigini-belirten-baskan-adayini-tercih-ediyor/4170085": 1798120232.779083,
 "https://www.aa.com.tr/tr/dunya/arap-birligi-ve-iitden-israili-savunan-arjantin-devlet-baskani-mileiye-sozlerini-geri-alma-cagrisi/4171855": 1798294222.464026,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-ciddedeki-elektrik-santralindeki-transformatorlerden-biri-husilerin-saldirisina-ugradi/4172511": 1798379434.2736025,
@@ -1734,7 +1716,6 @@
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-dogusunda-saudi-aramcoya-ait-shedgum-gaz-tesisini-hedef-aldik/4169746": 1798108246.0421107,
 "https://www.aa.com.tr/tr/dunya/husilerin-baskent-riyada-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi/4171886": 1798296633.8699858,
 "https://www.aa.com.tr/tr/dunya/influenza-ve-kovid-19-avrupadan-asyaya-amerikadan-afrikaya-kadar-bircok-ulkede-artis-gosteriyor/4169022": 1798047044.6428614,
-"https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticaret-operasyonlari-basra-korfezinde-bir-tankere-saldiri-duzenlendi/4168999": 1798044636.0720787,
 "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticareti-operasyonlari-umman-kiyilarinda-bir-tankerin-vuruldugunu-duyurdu/4169541": 1798102234.8315496,
 "https://www.aa.com.tr/tr/dunya/ingilterede-kovid-19-vakalari-gecen-yilin-iki-katindan-fazla/4170942": 1798202436.647138,
 "https://www.aa.com.tr/tr/dunya/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-kullanilmasina-izin-vermeyecegiz/4169144": 1798054831.7850833,
@@ -2800,7 +2781,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-six-more-palestinians-gaza-death-toll-reaches-74968": 1798115456.871501,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-it-targeted-hezbollah-chief-staff-strike-south-beirut": 1798328434.7021346,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strikes-injure-six-palestinians-across-gaza-strip": 1798137047.89185,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-ambassador-denies-gaza-blockade-ever-existed-rebuke-french": 1798044636.0720787,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza": 1798271436.4809945,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-ten-palestinians-gaza-dawn": 1798306247.0924342,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-three-palestinians-gaza-wound-11": 1798120232.779083,
@@ -2810,7 +2790,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-fire-tear-gas-during-friday-prayers-occupied-west-bank": 1798206633.966268,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-child-gaza": 1798294834.661608,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-young-girl-central-gaza": 1798384837.7870014,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-set-explosives-southern-lebanon": 1798044636.0720787,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-wound-five-year-old-palestinian-child-during-raid-near": 1798211971.0907402,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-genocide-devastates-healthcare-gaza-records-more-6500": 1798389637.7448397,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-gunfire-injures-two-fatah-officials-injured-west-bank": 1798151445.8562365,
@@ -2930,7 +2909,6 @@
 "https://www.milatgazetesi.com/ak-partiden-kilicdarogluna-sert-tepki-1": 1798126849.360629,
 "https://www.milatgazetesi.com/akkuyu-ngsde-2nci-unitede-kritik-asama-tamamlandi": 1798192856.6677048,
 "https://www.milatgazetesi.com/akkuyu-ngsde-ilk-unite-icin-geri-sayim-fiziksel-baslatma-asamasina-geciliyor": 1798115456.871501,
-"https://www.milatgazetesi.com/akturkoglundan-gazzeli-yetim-cocuklara-ziyaret": 1798044636.0720787,
 "https://www.milatgazetesi.com/alman-basini-turkiye-kizilelma-ile-natoda-oncu-konumda": 1798205422.962175,
 "https://www.milatgazetesi.com/almanyada-hava-krizi": 1798303232.7153382,
 "https://www.milatgazetesi.com/altin-gune-artisla-basladi-1": 1798180834.8144178,
@@ -3586,7 +3564,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 112,
+"sayi": 113,
 "tarih": "2026-12-27"
 },
 "hatalar": {

@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"bebek",
-"bulga",
-"cumhu",
-"dan",
-"diren",
-"erdog",
-"payla",
-"sembo",
-"turka",
-"turkl"
-],
-1798316433.052118
-],
-[
-[
 "aldig",
 "duzey",
 "hava",
@@ -1149,6 +1134,15 @@
 "vodaf"
 ],
 1798402235.2291203
+],
+[
+[
+"bulun",
+"evde",
+"mardi",
+"olu"
+],
+1798402836.8377042
 ]
 ],
 "gorulen": {
@@ -1370,7 +1364,6 @@
 "https://dogruhaber.com.tr/isgal-polisinin-baygin-halde-fotografini-cekip-alay-ettigi-filistinli-yasli-kadin-yasadiklarini-anlatti": 1798218634.4303787,
 "https://dogruhaber.com.tr/isgal-rejimin-yeni-hedefi-artik-misir": 1798289434.4275215,
 "https://dogruhaber.com.tr/isgal-rejiminden-6-milyon-dolarlik-dijital-gasp": 1798150234.9765995,
-"https://dogruhaber.com.tr/isgalciler-el-halilde-ciftcilere-ve-evlere-saldirdi": 1798057234.8387845,
 "https://dogruhaber.com.tr/isgalcilerden-alcak-adim-bati-seriada-44-donum-araziye-el-koyuldu": 1798348233.4708483,
 "https://dogruhaber.com.tr/isgalcilere-ait-savas-ucaklari-lubnanda-yerlesim-alanlarini-hedef-aldi": 1798399846.7930605,
 "https://dogruhaber.com.tr/ispanya-hamasi-finanse-etmekle-suclanan-4-stk-calisanini-gozaltina-aldi": 1798150435.1456976,
@@ -1516,6 +1509,7 @@
 "https://dogruhaber.com.tr/turkiyeden-pakistandaki-saldiriya-kinama-4": 1798144245.6086993,
 "https://dogruhaber.com.tr/turkiyeden-peruya-taziye-mesaji": 1798059674.0141664,
 "https://dogruhaber.com.tr/turkiyeden-samdaki-bombali-saldiriya-kinama": 1798201844.705612,
+"https://dogruhaber.com.tr/turkiyenin-de-aralarinda-bulundugu-6-ulkeden-sudan-aciklamasi": 1798402836.8377042,
 "https://dogruhaber.com.tr/turkiyenin-dijital-ciftcileri-universitelerde-yetisiyor": 1798291848.6594994,
 "https://dogruhaber.com.tr/turkiyenin-en-kalabalik-ilceleri-tespit-edildi": 1798261833.233658,
 "https://dogruhaber.com.tr/turkseker-259-surekli-isci-alimi-yapacak": 1798395035.1401975,
@@ -1800,7 +1794,6 @@
 "https://www.aa.com.tr/tr/dunya/nijeryanin-kano-eyaletinde-difteri-nedeniyle-118-kisi-hayatini-kaybetti/4171457": 1798239663.393673,
 "https://www.aa.com.tr/tr/dunya/okyanuslar-isindikca-balik-tuketimiyle-alinacak-omega-3-miktari-azalabilir/4170730": 1798192856.6677048,
 "https://www.aa.com.tr/tr/dunya/orta-doguda-2026-yili-savas-diplomatik-kirilmalar-ve-derinlesen-insani-krizlerle-gecti/4169511": 1798101047.588521,
-"https://www.aa.com.tr/tr/dunya/ortak-listenin-liderlerinden-tiybi-israil-meclisi-saglik-komisyonu-baskani-olarak-atandi/4169181": 1798057234.8387845,
 "https://www.aa.com.tr/tr/dunya/pakistanda-cenaze-toreninde-duzenlenen-intihar-saldirisinda-13-kisi-yasamini-yitirdi/4169427": 1798099254.461388,
 "https://www.aa.com.tr/tr/dunya/palantirin-kurucu-ortagi-lonsdale-tibbi-arastirmalar-icin-maymun-yetistirilmesini-savundu/4169816": 1798108852.3626225,
 "https://www.aa.com.tr/tr/dunya/papa-noel-mesajinda-yapay-zekanin-riskleri-karsisinda-uyanis-gerektigini-soyledi/4170957": 1798200767.3629494,
@@ -2059,7 +2052,6 @@
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-ankarada-irak-ile-su-alanindaki-isbirligine-iliskin-toplantiya-baskanlik-yapti/4170169": 1798124460.3001833,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-suriyedeki-bombali-saldiriyi-en-guclu-sekilde-kinadi/4170938": 1798199435.171993,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-paraguayda-meydana-gelen-sel-felaketine-iliskin-aciklama/4172167": 1798353637.4673624,
-"https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-peruda-meydana-gelen-heyelanlara-iliskin-aciklama/4169174": 1798056845.5137043,
 "https://www.aa.com.tr/tr/gundem/edirne-ve-kirklarelinde-saganak-etkili-oluyor/4170559": 1798180834.8144178,
 "https://www.aa.com.tr/tr/gundem/ekrem-imamoglu-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-hakim-karsisina-cikacak/4169395": 1798099254.461388,
 "https://www.aa.com.tr/tr/gundem/ekrem-imamoglunun-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-yargilanmasina-baslandi/4170917": 1798198255.2483802,
@@ -2835,7 +2827,6 @@
 "https://www.middleeasteye.net/news/gaza-records-more-6500-miscarriages-israeli-genocide-devastates-healthcare": 1798387265.9963243,
 "https://www.middleeasteye.net/news/gaza-sole-functioning-paediatric-hospital-leaves-children-imminent-risk": 1798131655.094083,
 "https://www.middleeasteye.net/news/gaza-sole-functioning-pediatric-hospital-leaves-children-imminent-risk": 1798116032.599319,
-"https://www.middleeasteye.net/news/hegseth-denies-he-lobbying-resumption-iran-war-pay-tennessee-compound": 1798057234.8387845,
 "https://www.middleeasteye.net/news/how-israeli-universities-are-looking-expand-their-footprint-india": 1798230644.4156096,
 "https://www.middleeasteye.net/news/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy-leave": 1798301433.7564938,
 "https://www.middleeasteye.net/news/israel-braces-more-anti-arab-violence-netanyahu-rallies-supporters": 1798290636.4260578,
@@ -3048,6 +3039,7 @@
 "https://www.milatgazetesi.com/kurtulmus-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi": 1798356646.2648263,
 "https://www.milatgazetesi.com/kvkkya-yapilan-basvurularin-yuzde-95i-sonuclandirildi": 1798280433.3361592,
 "https://www.milatgazetesi.com/mali-suclarla-mucadelede-8-ilde-operasyon-55-tutuklama": 1798192235.7523687,
+"https://www.milatgazetesi.com/mardinde-2-kisi-evde-olu-bulundu": 1798402836.8377042,
 "https://www.milatgazetesi.com/memur-zam-ve-tazminatlarinda-mevcut-duzenleme-surecek": 1798094437.838394,
 "https://www.milatgazetesi.com/merkez-bankasi-rezervleri-belli-oldu-23": 1798113671.4279258,
 "https://www.milatgazetesi.com/mhp-myk-yedek-uyesi-mesut-gonul-hayatini-kaybetti": 1798314035.1278121,
@@ -3527,7 +3519,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 134,
+"sayi": 135,
 "tarih": "2026-12-27"
 },
 "hatalar": {

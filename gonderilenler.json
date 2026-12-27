@@ -2,56 +2,6 @@
 "basliklar": [
 [
 [
-"erdog",
-"guven",
-"istik",
-"kaldi",
-"korud",
-"maruz",
-"onca",
-"ragme",
-"saldi",
-"turki"
-],
-1798297850.4041822
-],
-[
-[
-"cad",
-"duzen",
-"kinad",
-"saldi",
-"sidde",
-"teror",
-"turki"
-],
-1798298432.7339869
-],
-[
-[
-"bagda",
-"erakc",
-"gelis",
-"gorus",
-"irakl",
-"mevki",
-"taki"
-],
-1798298432.7339869
-],
-[
-[
-"azala",
-"enerj",
-"erdog",
-"fatur",
-"finan",
-"iyile"
-],
-1798298432.7339869
-],
-[
-[
 "ameri",
 "hacke",
 "korel",
@@ -1180,6 +1130,19 @@
 "urete"
 ],
 1798383032.7371821
+],
+[
+[
+"akif",
+"andi",
+"cumhu",
+"erdog",
+"ersoy",
+"mehme",
+"milli",
+"sair"
+],
+1798384837.7870014
 ]
 ],
 "gorulen": {
@@ -1297,7 +1260,6 @@
 "https://dogruhaber.com.tr/dereye-dusen-10-yasindaki-murattan-aci-haber": 1798129247.2980719,
 "https://dogruhaber.com.tr/dereye-dusen-10-yasindaki-murattan-aci-haber-1": 1798129377.2010005,
 "https://dogruhaber.com.tr/dikkat-ceken-iddia-hedef-kuba-mi": 1798272635.4018664,
-"https://dogruhaber.com.tr/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak": 1798039235.9488642,
 "https://dogruhaber.com.tr/disisleri-bakanligindan-paraguay-icin-taziye-mesaji": 1798353637.4673624,
 "https://dogruhaber.com.tr/diyarbakir-osbde-silahli-kavga-olu-ve-yaralilar-var": 1798290636.4260578,
 "https://dogruhaber.com.tr/diyarbakirlilar-tarihi-sur-ilcesine-akin-etti": 1798377633.840953,
@@ -1851,7 +1813,6 @@
 "https://www.aa.com.tr/tr/dunya/rusya-ermenistanin-abye-katilmasi-halinde-ekonomik-iliskileri-farkli-sekilde-kuracagiz/4170947": 1798203034.763533,
 "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-noel-nedeniyle-ilan-edilen-gecici-ateskes-basladi/4169228": 1798061444.6047697,
 "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-noel-nedeniyle-ilan-edilen-gecici-ateskes-sona-erdi/4171442": 1798234248.5215697,
-"https://www.aa.com.tr/tr/dunya/rusya-suriyedeki-askeri-uslere-iliskin-anlasmanin-imzalanmasini-bekliyoruz/4168896": 1798039235.9488642,
 "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-nin-noel-ateskesini-346-kez-ihlal-ettigini-bildirdi/4169719": 1798109435.5963538,
 "https://www.aa.com.tr/tr/dunya/rusya-ve-ukraynadan-ateskes-ihlali-aciklamalari/4170901": 1798203658.5333903,
 "https://www.aa.com.tr/tr/dunya/samda-bir-aracta-meydana-gelen-patlama-sonucu-2-kisi-oldu/4170201": 1798125634.4849517,
@@ -1882,7 +1843,6 @@
 "https://www.aa.com.tr/tr/dunya/ukrayna-rusya-bu-hafta-1750den-fazla-iha-yaklasik-1000-gudumlu-bomba-ve-87-fuzeyle-saldirdi/4172364": 1798365654.3643534,
 "https://www.aa.com.tr/tr/dunya/ukrayna-rusyadan-251-ukraynali-askerin-cenazesinin-teslim-alindigini-duyurdu/4169976": 1798116032.599319,
 "https://www.aa.com.tr/tr/dunya/uluslararasi-trablus-havaalaninda-12-yil-aradan-sonra-ilk-ticari-ucus-bugun-gerceklestirilecek/4170889": 1798195832.2572722,
-"https://www.aa.com.tr/tr/dunya/unicef-gazzede-bu-kis-5-bebek-hipotermi-7-cocuk-kotu-hava-ve-yasam-kosullari-nedeniyle-hayatini-kaybetti/4168912": 1798039235.9488642,
 "https://www.aa.com.tr/tr/dunya/uzmanlara-gore-israil-de-eisenkot-yonetimi-iran-konusunda-abdyle-es-gudum-arayabilir-catisma-riski-suruyor/4170752": 1798188631.3137953,
 "https://www.aa.com.tr/tr/dunya/yahoo-mailde-erisim-ve-oturum-acma-sorunlari-yasaniyor/4169978": 1798115456.871501,
 "https://www.aa.com.tr/tr/dunya/yapay-zekaya-yogunlasan-silikon-vadisi-calisanlarinin-spirituel-meraklari-gundemde/4169591": 1798104032.7857292,
@@ -2787,6 +2747,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-damage-121-houses-yemens-taiz-october": 1798223445.8605154,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-wound-14-civilians-including-six-children-yemens-taiz": 1798066247.042324,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port": 1798231835.1250758,
+"https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia": 1798384837.7870014,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces": 1798300231.9035146,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-carried-out-197-air-raids-sanaa-11": 1798340457.089772,
 "https://www.middleeasteye.net/live-blog/live-blog-update/indonesia-denies-planning-buy-s-400-air-defence-turkey": 1798271436.4809945,
@@ -2818,6 +2779,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-attack-wounds-six-palestinians-gaza-city": 1798126257.8715818,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-fire-tear-gas-during-friday-prayers-occupied-west-bank": 1798206633.966268,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-child-gaza": 1798294834.661608,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-young-girl-central-gaza": 1798384837.7870014,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-set-explosives-southern-lebanon": 1798044636.0720787,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-wound-five-year-old-palestinian-child-during-raid-near": 1798211971.0907402,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-gunfire-injures-two-fatah-officials-injured-west-bank": 1798151445.8562365,
@@ -3049,6 +3011,7 @@
 "https://www.milatgazetesi.com/hurmuz-bogazinda-deniz-mayinlarina-carpan-4-petrol-tankeri-alev-aldi": 1798092635.1696699,
 "https://www.milatgazetesi.com/hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-1": 1798356646.2648263,
 "https://www.milatgazetesi.com/hurmuzun-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi": 1798230644.4156096,
+"https://www.milatgazetesi.com/husiler-elektrik-santralini-vurdu": 1798384837.7870014,
 "https://www.milatgazetesi.com/ibb-sorusturmasinda-kripto-para-operasyonu-19-supheliye-tutuklama-talebi": 1798222161.3004675,
 "https://www.milatgazetesi.com/icisleri-bakanligindan-12-il-icin-sari-kodlu-uyari": 1798180246.165277,
 "https://www.milatgazetesi.com/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek": 1798269644.6430414,
@@ -3433,6 +3396,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-967911.html": 1798218973.78677,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti-967982.html": 1798289434.4275215,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmirde-967982.html": 1798293034.9213765,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-sair-mehmet-akif-ersoyu-andi-968048.html": 1798384837.7870014,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek-967800.html": 1798133448.611709,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-daha-da-buyutecegiz-967988.html": 1798297257.317884,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yarisi-bizden-kampanyamizi-izmirde-de-baslatiyoruz-967977.html": 1798284645.8838122,
@@ -3587,7 +3551,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 97,
+"sayi": 99,
 "tarih": "2026-12-27"
 },
 "hatalar": {

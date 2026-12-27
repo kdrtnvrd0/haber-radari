@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"alind",
-"askiy",
-"beyru",
-"deste",
-"hizbu",
-"lubna",
-"neden",
-"ogled",
-"oncek",
-"prote",
-"ucusl"
-],
-1798320654.8481562
-],
-[
-[
 "bati",
 "edili",
 "ilhak",
@@ -1187,6 +1171,21 @@
 "yemen"
 ],
 1798407045.870627
+],
+[
+[
+"attig",
+"beyru",
+"bomba",
+"deste",
+"gorev",
+"goste",
+"guven",
+"hizbu",
+"sonuc",
+"yaral"
+],
+1798407635.4383693
 ]
 ],
 "gorulen": {
@@ -1311,7 +1310,6 @@
 "https://dogruhaber.com.tr/diyarbakir-osbde-silahli-kavga-olu-ve-yaralilar-var": 1798290636.4260578,
 "https://dogruhaber.com.tr/diyarbakirlilar-tarihi-sur-ilcesine-akin-etti": 1798377633.840953,
 "https://dogruhaber.com.tr/dominik-cumhuriyeti-kubaya-giden-gemide-70-bin-galon-dizel-yakita-el-koydu": 1798356646.2648263,
-"https://dogruhaber.com.tr/dsoden-beklenen-covid-19-uyarisi-geldi": 1798062033.3275592,
 "https://dogruhaber.com.tr/durzi-liderden-skandal-talep-suriyede-bagimsiz-devlet-kurma-hazirligi": 1798086036.1534574,
 "https://dogruhaber.com.tr/eisenkot-trumpi-yalanladi-suriyenin-isgali-surecek-dedi": 1798310455.3359458,
 "https://dogruhaber.com.tr/ekrem-imamoglu-sorusturmasinda-bir-yeni-gelisme-daha": 1798222161.3004675,
@@ -1704,6 +1702,7 @@
 "https://www.aa.com.tr/tr/dunya/belcikada-aciklamalari-tartismalara-yol-acan-abd-buyukelcisi-white-uslubunu-savundu/4169708": 1798106454.1274478,
 "https://www.aa.com.tr/tr/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi/4169933": 1798114680.363504,
 "https://www.aa.com.tr/tr/dunya/belcikanin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi/4170470": 1798146057.1499639,
+"https://www.aa.com.tr/tr/dunya/beyrutta-hizbullah-destekcisi-gostericilerin-attigi-bomba-sonucu-8-guvenlik-gorevlisi-yaralandi/4172786": 1798407635.4383693,
 "https://www.aa.com.tr/tr/dunya/beytullahimde-noel-israil-saldirilarinin-golgesinde-baris-mesajlariyla-kutlaniyor/4170512": 1798153254.6438067,
 "https://www.aa.com.tr/tr/dunya/bm-sudanin-mavi-nil-eyaletinde-yerinden-edilenlerin-sayisi-378-bini-asti/4171100": 1798208450.674752,
 "https://www.aa.com.tr/tr/dunya/bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-olumunun-42-yilinda-kircaalide-anildi/4172080": 1798316433.052118,
@@ -2643,7 +2642,6 @@
 "https://www.haksozhaber.net/cihadini-sehadetle-taclandiran-komutan-zahran-allus-1252560h.htm": 1798177847.4253113,
 "https://www.haksozhaber.net/danisikli-tek-tip-fiyat-uygulamasi-yapan-27-zincir-markasina-sorusturma-1252607h.htm": 1798287634.4467592,
 "https://www.haksozhaber.net/dar-alana-sikistirilan-turk-kimligi-mi-yoksa-geri-kalan-tum-kimlikler-mi-1252495h.htm": 1798093232.2381406,
-"https://www.haksozhaber.net/dar-alana-sikistirilan-turk-kimligi-yoksa-geri-kalan-tum-kimlikler-mi-1252495h.htm": 1798062033.3275592,
 "https://www.haksozhaber.net/dar-alana-sikistirilan-turk-kimliginden-yoksa-geri-kalan-tum-kimlikler-mi-1252495h.htm": 1798089632.457675,
 "https://www.haksozhaber.net/denetciler-konferansi-unrwa-nin-dagitilmasini-reddetti-1252528h.htm": 1798117259.029678,
 "https://www.haksozhaber.net/di-az-canel-abd-saldirganligina-boyun-egmeyecegiz-1252640h.htm": 1798374033.0429518,
@@ -2664,7 +2662,6 @@
 "https://www.haksozhaber.net/girit-aciklarinda-gocmen-teknesi-batti-3-olu-1252652h.htm": 1798404032.5175314,
 "https://www.haksozhaber.net/hakaretten-sonra-soz-1252506yy.htm": 1798090253.9826632,
 "https://www.haksozhaber.net/halep-te-toplu-mezar-bulundu-insan-kalintilari-cikarildi-1252621h.htm": 1798309846.9663115,
-"https://www.haksozhaber.net/hamas-avrupa-nin-israil-le-iliskilerini-normallestirmesi-israil-in-suclarini-odullendirmek-anlamina-gelir-1252494h.htm": 1798062033.3275592,
 "https://www.haksozhaber.net/hamas-tan-bae-kanalina-yalanlama-istanbul-da-kushner-gorusmesi-olmadi-1252630h.htm": 1798357839.219722,
 "https://www.haksozhaber.net/hizbullah-milletvekili-musavi-hukumet-karsiti-gosterilerin-artarak-surecegini-soyledi-1252498h.htm": 1798087831.6089854,
 "https://www.haksozhaber.net/husiler-suudi-arabistan-sana-daki-cumhurbaskanligi-sarayi-ni-hedef-aldi-1252632h.htm": 1798358464.833046,
@@ -2887,7 +2884,6 @@
 "https://www.middleeasteye.net/news/sudans-war-reaches-ethiopian-border-nearly-5000-flee-gallabat": 1798377035.2250576,
 "https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus": 1798128634.6476643,
 "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says": 1798337453.9336247,
-"https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees": 1798062033.3275592,
 "https://www.middleeasteye.net/news/us-judge-shields-americans-working-icc-and-francesca-albanese": 1798112434.2055151,
 "https://www.middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report": 1798139435.306264,
 "https://www.middleeasteye.net/opinion/egypt-sisi-2030-vice-president-military-transition-economy": 1798192856.6677048,
@@ -3276,7 +3272,6 @@
 "https://www.trthaber.com/haber/dunya/peruda-toprak-kaymasi-sonucu-can-kaybi-73e-yukseldi-967945.html": 1798260634.5084722,
 "https://www.trthaber.com/haber/dunya/rapora-gore-anthropicin-sirket-ici-yapay-zeka-ajanlari-guvenlik-kontrollerini-atlatabilir-967701.html": 1798083634.0705066,
 "https://www.trthaber.com/haber/dunya/rusya-ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirdi-967788.html": 1798123238.3554711,
-"https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi-967687.html": 1798062033.3275592,
 "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-967936.html": 1798236054.3522887,
 "https://www.trthaber.com/haber/dunya/rusya-starlinke-alternatif-uydu-internet-agini-2028e-kadar-tamamlamayi-hedefliyor-967890.html": 1798201844.705612,
 "https://www.trthaber.com/haber/dunya/saraybosnadaki-restoran-yangininda-3-kisi-hayatini-kaybetti-967903.html": 1798212644.828395,
@@ -3558,7 +3553,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 2,
+"sayi": 3,
 "tarih": "2026-12-28"
 },
 "hatalar": {

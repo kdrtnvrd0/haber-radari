@@ -2,32 +2,6 @@
 "basliklar": [
 [
 [
-"asiri",
-"catis",
-"eden",
-"eisen",
-"hukum",
-"israi",
-"polis",
-"prote",
-"sagci"
-],
-1798318235.9882207
-],
-[
-[
-"cin",
-"dogu",
-"isgal",
-"turkc",
-"turki",
-"uygur",
-"yasak"
-],
-1798318855.2357821
-],
-[
-[
 "alind",
 "askiy",
 "beyru",
@@ -1704,7 +1678,6 @@
 "https://www.aa.com.tr/tr/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi/4169933": 1798114680.363504,
 "https://www.aa.com.tr/tr/dunya/belcikanin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi/4170470": 1798146057.1499639,
 "https://www.aa.com.tr/tr/dunya/beytullahimde-noel-israil-saldirilarinin-golgesinde-baris-mesajlariyla-kutlaniyor/4170512": 1798153254.6438067,
-"https://www.aa.com.tr/tr/dunya/bm-genel-kurulu-guterresin-yerine-catherine-pollardin-gecici-genel-sekreter-olarak-atanmasini-onayladi/4169201": 1798059034.199428,
 "https://www.aa.com.tr/tr/dunya/bm-sudanin-mavi-nil-eyaletinde-yerinden-edilenlerin-sayisi-378-bini-asti/4171100": 1798208450.674752,
 "https://www.aa.com.tr/tr/dunya/bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-olumunun-42-yilinda-kircaalide-anildi/4172080": 1798316433.052118,
 "https://www.aa.com.tr/tr/dunya/cadda-teror-orgutu-boko-haramin-duzenledigi-saldirida-56-asker-hayatini-kaybetti/4171999": 1798305636.7691724,
@@ -1862,7 +1835,6 @@
 "https://www.aa.com.tr/tr/dunya/sirbistanda-ogrenci-listesinin-adayi-saicic-cumhurbaskani-seciminde-zaferini-ilan-etti/4172771": 1798404632.6252975,
 "https://www.aa.com.tr/tr/dunya/sirbistandaki-erken-cumhurbaskani-seciminde-oy-verme-islemi-basladi/4172185": 1798358464.833046,
 "https://www.aa.com.tr/tr/dunya/soykirim-uzmani-israilin-gazzedeki-soykirimi-terorle-mucadele-soylemiyle-ortbas-etmeye-calistigini-yazdi/4169636": 1798104032.7857292,
-"https://www.aa.com.tr/tr/dunya/spacex-ukraynada-starlinkin-kotuye-kullanimini-onlemek-icin-hiz-siniri-uyguladigini-acikladi/4169199": 1798059034.199428,
 "https://www.aa.com.tr/tr/dunya/stockholmde-israile-destek-veren-isvec-basbakani-rahibe-esi-ve-disisleri-bakani-protesto-edildi/4171901": 1798296633.8699858,
 "https://www.aa.com.tr/tr/dunya/suriye-nin-kuneytra-kirsalinda-israil-gucleriyle-yasanan-catismada-1-kisi-oldu/4172349": 1798365033.016633,
 "https://www.aa.com.tr/tr/dunya/suriyede-10-ayda-deasa-yonelik-operasyonlarda-38-hucre-dagitildi-874-kisi-gozaltina-alindi/4172369": 1798366233.874984,
@@ -2454,8 +2426,10 @@
 "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria": 1798378248.0548737,
 "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine": 1798390234.7854567,
 "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts": 1798345237.2106245,
+"https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election": 1798405261.3643653,
 "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border": 1798360852.001577,
 "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba": 1798381845.666657,
+"https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers": 1798405261.3643653,
 "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba": 1798374033.0429518,
 "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence": 1798356646.2648263,
 "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces": 1798365654.3643534,
@@ -2769,7 +2743,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-newborns-imminent-risk-after-generators-fail-sole-pediatric": 1798122037.0875597,
 "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-last-specialist-childrens-hospital-faces-closure-within-24-hours": 1798108246.0421107,
 "https://www.middleeasteye.net/live-blog/live-blog-update/gulf-states-condemn-riyadh-missile-attack-killed-two-women": 1798309846.9663115,
-"https://www.middleeasteye.net/live-blog/live-blog-update/hegseth-denies-pushing-new-iran-strikes-pay-mortgage-tennessee-home": 1798059034.199428,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-confirms-chief-staff-bilal-abou-issa-killed-israeli-strike": 1798346432.722482,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-commanders-killing-will-have-dangerous-consequences": 1798400438.3079145,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-airport-roads-protests-resume": 1798305038.862926,
@@ -2796,7 +2769,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy": 1798303232.7153382,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-security-source-denies-reported-strike-kataeb-hezbollah-groups-stronghold": 1798149032.5442204,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait": 1798229441.8192835,
-"https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-oil-exports-continue-despite-tanker-attacks-oil-ministry-says": 1798059034.199428,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-air-strike-kills-one-palestinian-gaza": 1798392647.1631722,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-attacks-target-industrial-facility-and-residential-building-gaza": 1798145437.2818375,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-freed-palestinian-prisoner-gaza-strike-reports-say": 1798312237.232264,
@@ -3566,8 +3538,8 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 142,
-"tarih": "2026-12-27"
+"sayi": 0,
+"tarih": "2026-12-28"
 },
 "hatalar": {
 "Milli Gazete": 1,

@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"adini",
-"bati",
-"daki",
-"degis",
-"disi",
-"isgal",
-"israi",
-"seria",
-"yasa",
-"yerin",
-"yerle"
-],
-1798259455.8968334
-],
-[
-[
 "alind",
 "baske",
 "gozal",
@@ -1415,7 +1399,6 @@
 "https://dogruhaber.com.tr/cumhurbaskani-erdogandan-onemli-aciklamalar-28": 1798018832.5856223,
 "https://dogruhaber.com.tr/d-8-ulastirma-bakanlari-toplantisi-gerceklestirildi": 1798046433.7136445,
 "https://dogruhaber.com.tr/damon-cezaevinde-72-filistinli-kadin-esir-bulunuyor": 1798278032.608942,
-"https://dogruhaber.com.tr/deniz-kirliligi-ve-yasa-disi-avciliga-milyonlarca-liralik-ceza": 1798000246.5788875,
 "https://dogruhaber.com.tr/depremde-hasar-goren-sanliurfa-ulu-camii-yeniden-ibadete-hazirlaniyor": 1798276437.7408164,
 "https://dogruhaber.com.tr/depremzedeler-eksi-20-derecede-hayatta-kalma-mucadelesi-veriyor-huda-par-van-il-baskani-saygin-mudahalede-gec-kalindi": 1798122037.0875597,
 "https://dogruhaber.com.tr/dereye-dusen-10-yasindaki-murattan-aci-haber": 1798129247.2980719,
@@ -3004,6 +2987,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-last-specialist-childrens-hospital-faces-closure-within-24-hours": 1798108246.0421107,
 "https://www.middleeasteye.net/live-blog/live-blog-update/gulf-states-condemn-riyadh-missile-attack-killed-two-women": 1798309846.9663115,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hegseth-denies-pushing-new-iran-strikes-pay-mortgage-tennessee-home": 1798059034.199428,
+"https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-confirms-chief-staff-bilal-abou-issa-killed-israeli-strike": 1798346432.722482,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-airport-roads-protests-resume": 1798305038.862926,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-damage-121-houses-yemens-taiz-october": 1798223445.8605154,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-wound-14-civilians-including-six-children-yemens-taiz": 1798066247.042324,
@@ -3513,7 +3497,6 @@
 "https://www.trthaber.com/haber/dunya/ganada-otobus-faciasi-10-kisi-oldu-50-kisi-yaralandi-967910.html": 1798218054.2559009,
 "https://www.trthaber.com/haber/dunya/gazzede-katil-israil-saldirilarinda-hayatini-kaybedenlerin-sayisi-74-bin-982ye-yukseldi-967973.html": 1798279251.7418518,
 "https://www.trthaber.com/haber/dunya/gazzede-soguktan-olenlerin-sayisi-21e-yukseldi-967606.html": 1798014652.8220947,
-"https://www.trthaber.com/haber/dunya/gazzede-yogun-sel-ve-firtinalar-arasinda-menenjit-vakalari-dort-kat-artti-967572.html": 1798000246.5788875,
 "https://www.trthaber.com/haber/dunya/gazzede-yuz-binlerce-filistinli-yeni-yila-bir-kez-daha-enkaz-uzerinde-giriyor-967752.html": 1798101633.6943614,
 "https://www.trthaber.com/haber/dunya/gazzedeki-yenidogan-servisinde-yasam-olum-ve-umut-967829.html": 1798170635.379745,
 "https://www.trthaber.com/haber/dunya/guney-korenin-gumruk-sistemine-siber-saldirida-yaklasik-860-bin-kisinin-verisi-sizdirilmis-olabilir-967873.html": 1798194052.015479,
@@ -3886,7 +3869,7 @@
 "https://www.trthaber.com/haber/yasam/umre-hayali-icin-surduler-haydarpasadan-medineye-uzanan-motosiklet-yolculugu-967747.html": 1798101047.588521
 },
 "gunluk": {
-"sayi": 29,
+"sayi": 30,
 "tarih": "2026-12-27"
 },
 "hatalar": {

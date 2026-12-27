@@ -2,15 +2,6 @@
 "basliklar": [
 [
 [
-"ekvad",
-"hayat",
-"heyel",
-"kaybe"
-],
-1798263044.0819876
-],
-[
-[
 "akary",
 "benzi",
 "durum",
@@ -1263,6 +1254,7 @@
 ]
 ],
 "gorulen": {
+"https://dogruhaber.com.tr/11-daireye-gelen-60-bin-liralik-su-faturasi-soke-etti-iskiden-odemek-zorundasin-yaniti": 1798349461.8324952,
 "https://dogruhaber.com.tr/11-ilde-10-milyar-tllik-dolandiricilik-operasyonu": 1798281652.7186086,
 "https://dogruhaber.com.tr/11-kurulus-ve-9-kisinin-mal-varliklari-donduruldu": 1798234248.5215697,
 "https://dogruhaber.com.tr/2-petrol-tankeri-daha-alev-aldi": 1798231235.2032785,
@@ -1525,7 +1517,6 @@
 "https://dogruhaber.com.tr/kilicdaroglundan-imamogluna-sert-yanit-siyaseti-birakmasi-lazim": 1798297850.4041822,
 "https://dogruhaber.com.tr/kirsal-kalkinmada-157-projeye-2-milyar-tl-hibe-destegi": 1798006834.8652053,
 "https://dogruhaber.com.tr/kis-virusleri-avrupayi-vurdu-grip-ve-covid-19-ayni-anda-yukseliste": 1798085435.2270586,
-"https://dogruhaber.com.tr/kofteci-dukkaninda-1-gun-arayla-iki-yangin": 1798003547.3023925,
 "https://dogruhaber.com.tr/komsu-alarma-gecti-grip-ve-kovid-19-icin-hastaneler-alarma-gecti": 1798197398.7492387,
 "https://dogruhaber.com.tr/komsu-ulkede-grip-salgini-nedeniyle-uzaktan-egitime-gecildi": 1798033836.4001095,
 "https://dogruhaber.com.tr/komsu-ulkede-grip-ve-kovid-19-alarmi": 1798260634.5084722,
@@ -2246,7 +2237,6 @@
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-milli-muharip-ucak-kaanin-seri-uretime-esas-prototipi-ilk-ucusunu-gerceklestirdi/4170282": 1798133448.611709,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiye-olarak-bolgemizdeki-her-ulke-icin-huzur-baris-ve-istikrar-istiyoruz/4168480": 1798027836.6880875,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi/4172075": 1798316433.052118,
-"https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-vefat-eden-resat-sozen-icin-bassagligi-mesaji/4167969": 1798003547.3023925,
 "https://www.aa.com.tr/tr/gundem/dalgicli-uyusturucu-sevkiyati-saniklari-icin-45-yil-hapis-istemi/4171610": 1798277445.569176,
 "https://www.aa.com.tr/tr/gundem/din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak/4168830": 1798035635.7200093,
 "https://www.aa.com.tr/tr/gundem/dinleme-izleme-ve-konusma-sinavlarina-yonelik-uygulama-kilavuzlari-ve-ornek-videolar-yayimlandi/4169619": 1798102857.9183655,
@@ -3180,7 +3170,6 @@
 "https://www.milatgazetesi.com/brent-petrol-9059-dolarda-sabit-kaldi": 1798180834.8144178,
 "https://www.milatgazetesi.com/brent-petrolun-varili-8951-dolar": 1798095035.8122478,
 "https://www.milatgazetesi.com/brent-petrolun-varili-9050-dolar": 1798008041.54962,
-"https://www.milatgazetesi.com/bursada-kofteci-dukkaninda-1-gun-arayla-ikinci-yangin": 1798003845.7601845,
 "https://www.milatgazetesi.com/bursada-silahli-kavgada-1-kisi-yaralandi": 1798180834.8144178,
 "https://www.milatgazetesi.com/cadirlarda-namaz-kilan-gazzeliler-camilerine-kavusmak-istiyor": 1798030859.6236987,
 "https://www.milatgazetesi.com/canakkale-bogazinda-suruklenen-teknedeki-2-kisi-kurtarildi": 1798091437.1534634,
@@ -3189,7 +3178,6 @@
 "https://www.milatgazetesi.com/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti": 1798290636.4260578,
 "https://www.milatgazetesi.com/cumhurbaskani-erdogan-suriye-ziyareti-en-kisa-zamanda": 1798027259.4053419,
 "https://www.milatgazetesi.com/cumhurbaskani-erdogan-yarisi-bizden-kampanyamizi-izmirde-de-baslatiyoruz": 1798285233.9786766,
-"https://www.milatgazetesi.com/cumhurbaskani-erdogandan-taziye-mesaji": 1798003845.7601845,
 "https://www.milatgazetesi.com/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclari-aciklanacak": 1798275671.5605097,
 "https://www.milatgazetesi.com/depremde-hasar-goren-sanliurfa-ulu-camii-yeniden-ibadete-hazirlaniyor": 1798278032.608942,
 "https://www.milatgazetesi.com/dereye-dusen-10-yasindaki-murattan-aci-haber": 1798132728.0616434,
@@ -3200,7 +3188,6 @@
 "https://www.milatgazetesi.com/dr-siyami-ersek-gogus-kalp-ve-damar-cerrahisi-e-a-h": 1798232455.5031135,
 "https://www.milatgazetesi.com/durandan-abd-mesaji-s-400-f-35-ve-caatsada-kritik-asama": 1798205422.962175,
 "https://www.milatgazetesi.com/edirnede-isci-servisi-devrildi-14-yarali": 1798045832.6382203,
-"https://www.milatgazetesi.com/ege-denizinde-deprem-izmirde-de-hissedildi": 1798003845.7601845,
 "https://www.milatgazetesi.com/eisenkottan-suriye-aciklamasi": 1798311033.4766476,
 "https://www.milatgazetesi.com/eisenkottan-trump-aciklamasi": 1798060481.9095747,
 "https://www.milatgazetesi.com/ekvadorda-heyelan-17-kisi-hayatini-kaybetti": 1798267245.3738663,
@@ -3703,7 +3690,6 @@
 "https://www.trthaber.com/haber/gundem/gazzenin-susturulamayan-taniklari-sehit-283-gazeteci-ankarada-anildi-967653.html": 1798033103.1618414,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi-967896.html": 1798205422.962175,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-terorle-mucadelede-suriye-halkini-desteklemeye-devam-edecegiz-967888.html": 1798201238.172979,
-"https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-yapay-zeka-destekli-sahte-icerikler-milyonlarca-kisiyi-etkileyebiliyor-967580.html": 1798003547.3023925,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-pakistandaki-teror-saldirisinda-hayatini-kaybedenler-icin-taziye-967822.html": 1798164635.2446601,
 "https://www.trthaber.com/haber/gundem/iletisim-baskanligi-turkiye-marka-izleme-sistemi-verilerini-paylasti-967619.html": 1798019435.118395,
 "https://www.trthaber.com/haber/gundem/iletisim-baskanliginda-iletisimde-guc-anlamda-birlik-terminoloji-paneli-duzenlendi-967773.html": 1798116634.4556167,

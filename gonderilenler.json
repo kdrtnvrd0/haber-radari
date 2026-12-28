@@ -1589,6 +1589,22 @@
 "ucus"
 ],
 1798458048.4153106
+],
+[
+[
+"aldi",
+"cakir",
+"deste",
+"galat",
+"gazze",
+"hedef",
+"kopru",
+"ndeki",
+"rusen",
+"saati",
+"yuruy"
+],
+1798458632.4300964
 ]
 ],
 "gorulen": {
@@ -1894,6 +1910,7 @@
 "https://dogruhaber.com.tr/resmi-gazetede-yayimlandi-ikinci-el-oto-satisinda-yeni-donem": 1798172432.0750241,
 "https://dogruhaber.com.tr/robotlara-ilk-kez-ortak-bir-kimlik-sistemi-geliyor-peki-ne-zaman-devreye-alinacak": 1798306247.0924342,
 "https://dogruhaber.com.tr/rum-kilisesi-baspiskoposu-yeoryiostan-turkiye-urunlerine-boykot-cagrisi": 1798185035.1195219,
+"https://dogruhaber.com.tr/rusen-cakir-galata-koprusundeki-gazzeye-destek-yuruyusunun-saatini-hedef-aldi": 1798458632.4300964,
 "https://dogruhaber.com.tr/rusya-ile-ukrayna-arasindaki-ateskes-sona-erdi": 1798260035.5958602,
 "https://dogruhaber.com.tr/rusya-ukrayna-gecici-ateskesi-346-kez-ihlal-etti": 1798116032.599319,
 "https://dogruhaber.com.tr/rusya-ukraynada-kalici-ateskesi-reddetti": 1798446037.4837089,
@@ -2959,6 +2976,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been": 1798348835.2864738,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health": 1798386053.6118004,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final": 1798452067.3297882,
+"https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai": 1798458632.4300964,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba": 1798455657.7123098,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border": 1798443636.473316,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire": 1798443636.473316,
@@ -3682,6 +3700,7 @@
 "https://www.trthaber.com/haber/ekonomi/altin-haftaya-nasil-basladi-iste-fiyatlar-968087.html": 1798440634.1241813,
 "https://www.trthaber.com/haber/ekonomi/apartman-ve-sitelerde-fazla-aidatin-2027den-dusulmesi-onerisi-968027.html": 1798361435.258694,
 "https://www.trthaber.com/haber/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz-967921.html": 1798224635.4945498,
+"https://www.trthaber.com/haber/ekonomi/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-968144.html": 1798458632.4300964,
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-eksik-kalacaktir-967930.html": 1798233632.253683,
 "https://www.trthaber.com/haber/ekonomi/bakan-simsek-eldeki-imkanlari-emeklilerimiz-icin-seferber-edecegiz-967807.html": 1798141834.5470755,
 "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html": 1798140210.5019,
@@ -3915,7 +3934,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 80,
+"sayi": 81,
 "tarih": "2026-12-28"
 },
 "hatalar": {

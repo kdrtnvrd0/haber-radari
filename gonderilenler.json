@@ -1655,9 +1655,19 @@
 "yapti"
 ],
 1798479049.3264031
+],
+[
+[
+"duzen",
+"gocme",
+"kirkl",
+"opera"
+],
+1798479636.7301526
 ]
 ],
 "gorulen": {
+"https://dogruhaber.com.tr/1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskini-durandan-paylasim": 1798479636.7301526,
 "https://dogruhaber.com.tr/11-ayda-336-bin-489-muayene-gerceklestirildi": 1798440048.721037,
 "https://dogruhaber.com.tr/11-daireye-gelen-60-bin-liralik-su-faturasi-soke-etti-iskiden-odemek-zorundasin-yaniti": 1798349461.8324952,
 "https://dogruhaber.com.tr/11-ilde-10-milyar-tllik-dolandiricilik-operasyonu": 1798281652.7186086,
@@ -1894,6 +1904,7 @@
 "https://dogruhaber.com.tr/ketaib-hizbullah-kuveytteki-abd-ussunu-hedef-aldigini-acikladi": 1798266031.6358776,
 "https://dogruhaber.com.tr/kiev-belediye-baskani-klicko-rusyanin-baskente-fuzeli-saldiri-duzenledigini-belirtti": 1798283437.0345533,
 "https://dogruhaber.com.tr/kilicdaroglundan-imamogluna-sert-yanit-siyaseti-birakmasi-lazim": 1798297850.4041822,
+"https://dogruhaber.com.tr/kirklarelide-duzensiz-gocmen-operasyonu": 1798479636.7301526,
 "https://dogruhaber.com.tr/kirsehirde-feci-kaza-4-kisi-hayatini-kaybetti": 1798477835.0092578,
 "https://dogruhaber.com.tr/kisin-faturasi-agir-oluyor-oto-tamir-ustasindan-suruculere-uyari": 1798380807.2079475,
 "https://dogruhaber.com.tr/kiyi-emniyeti-96-isci-alacak": 1798437033.1684775,
@@ -2319,7 +2330,6 @@
 "https://www.aa.com.tr/tr/dunya/rusya-ermenistanin-abye-katilmasi-halinde-ekonomik-iliskileri-farkli-sekilde-kuracagiz/4170947": 1798203034.763533,
 "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-noel-nedeniyle-ilan-edilen-gecici-ateskes-sona-erdi/4171442": 1798234248.5215697,
 "https://www.aa.com.tr/tr/dunya/rusya-ve-ukraynadan-ateskes-ihlali-aciklamalari/4170901": 1798203658.5333903,
-"https://www.aa.com.tr/tr/dunya/samda-bir-aracta-meydana-gelen-patlama-sonucu-3-kisi-hayatini-kaybetti/4170201": 1798134031.423386,
 "https://www.aa.com.tr/tr/dunya/saraybosnadaki-restoran-yangininda-2si-turk-vatandasi-3-kisi-hayatini-kaybetti/4170926": 1798198835.6048002,
 "https://www.aa.com.tr/tr/dunya/singapurda-nvidia-ciplerinin-aktarilmasinda-rol-oynadigi-iddiasiyla-megaspeede-suclama-yoneltildi/4172909": 1798441833.3710732,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-devlet-secim-komisyonu-sonuclarina-gore-cumhurbaskani-secimini-saicic-kazandi/4172771": 1798416054.7405696,
@@ -3260,6 +3270,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/report-israeli-military-data-shows-it-choked-aid-gaza-breach-trump-plan": 1798153834.30297,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus": 1798140033.8683414,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait": 1798241446.0855827,
+"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-attacks-targeted-civilians-killed-children-yemen-houthis-say": 1798479636.7301526,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-destroys-missile-headed-towards-riyadh": 1798286469.9273033,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-intercepts-two-houthi-drones-over-saudi-arabia": 1798358464.833046,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched": 1798413634.4025412,
@@ -3819,6 +3830,7 @@
 "https://www.trthaber.com/haber/gundem/ege-denizinde-48-buyuklugunde-deprem-968147.html": 1798461633.3378017,
 "https://www.trthaber.com/haber/gundem/erdogan-turkiye-maruz-kaldigi-onca-saldiriya-ragmen-guven-ve-istikrarini-korudu-967988.html": 1798297850.4041822,
 "https://www.trthaber.com/haber/gundem/galata-koprusundeki-tarihi-bulusma-icin-hazirlanan-sarki-yayimlandi-967906.html": 1798215054.0951893,
+"https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-binlerce-yurek-1-ocakta-galata-koprusunde-vicdanin-sesi-olacak-968168.html": 1798479636.7301526,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi-967896.html": 1798205422.962175,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-mehmet-akif-ersoy-tarihimize-silinmez-bir-muhur-vurmustur-968043.html": 1798375838.6646886,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-terorle-mucadelede-suriye-halkini-desteklemeye-devam-edecegiz-967888.html": 1798201238.172979,
@@ -3965,7 +3977,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 127,
+"sayi": 129,
 "tarih": "2026-12-28"
 },
 "hatalar": {

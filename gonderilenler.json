@@ -2,34 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"catis",
-"den",
-"deste",
-"komsu",
-"sudan",
-"uyari",
-"verme"
-],
-1798374033.0429518
-],
-[
-[
-"cin",
-"dil",
-"dili",
-"edild",
-"kales",
-"mille",
-"prote",
-"uygur",
-"varol",
-"yasag"
-],
-1798374033.0429518
-],
-[
-[
 "beyru",
 "dan",
 "iran",
@@ -1567,6 +1539,22 @@
 "silah"
 ],
 1798459836.2136552
+],
+[
+[
+"abd",
+"ardin",
+"asker",
+"derha",
+"durdu",
+"faali",
+"isted",
+"kuba",
+"meksi",
+"nin",
+"saldi"
+],
+1798460436.740059
 ]
 ],
 "gorulen": {
@@ -1807,6 +1795,7 @@
 "https://dogruhaber.com.tr/kilicdaroglundan-imamogluna-sert-yanit-siyaseti-birakmasi-lazim": 1798297850.4041822,
 "https://dogruhaber.com.tr/kisin-faturasi-agir-oluyor-oto-tamir-ustasindan-suruculere-uyari": 1798380807.2079475,
 "https://dogruhaber.com.tr/kiyi-emniyeti-96-isci-alacak": 1798437033.1684775,
+"https://dogruhaber.com.tr/kizilaydan-gazzede-ailelere-cadir-destegi": 1798460436.740059,
 "https://dogruhaber.com.tr/kolombiya-cumhurbaskani-acikladi-trump-ile-harika-bir-gorusme-yapildi": 1798350631.1291869,
 "https://dogruhaber.com.tr/kombiyi-sonuna-kadar-acsaniz-da-eviniz-isinmiyorsa-sebebi-bu-olabilir": 1798458048.4153106,
 "https://dogruhaber.com.tr/komsu-alarma-gecti-grip-ve-kovid-19-icin-hastaneler-alarma-gecti": 1798197398.7492387,
@@ -2081,7 +2070,6 @@
 "https://www.aa.com.tr/tr/dunya/belcika-10-f-16-savas-ucaginin-ukraynaya-devredilmesini-ongoren-anlasmayi-imzaladi/4170252": 1798131655.094083,
 "https://www.aa.com.tr/tr/dunya/belcikada-cezaevi-calisanlari-kroniklesen-sorunlar-nedeniyle-iki-gunluk-greve-basladi/4173073": 1798447240.1269686,
 "https://www.aa.com.tr/tr/dunya/belcikada-dijital-guvenlik-ihlali-nedeniyle-universiteler-gecici-sistemler-olusturdu/4173222": 1798451435.2177722,
-"https://www.aa.com.tr/tr/dunya/belcikada-yuzme-havuzunda-uygulanan-hasema-yasagi-ayrimcilik-olarak-nitelendirildi/4169933": 1798114680.363504,
 "https://www.aa.com.tr/tr/dunya/belcikadan-ukraynanin-f-16lari-icin-avrupali-nato-ulkelerine-ortak-motor-alimi-cagrisi/4173074": 1798452067.3297882,
 "https://www.aa.com.tr/tr/dunya/belcikanin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi/4170470": 1798146057.1499639,
 "https://www.aa.com.tr/tr/dunya/beyrutta-hizbullah-destekcisi-gostericilerin-attigi-bomba-sonucu-8-guvenlik-gorevlisi-yaralandi/4172786": 1798407635.4383693,
@@ -2331,6 +2319,7 @@
 "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gelecek-hafta-abd-merkez-bankasinin-toplanti-tutanaklari-takip-edilecek/4171560": 1798273843.0547934,
 "https://www.aa.com.tr/tr/ekonomi/kuru-yemis-alisverisinin-vazgecilmez-uclusu-cekirdek-leblebi-ve-fistik-oldu/4171578": 1798275032.4427614,
 "https://www.aa.com.tr/tr/ekonomi/kuveyt-turk-genel-muduru-uyan-2027de-finansman-maliyetlerinin-gerilemesini-ongoruyor/4173055": 1798446646.9905689,
+"https://www.aa.com.tr/tr/ekonomi/lojistik-sektoru-dijital-donusum-programini-degerlendirdi/4173501": 1798460436.740059,
 "https://www.aa.com.tr/tr/ekonomi/makfed-baskani-karavelioglu-made-in-europeu-yalnizca-ticari-bir-adim-olarak-gorenler-dogru-stratejiler-gelistiremez/4170914": 1798199435.171993,
 "https://www.aa.com.tr/tr/ekonomi/masfedden-ikinci-el-arac-ticaretine-yonelik-duzenlemeye-destek/4170813": 1798194052.015479,
 "https://www.aa.com.tr/tr/ekonomi/mastercardin-guvenlik-teknolojilerine-yatirimi-12-6-milyar-dolari-asti/4173023": 1798446037.4837089,
@@ -2341,7 +2330,6 @@
 "https://www.aa.com.tr/tr/ekonomi/petrol-piyasasinda-yeni-yilda-fiyatlarda-dusus-yatirimda-verimlilik-one-cikacak/4171531": 1798272635.4018664,
 "https://www.aa.com.tr/tr/ekonomi/rekabet-kurulu-yiyecek-ve-icecek-sektorunde-faaliyet-gosteren-27-tesebbus-hakkinda-sorusturma-baslatti/4171612": 1798277445.569176,
 "https://www.aa.com.tr/tr/ekonomi/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip/4173027": 1798446037.4837089,
-"https://www.aa.com.tr/tr/ekonomi/rosatom-akkuyu-ngsnin-ilk-unitesinde-fiziksel-baslatma-asamasina-gecilecek/4169958": 1798114680.363504,
 "https://www.aa.com.tr/tr/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yilini-doldurdu/4170862": 1798194652.6108744,
 "https://www.aa.com.tr/tr/ekonomi/sanayi-ve-teknoloji-bakani-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-kesinlikle-eksik-kalacaktir/4171227": 1798216836.9469285,
 "https://www.aa.com.tr/tr/ekonomi/sanayi-ve-teknoloji-bakanligi-corumda-bir-bolgeyi-yatirim-alani-olarak-belirledi/4170567": 1798180834.8144178,
@@ -3464,7 +3452,6 @@
 "https://www.milatgazetesi.com/turkiyeden-suriyedeki-bombali-saldiriya-tepki": 1798200058.436809,
 "https://www.milatgazetesi.com/turkiyenin-dahil-6-ulkeden-sudan-aciklamasi": 1798399230.8617005,
 "https://www.milatgazetesi.com/turksat-6a-dunyanin-cevresinde-732-tur-atti": 1798445439.3647733,
-"https://www.milatgazetesi.com/ucaklara-yeni-yasak-geliyor-1-ocaktan-itibaren-uygulanacak": 1798114680.363504,
 "https://www.milatgazetesi.com/uludagda-telesiyej-arizasi-cok-sayida-kisi-mahsur-kaldi": 1798279251.7418518,
 "https://www.milatgazetesi.com/uluslararasi-seviyede-aranan-sahis-antalyada-yakalandi-1": 1798275032.4427614,
 "https://www.milatgazetesi.com/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti": 1798361435.258694,
@@ -3594,6 +3581,7 @@
 "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-abdnin-olasi-mudahale-tehditlerinin-farkindayiz-968010.html": 1798347036.6837246,
 "https://www.trthaber.com/haber/dunya/kuveyt-iha-saldirisinin-iraktaki-silahli-milislerden-kaynaklandigini-acikladi-967914.html": 1798220454.3510094,
 "https://www.trthaber.com/haber/dunya/lubnanin-baskenti-beyrutta-patlama-sesleri-968067.html": 1798420833.6047525,
+"https://www.trthaber.com/haber/dunya/meksika-abdnin-kubaya-saldirisinin-ardindan-askeri-faaliyetlerin-derhal-durdurulmasini-istedi-968145.html": 1798460436.740059,
 "https://www.trthaber.com/haber/dunya/nijeryada-difteri-nedeniyle-118-kisi-hayatini-kaybetti-967938.html": 1798239032.5827694,
 "https://www.trthaber.com/haber/dunya/otegezegenden-ilk-kez-dogrudan-radyo-sinyali-saptandi-967954.html": 1798267844.2750013,
 "https://www.trthaber.com/haber/dunya/pentagon-gocmenlere-yonelik-sinir-disi-ucuslara-destek-verecegi-iddia-edildi-967897.html": 1798206032.9862313,
@@ -3882,7 +3870,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 84,
+"sayi": 85,
 "tarih": "2026-12-28"
 },
 "hatalar": {

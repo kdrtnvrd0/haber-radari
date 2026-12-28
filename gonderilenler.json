@@ -2,16 +2,6 @@
 "basliklar": [
 [
 [
-"gozal",
-"olu",
-"saldi",
-"silah",
-"stock"
-],
-1798391321.972085
-],
-[
-[
 "devle",
 "etiyo",
 "ilan",
@@ -1593,6 +1583,16 @@
 "yonet"
 ],
 1798476636.052584
+],
+[
+[
+"feci",
+"hayat",
+"kaybe",
+"kaza",
+"kirse"
+],
+1798477835.0092578
 ]
 ],
 "gorulen": {
@@ -1834,6 +1834,7 @@
 "https://dogruhaber.com.tr/ketaib-hizbullah-kuveytteki-abd-ussunu-hedef-aldigini-acikladi": 1798266031.6358776,
 "https://dogruhaber.com.tr/kiev-belediye-baskani-klicko-rusyanin-baskente-fuzeli-saldiri-duzenledigini-belirtti": 1798283437.0345533,
 "https://dogruhaber.com.tr/kilicdaroglundan-imamogluna-sert-yanit-siyaseti-birakmasi-lazim": 1798297850.4041822,
+"https://dogruhaber.com.tr/kirsehirde-feci-kaza-4-kisi-hayatini-kaybetti": 1798477835.0092578,
 "https://dogruhaber.com.tr/kisin-faturasi-agir-oluyor-oto-tamir-ustasindan-suruculere-uyari": 1798380807.2079475,
 "https://dogruhaber.com.tr/kiyi-emniyeti-96-isci-alacak": 1798437033.1684775,
 "https://dogruhaber.com.tr/kizilaydan-gazzede-ailelere-cadir-destegi": 1798460436.740059,
@@ -2816,6 +2817,7 @@
 "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence": 1798356646.2648263,
 "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces": 1798365654.3643534,
 "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year": 1798370431.8564756,
+"https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza": 1798477835.0092578,
 "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel": 1798419656.8065445,
 "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027": 1798470062.489997,
 "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks": 1798463436.671729,
@@ -2835,6 +2837,7 @@
 "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs": 1798423260.4147396,
 "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china": 1798418435.8333015,
 "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba": 1798443636.473316,
+"https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba": 1798477835.0092578,
 "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know": 1798471847.7282774,
 "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts": 1798452648.3702831,
 "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president": 1798459279.200664,
@@ -2853,6 +2856,7 @@
 "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide": 1798356646.2648263,
 "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics": 1798356646.2648263,
 "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions": 1798441257.9217134,
+"https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts": 1798477835.0092578,
 "https://www.aljazeera.com/opinions/2026/12/28/the-slow-death-of-media-freedom-in-pakistan": 1798463436.671729,
 "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos": 1798443636.473316,
 "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0": 1798136432.672924,
@@ -2963,6 +2967,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks": 1798401034.2059848,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been": 1798348835.2864738,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health": 1798386053.6118004,
+"https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz": 1798477835.0092578,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final": 1798452067.3297882,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai": 1798458632.4300964,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions": 1798465237.2250626,
@@ -3218,6 +3223,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-mines-east-hormuz-iranian-navy-says": 1798237850.4043396,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says": 1798262433.1851952,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-women-killed-saudi-arabia-after-missile-interception": 1798299635.302576,
+"https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz": 1798477835.0092578,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-asked-iran-direct-talks-says-senior-iranian-official": 1798410034.5974393,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-senators-urge-eisenkot-open-medical-evacuations-gaza-report": 1798147846.6397374,
 "https://www.middleeasteye.net/live-blog/live-blog-update/video-shared-israeli-group-shows-settlers-setting-car-ablaze-west-bank": 1798255114.7191603,
@@ -3871,6 +3877,7 @@
 "https://www.trthaber.com/haber/turkiye/izmirde-kacak-kazi-yapan-7-supheli-gozaltina-alindi-967839.html": 1798179634.0275998,
 "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-durdu-968053.html": 1798393236.4312863,
 "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html": 1798393853.948068,
+"https://www.trthaber.com/haber/turkiye/kahramanmarasta-7-bin-655-konutun-kurasi-cekildi-968162.html": 1798477835.0092578,
 "https://www.trthaber.com/haber/turkiye/kahramanmarasta-iki-otomobil-carpisti-7-yarali-967942.html": 1798247435.9443293,
 "https://www.trthaber.com/haber/turkiye/karsta-ogretmenevinde-yangin-cikti-968049.html": 1798400438.3079145,
 "https://www.trthaber.com/haber/turkiye/kaza-yapan-alkollu-surucunun-ehliyetine-6-ay-el-konuldu-968005.html": 1798330235.0035641,
@@ -3900,7 +3907,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 121,
+"sayi": 123,
 "tarih": "2026-12-28"
 },
 "hatalar": {

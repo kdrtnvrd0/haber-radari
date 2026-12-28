@@ -1419,6 +1419,34 @@
 "trump"
 ],
 1798449634.3786368
+],
+[
+[
+"abd",
+"cagri",
+"frans",
+"kinam",
+"kuba",
+"macro",
+"nin",
+"saldi",
+"siyas"
+],
+1798450649.8236642
+],
+[
+[
+"abd",
+"dan",
+"ilk",
+"kazan",
+"kuba",
+"olum",
+"saldi",
+"vatan",
+"yanit"
+],
+1798450649.8236642
 ]
 ],
 "gorulen": {
@@ -3084,6 +3112,7 @@
 "https://www.middleeasteye.net/news/three-people-killed-vehicle-explodes-syria-damascus": 1798128634.6476643,
 "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says": 1798337453.9336247,
 "https://www.middleeasteye.net/news/us-judge-shields-americans-working-icc-and-francesca-albanese": 1798112434.2055151,
+"https://www.middleeasteye.net/news/us-launches-unprovoked-military-attack-cuba-after-months-economic-strangulation": 1798450649.8236642,
 "https://www.middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report": 1798139435.306264,
 "https://www.middleeasteye.net/opinion/egypt-sisi-2030-vice-president-military-transition-economy": 1798192856.6677048,
 "https://www.middleeasteye.net/opinion/how-pro-israel-hawks-keep-inventing-hezbollah-threat-latin-america": 1798367448.8153243,
@@ -3261,6 +3290,7 @@
 "https://www.milatgazetesi.com/konyada-coken-binayla-ilgili-1-supheli-tutuklandi": 1798216836.9469285,
 "https://www.milatgazetesi.com/konyada-egitime-kar-engeli": 1798400438.3079145,
 "https://www.milatgazetesi.com/konyada-enkaz-altindayken-ekipleri-yonlendiren-7-yasindaki-mehmet-yasadiklarini-anlatti": 1798204835.4391594,
+"https://www.milatgazetesi.com/kubadan-abd-saldirisina-ilk-yanit-ya-vatan-ya-olum-kazanacagiz": 1798450649.8236642,
 "https://www.milatgazetesi.com/kurtulmus-bazi-dijital-platformlar-turkiye-icin-milli-guvenlik-sorunu": 1798125044.2401009,
 "https://www.milatgazetesi.com/kurtulmus-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi": 1798356646.2648263,
 "https://www.milatgazetesi.com/kvkkya-yapilan-basvurularin-yuzde-95i-sonuclandirildi": 1798280433.3361592,
@@ -3399,6 +3429,7 @@
 "https://www.trthaber.com/haber/dunya/endonezyada-55-buyuklugunde-deprem-967941.html": 1798245047.0286992,
 "https://www.trthaber.com/haber/dunya/finlandiya-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi-967902.html": 1798210875.5614877,
 "https://www.trthaber.com/haber/dunya/fransada-trafik-cezasi-odeme-sistemi-siber-saldiri-suphesiyle-devre-disi-birakildi-967866.html": 1798191043.9716797,
+"https://www.trthaber.com/haber/dunya/fransiz-siyasetcilerden-macrona-abdnin-kuba-saldirisini-kinamasi-cagrisi-968124.html": 1798450649.8236642,
 "https://www.trthaber.com/haber/dunya/ganada-otobus-faciasi-10-kisi-oldu-50-kisi-yaralandi-967910.html": 1798218054.2559009,
 "https://www.trthaber.com/haber/dunya/gazzede-katil-israil-saldirilarinda-hayatini-kaybedenlerin-sayisi-74-bin-982ye-yukseldi-967973.html": 1798279251.7418518,
 "https://www.trthaber.com/haber/dunya/gazzedeki-aksa-sehitleri-hastanesinin-ana-jeneratoru-devre-disi-kaldi-968040.html": 1798372241.470545,
@@ -3733,7 +3764,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 53,
+"sayi": 55,
 "tarih": "2026-12-28"
 },
 "hatalar": {

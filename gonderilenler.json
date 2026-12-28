@@ -2,76 +2,6 @@
 "basliklar": [
 [
 [
-"cikti",
-"kars",
-"ogret",
-"yangi"
-],
-1798400438.3079145
-],
-[
-[
-"gaz",
-"haber",
-"hayat",
-"kaybe",
-"mardi",
-"nine",
-"sizdi",
-"sobad",
-"torun",
-"uzucu"
-],
-1798400438.3079145
-],
-[
-[
-"bildi",
-"dahil",
-"dogu",
-"duydu",
-"endis",
-"gelis",
-"sinir",
-"sudan",
-"turki",
-"ulke",
-"yasan"
-],
-1798401034.2059848
-],
-[
-[
-"112",
-"bogaz",
-"bugun",
-"den",
-"dogus",
-"fazla",
-"gemi",
-"gordu",
-"hasar",
-"hurmu",
-"iran",
-"nin"
-],
-1798401034.2059848
-],
-[
-[
-"biri",
-"cifte",
-"evli",
-"hayat",
-"kaybe",
-"sobad",
-"vakas",
-"zehir"
-],
-1798401034.2059848
-],
-[
-[
 "acikl",
 "bazi",
 "bilgi",
@@ -1639,6 +1569,7 @@
 "https://dogruhaber.com.tr/afganistan-irana-kursun-ve-cinko-cevheri-sevkiyati-yapti": 1798371050.6322486,
 "https://dogruhaber.com.tr/aidatta-2026-hesabi-masada-fazla-odenen-tutarlar-icin-cagri": 1798383674.7211194,
 "https://dogruhaber.com.tr/ak-partiden-abdnin-kubaya-saldirisina-dair-aciklama-kabul-edilemez": 1798467034.7959578,
+"https://dogruhaber.com.tr/akademi-dunyasinda-yapay-zeka-skandali-sahte-veriler-supheli-makaleler-ve-harvardin-kapali-arsivi": 1798487438.125436,
 "https://dogruhaber.com.tr/akincidan-sahin-som-b1-seyir-fuzesiyle-ilk-atis": 1798295448.61783,
 "https://dogruhaber.com.tr/akrep-zehri-ile-yerli-panzehir-uretecek": 1798295448.61783,
 "https://dogruhaber.com.tr/alkollu-surucu-kaza-yapti-ehliyetine-el-konuldu": 1798348233.4708483,
@@ -1677,6 +1608,7 @@
 "https://dogruhaber.com.tr/bakan-uraloglu-hizli-tren-tum-testlerden-gecti": 1798282236.7411416,
 "https://dogruhaber.com.tr/bakan-yumakli-duyurdu-bir-ilce-afet-bolgesi-ilan-edildi": 1798361435.258694,
 "https://dogruhaber.com.tr/bakan-yumakli-vanda-depremden-etkilenen-aileleri-ziyaret-etti": 1798374033.0429518,
+"https://dogruhaber.com.tr/bakanlar-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi": 1798487438.125436,
 "https://dogruhaber.com.tr/bakanliktan-tum-avmlere-cuma-namazi-genelgesi-engelleyenlere-para-cezasi-uygulanacak": 1798438235.077596,
 "https://dogruhaber.com.tr/bakanliktan-vatandaslara-tedbir-cagrisi-sel-heyelan-ve-firtinaya-dikkat": 1798174247.0704336,
 "https://dogruhaber.com.tr/balikci-tezgahlarinda-hangi-baliklar-ilgi-goruyor": 1798365033.016633,
@@ -1759,6 +1691,7 @@
 "https://dogruhaber.com.tr/foto-galeri/saganak-istanbulu-bir-kez-daha-esir-aldi": 1798195832.2572722,
 "https://dogruhaber.com.tr/foto-galeri/turkiyede-deprem-riski-en-yuksek-5-sehir-aciklandi-iste-ilk-siradaki-il": 1798195832.2572722,
 "https://dogruhaber.com.tr/foto-galeri/uc-aylarin-baslangici-hangi-gune-denk-geliyor": 1798195832.2572722,
+"https://dogruhaber.com.tr/fransada-hastanelerde-salgin-alarmi": 1798487438.125436,
 "https://dogruhaber.com.tr/ganada-otobus-faciasi-10-kisi-oldu-onlarca-yarali-var": 1798218634.4303787,
 "https://dogruhaber.com.tr/garzan-cayindaki-petrol-sizintisina-iliskin-tpaodan-aciklama": 1798221035.6852314,
 "https://dogruhaber.com.tr/gaziantepte-sahte-para-operasyonu": 1798209636.566394,
@@ -2536,6 +2469,7 @@
 "https://www.aa.com.tr/tr/gundem/kahramanmarasta-7-bin-655-konutun-hak-sahipleri-belirlendi/4173706": 1798470634.1891978,
 "https://www.aa.com.tr/tr/gundem/karadenizde-artan-heyelan-riskine-karsi-afet-okuryazari-olma-tavsiyesi/4172112": 1798330235.0035641,
 "https://www.aa.com.tr/tr/gundem/kars-barajinin-yuzeyi-dondurucu-soguklarin-etkisiyle-buz-tuttu/4172235": 1798358464.833046,
+"https://www.aa.com.tr/tr/gundem/kayseride-fabrikada-cikan-yangin-sonduruldu/4173946": 1798487438.125436,
 "https://www.aa.com.tr/tr/gundem/kayseride-fabrikada-cikan-yangina-mudahale-ediliyor/4173946": 1798482057.510608,
 "https://www.aa.com.tr/tr/gundem/kisin-bagisikligi-guclendirmek-icin-yesillik-ve-meyve-tuketilmesi-onerisi/4170792": 1798191043.9716797,
 "https://www.aa.com.tr/tr/gundem/kisisel-verileri-panel-sistemiyle-hukuka-aykiri-ele-gecirdikleri-iddiasiyla-19-supheli-tutuklandi/4173855": 1798475134.3963244,
@@ -2645,7 +2579,6 @@
 "https://www.aa.com.tr/tr/spor/bahcesehir-koleji-trabzonsporu-101-79-maglup-etti/4171291": 1798222161.3004675,
 "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-20-hafta-heyecani-yarin-baslayacak/4173128": 1798448456.472518,
 "https://www.aa.com.tr/tr/spor/basketbol-halkbank-kadinlar-turkiye-kupasi-finalinde-galatasaray-cagdas-faktoring-sampiyon-oldu/4173813": 1798473049.556411,
-"https://www.aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404": 1798141834.5470755,
 "https://www.aa.com.tr/tr/spor/besiktasin-gol-raporu/4170669": 1798186239.0700288,
 "https://www.aa.com.tr/tr/spor/besiktasta-sezonun-ilk-bolumunde-en-cok-sure-alan-futbolcu-alexander-nubel/4170708": 1798186832.6099849,
 "https://www.aa.com.tr/tr/spor/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-rusya-devlet-baskani-putin-ile-gorustu/4170575": 1798180834.8144178,
@@ -3041,8 +2974,8 @@
 "https://www.haksozhaber.net/cad-da-egitim-krizi-bir-ogretmen-alti-sinifa-yetmeye-calisiyor-1252623h.htm": 1798309846.9663115,
 "https://www.haksozhaber.net/cihadini-sehadetle-taclandiran-komutan-zahran-allus-1252560h.htm": 1798177847.4253113,
 "https://www.haksozhaber.net/danisikli-tek-tip-fiyat-uygulamasi-yapan-27-zincir-markasina-sorusturma-1252607h.htm": 1798287634.4467592,
+"https://www.haksozhaber.net/devrik-despot-seyh-hasina-nin-sinirdaki-sovu-uzun-surmedi-1252693g.htm": 1798487438.125436,
 "https://www.haksozhaber.net/di-az-canel-abd-saldirganligina-boyun-egmeyecegiz-1252640h.htm": 1798374033.0429518,
-"https://www.haksozhaber.net/ecir-kapisi-dernegi-nin-instagram-hesabina-erisim-engeli-1252539h.htm": 1798141834.5470755,
 "https://www.haksozhaber.net/eger-hak-onlarin-heva-ve-heveslerine-uysaydi-1252665h.htm": 1798437033.1684775,
 "https://www.haksozhaber.net/emanet-seffaflik-ve-ahlak-yardimlasmanin-uc-sacayagidir-1252620h.htm": 1798307436.9872875,
 "https://www.haksozhaber.net/emperyalist-abd-kuba-yi-saldiri-baslatti-1252670h.htm": 1798444806.3173325,
@@ -3323,7 +3256,6 @@
 "https://www.milatgazetesi.com/bddkdan-kredi-karti-limitlerine-yeni-duzenleme": 1798143634.825809,
 "https://www.milatgazetesi.com/belcikada-siber-saldiri-dalgasi-siyasete-sicradi": 1798286469.9273033,
 "https://www.milatgazetesi.com/belcikanin-basi-dertte-siber-saldiri-resmen-duyuruldu": 1798149653.139434,
-"https://www.milatgazetesi.com/besiktas-eskisehirspora-gol-olup-yagdi": 1798141834.5470755,
 "https://www.milatgazetesi.com/bilal-erdogan-putin-ile-gorustu": 1798190435.9724176,
 "https://www.milatgazetesi.com/bilgeden-yeni-yapay-zeka-modelleri-dogacak": 1798189840.1993926,
 "https://www.milatgazetesi.com/bir-dava-adami-mehmet-akif-ersoy": 1798357839.219722,
@@ -3693,7 +3625,6 @@
 "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-968144.html": 1798458632.4300964,
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-kadin-girisimcilere-235-milyar-lira-destek-sunduk-968156.html": 1798467034.7959578,
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-eksik-kalacaktir-967930.html": 1798233632.253683,
-"https://www.trthaber.com/haber/ekonomi/bakan-simsek-eldeki-imkanlari-emeklilerimiz-icin-seferber-edecegiz-967807.html": 1798141834.5470755,
 "https://www.trthaber.com/haber/ekonomi/bitkisel-uretim-tahillar-ve-diger-bitkisel-urunlerde-artti-967864.html": 1798189840.1993926,
 "https://www.trthaber.com/haber/ekonomi/borsa-gune-yukselisle-basladi-967850.html": 1798182634.2917857,
 "https://www.trthaber.com/haber/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclari-aciklanacak-967963.html": 1798276233.5856826,

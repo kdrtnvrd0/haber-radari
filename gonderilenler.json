@@ -2,17 +2,6 @@
 "basliklar": [
 [
 [
-"asker",
-"gucle",
-"guven",
-"harek",
-"irak",
-"konus"
-],
-1798389043.0877452
-],
-[
-[
 "alman",
 "ccc",
 "gelen",
@@ -1547,6 +1536,33 @@
 "ulusl"
 ],
 1798475134.3963244
+],
+[
+[
+"abd",
+"asker",
+"buyuk",
+"duzen",
+"gerek",
+"kuba",
+"nin",
+"saldi",
+"tahra"
+],
+1798475449.4399667
+],
+[
+[
+"brezi",
+"dan",
+"egeme",
+"kitan",
+"net",
+"saldi",
+"tepki",
+"tum"
+],
+1798475449.4399667
 ]
 ],
 "gorulen": {
@@ -1627,6 +1643,7 @@
 "https://dogruhaber.com.tr/bolu-belediyesi-davasinda-gerekceli-karar-aciklandi": 1798189254.2756848,
 "https://dogruhaber.com.tr/bosna-hersekte-restoran-yangini-cok-sayida-olu-ve-yarali-var": 1798209045.9982793,
 "https://dogruhaber.com.tr/brent-petrolun-varil-fiyati-ne-kadar-oldu-1": 1798441257.9217134,
+"https://dogruhaber.com.tr/brezilyadan-net-tepki-tum-kitanin-egemenligine-saldiri": 1798475449.4399667,
 "https://dogruhaber.com.tr/bu-da-oldu-uyusturucu-sevkiyatinda-yeni-deneme": 1798269644.6430414,
 "https://dogruhaber.com.tr/bu-nobet-zulme-karsi-bir-vicdan-durusudur": 1798393236.4312863,
 "https://dogruhaber.com.tr/bu-yil-795-arkeolojik-kazi-ve-arastirma-yapildi": 1798360246.822453,
@@ -1810,6 +1827,7 @@
 "https://dogruhaber.com.tr/kubadan-abdye-mudahale-uyarisi-ne-teslimiyet-ne-de-surpriz-olacak": 1798348835.2864738,
 "https://dogruhaber.com.tr/kubadan-abdye-tepki-artik-diplomatik-iliski-yok": 1798471247.5829947,
 "https://dogruhaber.com.tr/kubadan-ilk-aciklama-ya-vatan-ya-olum-kazanacagiz": 1798452648.3702831,
+"https://dogruhaber.com.tr/kubanin-tahran-buyukelcisi-gerekirse-abdye-askeri-saldiri-duzenleyecegiz": 1798475449.4399667,
 "https://dogruhaber.com.tr/kumar-bagimliligi-intihara-surukluyor": 1798366233.874984,
 "https://dogruhaber.com.tr/kurt-analarinin-dinmeyen-gozyasi-roboski-katliami": 1798456833.791377,
 "https://dogruhaber.com.tr/kuzey-egede-hafta-sonu-firtina-alarmi": 1798210875.5614877,
@@ -1830,7 +1848,6 @@
 "https://dogruhaber.com.tr/meteorolojiden-5-il-icin-uyari-1": 1798278032.608942,
 "https://dogruhaber.com.tr/meteorolojiden-kuvvetli-yagis-ve-ruzgar-uyarisi-14": 1798264236.439906,
 "https://dogruhaber.com.tr/meteorolojiden-kuzey-ege-icin-firtina-uyarisi-1": 1798214456.0803876,
-"https://dogruhaber.com.tr/milyonlarca-emeklinin-bekledigi-duzenlemede-takvim-sasti": 1798129847.9008508,
 "https://dogruhaber.com.tr/motorinin-litresi-ankara-ve-izmirde-90-lirayi-asti-28-aralik-pazartesi-akaryakit-fiyatlarinda-son-durum": 1798436432.3545735,
 "https://dogruhaber.com.tr/muglada-korkutan-deprem-2": 1798455657.7123098,
 "https://dogruhaber.com.tr/muglada-uyusturucu-operasyonu-5": 1798267245.3738663,
@@ -2768,6 +2785,7 @@
 "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel": 1798419656.8065445,
 "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027": 1798470062.489997,
 "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks": 1798463436.671729,
+"https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us": 1798475449.4399667,
 "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy": 1798473659.6354566,
 "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions": 1798455657.7123098,
 "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba": 1798470062.489997,
@@ -3854,7 +3872,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 115,
+"sayi": 117,
 "tarih": "2026-12-28"
 },
 "hatalar": {

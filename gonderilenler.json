@@ -1709,11 +1709,9 @@
 "https://dogruhaber.com.tr/isgal-ordusu-bir-genc-kizi-canli-kalkan-olarak-kullandi": 1798488636.6209772,
 "https://dogruhaber.com.tr/isgal-polisinin-baygin-halde-fotografini-cekip-alay-ettigi-filistinli-yasli-kadin-yasadiklarini-anlatti": 1798218634.4303787,
 "https://dogruhaber.com.tr/isgal-rejimin-yeni-hedefi-artik-misir": 1798289434.4275215,
-"https://dogruhaber.com.tr/isgal-rejiminden-6-milyon-dolarlik-dijital-gasp": 1798150234.9765995,
 "https://dogruhaber.com.tr/isgalcilerden-alcak-adim-bati-seriada-44-donum-araziye-el-koyuldu": 1798348233.4708483,
 "https://dogruhaber.com.tr/isgalcilerden-bati-seriada-79-donum-filistin-arazisine-daha-el-koyma-karari": 1798476636.052584,
 "https://dogruhaber.com.tr/isgalcilere-ait-savas-ucaklari-lubnanda-yerlesim-alanlarini-hedef-aldi": 1798399846.7930605,
-"https://dogruhaber.com.tr/ispanya-hamasi-finanse-etmekle-suclanan-4-stk-calisanini-gozaltina-aldi": 1798150435.1456976,
 "https://dogruhaber.com.tr/isparta-merkezli-6-ilde-operasyon-11i-doktor-21-kisi-yakalandi": 1798301433.7564938,
 "https://dogruhaber.com.tr/istanbul-bogazinda-gemi-trafigi-acildi": 1798221653.6280138,
 "https://dogruhaber.com.tr/istanbul-bogazinda-gemi-trafigi-cift-yonlu-askiya-alindi-2": 1798204835.4391594,
@@ -2716,6 +2714,7 @@
 "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks": 1798463436.671729,
 "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us": 1798475449.4399667,
 "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law": 1798488850.2458801,
+"https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba": 1798496128.5432017,
 "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy": 1798473659.6354566,
 "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions": 1798455657.7123098,
 "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba": 1798470062.489997,
@@ -2860,6 +2859,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks": 1798401034.2059848,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been": 1798348835.2864738,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health": 1798386053.6118004,
+"https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza": 1798496128.5432017,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz": 1798477835.0092578,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final": 1798452067.3297882,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai": 1798458632.4300964,
@@ -3806,7 +3806,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 5,
+"sayi": 6,
 "tarih": "2026-12-29"
 },
 "hatalar": {

@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"basin",
-"gonde",
-"goste",
-"ilgi",
-"ilisk",
-"iran",
-"mesaj",
-"muzak",
-"tahra"
-],
-1798410642.9796875
-],
-[
-[
 "buyuk",
 "deniz",
 "depre",
@@ -2179,6 +2164,7 @@
 "https://www.aa.com.tr/tr/dunya/suudi-arabistan-sivil-savunma-mudurlugu-riyada-fuze-saldirisinda-sarapnellerin-dusmesi-sonucu-2-kadin-oldu/4171886": 1798295448.61783,
 "https://www.aa.com.tr/tr/dunya/trump-abdden-somaliye-para-transferlerini-yasaklamaya-hazirlaniyor/4172867": 1798439337.234485,
 "https://www.aa.com.tr/tr/dunya/trump-kubanin-iha-ve-fuze-uretimiyle-ilgili-memnuniyetsizligini-belirtti/4172803": 1798411237.9408443,
+"https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-bir-tanker-kimligi-belirsiz-bir-muhimmatla-vuruldu/4174077": 1798497050.3147871,
 "https://www.aa.com.tr/tr/dunya/ukmto-suudi-arabistan-aciklarinda-bir-tankere-muhimmat-isabet-etti/4171193": 1798213832.7051435,
 "https://www.aa.com.tr/tr/dunya/ukmto-suudi-arabistan-aciklarindaki-bir-tankere-muhimmat-isabet-etti/4172275": 1798360852.001577,
 "https://www.aa.com.tr/tr/dunya/ukrayna-rusya-bu-hafta-1750den-fazla-iha-yaklasik-1000-gudumlu-bomba-ve-87-fuzeyle-saldirdi/4172364": 1798365654.3643534,
@@ -3000,7 +2986,6 @@
 "https://www.haksozhaber.net/soykirimci-israil-den-bati-seria-da-filistinlilere-ait-79-donum-araziye-daha-el-koyma-karari-1252699h.htm": 1798494638.4414115,
 "https://www.haksozhaber.net/soykirimci-israil-in-gazze-ye-saldirilarinda-sehid-olan-filistinlilerin-sayisi-75-bine-ulasti-1252689h.htm": 1798475134.3963244,
 "https://www.haksozhaber.net/soykirimci-israil-ordusunun-verileri-gazze-ye-yardimlarin-engellendigini-gosterdi-1252563h.htm": 1798182052.300416,
-"https://www.haksozhaber.net/soykirimci-netanyahu-cetesi-araplara-olum-sloganlariyla-alanlara-indi-1252558h.htm": 1798151445.8562365,
 "https://www.haksozhaber.net/stockholm-de-israil-e-destek-veren-isvec-basbakani-rahibe-esi-ve-disisleri-bakani-protesto-edildi-1252612h.htm": 1798299049.8254418,
 "https://www.haksozhaber.net/suriye-de-deas-a-yonelik-operasyonlarda-10-ayda-38-hucre-dagitildi-874-kisi-gozaltina-alindi-1252638h.htm": 1798367448.8153243,
 "https://www.haksozhaber.net/suriye-de-devrik-rejimin-savunma-bakan-yardimcisi-talal-tlas-ve-oglu-yakalandi-1252590h.htm": 1798224635.4945498,
@@ -3024,6 +3009,7 @@
 "https://www.haksozhaber.net/yunan-dijital-bankasina-siber-saldirida-20-binden-fazla-musterinin-verileri-sizdirilmis-olabilir-1252616h.htm": 1798304455.3953068,
 "https://www.haksozhaber.net/yunanistan-da-grip-vakalarindaki-artis-hastanelerde-yogunluga-neden-oldu-1252647h.htm": 1798395035.1401975,
 "https://www.haksozhaber.net/yunanistan-da-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi-1252700h.htm": 1798494638.4414115,
+"https://www.haksozhaber.net/yunanistan-da-israil-baglantili-dinleme-skandali-gundemdeki-yerini-koruyor-1252702h.htm": 1798497050.3147871,
 "https://www.haksozhaber.net/zeydi-kontrol-disi-silahlari-6-ayda-sona-erdirecegiz-1252567h.htm": 1798189840.1993926,
 "https://www.haksozhaber.net/zindan-ve-surgunun-ardindan-hamas-komutani-el-uyeyvi-gazze-de-sehit-oldu-1252633h.htm": 1798360246.822453,
 "https://www.middleeasteye.net/live-blog/live-blog-update/about-48-percent-gaza-households-went-bed-hungry-once-october-wfp-says": 1798249088.3836074,
@@ -3077,7 +3063,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-young-girl-central-gaza": 1798384837.7870014,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-wound-five-year-old-palestinian-child-during-raid-near": 1798211971.0907402,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-genocide-devastates-healthcare-gaza-records-more-6500": 1798389637.7448397,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-gunfire-injures-two-fatah-officials-injured-west-bank": 1798151445.8562365,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-claims-militant-killed-strike-southern-syria": 1798340457.089772,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-senior-hezbollah-member": 1798314634.2937677,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-arrests-three-threats-against-eisenkot-golan-knesset": 1798344632.068155,

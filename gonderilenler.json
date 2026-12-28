@@ -2,17 +2,6 @@
 "basliklar": [
 [
 [
-"basvu",
-"evlil",
-"faizs",
-"kredi",
-"nedir",
-"sartl"
-],
-1798368034.607384
-],
-[
-[
 "ardin",
 "asker",
 "hesap",
@@ -1459,6 +1448,54 @@
 "konus"
 ],
 1798453235.210214
+],
+[
+[
+"alman",
+"arani",
+"binan",
+"coken",
+"enkaz"
+],
+1798454439.4087834
+],
+[
+[
+"2027",
+"ambul",
+"cumhu",
+"erdog",
+"gokbe",
+"gurur",
+"helik",
+"hizme",
+"mille",
+"milli",
+"olaca",
+"yilin"
+],
+1798454439.4087834
+],
+[
+[
+"ilde",
+"opera",
+"siber",
+"sucla",
+"yonel"
+],
+1798454439.4087834
+],
+[
+[
+"duzen",
+"filis",
+"gazze",
+"katle",
+"saatt",
+"saldi"
+],
+1798454439.4087834
 ]
 ],
 "gorulen": {
@@ -1781,6 +1818,7 @@
 "https://dogruhaber.com.tr/savasan-ulkelerdeki-fiyat-artisi-turkiyenin-gerisinde-kaldi-simsekten-enflasyon-savunmasi": 1798176587.280221,
 "https://dogruhaber.com.tr/seyh-hatip-yuksel-vefat-etti": 1798449034.4543874,
 "https://dogruhaber.com.tr/siber-saldirilarla-baslari-belada-72-saatlik-siber-kriz-alarmi": 1798149653.139434,
+"https://dogruhaber.com.tr/siber-suclara-yonelik-16-ilde-operasyon": 1798454439.4087834,
 "https://dogruhaber.com.tr/sirbistanda-cumhurbaskanligi-secimi": 1798358464.833046,
 "https://dogruhaber.com.tr/sirbistanda-halk-yarin-sandik-basina-gidecek": 1798282236.7411416,
 "https://dogruhaber.com.tr/sisli-belediye-baskanligi-6": 1798318855.2357821,
@@ -1954,7 +1992,9 @@
 "https://www.aa.com.tr/tr/dunya/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-filistinli-hastalari-ve-aileleri-ziyaret-etti/4172055": 1798315253.9362206,
 "https://www.aa.com.tr/tr/dunya/alman-hukumetinin-silahlanma-adimlari-muhalefetten-ve-toplumdan-elestirilerle-karsilasiyor/4170710": 1798187444.2272387,
 "https://www.aa.com.tr/tr/dunya/alman-ordusu-aachen-sehrindeki-kisla-genisletme-planini-gosteriler-sonrasi-kuculttu/4172768": 1798404632.6252975,
+"https://www.aa.com.tr/tr/dunya/almanya-silah-ihracatinda-20-71-milyar-avroyla-rekor-yeniledi/4173106": 1798454439.4087834,
 "https://www.aa.com.tr/tr/dunya/almanyada-afd-partisi-saksonya-anhalttaki-asiri-sagci-tanimini-degistirmek-istiyor/4171217": 1798215632.6325586,
+"https://www.aa.com.tr/tr/dunya/almanyada-coken-binanin-enkazinda-11-kisi-araniyor/4173285": 1798454439.4087834,
 "https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934": 1798299049.8254418,
 "https://www.aa.com.tr/tr/dunya/almanyanin-onde-gelen-hacker-grubu-ccc-siber-saldirinin-hedefi-oldu/4172631": 1798390857.4426224,
 "https://www.aa.com.tr/tr/dunya/anket-abdde-secmenlerin-yuzde-40i-yapay-zeka-kullanmadigini-belirten-baskan-adayini-tercih-ediyor/4170085": 1798120232.779083,
@@ -2331,6 +2371,7 @@
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4171820": 1798296033.6418002,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4173242": 1798453235.210214,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2027-ulkemiz-icin-insallah-cok-daha-iyi-bir-yil-olacak/4171820": 1798297257.317884,
+"https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2027-yilinda-milli-gururumuz-gokbey-helikopter-ambulansimiz-milletimizin-hizmetinde-olacak/4173242": 1798454439.4087834,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-anayasa-mahkemesi-baskani-inceyi-kabul-etti/4170260": 1798132249.8975983,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu/4169814": 1798108852.3626225,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-telefonda-gorustu/4171248": 1798218634.4303787,
@@ -2482,6 +2523,7 @@
 "https://www.aa.com.tr/tr/kultur/setanin-2026-turk-dis-politikasi-belgeseli-yayimlandi/4171809": 1798291450.3369303,
 "https://www.aa.com.tr/tr/kultur/tbmm-baskani-kurtulmus-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172209": 1798356646.2648263,
 "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-ankarada-yapildi/4170373": 1798138855.0242255,
+"https://www.aa.com.tr/tr/kultur/turk-yapay-zeka-filmi-uyuyan-kadin-47-fantasportoda-yarisacak/4173306": 1798454439.4087834,
 "https://www.aa.com.tr/tr/kultur/turk-yapimi-filmler-56-uluslararasi-rotterdam-film-festivaline-secildi/4170030": 1798117835.1651382,
 "https://www.aa.com.tr/tr/kultur/turkiye-bu-yil-dunya-sahnelerinin-onemli-isimlerini-agirladi/4173015": 1798446646.9905689,
 "https://www.aa.com.tr/tr/kultur/turkmen-sinemasinin-usta-yonetmeni-hocakulu-narliyev-vefat-etti/4173320": 1798453850.1692302,
@@ -2579,6 +2621,7 @@
 "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities": 1798201238.172979,
 "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival": 1798283169.2383556,
 "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty": 1798378003.3222065,
+"https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer": 1798454439.4087834,
 "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children": 1798192856.6677048,
 "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death": 1798300231.9035146,
 "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027": 1798384051.0026789,
@@ -2960,6 +3003,7 @@
 "https://www.haksozhaber.net/siyonist-isgalciler-bati-seria-da-filistinlilere-saldirdi-1252593h.htm": 1798233632.253683,
 "https://www.haksozhaber.net/siyonist-israil-bati-seria-da-44-donum-araziye-el-koyma-karari-aldi-1252634h.htm": 1798360852.001577,
 "https://www.haksozhaber.net/siyonist-israil-in-han-yunus-a-saldirisinda-evli-bir-cift-sehit-oldu-1252527h.htm": 1798117259.029678,
+"https://www.haksozhaber.net/siyonizm-in-ideolojik-yenilgisi-propagandayla-ortulemez-1252680h.htm": 1798454439.4087834,
 "https://www.haksozhaber.net/soykirimci-israil-de-siyonistler-birbirine-girdi-ic-savas-alarmi-caldilar-1252654h.htm": 1798408248.1649804,
 "https://www.haksozhaber.net/soykirimci-israil-ordusunun-verileri-gazze-ye-yardimlarin-engellendigini-gosterdi-1252563h.htm": 1798182052.300416,
 "https://www.haksozhaber.net/soykirimci-israil-uc-gazzeliyi-daha-katletti-1252534h.htm": 1798130434.3024955,
@@ -3249,6 +3293,7 @@
 "https://www.milatgazetesi.com/gazzede-katledilen-insan-sayisi-75-bine-dayandi": 1798281652.7186086,
 "https://www.milatgazetesi.com/gazzedeki-aksa-sehitleri-hastanesinin-ana-jeneratoru-devre-disi-kaldi": 1798373340.9196563,
 "https://www.milatgazetesi.com/gazzedeki-yenidogan-servisinde-yasam-olum-ve-umut": 1798182634.2917857,
+"https://www.milatgazetesi.com/gazzeye-duzenlenen-saldirilarda-son-24-saatte-6-filistinli-katledildi": 1798454439.4087834,
 "https://www.milatgazetesi.com/guney-korede-siber-saldiri-alarmi-860-bin-kisinin-verisi-tehlikede": 1798194052.015479,
 "https://www.milatgazetesi.com/gungoren-belediye-baskanligi-2": 1798318855.2357821,
 "https://www.milatgazetesi.com/hastanenin-canli-rehberi-20-yillik-tecrube-3-bin-kisilik-dev-hafiza": 1798203658.5333903,
@@ -3329,6 +3374,7 @@
 "https://www.milatgazetesi.com/prof-dr-medaim-yanik-vefat-etti": 1798444806.3173325,
 "https://www.milatgazetesi.com/ramazan-imsakiyeleri-erisime-acildi": 1798312237.232264,
 "https://www.milatgazetesi.com/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip": 1798452067.3297882,
+"https://www.milatgazetesi.com/rusya-abdnin-kubaya-yonelik-saldirisini-kinadi": 1798454439.4087834,
 "https://www.milatgazetesi.com/rusya-starlinke-alternatif-uydu-internet-agini-2028e-kadar-tamamlamayi-hedefliyor": 1798203034.763533,
 "https://www.milatgazetesi.com/rusyanin-kirmizi-bultenle-aradigi-3-kisi-yakalandi": 1798117259.029678,
 "https://www.milatgazetesi.com/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yasinda": 1798230644.4156096,
@@ -3624,6 +3670,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti-967982.html": 1798289434.4275215,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmirde-967982.html": 1798293034.9213765,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-968132.html": 1798453850.1692302,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-gururumuz-gokbey-2027de-milletimizin-hizmetinde-olacak-968132.html": 1798454439.4087834,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-sair-mehmet-akif-ersoyu-andi-968048.html": 1798384837.7870014,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek-967800.html": 1798133448.611709,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-daha-da-buyutecegiz-967988.html": 1798297257.317884,
@@ -3781,7 +3828,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 62,
+"sayi": 67,
 "tarih": "2026-12-28"
 },
 "hatalar": {

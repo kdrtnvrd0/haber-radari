@@ -2,38 +2,6 @@
 "basliklar": [
 [
 [
-"ankar",
-"opera",
-"suphe",
-"tutuk",
-"uyust"
-],
-1798387265.9963243
-],
-[
-[
-"hayat",
-"kar",
-"kaybe",
-"yagis",
-"yilin",
-"yogun"
-],
-1798387265.9963243
-],
-[
-[
-"alarm",
-"girit",
-"kirmi",
-"komsu",
-"sel",
-"vurdu"
-],
-1798387265.9963243
-],
-[
-[
 "asker",
 "gucle",
 "guven",
@@ -1722,6 +1690,7 @@
 "https://dogruhaber.com.tr/hastanenin-ana-jeneratoru-devre-disi-kaldi-acil-mudahale-cagrisi-yapildi": 1798383032.7371821,
 "https://dogruhaber.com.tr/hatay-erzinde-iki-otomobil-carpisti": 1798392031.7322955,
 "https://dogruhaber.com.tr/hatayda-corbaciya-silahli-saldiri": 1798459836.2136552,
+"https://dogruhaber.com.tr/haydut-abdye-ilk-destek-aciklamalari-geldi": 1798474233.785329,
 "https://dogruhaber.com.tr/haziriz-deyip-ilan-ettiler-trumpi-cildirtacak-duyuru": 1798224635.4945498,
 "https://dogruhaber.com.tr/hindistanda-kus-gribi-panigi-onlarca-satis-noktasi-21-gun-kapali-kalacak": 1798350034.6346798,
 "https://dogruhaber.com.tr/hizbullah-beyrut-havaalani-otoyolundaki-protestoyu-askiya-aldi-httpsilkhacomdunyahizbullah-beyrut-havaalani-otoy": 1798358464.833046,
@@ -3197,6 +3166,7 @@
 "https://www.middleeasteye.net/news/israel-braces-more-anti-arab-violence-netanyahu-rallies-supporters": 1798290636.4260578,
 "https://www.middleeasteye.net/news/israel-kills-hezbollah-chief-staff-bilal-abu-issa-airstrike-near-beirut": 1798368633.611686,
 "https://www.middleeasteye.net/news/israel-names-daniel-hagari-armys-voice-during-gaza-genocide-national-spokesperson": 1798464036.2465537,
+"https://www.middleeasteye.net/news/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000-children-gaza": 1798474233.785329,
 "https://www.middleeasteye.net/news/israel-restricted-gaza-aid-months-breach-trump-ceasefire-deal-military-data-shows": 1798197398.7492387,
 "https://www.middleeasteye.net/news/israel-strikes-hit-gaza-near-church-christians-mark-christmas-eve": 1798200058.436809,
 "https://www.middleeasteye.net/news/israeli-protesters-wave-flag-glorifying-jewish-settler-massacred-29-palestinians": 1798200058.436809,
@@ -3863,7 +3833,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 112,
+"sayi": 113,
 "tarih": "2026-12-28"
 },
 "hatalar": {

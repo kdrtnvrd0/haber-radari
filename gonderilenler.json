@@ -2,17 +2,6 @@
 "basliklar": [
 [
 [
-"devle",
-"etiyo",
-"ilan",
-"resme",
-"saldi",
-"sudan"
-],
-1798393853.948068
-],
-[
-[
 "cinsi",
 "degis",
 "disi",
@@ -1677,6 +1666,14 @@
 "sehit"
 ],
 1798480245.3472383
+],
+[
+[
+"kaza",
+"kirse",
+"korku"
+],
+1798480860.551753
 ]
 ],
 "gorulen": {
@@ -1867,7 +1864,6 @@
 "https://dogruhaber.com.tr/icra-sinavi-sonuclari-aciklandi": 1798197398.7492387,
 "https://dogruhaber.com.tr/ideal-egitim-vakfindan-gazze-icin-anlamli-farkindalik-calismasi": 1798378836.606258,
 "https://dogruhaber.com.tr/iha-ve-bombardimanlarda-4-kisi-katledildi": 1798381253.441501,
-"https://dogruhaber.com.tr/iki-otizmli-ogrenciyi-yaralayan-cocuk-gelisimcisine-saka-gini-ceza": 1798135255.9536796,
 "https://dogruhaber.com.tr/iki-ulke-askerlerin-cenazesini-takas-etti": 1798137047.89185,
 "https://dogruhaber.com.tr/ikinci-el-arac-satisinda-gelisme": 1798213233.1173034,
 "https://dogruhaber.com.tr/ikinci-el-arac-satisinda-yeni-gelisme": 1798184728.313071,
@@ -2581,7 +2577,6 @@
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172480": 1798376452.7716928,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-suriyedeki-bombali-saldiriyi-kinadi/4170965": 1798201238.172979,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim/4173914": 1798479049.3264031,
-"https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-kaanin-seri-uretime-esas-ilk-prototipinin-ucusuna-iliskin-paylasim/4170326": 1798135255.9536796,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-pakistandaki-teror-saldirisinda-hayatini-kaybedenler-icin-taziye-mesaji/4170463": 1798146057.1499639,
 "https://www.aa.com.tr/tr/gundem/imam-hatip-arastirmalari-merkezinin-iki-arastirma-raporu-aciklandi/4171905": 1798300231.9035146,
 "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-orgutun-bogazici-imar-mudurlugundeki-yapilanmasi-anlatildi/4170821": 1798192235.7523687,
@@ -2649,7 +2644,6 @@
 "https://www.aa.com.tr/tr/gundem/turkiye-cadda-duzenlenen-teror-saldirisini-siddetle-kinadi/4171949": 1798298432.7339869,
 "https://www.aa.com.tr/tr/gundem/turkiye-dahil-6-ulke-sudanin-dogu-sinirinda-yasanan-son-gelismelerden-endise-duydugunu-bildirdi/4172708": 1798401034.2059848,
 "https://www.aa.com.tr/tr/gundem/turkiye-husilerin-suudi-arabistan-a-yonelik-saldirisini-kinadi/4172120": 1798322457.7202978,
-"https://www.aa.com.tr/tr/gundem/turkiye-pakistanda-cenaze-namazi-sirasinda-yapilan-teror-saldirisini-en-guclu-bicimde-kinadi/4170330": 1798135255.9536796,
 "https://www.aa.com.tr/tr/gundem/turkiyeden-kubadaki-gelismelere-iliskin-diyalog-ve-hukuk-vurgusu/4173868": 1798476636.052584,
 "https://www.aa.com.tr/tr/gundem/turkiyenin-acil-saglik-filosuna-600-yeni-arac-katilacak/4172554": 1798382454.1243455,
 "https://www.aa.com.tr/tr/gundem/uc-tup-kan-kok-hucre-nakli-bekleyen-hastalarin-yasam-umudunu-artiriyor/4172109": 1798329644.4387596,
@@ -2810,7 +2804,6 @@
 "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations": 1798156234.0854504,
 "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas": 1798144831.8712046,
 "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure": 1798140210.5019,
-"https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages": 1798135255.9536796,
 "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port": 1798222238.7898698,
 "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau": 1798223445.8605154,
 "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027": 1798230644.4156096,
@@ -3238,7 +3231,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-israels-terrorist-killing-hezbollah-commander": 1798403447.371889,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-us-military-aggression-against-cuba": 1798455036.0349953,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-declares-australian-navy-terror-organisation-retaliation-irgc": 1798251654.863911,
-"https://www.middleeasteye.net/live-blog/live-blog-update/iran-president-strongly-rejects-french-cyberattack-accusations": 1798135255.9536796,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-threatens-turn-us-ai-infrastructure-ashes-if-war-resumes": 1798204835.4391594,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-urges-china-help-shape-new-regional-order-without-us-interference": 1798201238.172979,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-urges-dialogue-end-deadlock-between-iraqi-government-and-kataeb": 1798317042.2777455,
@@ -3512,6 +3504,7 @@
 "https://www.milatgazetesi.com/karadenizdeki-guvenlik-sorunu-meyve-ihracatini-raylara-tasidi": 1798185657.8380466,
 "https://www.milatgazetesi.com/katil-israil-gazzede-biri-cocuk-3-kisiyi-daha-katletti": 1798367448.8153243,
 "https://www.milatgazetesi.com/kiraz-kayisi-ve-seftalide-yuzde-100u-asan-artis-ureticiyi-mutlu-etti": 1798277445.569176,
+"https://www.milatgazetesi.com/kirsehirde-korkunc-kaza-4-kisi-oldu": 1798480860.551753,
 "https://www.milatgazetesi.com/kiyi-emniyeti-96-isci-alacak": 1798439445.1592588,
 "https://www.milatgazetesi.com/komsuyu-sel-vurdu-giritte-kirmizi-alarm": 1798387265.9963243,
 "https://www.milatgazetesi.com/konyada-coken-binayla-ilgili-1-supheli-tutuklandi": 1798216836.9469285,
@@ -3601,6 +3594,7 @@
 "https://www.milatgazetesi.com/video/soykirim-zihniyeti-boyle-yetisiyor-4-yasindaki-cocuga-ates-etmelisiniz": 1798268456.0770624,
 "https://www.milatgazetesi.com/video/soykirimci-israilin-ablukasi-bir-bebegi-daha-oldurdu": 1798438235.077596,
 "https://www.milatgazetesi.com/video/turk-savas-ucaklari-kibris-adasinin-guneyine-indi": 1798195832.2572722,
+"https://www.milatgazetesi.com/video/tusastan-kaan-elestirilerine-tokat-gibi-tanitim": 1798480860.551753,
 "https://www.milatgazetesi.com/video/vatandastan-sirri-sakika-veto": 1798195832.2572722,
 "https://www.milatgazetesi.com/yasa-disi-cinsiyet-degistirme-operasyonunda-sok-ifade": 1798396267.3576925,
 "https://www.milatgazetesi.com/yemen-ordusu-taizdeki-catismalarda-325-husi-olduruldu": 1798217431.1027467,
@@ -3993,7 +3987,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 130,
+"sayi": 131,
 "tarih": "2026-12-28"
 },
 "hatalar": {

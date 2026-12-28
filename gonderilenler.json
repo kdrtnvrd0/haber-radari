@@ -2,43 +2,6 @@
 "basliklar": [
 [
 [
-"874",
-"agust",
-"ayind",
-"bin",
-"catis",
-"hayat",
-"kaybe",
-"yana",
-"yasan",
-"yemen"
-],
-1798385445.354416
-],
-[
-[
-"cig",
-"coktu",
-"dustu",
-"kesti",
-"kopru",
-"nehre",
-"yolu"
-],
-1798385445.354416
-],
-[
-[
-"dan",
-"faali",
-"hamle",
-"iran",
-"nukle"
-],
-1798385445.354416
-],
-[
-[
 "aliko",
 "birak",
 "cagri",
@@ -1697,7 +1660,6 @@
 "https://dogruhaber.com.tr/bakanliktan-vatandaslara-tedbir-cagrisi-sel-heyelan-ve-firtinaya-dikkat": 1798174247.0704336,
 "https://dogruhaber.com.tr/balikci-tezgahlarinda-hangi-baliklar-ilgi-goruyor": 1798365033.016633,
 "https://dogruhaber.com.tr/banglades-cinden-savas-ucagi-almak-icin-imzalari-atti": 1798209045.9982793,
-"https://dogruhaber.com.tr/bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi": 1798125866.5841067,
 "https://dogruhaber.com.tr/batman-halkindan-sehrin-girisine-yapilan-195-milyonluk-tabelaya-tepki": 1798270832.3981218,
 "https://dogruhaber.com.tr/bazi-ilcelerde-egitime-kar-engeli-2": 1798401034.2059848,
 "https://dogruhaber.com.tr/bddkdan-kredi-karti-limitleri-icin-yeni-karar": 1798143033.4428916,
@@ -2112,6 +2074,7 @@
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-gronlandda-tam-kontrol-sagladiklarini-savundu/4170595": 1798183236.8122063,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-ilerleyen-zamanda-kubaya-ne-olacagini-gorecegiz/4170520": 1798156234.0854504,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kuba-ya-karsi-askeri-saldiri-baslattiklarini-duyurdu/4172917": 1798442446.7524097,
+"https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-daha-fazla-saldiri-duzenleyebileceklerini-bildirdi/4173786": 1798471847.7282774,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-saldiri-duzenlediklerini-duyurdu/4172917": 1798444234.3359578,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-olmamasi-durumunda-kubaya-ilave-saldiri-planlanmadigini-belirtti/4173575": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/abd-donanmasina-ait-savas-gemisinin-24-aralikta-kubaya-dogru-seyrettigi-iddiasi/4171482": 1798267245.3738663,
@@ -2719,6 +2682,7 @@
 "https://www.aa.com.tr/tr/spor/trabzonsporda-super-ligin-ilk-bolumunde-en-fazla-sureyi-andre-onana-aldi/4170678": 1798186239.0700288,
 "https://www.aa.com.tr/tr/spor/trendyol-1-ligde-ilk-devrede-13-takim-teknik-direktor-degistirdi/4170509": 1798152032.965431,
 "https://www.aa.com.tr/tr/spor/trendyol-1-ligde-ilk-devrede-813-sari-47-kirmizi-kart-cikti/4171540": 1798272635.4018664,
+"https://www.aa.com.tr/tr/spor/trendyol-super-ligin-17-hafta-programinda-degisiklik/4173762": 1798471847.7282774,
 "https://www.aa.com.tr/tr/spor/turk-badmintonu-2026da-ilklere-imza-atti/4170687": 1798186832.6099849,
 "https://www.aa.com.tr/tr/spor/turk-halteri-2026yi-120si-altin-olmak-uzere-307-madalyayla-tamamladi/4173079": 1798447833.390986,
 "https://www.aa.com.tr/tr/spor/turk-satranci-yeni-antrenoru-ramesh-ile-buyuk-hamle-yapacak/4170786": 1798191043.9716797,
@@ -2868,6 +2832,7 @@
 "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs": 1798423260.4147396,
 "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china": 1798418435.8333015,
 "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba": 1798443636.473316,
+"https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know": 1798471847.7282774,
 "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts": 1798452648.3702831,
 "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president": 1798459279.200664,
 "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba": 1798459279.200664,
@@ -2910,6 +2875,7 @@
 "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia": 1798465237.2250626,
 "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league": 1798378003.3222065,
 "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change": 1798286469.9273033,
+"https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba": 1798471847.7282774,
 "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine": 1798144831.8712046,
 "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips": 1798312539.5283732,
 "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control": 1798401915.7116494,
@@ -3004,6 +2970,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border": 1798443636.473316,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire": 1798443636.473316,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon": 1798443636.473316,
+"https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms": 1798471847.7282774,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it": 1798456833.791377,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina": 1798468248.5320776,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table": 1798437033.1684775,
@@ -3696,7 +3663,6 @@
 "https://www.trthaber.com/haber/egitim/mebin-5-calismasi-oecdde-ornek-gosterildi-968137.html": 1798456236.3760753,
 "https://www.trthaber.com/haber/egitim/milli-egitim-akademisi-egitim-personeli-sozlu-sinavina-katilacak-adaylar-aciklandi-967798.html": 1798131655.094083,
 "https://www.trthaber.com/haber/egitim/milli-istihbarat-akademisi-ilk-mezunlarini-verdi-967882.html": 1798200058.436809,
-"https://www.trthaber.com/haber/egitim/turkiyede-universite-ogrencisi-sayisi-68-milyonu-asti-967792.html": 1798125866.5841067,
 "https://www.trthaber.com/haber/egitim/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti-968024.html": 1798359754.2568383,
 "https://www.trthaber.com/haber/ekonomi/2027-yili-bilirkisilik-ucretleri-belli-oldu-967950.html": 1798267245.3738663,
 "https://www.trthaber.com/haber/ekonomi/akkuyunun-2nci-unitesinde-tasima-portalinin-yatay-kirisleri-monte-edildi-967869.html": 1798192235.7523687,
@@ -3936,7 +3902,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 108,
+"sayi": 109,
 "tarih": "2026-12-28"
 },
 "hatalar": {

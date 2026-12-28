@@ -1609,6 +1609,22 @@
 "seria"
 ],
 1798478434.7680037
+],
+[
+[
+"abd",
+"alevl",
+"arasi",
+"geril",
+"iki",
+"kuba",
+"nin",
+"saldi",
+"ulke",
+"yenid",
+"yilli"
+],
+1798478631.2514796
 ]
 ],
 "gorulen": {
@@ -2104,6 +2120,7 @@
 "https://www.aa.com.tr/tr/dunya/abdnin-beyrut-buyukelcisi-lubnana-olasi-askeri-mudahaleye-iliskin-konustu-/4170934": 1798199435.171993,
 "https://www.aa.com.tr/tr/dunya/abdnin-cesitli-kesimlerinde-siddetli-firtina-hayati-olumsuz-etkiledi/4170775": 1798189840.1993926,
 "https://www.aa.com.tr/tr/dunya/abdnin-kuba-harekati-iddialarinin-yogun-oldugu-donemde-floridadaki-hava-hareketliligi-dikkati-cekti-/4172005": 1798306247.0924342,
+"https://www.aa.com.tr/tr/dunya/abdnin-kubaya-saldirisi-iki-ulke-arasindaki-67-yillik-gerilimi-yeniden-alevlendirdi/4173912": 1798478631.2514796,
 "https://www.aa.com.tr/tr/dunya/afganistan-pakistanin-gerilimin-cozulmesine-yonelik-talepleri-kabul-edilemez/4172580": 1798386637.1063144,
 "https://www.aa.com.tr/tr/dunya/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-filistinli-hastalari-ve-aileleri-ziyaret-etti/4172055": 1798315253.9362206,
 "https://www.aa.com.tr/tr/dunya/alman-hukumetinin-silahlanma-adimlari-muhalefetten-ve-toplumdan-elestirilerle-karsilasiyor/4170710": 1798187444.2272387,
@@ -3894,6 +3911,7 @@
 "https://www.trthaber.com/haber/turkiye/kahramanmarasta-iki-otomobil-carpisti-7-yarali-967942.html": 1798247435.9443293,
 "https://www.trthaber.com/haber/turkiye/karsta-ogretmenevinde-yangin-cikti-968049.html": 1798400438.3079145,
 "https://www.trthaber.com/haber/turkiye/kaza-yapan-alkollu-surucunun-ehliyetine-6-ay-el-konuldu-968005.html": 1798330235.0035641,
+"https://www.trthaber.com/haber/turkiye/kirsehirde-otomobil-ile-tirin-carpismasi-sonucu-4-kisi-oldu-968165.html": 1798478631.2514796,
 "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-96-isci-alacak-968077.html": 1798437033.1684775,
 "https://www.trthaber.com/haber/turkiye/konyada-coken-binayla-ilgili-1-supheli-tutuklandi-967907.html": 1798215054.0951893,
 "https://www.trthaber.com/haber/turkiye/konyada-enkaz-altindayken-ekipleri-yonlendiren-7-yasindaki-mehmet-yasadiklarini-anlatti-967892.html": 1798203034.763533,
@@ -3920,7 +3938,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 124,
+"sayi": 125,
 "tarih": "2026-12-28"
 },
 "hatalar": {

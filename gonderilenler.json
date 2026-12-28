@@ -2,49 +2,6 @@
 "basliklar": [
 [
 [
-"152",
-"asker",
-"bine",
-"etme",
-"hukum",
-"israi",
-"onayl",
-"sefer",
-"uzati",
-"yedek",
-"yetki"
-],
-1798398961.350167
-],
-[
-[
-"acikl",
-"arala",
-"bulun",
-"nin",
-"sudan",
-"turki",
-"ulked"
-],
-1798398961.350167
-],
-[
-[
-"ayni",
-"cephe",
-"den",
-"diren",
-"ebu",
-"filis",
-"isa",
-"lubna",
-"nahha",
-"taziy"
-],
-1798398961.350167
-],
-[
-[
 "ait",
 "alanl",
 "aldi",
@@ -1647,6 +1604,16 @@
 "yangi"
 ],
 1798482057.510608
+],
+[
+[
+"hayat",
+"kaybe",
+"koler",
+"nijer",
+"salgi"
+],
+1798485639.131736
 ]
 ],
 "gorulen": {
@@ -1941,6 +1908,7 @@
 "https://dogruhaber.com.tr/muradiyede-19-bin-403-bagimsiz-bolumde-hasar-tespiti-yapildi-httpsilkhacomguncelmuradiye-de-19-bin-403-bagimsiz": 1798354853.3174694,
 "https://dogruhaber.com.tr/nafaka-duzenlemesinde-yeni-model": 1798273843.0547934,
 "https://dogruhaber.com.tr/nahhaleden-ebu-isa-icin-taziye-lubnan-ve-filistin-direnisi-ayni-cephede": 1798398961.350167,
+"https://dogruhaber.com.tr/nijeryada-kolera-salgininda-7-kisi-hayatini-kaybetti": 1798485639.131736,
 "https://dogruhaber.com.tr/nusaybin-cizre-yolunda-zincirleme-kaza": 1798228235.307311,
 "https://dogruhaber.com.tr/onlarca-ilac-daha-sgk-kapsamina-alindi": 1798211434.2981207,
 "https://dogruhaber.com.tr/otomobil-tira-carpti-baba-ile-oglu-yasamini-yitirdi": 1798351253.269459,
@@ -2366,7 +2334,6 @@
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661": 1798467034.7959578,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-yuzyilini-bilimde-teknolojide-ve-sanayide-tam-bagimsizligin-yuzyili-yapacagiz/4170992": 1798204835.4391594,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kurumdan-gaziantep-kuzeysehirdeki-afet-konutlarina-iliskin-paylasim/4171219": 1798215632.6325586,
-"https://www.aa.com.tr/tr/ekonomi/bakan-simsek-eldeki-imkanlari-buyuk-oranda-emeklilerimiz-icin-seferber-edecegiz/4170392": 1798140033.8683414,
 "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177": 1798211971.0907402,
 "https://www.aa.com.tr/tr/ekonomi/bitcoin-yeniden-50-bin-dolar-sinirina-yaklasti/4170651": 1798185657.8380466,
 "https://www.aa.com.tr/tr/ekonomi/bitcoin-yeniden-50-bin-dolarin-uzerine-cikti/4172761": 1798404032.5175314,
@@ -3250,7 +3217,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/pro-netanyahu-protesters-clash-israeli-police-set-fire": 1798327231.2886453,
 "https://www.middleeasteye.net/live-blog/live-blog-update/recap-iran-steps-diplomatic-and-military-messaging-over-hormuz": 1798202436.647138,
 "https://www.middleeasteye.net/live-blog/live-blog-update/report-israeli-military-data-shows-it-choked-aid-gaza-breach-trump-plan": 1798153834.30297,
-"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus": 1798140033.8683414,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait": 1798241446.0855827,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-attacks-targeted-civilians-killed-children-yemen-houthis-say": 1798479636.7301526,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-destroys-missile-headed-towards-riyadh": 1798286469.9273033,
@@ -3405,7 +3371,6 @@
 "https://www.milatgazetesi.com/erdogandan-cemil-tugayin-makaminda-ziyaret": 1798302033.327068,
 "https://www.milatgazetesi.com/erdogandan-turkan-bebek-paylasimi": 1798319230.3385704,
 "https://www.milatgazetesi.com/eskader-2026-kultur-sanat-odulleri-aciklandi": 1798476051.4425588,
-"https://www.milatgazetesi.com/eyyubiler-ve-melik-efdal-sempozyumu-icin-akademik-istisare": 1798140033.8683414,
 "https://www.milatgazetesi.com/eyyup-azlaldan-yeni-deneme-kitabi-hur-fikrin-kalesinde": 1798322457.7202978,
 "https://www.milatgazetesi.com/fatih-sultan-mehmedin-defterindeki-yunanistanda-turk-koyu": 1798390234.7854567,
 "https://www.milatgazetesi.com/fatihte-klima-unitesi-patladi": 1798398052.955196,
@@ -3786,6 +3751,7 @@
 "https://www.trthaber.com/haber/gundem/asrin-insa-seferberliginde-bagimsiz-bolum-sayisi-670-bine-ulasti-968125.html": 1798451435.2177722,
 "https://www.trthaber.com/haber/gundem/bahceli-2027-baris-yili-olsun-ilk-adima-talibiz-968012.html": 1798351253.269459,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-vanin-muradiye-ilcesine-230-yasam-konteyneri-sevk-edildi-967806.html": 1798141233.9460392,
+"https://www.trthaber.com/haber/gundem/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-968171.html": 1798485639.131736,
 "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-gercek-dunyada-korudugumuz-gibi-dijital-dunyada-da-korumaliyiz-968054.html": 1798392647.1631722,
 "https://www.trthaber.com/haber/gundem/bakan-gurlek-denizli-adliyesinde-yargi-mensuplariyla-degerlendirme-toplantisi-yapti-967934.html": 1798234833.0889797,
 "https://www.trthaber.com/haber/gundem/bakan-gurlekten-diploma-aciklamasi-butun-kamera-kayitlarini-inceledik-boyle-bir-sey-yok-967935.html": 1798235442.5042772,
@@ -3960,7 +3926,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 135,
+"sayi": 136,
 "tarih": "2026-12-28"
 },
 "hatalar": {

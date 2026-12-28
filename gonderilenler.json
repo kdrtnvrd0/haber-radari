@@ -1563,6 +1563,34 @@
 "tum"
 ],
 1798475449.4399667
+],
+[
+[
+"ait",
+"altin",
+"arazi",
+"bati",
+"den",
+"donum",
+"filis",
+"isgal",
+"israi",
+"karar",
+"koyma",
+"seria"
+],
+1798476051.4425588
+],
+[
+[
+"duzen",
+"fabri",
+"havac",
+"rusya",
+"saldi",
+"ukray"
+],
+1798476051.4425588
 ]
 ],
 "gorulen": {
@@ -1795,7 +1823,6 @@
 "https://dogruhaber.com.tr/japonyada-yogun-kar-yagisi-yuzlerce-ucus-iptal-edildi": 1798353637.4673624,
 "https://dogruhaber.com.tr/japonyadan-abd-askerlerine-10-milyar-dolarlik-destek": 1798194052.015479,
 "https://dogruhaber.com.tr/kadin-ve-cocuklarin-bulundugu-evler-atese-verilmisti-pkknin-katlettigi-sehit-abdullah-deniz-unutulmadi": 1798432248.5019763,
-"https://dogruhaber.com.tr/kahramanmaras-depremlerinde-esini-kaybetti-vanda-yeniden-depremi-yasadi": 1798130434.3024955,
 "https://dogruhaber.com.tr/kahramanmarasta-iki-otomobil-carpisti-7-yarali-var": 1798257654.589917,
 "https://dogruhaber.com.tr/kamulastirilmadan-agaclandirilan-araziye-es-deger-tasinmaz-verilecek": 1798272635.4018664,
 "https://dogruhaber.com.tr/kar-yagisi-nedeniyle-bazi-ilcelerde-okullar-tatil-edildi": 1798431032.4339917,
@@ -2176,6 +2203,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-guneyindeki-israil-askeri-noktasi-yakinlarinda-silah-sesleri-duyuldu/4172126": 1798327843.2252169,
 "https://www.aa.com.tr/tr/dunya/israil-tanklari-suriyenin-kuneytra-kirsalinda-100den-fazla-meyve-agacini-tahrip-etti/4173091": 1798451435.2177722,
 "https://www.aa.com.tr/tr/dunya/israilde-cesitli-kentlerde-gosteriler-duzenleyen-hukumet-karsitlari-araplara-olum-sloganlari-atti/4170478": 1798147846.6397374,
+"https://www.aa.com.tr/tr/dunya/israilden-isgal-altindaki-bati-seriada-filistinlilere-ait-79-donum-araziye-daha-el-koyma-karari/4173866": 1798476051.4425588,
 "https://www.aa.com.tr/tr/dunya/israilin-2027-butcesinin-4te-birini-orduya-ayirmayi-planlamasi-vergi-artisina-isaret-ediyor/4173535": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-/4171605": 1798276834.7173445,
 "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-5-filistinli-hayatini-kaybetti/4171605": 1798288246.4958544,
@@ -2250,6 +2278,7 @@
 "https://www.aa.com.tr/tr/dunya/ukmto-suudi-arabistan-aciklarinda-bir-tankere-muhimmat-isabet-etti/4171193": 1798213832.7051435,
 "https://www.aa.com.tr/tr/dunya/ukmto-suudi-arabistan-aciklarindaki-bir-tankere-muhimmat-isabet-etti/4172275": 1798360852.001577,
 "https://www.aa.com.tr/tr/dunya/ukrayna-rusya-bu-hafta-1750den-fazla-iha-yaklasik-1000-gudumlu-bomba-ve-87-fuzeyle-saldirdi/4172364": 1798365654.3643534,
+"https://www.aa.com.tr/tr/dunya/ukrayna-rusyada-havacilik-fabrikasina-saldiri-duzenledik-/4173862": 1798476051.4425588,
 "https://www.aa.com.tr/tr/dunya/uluslararasi-af-orgutunden-israilin-2-yildir-alikoydugu-doktor-ebu-safiyyenin-serbest-birakilmasi-cagrisi/4172574": 1798386053.6118004,
 "https://www.aa.com.tr/tr/dunya/uluslararasi-trablus-havaalaninda-12-yil-aradan-sonra-ilk-ticari-ucus-bugun-gerceklestirilecek/4170889": 1798195832.2572722,
 "https://www.aa.com.tr/tr/dunya/uzmanlara-gore-israil-de-eisenkot-yonetimi-iran-konusunda-abdyle-es-gudum-arayabilir-catisma-riski-suruyor/4170752": 1798188631.3137953,
@@ -3061,7 +3090,6 @@
 "https://www.haksozhaber.net/soykirimci-israil-de-siyonistler-birbirine-girdi-ic-savas-alarmi-caldilar-1252654h.htm": 1798408248.1649804,
 "https://www.haksozhaber.net/soykirimci-israil-in-gazze-ye-saldirilarinda-sehid-olan-filistinlilerin-sayisi-75-bine-ulasti-1252689h.htm": 1798475134.3963244,
 "https://www.haksozhaber.net/soykirimci-israil-ordusunun-verileri-gazze-ye-yardimlarin-engellendigini-gosterdi-1252563h.htm": 1798182052.300416,
-"https://www.haksozhaber.net/soykirimci-israil-uc-gazzeliyi-daha-katletti-1252534h.htm": 1798130434.3024955,
 "https://www.haksozhaber.net/soykirimci-netanyahu-cetesi-araplara-olum-sloganlariyla-alanlara-indi-1252558h.htm": 1798151445.8562365,
 "https://www.haksozhaber.net/stockholm-de-israil-e-destek-veren-isvec-basbakani-rahibe-esi-ve-disisleri-bakani-protesto-edildi-1252612h.htm": 1798299049.8254418,
 "https://www.haksozhaber.net/suriye-de-deas-a-yonelik-operasyonlarda-10-ayda-38-hucre-dagitildi-874-kisi-gozaltina-alindi-1252638h.htm": 1798367448.8153243,
@@ -3076,7 +3104,6 @@
 "https://www.haksozhaber.net/trump-somali-ye-para-transferlerini-yasaklamaya-hazirlaniyor-1252681h.htm": 1798457446.3729143,
 "https://www.haksozhaber.net/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-1252586h.htm": 1798216246.1170893,
 "https://www.haksozhaber.net/turkiye-dahil-6-ulke-sudan-in-dogu-sinirinda-yasanan-son-gelismelerden-endise-duydugunu-bildirdi-1252650h.htm": 1798401653.0436337,
-"https://www.haksozhaber.net/turkiye-de-universite-ogrencisi-sayisi-6-milyon-823-bin-773-e-ulasti-1252533h.htm": 1798130434.3024955,
 "https://www.haksozhaber.net/turkye-deki-gocmenlerin-gidisiyle-olusacak-ekonomik-bosluk-1252619h.htm": 1798309846.9663115,
 "https://www.haksozhaber.net/turkye-deki-ocmenlerin-gidisiyle-olusacak-ekonomik-bosluk-1252619h.htm": 1798308637.3689826,
 "https://www.haksozhaber.net/uluslararasi-af-orgutu-nden-dr-ebu-safiyye-nin-serbest-birakilmasi-cagrisi-1252648h.htm": 1798393853.948068,
@@ -3127,6 +3154,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-air-strike-kills-one-palestinian-gaza": 1798392647.1631722,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-attacks-target-industrial-facility-and-residential-building-gaza": 1798145437.2818375,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-freed-palestinian-prisoner-gaza-strike-reports-say": 1798312237.232264,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000": 1798476051.4425588,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-it-targeted-hezbollah-chief-staff-strike-south-beirut": 1798328434.7021346,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strikes-injure-six-palestinians-across-gaza-strip": 1798137047.89185,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza": 1798271436.4809945,
@@ -3317,6 +3345,7 @@
 "https://www.milatgazetesi.com/erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek": 1798138855.0242255,
 "https://www.milatgazetesi.com/erdogandan-cemil-tugayin-makaminda-ziyaret": 1798302033.327068,
 "https://www.milatgazetesi.com/erdogandan-turkan-bebek-paylasimi": 1798319230.3385704,
+"https://www.milatgazetesi.com/eskader-2026-kultur-sanat-odulleri-aciklandi": 1798476051.4425588,
 "https://www.milatgazetesi.com/eyyubiler-ve-melik-efdal-sempozyumu-icin-akademik-istisare": 1798140033.8683414,
 "https://www.milatgazetesi.com/eyyup-azlaldan-yeni-deneme-kitabi-hur-fikrin-kalesinde": 1798322457.7202978,
 "https://www.milatgazetesi.com/fatih-sultan-mehmedin-defterindeki-yunanistanda-turk-koyu": 1798390234.7854567,
@@ -3872,7 +3901,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 117,
+"sayi": 120,
 "tarih": "2026-12-28"
 },
 "hatalar": {

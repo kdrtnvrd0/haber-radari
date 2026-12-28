@@ -1664,6 +1664,19 @@
 "opera"
 ],
 1798479636.7301526
+],
+[
+[
+"ailel",
+"baska",
+"bayra",
+"derne",
+"gazi",
+"genel",
+"kabul",
+"sehit"
+],
+1798480245.3472383
 ]
 ],
 "gorulen": {
@@ -1724,7 +1737,6 @@
 "https://dogruhaber.com.tr/bakan-isikhan-duyurdu-66-ilac-daha-sgk-kapsamina-alindi": 1798184442.498179,
 "https://dogruhaber.com.tr/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-artti": 1798459279.200664,
 "https://dogruhaber.com.tr/bakan-simsekten-emeklilere-2027-mesaji-imkanlari-buyuk-oranda-seferber-edecegiz": 1798138234.1918914,
-"https://dogruhaber.com.tr/bakan-simsekten-son-dakika-enflasyon-aciklamasi": 1798134635.3712964,
 "https://dogruhaber.com.tr/bakan-uraloglu-hizli-tren-tum-testlerden-gecti": 1798282236.7411416,
 "https://dogruhaber.com.tr/bakan-yumakli-duyurdu-bir-ilce-afet-bolgesi-ilan-edildi": 1798361435.258694,
 "https://dogruhaber.com.tr/bakan-yumakli-vanda-depremden-etkilenen-aileleri-ziyaret-etti": 1798374033.0429518,
@@ -1973,6 +1985,7 @@
 "https://dogruhaber.com.tr/polonya-rusyanin-kesif-ucagini-onledigini-duyurdu": 1798314035.1278121,
 "https://dogruhaber.com.tr/prof-dr-nevzat-tarhan-su-andaki-kuresel-sistem-israfi-tesvik-ediyor": 1798190435.9724176,
 "https://dogruhaber.com.tr/putinden-2027-karari-286-bin-kisi-askere-alinacak": 1798228235.307311,
+"https://dogruhaber.com.tr/putinden-avrupaya-iliskilerin-yeniden-tesisi-mesaji-sorumluluk-brukselde": 1798480245.3472383,
 "https://dogruhaber.com.tr/reklamlar-ciktiginda-televizyonun-ses-seviyesi-neden-artiyor": 1798381845.666657,
 "https://dogruhaber.com.tr/resim-ogretmeni-gazzede-yasanan-insanlik-dramini-125-metrekarelik-resme-yansitti": 1798281652.7186086,
 "https://dogruhaber.com.tr/resmi-gazetede-yayimlandi-ikinci-el-oto-satisinda-yeni-donem": 1798172432.0750241,
@@ -2224,6 +2237,7 @@
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-1-cocuk-hayatini-kaybetti-4-kisi-yaralandi/4172821": 1798415433.928262,
 "https://www.aa.com.tr/tr/dunya/husilerin-baskent-riyada-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi/4171886": 1798296633.8699858,
 "https://www.aa.com.tr/tr/dunya/idama-mahkum-edilen-eski-banglades-basbakani-hasinadan-ulkesine-donme-karari/4173028": 1798447833.390986,
+"https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticaret-operasyonlari-umman-aciklarinda-bir-tanker-vuruldu/4173930": 1798480245.3472383,
 "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticareti-operasyonlari-hurmuz-bogazinda-bir-tanker-belirsiz-muhimmatla-vuruldu/4172750": 1798408248.1649804,
 "https://www.aa.com.tr/tr/dunya/ingilterede-kovid-19-vakalari-gecen-yilin-iki-katindan-fazla/4170942": 1798202436.647138,
 "https://www.aa.com.tr/tr/dunya/irak-basini-curf-es-saharda-ketaib-hizbullaha-ait-araclara-hava-saldirisi-duzenlendi/4170387": 1798139435.306264,
@@ -2521,6 +2535,7 @@
 "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-2027de-yerli-ve-milli-gokbey-helikopter-ambulansimizi-da-filomuza-dahil-edecegiz/4173709": 1798468847.0139363,
 "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-uzaktan-hasta-degerlendirme-sistemi-kapsaminda-11-ayda-336-bin-489-muayene-yapildi/4172757": 1798404032.5175314,
 "https://www.aa.com.tr/tr/gundem/bakan-tekin-son-3-yilda-izmirde-yapilan-155-okulun-acilisini-yapiyoruz/4171764": 1798288246.4958544,
+"https://www.aa.com.tr/tr/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi/4173929": 1798480245.3472383,
 "https://www.aa.com.tr/tr/gundem/bartinda-maden-ocagindaki-gocukte-yaralanan-1-kisi-daha-hayatini-kaybetti/4171511": 1798270832.3981218,
 "https://www.aa.com.tr/tr/gundem/baskentte-sanal-tetik-operasyonlarinda-11-supheli-gozaltina-alindi/4171467": 1798262433.1851952,
 "https://www.aa.com.tr/tr/gundem/bilirkisilere-2027de-odenecek-ucretler-belli-oldu/4171632": 1798279798.2631605,
@@ -2554,6 +2569,7 @@
 "https://www.aa.com.tr/tr/gundem/erzurumda-bu-sene-sonbahar-yagislari-18-yillik-ortalamanin-yaklasik-1-8-katina-cikti/4170510": 1798152634.0141995,
 "https://www.aa.com.tr/tr/gundem/esenyurtta-kentsel-donusume-giren-bina-d-100-kara-yoluna-dogru-yikildi/4173567": 1798462866.2932277,
 "https://www.aa.com.tr/tr/gundem/galata-koprusundeki-yuruyus-icin-hazirlanan-gazzede-bir-cicek-sarkisi-yayimlandi/4171171": 1798227634.2520652,
+"https://www.aa.com.tr/tr/gundem/genelkurmay-baskani-bayraktaroglu-sehit-aileleri-ve-gazi-derneklerinin-baskanlarini-kabul-etti/4173927": 1798480245.3472383,
 "https://www.aa.com.tr/tr/gundem/hava-kuvvetleri-komutanligina-ait-ucaklar-romanya-hava-sahasinda-egitim-ucusuna-katildi/4171617": 1798278032.608942,
 "https://www.aa.com.tr/tr/gundem/hava-kuvvetlerine-ait-ambulans-ucakla-istanbuldan-ankaraya-karaciger-grefti-ulastirildi/4171882": 1798295448.61783,
 "https://www.aa.com.tr/tr/gundem/havacilik-bilgi-yonetimi-ekipleri-ucus-emniyetinin-saglanmasinda-kritik-rol-oynuyor/4172248": 1798360852.001577,
@@ -3107,7 +3123,6 @@
 "https://www.haksozhaber.net/finlandiya-cumhurbaskani-23-aralik-ta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi-1252583h.htm": 1798214456.0803876,
 "https://www.haksozhaber.net/firat-universitesi-ogrencilerinden-gazze-ile-dayanisma-eylemi-1252610h.htm": 1798293034.9213765,
 "https://www.haksozhaber.net/gazze-de-cocuklar-olurken-yilbasi-eglencelerine-kapilmak-1252624h.htm": 1798313448.1886628,
-"https://www.haksozhaber.net/gazze-deki-rantisi-hastanesi-nde-cocuklar-yakit-krizi-nedeniyle-olum-riskiyle-karsi-karsiya-1252536h.htm": 1798134635.3712964,
 "https://www.haksozhaber.net/gazze-nin-ablukasini-lanetleyip-taiz-in-kusatmasina-susanlar-1252613h.htm": 1798299049.8254418,
 "https://www.haksozhaber.net/gazze-ye-insani-yardim-saglayan-cap-hakkinda-ispanya-da-sorusturma-1252575h.htm": 1798199435.171993,
 "https://www.haksozhaber.net/girit-aciklarinda-gocmen-teknesi-batti-3-olu-1252652h.htm": 1798404032.5175314,
@@ -3148,6 +3163,7 @@
 "https://www.haksozhaber.net/nekbe-den-gazze-ye-israil-in-hic-bitmeyen-kan-karnavali-1252566h.htm": 1798184442.498179,
 "https://www.haksozhaber.net/nijerya-da-difteri-nedeniyle-118-kisi-hayatini-kaybetti-1252604h.htm": 1798280433.3361592,
 "https://www.haksozhaber.net/onlar-bu-sozu-kur-an-i-hic-dusunmediler-mi-1252596h.htm": 1798262267.8798149,
+"https://www.haksozhaber.net/orta-avrupa-ulkelerinden-abd-nin-kuba-ya-saldirisina-tepki-1252692h.htm": 1798480245.3472383,
 "https://www.haksozhaber.net/ozgur-der-tunus-konsoloslugu-onunde-haykirdi-cuntaya-hayir-gannusi-ye-ozgurluk-1252609h.htm": 1798292444.9630325,
 "https://www.haksozhaber.net/pakistan-daki-kanli-cenaze-saldirisinin-arkasindan-isid-cikti-1252538h.htm": 1798139435.306264,
 "https://www.haksozhaber.net/pakistan-el-cezire-nin-islamabad-burosunu-kapatti-1252626h.htm": 1798313448.1886628,
@@ -3490,6 +3506,7 @@
 "https://www.milatgazetesi.com/kaan-yunan-basininda-mansetlerde-turkiyenin-gorunmez-ucagi-ucusa-gecti": 1798204835.4391594,
 "https://www.milatgazetesi.com/kaanin-basarisi-dunya-basininda-yanki-uyandirdi": 1798181434.6260097,
 "https://www.milatgazetesi.com/kahramanmarasta-iki-otomobil-carpisti-7-yarali": 1798267245.3738663,
+"https://www.milatgazetesi.com/kahramanmarasta-konut-kurasi-cekildi": 1798480245.3472383,
 "https://www.milatgazetesi.com/kamu-kurumlarina-yerlestirilen-adaylar-belli-oldu": 1798464036.2465537,
 "https://www.milatgazetesi.com/kamulastirilmadan-agaclandirilan-araziye-es-deger-tasinmaz-verilecek": 1798271436.4809945,
 "https://www.milatgazetesi.com/karadenizdeki-guvenlik-sorunu-meyve-ihracatini-raylara-tasidi": 1798185657.8380466,
@@ -3584,7 +3601,6 @@
 "https://www.milatgazetesi.com/video/soykirim-zihniyeti-boyle-yetisiyor-4-yasindaki-cocuga-ates-etmelisiniz": 1798268456.0770624,
 "https://www.milatgazetesi.com/video/soykirimci-israilin-ablukasi-bir-bebegi-daha-oldurdu": 1798438235.077596,
 "https://www.milatgazetesi.com/video/turk-savas-ucaklari-kibris-adasinin-guneyine-indi": 1798195832.2572722,
-"https://www.milatgazetesi.com/video/tusastan-kaan-elestirilerine-tokat-gibi-tanitim": 1798134635.3712964,
 "https://www.milatgazetesi.com/video/vatandastan-sirri-sakika-veto": 1798195832.2572722,
 "https://www.milatgazetesi.com/yasa-disi-cinsiyet-degistirme-operasyonunda-sok-ifade": 1798396267.3576925,
 "https://www.milatgazetesi.com/yemen-ordusu-taizdeki-catismalarda-325-husi-olduruldu": 1798217431.1027467,
@@ -3977,7 +3993,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 129,
+"sayi": 130,
 "tarih": "2026-12-28"
 },
 "hatalar": {

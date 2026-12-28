@@ -1600,6 +1600,18 @@
 "salgi"
 ],
 1798485639.131736
+],
+[
+[
+"abd",
+"anlat",
+"ardin",
+"kubal",
+"nin",
+"saldi",
+"yasad"
+],
+1798486836.2659607
 ]
 ],
 "gorulen": {
@@ -1655,6 +1667,7 @@
 "https://dogruhaber.com.tr/bakan-bolat-kimya-sektoru-icin-hedeflerini-duyurdu": 1798171850.6381402,
 "https://dogruhaber.com.tr/bakan-ciftci-duyurdu-152-mulki-idare-amiri-ve-afadda-kritik-atamalar": 1798171850.6381402,
 "https://dogruhaber.com.tr/bakan-ciftci-imzaladi-81-il-valiligine-genelge-gonderildi": 1798435846.344991,
+"https://dogruhaber.com.tr/bakan-ciftciden-suresi-dolacak-kimlik-kartlarina-iliskin-uyari": 1798486836.2659607,
 "https://dogruhaber.com.tr/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama": 1798378003.3222065,
 "https://dogruhaber.com.tr/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-3": 1798486247.4104674,
 "https://dogruhaber.com.tr/bakan-goktastan-dijital-dunya-aciklamasi": 1798394636.7761936,
@@ -1964,7 +1977,6 @@
 "https://dogruhaber.com.tr/trumptan-kubaya-sert-misilleme-uyarisi-hic-gormedikleri-bir-gucle-karsilasirlar": 1798472435.2906737,
 "https://dogruhaber.com.tr/tum-dunya-soykirimi-izliyor-11-yasindaki-cocuk-okul-yolunda-sehit-dustu": 1798441833.3710732,
 "https://dogruhaber.com.tr/tum-is-yerlerinde-yeni-donem-2027-2031-genelgesi-resmi-gazetede": 1798437033.1684775,
-"https://dogruhaber.com.tr/turkiye-sinirinin-yakininda-gerilim-hava-saldirisi-duzenlendi": 1798141233.9460392,
 "https://dogruhaber.com.tr/turkiyeden-17-yardim-kurulusuna-hamas-suclamasi-umut-kervani-ile-ihh-dort-basligin-tamaminda": 1798313448.1886628,
 "https://dogruhaber.com.tr/turkiyeden-abdnin-kuba-saldirisina-tepki": 1798477263.727481,
 "https://dogruhaber.com.tr/turkiyeden-kameruna-taziye": 1798459836.2136552,
@@ -2095,12 +2107,12 @@
 "https://www.aa.com.tr/tr/dunya/abdde-sih-tapinaginda-duzenlenen-silahli-saldirida-6-kisi-yaralandi/4172873": 1798439337.234485,
 "https://www.aa.com.tr/tr/dunya/abdden-sudandaki-catismalarin-derhal-sona-erdirilmesi-cagrisi/4172173": 1798354232.9606993,
 "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyeleri-kubaya-olasi-askeri-saldiriya-karsi-tepkilerini-acikladi/4172627": 1798390234.7854567,
-"https://www.aa.com.tr/tr/dunya/abdli-kongre-uyesi-greenden-sinirlari-muzakere-edilecek-sekilde-filistin-devletinin-taninmasi-cagrisi/4170406": 1798141233.9460392,
 "https://www.aa.com.tr/tr/dunya/abdli-senator-sanders-openai-ceosu-altmanin-kiyamet-senaryolarina-karsi-hazirliklarini-sorguladi/4172851": 1798437655.4274547,
 "https://www.aa.com.tr/tr/dunya/abdnin-beyrut-buyukelcisi-lubnana-olasi-askeri-mudahaleye-iliskin-konustu-/4170934": 1798199435.171993,
 "https://www.aa.com.tr/tr/dunya/abdnin-cesitli-kesimlerinde-siddetli-firtina-hayati-olumsuz-etkiledi/4170775": 1798189840.1993926,
 "https://www.aa.com.tr/tr/dunya/abdnin-kuba-harekati-iddialarinin-yogun-oldugu-donemde-floridadaki-hava-hareketliligi-dikkati-cekti-/4172005": 1798306247.0924342,
 "https://www.aa.com.tr/tr/dunya/abdnin-kubaya-saldirisi-iki-ulke-arasindaki-67-yillik-gerilimi-yeniden-alevlendirdi/4173912": 1798478631.2514796,
+"https://www.aa.com.tr/tr/dunya/abdnin-saldirisinin-ardindan-kubalilar-yasadiklarini-anlatti/4173984": 1798486836.2659607,
 "https://www.aa.com.tr/tr/dunya/afganistan-pakistanin-gerilimin-cozulmesine-yonelik-talepleri-kabul-edilemez/4172580": 1798386637.1063144,
 "https://www.aa.com.tr/tr/dunya/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-filistinli-hastalari-ve-aileleri-ziyaret-etti/4172055": 1798315253.9362206,
 "https://www.aa.com.tr/tr/dunya/alman-hukumetinin-silahlanma-adimlari-muhalefetten-ve-toplumdan-elestirilerle-karsilasiyor/4170710": 1798187444.2272387,
@@ -2422,7 +2434,6 @@
 "https://www.aa.com.tr/tr/gundem/aa-genel-muduru-karagoz-kanit-kitabi-soykirima-sahit-olan-bir-insanin-kendisini-sorumlu-hissedip-yapmis-oldugu-bir-is/4171787": 1798292444.9630325,
 "https://www.aa.com.tr/tr/gundem/aa-ile-ytb-isbirliginde-duzenlenen-nj101-egitimi-sertifika-toreni-yapildi/4171240": 1798219850.5009315,
 "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-denizli-adliyesinde-yargi-mensuplariyla-degerlendirme-toplantisi-yapti/4171166": 1798213832.7051435,
-"https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-yalcin-misirda-gazzeli-cocuklarla-bir-araya-geldi/4170401": 1798140660.9372349,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-kaan-icin-turk-aklinin-zaferi-degerlendirmesi/4171118": 1798209045.9982793,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskanvekili-elitastan-petek-gondermeli-kaan-paylasimi/4171187": 1798213832.7051435,
 "https://www.aa.com.tr/tr/gundem/ak-parti-myk-toplandi/4173570": 1798462866.2932277,
@@ -2446,6 +2457,7 @@
 "https://www.aa.com.tr/tr/gundem/ataturk-bagimsizlik-mucadelesinin-merkezi-olacak-ankaraya-107-yil-once-geldi/4172277": 1798360852.001577,
 "https://www.aa.com.tr/tr/gundem/aydinda-balikcilarin-aglarina-yavru-akdeniz-foku-takildi/4171652": 1798282862.271564,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vandaki-depremlerin-ardindan-bolgede-mudahale-ve-iyilestirme-calismalari-araliksiz-suruyor/4170433": 1798143634.825809,
+"https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975": 1798486836.2659607,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama/4172447": 1798373340.9196563,
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-hedefimiz-cocuklarin-dijital-dunyadan-guvenle-yararlanmalarini-saglamak/4172645": 1798393236.4312863,
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-sifir-atik-kadin-elcileri-programina-1242-basvuru-aldik/4173680": 1798467632.7759755,
@@ -2634,7 +2646,6 @@
 "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-20-hafta-heyecani-yarin-baslayacak/4173128": 1798448456.472518,
 "https://www.aa.com.tr/tr/spor/basketbol-halkbank-kadinlar-turkiye-kupasi-finalinde-galatasaray-cagdas-faktoring-sampiyon-oldu/4173813": 1798473049.556411,
 "https://www.aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404": 1798141834.5470755,
-"https://www.aa.com.tr/tr/spor/besiktas-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170404": 1798140660.9372349,
 "https://www.aa.com.tr/tr/spor/besiktasin-gol-raporu/4170669": 1798186239.0700288,
 "https://www.aa.com.tr/tr/spor/besiktasta-sezonun-ilk-bolumunde-en-cok-sure-alan-futbolcu-alexander-nubel/4170708": 1798186832.6099849,
 "https://www.aa.com.tr/tr/spor/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-rusya-devlet-baskani-putin-ile-gorustu/4170575": 1798180834.8144178,
@@ -3313,7 +3324,6 @@
 "https://www.milatgazetesi.com/belcikada-siber-saldiri-dalgasi-siyasete-sicradi": 1798286469.9273033,
 "https://www.milatgazetesi.com/belcikanin-basi-dertte-siber-saldiri-resmen-duyuruldu": 1798149653.139434,
 "https://www.milatgazetesi.com/besiktas-eskisehirspora-gol-olup-yagdi": 1798141834.5470755,
-"https://www.milatgazetesi.com/beyaz-yakalilar-abdyi-terk-ediyor-trumptan-flas-karar": 1798140660.9372349,
 "https://www.milatgazetesi.com/bilal-erdogan-putin-ile-gorustu": 1798190435.9724176,
 "https://www.milatgazetesi.com/bilgeden-yeni-yapay-zeka-modelleri-dogacak": 1798189840.1993926,
 "https://www.milatgazetesi.com/bir-dava-adami-mehmet-akif-ersoy": 1798357839.219722,
@@ -3734,7 +3744,6 @@
 "https://www.trthaber.com/haber/gundem/asgari-ucret-tespit-komisyonu-karari-resmi-gazetede-967818.html": 1798157362.4714735,
 "https://www.trthaber.com/haber/gundem/asrin-insa-seferberliginde-bagimsiz-bolum-sayisi-670-bine-ulasti-968125.html": 1798451435.2177722,
 "https://www.trthaber.com/haber/gundem/bahceli-2027-baris-yili-olsun-ilk-adima-talibiz-968012.html": 1798351253.269459,
-"https://www.trthaber.com/haber/gundem/bakan-ciftci-vanin-muradiye-ilcesine-230-yasam-konteyneri-sevk-edildi-967806.html": 1798141233.9460392,
 "https://www.trthaber.com/haber/gundem/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-968171.html": 1798485639.131736,
 "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-gercek-dunyada-korudugumuz-gibi-dijital-dunyada-da-korumaliyiz-968054.html": 1798392647.1631722,
 "https://www.trthaber.com/haber/gundem/bakan-gurlek-denizli-adliyesinde-yargi-mensuplariyla-degerlendirme-toplantisi-yapti-967934.html": 1798234833.0889797,
@@ -3911,7 +3920,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 136,
+"sayi": 137,
 "tarih": "2026-12-28"
 },
 "hatalar": {

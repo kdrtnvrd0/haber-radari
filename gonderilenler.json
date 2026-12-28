@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"balis",
-"biles",
-"duzen",
-"fuzel",
-"hiper",
-"rusya",
-"saldi",
-"tesis",
-"ukray",
-"urete"
-],
-1798383032.7371821
-],
-[
-[
 "akif",
 "andi",
 "cumhu",
@@ -1636,6 +1621,7 @@
 "https://dogruhaber.com.tr/66-ilac-daha-geri-odeme-listesine-ekledi": 1798185035.1195219,
 "https://dogruhaber.com.tr/ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirildi": 1798129247.2980719,
 "https://dogruhaber.com.tr/abd-cip-tasarisi-krizi-trumpin-imzalamama-gerekceleri-neler": 1798467632.7759755,
+"https://dogruhaber.com.tr/abd-kubadaki-askeri-tesisleri-vurdu-iste-dakika-dakika-yasananlar": 1798469437.987033,
 "https://dogruhaber.com.tr/abd-neden-kubayi-hedef-aldi": 1798449034.4543874,
 "https://dogruhaber.com.tr/abd-ussu-vuruldu-irak-hizbullahindan-misilleme": 1798231835.1250758,
 "https://dogruhaber.com.tr/abdde-200den-fazla-ucus-iptal-edildi": 1798138234.1918914,
@@ -2470,7 +2456,6 @@
 "https://www.aa.com.tr/tr/gundem/aydinda-balikcilarin-aglarina-yavru-akdeniz-foku-takildi/4171652": 1798282862.271564,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vandaki-depremlerin-ardindan-bolgede-mudahale-ve-iyilestirme-calismalari-araliksiz-suruyor/4170433": 1798143634.825809,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama/4172447": 1798373340.9196563,
-"https://www.aa.com.tr/tr/gundem/bakan-fidan-ukrayna-dis-istihbarat-servisi-baskani-umerov-ile-ankarada-bir-araya-geldi/4170166": 1798123833.8872657,
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-hedefimiz-cocuklarin-dijital-dunyadan-guvenle-yararlanmalarini-saglamak/4172645": 1798393236.4312863,
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-sifir-atik-kadin-elcileri-programina-1242-basvuru-aldik/4173680": 1798467632.7759755,
 "https://www.aa.com.tr/tr/gundem/bakan-guler-kuvvet-komutanliklarimizin-ulastigi-ustun-seviye-musterek-harekat-kabiliyetimize-de-basariyla-yansimakta/4170185": 1798125044.2401009,
@@ -2746,7 +2731,6 @@
 "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border": 1798136432.672924,
 "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters": 1798138234.1918914,
 "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations": 1798156234.0854504,
-"https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract": 1798123833.8872657,
 "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas": 1798144831.8712046,
 "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus": 1798125634.4849517,
 "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market": 1798124460.3001833,
@@ -3259,7 +3243,6 @@
 "https://www.middleeasteye.net/news/israel-names-daniel-hagari-armys-voice-during-gaza-genocide-national-spokesperson": 1798464036.2465537,
 "https://www.middleeasteye.net/news/israel-restricted-gaza-aid-months-breach-trump-ceasefire-deal-military-data-shows": 1798197398.7492387,
 "https://www.middleeasteye.net/news/israel-strikes-hit-gaza-near-church-christians-mark-christmas-eve": 1798200058.436809,
-"https://www.middleeasteye.net/news/israeli-press-review-palestinian-taxi-driver-arabs-avoid-violence": 1798123833.8872657,
 "https://www.middleeasteye.net/news/israeli-protesters-wave-flag-glorifying-jewish-settler-massacred-29-palestinians": 1798200058.436809,
 "https://www.middleeasteye.net/news/israeli-settler-violence-2026-reach-record-highs": 1798448456.472518,
 "https://www.middleeasteye.net/news/israeli-settler-violence-turns-school-daily-ordeal-palestinian-children": 1798287634.4467592,
@@ -3677,7 +3660,6 @@
 "https://www.trthaber.com/haber/dunya/yapay-zeka-sirketlerinin-kitaplari-dijitallestirip-imha-etmesi-bilginin-tekellesmesi-endisesini-artiriyor-967875.html": 1798195832.2572722,
 "https://www.trthaber.com/haber/dunya/yemen-husilerin-taiz-kusatmasinin-kaldirilmasi-icin-acil-uluslararasi-adim-atilmasini-istedi-967925.html": 1798226436.9644163,
 "https://www.trthaber.com/haber/dunya/yunan-basini-kaanin-yeni-prototipinin-ilk-ucusunu-ve-hava-gucu-dengelerine-etkisini-degerlendirdi-967909.html": 1798218054.2559009,
-"https://www.trthaber.com/haber/dunya/yunanistanda-bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi-967789.html": 1798123833.8872657,
 "https://www.trthaber.com/haber/dunya/yunanistanda-grip-ve-covid-19-vakalarindaki-artis-nedeniyle-hastaneler-alarma-gecti-967878.html": 1798198255.2483802,
 "https://www.trthaber.com/haber/dunya/zelenski-ve-putin-ateskesin-buyuk-olcude-surdugunu-soyledi-ukrayna-ve-muttefikleri-uzatilmasini-istedi-967826.html": 1798169046.1488345,
 "https://www.trthaber.com/haber/egitim/akran-zorbaligiyla-mucadele-calismalarinda-62-milyon-ogrenciye-ulasildi-967885.html": 1798200633.825682,
@@ -3921,7 +3903,6 @@
 "https://www.trthaber.com/haber/turkiye/uyusturucu-operasyonlarinda-yakalanan-15-kisi-tutuklandi-967939.html": 1798240217.960991,
 "https://www.trthaber.com/haber/turkiye/van-valisi-balci-1308-bagimsiz-bolum-agir-hasarli-ve-yikik-olarak-tespit-edildi-967997.html": 1798315253.9362206,
 "https://www.trthaber.com/haber/turkiye/vanda-44-buyuklugunde-deprem-968083.html": 1798438235.077596,
-"https://www.trthaber.com/haber/turkiye/vanda-depremlerden-etkilenenler-otellerde-ve-kamu-misafirhanelerinde-agirlaniyor-967784.html": 1798123833.8872657,
 "https://www.trthaber.com/haber/turkiye/vanda-konteynerlerin-kurulumu-suruyor-968036.html": 1798368633.611686,
 "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-2-ocaka-kadar-tatil-edildi-967992.html": 1798306247.0924342,
 "https://www.trthaber.com/haber/turkiye/zehir-ticaretinde-hava-yolu-denemesi-polise-takildi-967958.html": 1798270245.3805184,

@@ -1604,6 +1604,17 @@
 "yapti"
 ],
 1798468248.5320776
+],
+[
+[
+"hurmu",
+"patla",
+"petro",
+"saatl",
+"sicak",
+"tanke"
+],
+1798470062.489997
 ]
 ],
 "gorulen": {
@@ -1629,7 +1640,6 @@
 "https://dogruhaber.com.tr/afganistan-imparatorluklar-mezarliginin-180-yillik-kronolojisi": 1798464036.2465537,
 "https://dogruhaber.com.tr/afganistan-irana-kursun-ve-cinko-cevheri-sevkiyati-yapti": 1798371050.6322486,
 "https://dogruhaber.com.tr/aidatta-2026-hesabi-masada-fazla-odenen-tutarlar-icin-cagri": 1798383674.7211194,
-"https://dogruhaber.com.tr/ak-parti-sozcusu-celikten-kilicdarogluna-iftira-atmasi-kabul-edilemez": 1798124460.3001833,
 "https://dogruhaber.com.tr/ak-partiden-abdnin-kubaya-saldirisina-dair-aciklama-kabul-edilemez": 1798467034.7959578,
 "https://dogruhaber.com.tr/akincidan-sahin-som-b1-seyir-fuzesiyle-ilk-atis": 1798295448.61783,
 "https://dogruhaber.com.tr/akrep-zehri-ile-yerli-panzehir-uretecek": 1798295448.61783,
@@ -1727,6 +1737,7 @@
 "https://dogruhaber.com.tr/ege-denizinde-48-buyuklugunde-deprem-1": 1798462233.8992887,
 "https://dogruhaber.com.tr/ege-denizinde-5-buyuklugunde-deprem-2": 1798431632.4843862,
 "https://dogruhaber.com.tr/eisenkot-trumpi-yalanladi-suriyenin-isgali-surecek-dedi": 1798310455.3359458,
+"https://dogruhaber.com.tr/eisenkottan-tartismali-atama-hastaneleri-hedef-gosteren-siyonist-sozcu-yapildi": 1798470062.489997,
 "https://dogruhaber.com.tr/ekrem-imamoglu-sorusturmasinda-bir-yeni-gelisme-daha": 1798222161.3004675,
 "https://dogruhaber.com.tr/endonezyada-55-buyuklugunde-deprem-1": 1798258245.054209,
 "https://dogruhaber.com.tr/epdk-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi": 1798182052.300416,
@@ -1788,6 +1799,7 @@
 "https://dogruhaber.com.tr/hurmuz-bogazinda-4-petrol-tankerinde-yangin-cikti": 1798269644.6430414,
 "https://dogruhaber.com.tr/hurmuzde-hareketlilik-2-tanker-mayina-carpti": 1798368034.607384,
 "https://dogruhaber.com.tr/hurmuzde-iki-tankerde-patlama-meydana-geldi": 1798187444.2272387,
+"https://dogruhaber.com.tr/hurmuzde-sicak-saatler-2-petrol-tankerinde-patlama": 1798470062.489997,
 "https://dogruhaber.com.tr/huzurevinde-yangin-cikti-14-kisi-hayatini-kaybetti": 1798266645.299512,
 "https://dogruhaber.com.tr/ibb-davasinda-milyarlarca-liralik-para-trafigi": 1798269050.095996,
 "https://dogruhaber.com.tr/iceceklere-cay-kahve-ve-limonata-yeni-standartlar-geliyor-etiketlere-ve-icerige-gelen-yeni-kurallar-neler": 1798279798.2631605,
@@ -1857,7 +1869,6 @@
 "https://dogruhaber.com.tr/kongoda-ebola-salgininda-can-kaybi-7-bini-asti": 1798314035.1278121,
 "https://dogruhaber.com.tr/kontrollu-yikimda-bir-bina-e-5e-dogru-devrildi": 1798464036.2465537,
 "https://dogruhaber.com.tr/konyada-coken-bina-hakkinda-sicak-gelisme": 1798215054.0951893,
-"https://dogruhaber.com.tr/konyada-kismen-coken-binaya-iliskin-son-durum": 1798124460.3001833,
 "https://dogruhaber.com.tr/kopru-coktu-cig-yolu-kesti-20-kisi-nehre-dustu": 1798385445.354416,
 "https://dogruhaber.com.tr/korfezde-700-milyon-dolarlik-fatura-tankerlere-13-ihali-saldiri": 1798213233.1173034,
 "https://dogruhaber.com.tr/kpss-sonuclari-aciklandi-2": 1798462866.2932277,
@@ -2459,6 +2470,7 @@
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-hedefimiz-cocuklarin-dijital-dunyadan-guvenle-yararlanmalarini-saglamak/4172645": 1798393236.4312863,
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-sifir-atik-kadin-elcileri-programina-1242-basvuru-aldik/4173680": 1798467632.7759755,
 "https://www.aa.com.tr/tr/gundem/bakan-guler-kuvvet-komutanliklarimizin-ulastigi-ustun-seviye-musterek-harekat-kabiliyetimize-de-basariyla-yansimakta/4170185": 1798125044.2401009,
+"https://www.aa.com.tr/tr/gundem/bakan-gurlek-kadinlarimizin-korkulariyla-degil-umutlariyla-yasadigi-bir-turkiye-icin-calisiyoruz/4173743": 1798470062.489997,
 "https://www.aa.com.tr/tr/gundem/bakan-kurum-izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylarini-paylasti/4171779": 1798288833.2522933,
 "https://www.aa.com.tr/tr/gundem/bakan-kurum-tokinin-tuzlada-insa-ettigi-sosyal-konutlari-paylasti/4172508": 1798380051.3332615,
 "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-2027de-yerli-ve-milli-gokbey-helikopter-ambulansimizi-da-filomuza-dahil-edecegiz/4173709": 1798468847.0139363,
@@ -2487,7 +2499,6 @@
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak/4172858": 1798439337.234485,
 "https://www.aa.com.tr/tr/gundem/dalgicli-uyusturucu-sevkiyati-saniklari-icin-45-yil-hapis-istemi/4171610": 1798277445.569176,
 "https://www.aa.com.tr/tr/gundem/dis-istasyon-uzmanlari-ve-operasyon-kontrol-merkezi-uzmanlari-havalimanlarinda-koordinasyonu-sagliyor/4170691": 1798186832.6099849,
-"https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-ankarada-irak-ile-su-alanindaki-isbirligine-iliskin-toplantiya-baskanlik-yapti/4170169": 1798124460.3001833,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-suriyedeki-bombali-saldiriyi-en-guclu-sekilde-kinadi/4170938": 1798199435.171993,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-paraguayda-meydana-gelen-sel-felaketine-iliskin-aciklama/4172167": 1798353637.4673624,
 "https://www.aa.com.tr/tr/gundem/dogu-akdeniz-icin-kuvvetli-yagis-uyarisi/4173391": 1798456236.3760753,
@@ -2733,7 +2744,6 @@
 "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations": 1798156234.0854504,
 "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas": 1798144831.8712046,
 "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus": 1798125634.4849517,
-"https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market": 1798124460.3001833,
 "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast": 1798128634.6476643,
 "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure": 1798140210.5019,
 "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects": 1798132728.0616434,
@@ -2830,12 +2840,15 @@
 "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces": 1798365654.3643534,
 "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year": 1798370431.8564756,
 "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel": 1798419656.8065445,
+"https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027": 1798470062.489997,
 "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks": 1798463436.671729,
 "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions": 1798455657.7123098,
+"https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba": 1798470062.489997,
 "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba": 1798418435.8333015,
 "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail": 1798459836.2136552,
 "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report": 1798431032.4339917,
 "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government": 1798420236.6083333,
+"https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy": 1798470062.489997,
 "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president": 1798445439.3647733,
 "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile": 1798468248.5320776,
 "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china": 1798450245.6731682,
@@ -2846,6 +2859,7 @@
 "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts": 1798452648.3702831,
 "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president": 1798459279.200664,
 "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba": 1798459279.200664,
+"https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest": 1798470062.489997,
 "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz": 1798157362.4714735,
 "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port": 1798245047.0286992,
 "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert": 1798330849.27692,
@@ -2974,6 +2988,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final": 1798452067.3297882,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai": 1798458632.4300964,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions": 1798465237.2250626,
+"https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba": 1798470062.489997,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba": 1798455657.7123098,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border": 1798443636.473316,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire": 1798443636.473316,
@@ -3256,6 +3271,7 @@
 "https://www.middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report": 1798139435.306264,
 "https://www.middleeasteye.net/opinion/egypt-sisi-2030-vice-president-military-transition-economy": 1798192856.6677048,
 "https://www.middleeasteye.net/opinion/how-pro-israel-hawks-keep-inventing-hezbollah-threat-latin-america": 1798367448.8153243,
+"https://www.middleeasteye.net/opinion/joe-bidens-memoir-cannot-write-him-out-gaza-genocide": 1798470062.489997,
 "https://www.middleeasteye.net/video/will-israel-lose-its-genocide-case-icj-lawyer-palestine-and-gambia-explains": 1798372241.470545,
 "https://www.milatgazetesi.com/1-ocakta-galata-koprusundeki-tarihi-bulusma-icin-cagri-yapildi": 1798204835.4391594,
 "https://www.milatgazetesi.com/14-ilde-alihan-kuris-suc-orgutune-operasyon-14-supheli-tutuklandi": 1798225848.4559875,
@@ -3646,6 +3662,7 @@
 "https://www.trthaber.com/haber/dunya/taylandda-mahsur-kalan-iranli-yolcular-alternatif-guzergahlardan-ulkelerine-dondurulecek-967908.html": 1798227045.704174,
 "https://www.trthaber.com/haber/dunya/terorist-israilin-gazzeye-bakim-malzemesi-ve-yakit-girisini-engellemesi-hastanelerde-elektrik-krizini-derinlestiriyor-968070.html": 1798432248.5019763,
 "https://www.trthaber.com/haber/dunya/trump-abd-kubayi-vurdu-968092.html": 1798443046.0475638,
+"https://www.trthaber.com/haber/dunya/trump-aciklama-yapiyor-968160.html": 1798470062.489997,
 "https://www.trthaber.com/haber/dunya/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalamayacak-968063.html": 1798414247.8416934,
 "https://www.trthaber.com/haber/dunya/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalayacagini-belirtti-967844.html": 1798181434.6260097,
 "https://www.trthaber.com/haber/dunya/trump-gelismis-ciplerin-ihracatini-kisitlayan-yasa-tasarisini-imzalayacagini-soyledi-967830.html": 1798171254.7215233,
@@ -3909,7 +3926,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 102,
+"sayi": 106,
 "tarih": "2026-12-28"
 },
 "hatalar": {

@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"diazc",
-"gerek",
-"hakli",
-"hicbi",
-"kuba",
-"nin",
-"olama",
-"olasi",
-"saldi",
-"yonel"
-],
-1798415433.928262
-],
-[
-[
 "abdul",
 "atese",
 "bulun",
@@ -1928,7 +1912,6 @@
 "https://www.aa.com.tr/tr/dunya/2026da-secimler-cok-sayida-ulkede-iktidarlari-degistirdi/4170853": 1798194052.015479,
 "https://www.aa.com.tr/tr/dunya/2026ya-israilin-gazze-deki-soykirimi-abd-israil-iran-savasi-catismalar-ve-gerilimler-damgasini-vurdu/4173013": 1798448456.472518,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-gronlandda-tam-kontrol-sagladiklarini-savundu/4170595": 1798183236.8122063,
-"https://www.aa.com.tr/tr/dunya/abd-baskani-trump-ilerleyen-zamanda-kubaya-ne-olacagini-gorecegiz/4170520": 1798156234.0854504,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kuba-ya-karsi-askeri-saldiri-baslattiklarini-duyurdu/4172917": 1798442446.7524097,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-daha-fazla-saldiri-duzenleyebileceklerini-bildirdi/4173786": 1798471847.7282774,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-saldiri-duzenlediklerini-duyurdu/4172917": 1798444234.3359578,
@@ -2455,6 +2438,7 @@
 "https://www.aa.com.tr/tr/kultur/setanin-2026-turk-dis-politikasi-belgeseli-yayimlandi/4171809": 1798291450.3369303,
 "https://www.aa.com.tr/tr/kultur/somut-olmayan-kulturel-mirasi-muzede-uygulamali-olarak-gelecege-tasiyorlar/4173344": 1798455036.0349953,
 "https://www.aa.com.tr/tr/kultur/tbmm-baskani-kurtulmus-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172209": 1798356646.2648263,
+"https://www.aa.com.tr/tr/kultur/turk-dunyasi-kutuphaneciler-vakfi-ortak-alfabe-ve-mufredat-icin-calisiyor/4174081": 1798501836.0740821,
 "https://www.aa.com.tr/tr/kultur/turk-yapay-zeka-filmi-uyuyan-kadin-47-fantasportoda-yarisacak/4173306": 1798454439.4087834,
 "https://www.aa.com.tr/tr/kultur/turkiye-bu-yil-dunya-sahnelerinin-onemli-isimlerini-agirladi/4173015": 1798446646.9905689,
 "https://www.aa.com.tr/tr/kultur/turkmen-sinemasinin-usta-yonetmeni-hocakulu-narliyev-vefat-etti/4173320": 1798453850.1692302,
@@ -2558,7 +2542,6 @@
 "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts": 1798363233.8910794,
 "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom": 1798212644.828395,
 "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians": 1798267844.2750013,
-"https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations": 1798156234.0854504,
 "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port": 1798222238.7898698,
 "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau": 1798223445.8605154,
 "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027": 1798230644.4156096,
@@ -2652,6 +2635,7 @@
 "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year": 1798370431.8564756,
 "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza": 1798477835.0092578,
 "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel": 1798419656.8065445,
+"https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help": 1798501836.0740821,
 "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027": 1798470062.489997,
 "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks": 1798463436.671729,
 "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us": 1798475449.4399667,
@@ -2726,7 +2710,6 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips": 1798312539.5283732,
 "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control": 1798401915.7116494,
 "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india": 1798492241.2977855,
-"https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar": 1798156234.0854504,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace": 1798161031.6606934,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested": 1798167656.1420553,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire": 1798172432.0750241,
@@ -3749,7 +3732,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 7,
+"sayi": 8,
 "tarih": "2026-12-29"
 },
 "hatalar": {

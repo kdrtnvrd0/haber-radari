@@ -2,29 +2,6 @@
 "basliklar": [
 [
 [
-"depre",
-"deste",
-"ekipl",
-"etkil",
-"psiko",
-"sahad",
-"van"
-],
-1798329644.4387596
-],
-[
-[
-"denet",
-"firsa",
-"havad",
-"kaldi",
-"yaris",
-"zam"
-],
-1798329644.4387596
-],
-[
-[
 "alkol",
 "ehliy",
 "kaza",
@@ -1878,6 +1855,7 @@
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrut-havalimanina-cikan-yollari-kapatma-eylemine-ara-verdi/4172187": 1798355434.3286288,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-protestosu-nedeniyle-beyrutta-ogleden-onceki-ucuslar-askiya-alindi/4172115": 1798320654.8481562,
 "https://www.aa.com.tr/tr/dunya/lubnanda-noel-arasinin-ardindan-hukumet-sarayi-cevresinde-yeniden-olaylar-cikti/4171460": 1798242035.330508,
+"https://www.aa.com.tr/tr/dunya/lubnanin-baskenti-beyrutta-dahiye-bolgesinde-patlama-sesleri-duyuldu-/4172817": 1798416054.7405696,
 "https://www.aa.com.tr/tr/dunya/nato-ve-abden-hava-sahasi-ihlali-nedeniyle-finlandiyaya-dayanisma-mesaji/4170966": 1798201844.705612,
 "https://www.aa.com.tr/tr/dunya/nepalde-helikopterin-daglik-alana-dusmesi-sonucu-4-kisi-hayatini-kaybetti/4172483": 1798377035.2250576,
 "https://www.aa.com.tr/tr/dunya/nijeryanin-kano-eyaletinde-difteri-nedeniyle-118-kisi-hayatini-kaybetti/4171457": 1798239663.393673,
@@ -1903,6 +1881,7 @@
 "https://www.aa.com.tr/tr/dunya/samda-bir-aracta-meydana-gelen-patlama-sonucu-3-kisi-hayatini-kaybetti/4170201": 1798134031.423386,
 "https://www.aa.com.tr/tr/dunya/saraybosnadaki-restoran-yangininda-2si-turk-vatandasi-3-kisi-hayatini-kaybetti/4170926": 1798198835.6048002,
 "https://www.aa.com.tr/tr/dunya/singapurda-saglik-kurulusunun-sistemine-siber-saldirida-1-1-milyon-kisinin-verileri-ele-gecirildi/4170060": 1798118445.96803,
+"https://www.aa.com.tr/tr/dunya/sirbistanda-devlet-secim-komisyonu-sonuclarina-gore-cumhurbaskani-secimini-saicic-kazandi/4172771": 1798416054.7405696,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-eski-cumhurbaskani-vucic-partisi-snsnin-yakin-zamanda-gosteriler-duzenleyecegini-belirtti/4172792": 1798408248.1649804,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-halk-erken-cumhurbaskani-secimi-icin-yarin-sandik-basina-gidecek/4171655": 1798281652.7186086,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-meydanlardan-meclise-uzanan-ogrenci-hareketinin-yeni-hedefi-cumhurbaskanligi/4170719": 1798187444.2272387,
@@ -2874,7 +2853,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-16-injured-air-strike-sanaa": 1798294834.661608,
 "https://www.middleeasteye.net/live-blog/live-blog-update/over-100-palestinians-killed-dahieh-doctrine-general-eisenkot-took": 1798326644.173361,
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-died-wounds-sustained-israeli-strike-gaza": 1798355434.3286288,
-"https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker": 1798069851.2459717,
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-shocked-photo-israeli-officers-smiling-beside-her": 1798223445.8605154,
 "https://www.middleeasteye.net/live-blog/live-blog-update/photos-christian-palestinians-mark-christmas-eve-amid-israeli-attacks": 1798142453.2641633,
 "https://www.middleeasteye.net/live-blog/live-blog-update/pope-calls-end-darkness-humanity-prays-gaza-sudan-ukraine": 1798257654.589917,
@@ -3321,7 +3299,6 @@
 "https://www.trthaber.com/haber/dunya/orta-doguda-2026-savas-diplomatik-kirilmalar-ve-derinlesen-insani-krizlerle-gecti-967760.html": 1798107807.489477,
 "https://www.trthaber.com/haber/dunya/otegezegenden-ilk-kez-dogrudan-radyo-sinyali-saptandi-967954.html": 1798267844.2750013,
 "https://www.trthaber.com/haber/dunya/oturma-seklimiz-demans-riskini-azaltabilir-967706.html": 1798085435.2270586,
-"https://www.trthaber.com/haber/dunya/paraguayda-120-gun-iklim-felaketi-ilan-edildi-967689.html": 1798069851.2459717,
 "https://www.trthaber.com/haber/dunya/pentagon-gocmenlere-yonelik-sinir-disi-ucuslara-destek-verecegi-iddia-edildi-967897.html": 1798206032.9862313,
 "https://www.trthaber.com/haber/dunya/peruda-toprak-kaymasi-sonucu-can-kaybi-73e-yukseldi-967945.html": 1798260634.5084722,
 "https://www.trthaber.com/haber/dunya/rapora-gore-anthropicin-sirket-ici-yapay-zeka-ajanlari-guvenlik-kontrollerini-atlatabilir-967701.html": 1798083634.0705066,

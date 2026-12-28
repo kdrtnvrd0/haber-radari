@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"arap",
-"biri",
-"cidde",
-"deki",
-"elekt",
-"husil",
-"koali",
-"saldi",
-"santr",
-"trans",
-"ugrad"
-],
-1798379434.2736025
-],
-[
-[
 "2027",
 "asila",
 "bezle",
@@ -1655,6 +1639,18 @@
 "yuzu"
 ],
 1798465237.2250626
+],
+[
+[
+"anlar",
+"bina",
+"coktu",
+"eseny",
+"kamer",
+"yapil",
+"yikim"
+],
+1798465835.932763
 ]
 ],
 "gorulen": {
@@ -2158,7 +2154,6 @@
 "https://www.aa.com.tr/tr/dunya/almanyada-coken-binanin-enkazinda-11-kisi-araniyor/4173285": 1798454439.4087834,
 "https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934": 1798299049.8254418,
 "https://www.aa.com.tr/tr/dunya/almanyanin-onde-gelen-hacker-grubu-ccc-siber-saldirinin-hedefi-oldu/4172631": 1798390857.4426224,
-"https://www.aa.com.tr/tr/dunya/anket-abdde-secmenlerin-yuzde-40i-yapay-zeka-kullanmadigini-belirten-baskan-adayini-tercih-ediyor/4170085": 1798120232.779083,
 "https://www.aa.com.tr/tr/dunya/arap-birligi-ve-iitden-israili-savunan-arjantin-devlet-baskani-mileiye-sozlerini-geri-alma-cagrisi/4171855": 1798294222.464026,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-ciddedeki-elektrik-santralindeki-transformatorlerden-biri-husilerin-saldirisina-ugradi/4172511": 1798379434.2736025,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistanin-riyad-bolgesine-duzenledigi-iha-saldirisi-engellendi/4170659": 1798186239.0700288,
@@ -2701,6 +2696,7 @@
 "https://www.aa.com.tr/tr/spor/besiktasta-sezonun-ilk-bolumunde-en-cok-sure-alan-futbolcu-alexander-nubel/4170708": 1798186832.6099849,
 "https://www.aa.com.tr/tr/spor/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-rusya-devlet-baskani-putin-ile-gorustu/4170575": 1798180834.8144178,
 "https://www.aa.com.tr/tr/spor/dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ilk-gun-tamamlandi/4172095": 1798318855.2357821,
+"https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-dubaide-basladi/4173633": 1798465835.932763,
 "https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-yarin-dubaide-baslayacak/4172148": 1798352129.5513752,
 "https://www.aa.com.tr/tr/spor/eyupsporun-super-lig-performansi/4173020": 1798446037.4837089,
 "https://www.aa.com.tr/tr/spor/fenerbahce-mert-hakan-yandas-ile-yollarini-ayirdi/4172548": 1798381845.666657,
@@ -2786,7 +2782,6 @@
 "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears": 1798132728.0616434,
 "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border": 1798136432.672924,
 "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters": 1798138234.1918914,
-"https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations": 1798120232.779083,
 "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations": 1798156234.0854504,
 "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract": 1798123833.8872657,
 "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas": 1798144831.8712046,
@@ -3143,6 +3138,7 @@
 "https://www.haksozhaber.net/pakistan-i-karistirmak-kimin-isine-gelir-1252615h.htm": 1798304455.3953068,
 "https://www.haksozhaber.net/prof-dr-medaim-yanik-vefat-etti-1252684h.htm": 1798462866.2932277,
 "https://www.haksozhaber.net/quincy-anlasmasi-bozuldu-korfezi-kim-devralacak-1252674h.htm": 1798447833.390986,
+"https://www.haksozhaber.net/ramazan-basak-tarihin-en-buyuk-dolandiriciligi-eski-yoneticilerle-ortbas-ediliyor-1252687h.htm": 1798465835.932763,
 "https://www.haksozhaber.net/rehaveti-asmak-ve-kulluk-bilincini-kusanmak-1252579h.htm": 1798204835.4391594,
 "https://www.haksozhaber.net/renksiz-bir-yasam-1252666h.htm": 1798440048.721037,
 "https://www.haksozhaber.net/resmi-ideolojiden-muhafazakar-yerlilige-turk-islami-1252685h.htm": 1798464647.1648226,
@@ -3226,7 +3222,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strikes-injure-six-palestinians-across-gaza-strip": 1798137047.89185,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza": 1798271436.4809945,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-ten-palestinians-gaza-dawn": 1798306247.0924342,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-three-palestinians-gaza-wound-11": 1798120232.779083,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-killed-4397-killed-lebanon-last-march-report-says": 1798408248.1649804,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-bombardment-gaza-targeted-area-near-church-christian-worshippers": 1798217431.1027467,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-minister-seeks-probe-netanyahus-last-minute-iran-attack": 1798261833.233658,
@@ -3319,7 +3314,6 @@
 "https://www.middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report": 1798139435.306264,
 "https://www.middleeasteye.net/opinion/egypt-sisi-2030-vice-president-military-transition-economy": 1798192856.6677048,
 "https://www.middleeasteye.net/opinion/how-pro-israel-hawks-keep-inventing-hezbollah-threat-latin-america": 1798367448.8153243,
-"https://www.middleeasteye.net/opinion/why-the-west-gamble-gadi-eisenkot-high-stakes-move": 1798120232.779083,
 "https://www.middleeasteye.net/video/will-israel-lose-its-genocide-case-icj-lawyer-palestine-and-gambia-explains": 1798372241.470545,
 "https://www.milatgazetesi.com/1-ocakta-galata-koprusundeki-tarihi-bulusma-icin-cagri-yapildi": 1798204835.4391594,
 "https://www.milatgazetesi.com/14-ilde-alihan-kuris-suc-orgutune-operasyon-14-supheli-tutuklandi": 1798225848.4559875,
@@ -3593,7 +3587,6 @@
 "https://www.milatgazetesi.com/zehir-tacirlerine-goz-actirilmiyor": 1798456833.791377,
 "https://www.milatgazetesi.com/zehir-ticaretinde-hava-yolu-denemesi-polise-takildi": 1798270245.3805184,
 "https://www.trthaber.com/haber/bilim-teknoloji/bilgeden-yeni-yapay-zeka-modelleri-dogacak-967855.html": 1798187444.2272387,
-"https://www.trthaber.com/haber/bilim-teknoloji/milli-teknoloji-hamlesi-koy-okullarindaki-ogrencilerle-bulusturuluyor-967781.html": 1798120232.779083,
 "https://www.trthaber.com/haber/bilim-teknoloji/teknolojiye-ilgi-duyan-cocuklar-icin-deneyap-kis-okulu-basvurulari-basladi-967926.html": 1798228235.307311,
 "https://www.trthaber.com/haber/bilim-teknoloji/turksatin-yerli-dijital-altyapisi-kamunun-verilerini-guvence-altina-aldi-967971.html": 1798278032.608942,
 "https://www.trthaber.com/haber/dunya/16-yasindaki-kiz-cep-telefonu-tartismasinda-babasini-oldurdu-968080.html": 1798437655.4274547,
@@ -3727,7 +3720,6 @@
 "https://www.trthaber.com/haber/dunya/yemen-husilerin-taiz-kusatmasinin-kaldirilmasi-icin-acil-uluslararasi-adim-atilmasini-istedi-967925.html": 1798226436.9644163,
 "https://www.trthaber.com/haber/dunya/yunan-basini-kaanin-yeni-prototipinin-ilk-ucusunu-ve-hava-gucu-dengelerine-etkisini-degerlendirdi-967909.html": 1798218054.2559009,
 "https://www.trthaber.com/haber/dunya/yunanistanda-bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi-967789.html": 1798123833.8872657,
-"https://www.trthaber.com/haber/dunya/yunanistanda-bir-haftada-covid-19-ve-grip-nedeniyle-33-kisi-hayatini-kaybetti-967778.html": 1798120232.779083,
 "https://www.trthaber.com/haber/dunya/yunanistanda-grip-ve-covid-19-vakalarindaki-artis-nedeniyle-hastaneler-alarma-gecti-967878.html": 1798198255.2483802,
 "https://www.trthaber.com/haber/dunya/zelenski-ve-putin-ateskesin-buyuk-olcude-surdugunu-soyledi-ukrayna-ve-muttefikleri-uzatilmasini-istedi-967826.html": 1798169046.1488345,
 "https://www.trthaber.com/haber/egitim/akran-zorbaligiyla-mucadele-calismalarinda-62-milyon-ogrenciye-ulasildi-967885.html": 1798200633.825682,
@@ -3923,6 +3915,7 @@
 "https://www.trthaber.com/haber/turkiye/depremde-hasar-goren-sanliurfa-ulu-camii-yeniden-ibadete-hazirlaniyor-967965.html": 1798275032.4427614,
 "https://www.trthaber.com/haber/turkiye/diyarbakirda-iscilerin-kaldigi-konteynerde-yangin-cikti-967991.html": 1798304912.4389946,
 "https://www.trthaber.com/haber/turkiye/ege-denizinde-5-buyuklugunde-deprem-968062.html": 1798413035.097033,
+"https://www.trthaber.com/haber/turkiye/esenyurtta-yikimi-yapilan-bina-coktu-o-anlar-kamerada-968149.html": 1798465835.932763,
 "https://www.trthaber.com/haber/turkiye/evlilik-kredisinde-25-milyar-lirayi-asan-destek-968112.html": 1798447833.390986,
 "https://www.trthaber.com/haber/turkiye/fatihte-klima-unitesinin-patlamasi-sonucu-evde-yangin-cikti-968055.html": 1798398052.955196,
 "https://www.trthaber.com/haber/turkiye/hastanenin-canli-rehberi-20-yillik-tecrube-3-bin-kisilik-dev-hafiza-967886.html": 1798201238.172979,
@@ -3940,7 +3933,6 @@
 "https://www.trthaber.com/haber/turkiye/istanbulda-denize-dusen-bebegi-suya-atlayan-genc-kurtardi-967999.html": 1798316433.052118,
 "https://www.trthaber.com/haber/turkiye/istanbulda-fahis-fiyat-denetimleri-devam-ediyor-967877.html": 1798197398.7492387,
 "https://www.trthaber.com/haber/turkiye/istanbulda-is-haninin-cati-katinda-yangin-967943.html": 1798258832.1132474,
-"https://www.trthaber.com/haber/turkiye/istanbulda-kasimda-sicakliklar-gecen-yila-gore-yaklasik-yuzde-16-azaldi-967780.html": 1798120232.779083,
 "https://www.trthaber.com/haber/turkiye/istanbulda-uc-otomobilin-karistigi-kazada-9-kisi-yaralandi-968006.html": 1798341035.1381977,
 "https://www.trthaber.com/haber/turkiye/izmir-aciklarinda-40-duzensiz-gocmen-yakalandi-967823.html": 1798167034.2436998,
 "https://www.trthaber.com/haber/turkiye/izmirde-11-ton-kacak-akaryakit-ele-gecirildi-968019.html": 1798358464.833046,
@@ -3976,7 +3968,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 98,
+"sayi": 99,
 "tarih": "2026-12-28"
 },
 "hatalar": {

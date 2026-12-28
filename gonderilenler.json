@@ -2,36 +2,6 @@
 "basliklar": [
 [
 [
-"2027",
-"asila",
-"bezle",
-"cadir",
-"cocuk",
-"degil",
-"diled",
-"filis",
-"gazze",
-"hakki",
-"hayal",
-"oyunc",
-"yasam"
-],
-1798380051.3332615
-],
-[
-[
-"atand",
-"donan",
-"hava",
-"irak",
-"komut",
-"kuvve",
-"savun"
-],
-1798380051.3332615
-],
-[
-[
 "alarm",
 "cikar",
 "dalga",
@@ -1651,6 +1621,19 @@
 "yikim"
 ],
 1798465835.932763
+],
+[
+[
+"den",
+"filis",
+"hukum",
+"israi",
+"polit",
+"saldi",
+"surdu",
+"tepki"
+],
+1798466472.6368518
 ]
 ],
 "gorulen": {
@@ -1713,7 +1696,6 @@
 "https://dogruhaber.com.tr/bakan-uraloglu-hizli-tren-tum-testlerden-gecti": 1798282236.7411416,
 "https://dogruhaber.com.tr/bakan-yumakli-duyurdu-bir-ilce-afet-bolgesi-ilan-edildi": 1798361435.258694,
 "https://dogruhaber.com.tr/bakan-yumakli-vanda-depremden-etkilenen-aileleri-ziyaret-etti": 1798374033.0429518,
-"https://dogruhaber.com.tr/bakanligin-8-bin-939-kisilik-isci-alimina-15-milyondan-fazla-basvuru": 1798120857.0446966,
 "https://dogruhaber.com.tr/bakanliktan-tum-avmlere-cuma-namazi-genelgesi-engelleyenlere-para-cezasi-uygulanacak": 1798438235.077596,
 "https://dogruhaber.com.tr/bakanliktan-vatandaslara-tedbir-cagrisi-sel-heyelan-ve-firtinaya-dikkat": 1798174247.0704336,
 "https://dogruhaber.com.tr/balikci-tezgahlarinda-hangi-baliklar-ilgi-goruyor": 1798365033.016633,
@@ -1743,6 +1725,7 @@
 "https://dogruhaber.com.tr/cekmekoyde-cuma-mescidi-bulunmayan-okul-kalmadi": 1798133448.611709,
 "https://dogruhaber.com.tr/cetelesme-ve-uyusturucu-tehdidi-buyuyor": 1798223445.8605154,
 "https://dogruhaber.com.tr/cetelesme-ve-uyusturucu-tehdidi-buyuyor-1": 1798246235.4864895,
+"https://dogruhaber.com.tr/cin-abdnin-kubaya-yonelik-saldirisini-siddetle-kinadi": 1798466472.6368518,
 "https://dogruhaber.com.tr/cinden-abdnin-cip-yasasina-sert-tepki-kuresel-kaosa-yol-acar": 1798299635.302576,
 "https://dogruhaber.com.tr/cinden-abdye-kuba-cagrisi-1": 1798213233.1173034,
 "https://dogruhaber.com.tr/cinden-uzaya-12-yeni-uydu": 1798396267.3576925,
@@ -1926,6 +1909,7 @@
 "https://dogruhaber.com.tr/mebden-yariyil-tatili-aciklamasi-ramazan-icin-takvim-degisecek-mi": 1798172432.0750241,
 "https://dogruhaber.com.tr/mehmet-akif-ersoy-vefatinin-90inci-yilinda-kabri-basinda-anildi": 1798360852.001577,
 "https://dogruhaber.com.tr/mersinde-4-kisilik-aile-evde-olu-bulundu": 1798226436.9644163,
+"https://dogruhaber.com.tr/mersinde-903-ton-arek-cevizi-ele-gecirildi-5-tutuklama": 1798466472.6368518,
 "https://dogruhaber.com.tr/mescid-i-aksa-siradan-bir-mescit-degil": 1798285835.838998,
 "https://dogruhaber.com.tr/metanin-akilli-gozluklerine-satis-yasagi": 1798190435.9724176,
 "https://dogruhaber.com.tr/meteoroloji-uyardi-saganak-kar-buzlanma-ve-kuvvetli-ruzgar-geliyor": 1798347654.882318,
@@ -2008,7 +1992,6 @@
 "https://dogruhaber.com.tr/trumptan-kuba-aciklamasi-ne-olacagini-gorecegiz": 1798172432.0750241,
 "https://dogruhaber.com.tr/tum-dunya-soykirimi-izliyor-11-yasindaki-cocuk-okul-yolunda-sehit-dustu": 1798441833.3710732,
 "https://dogruhaber.com.tr/tum-is-yerlerinde-yeni-donem-2027-2031-genelgesi-resmi-gazetede": 1798437033.1684775,
-"https://dogruhaber.com.tr/turkiye-ile-ozbekistan-arasinda-83-maddelik-yeni-anlasma-imzalandi": 1798120857.0446966,
 "https://dogruhaber.com.tr/turkiye-sinirinin-yakininda-gerilim-hava-saldirisi-duzenlendi": 1798141233.9460392,
 "https://dogruhaber.com.tr/turkiyeden-17-yardim-kurulusuna-hamas-suclamasi-umut-kervani-ile-ihh-dort-basligin-tamaminda": 1798313448.1886628,
 "https://dogruhaber.com.tr/turkiyeden-kameruna-taziye": 1798459836.2136552,
@@ -2018,6 +2001,7 @@
 "https://dogruhaber.com.tr/turkiyenin-de-aralarinda-bulundugu-6-ulkeden-sudan-aciklamasi": 1798402836.8377042,
 "https://dogruhaber.com.tr/turkiyenin-dijital-ciftcileri-universitelerde-yetisiyor": 1798291848.6594994,
 "https://dogruhaber.com.tr/turkiyenin-en-kalabalik-ilceleri-tespit-edildi": 1798261833.233658,
+"https://dogruhaber.com.tr/turkiyenin-en-kalabalik-ilceleri-tespit-edilerek-duyuruldu": 1798466472.6368518,
 "https://dogruhaber.com.tr/turkseker-259-surekli-isci-alimi-yapacak": 1798395035.1401975,
 "https://dogruhaber.com.tr/uc-otomobil-kazaya-karisti-cok-sayida-yarali-var": 1798350631.1291869,
 "https://dogruhaber.com.tr/ukrayna-saldirilarinda-zarar-gormustu-kopru-yeniden-hizmette": 1798188631.3137953,
@@ -2195,6 +2179,7 @@
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-filistinlilere-saldirdi/4171323": 1798224052.7312858,
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-nablusta-5-araci-atese-verdi/4170741": 1798188036.6156168,
 "https://www.aa.com.tr/tr/dunya/filistinden-israili-savunan-arjantin-devlet-baskani-mileiye-tepki/4171316": 1798223445.8605154,
+"https://www.aa.com.tr/tr/dunya/filistinden-yeni-israil-hukumetine-saldiri-politikalarini-surdurme-tepkisi/4173669": 1798466472.6368518,
 "https://www.aa.com.tr/tr/dunya/filistinli-uzmanlara-gore-netanyahu-gorevden-ayrilsa-da-abd-korumasi-surebilir/4170712": 1798188036.6156168,
 "https://www.aa.com.tr/tr/dunya/filistinlilerin-topraklarini-gasbeden-israilliler-bati-seriada-bir-yapiyi-kundakladi-ve-yeni-yol-acti/4172769": 1798404632.6252975,
 "https://www.aa.com.tr/tr/dunya/finlandiya-cumhurbaskani-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi/4171158": 1798210875.5614877,
@@ -2403,7 +2388,6 @@
 "https://www.aa.com.tr/tr/ekonomi/faizsiz-evlilik-kredisinden-260-bine-yakin-genc-yararlandi/4173049": 1798446037.4837089,
 "https://www.aa.com.tr/tr/ekonomi/fedin-2026da-faiz-artirimlarina-donmesinin-ardindan-2027de-de-siki-durusunu-surdurmesi-bekleniyor/4171536": 1798272635.4018664,
 "https://www.aa.com.tr/tr/ekonomi/finansal-piyasalarda-2026-boyle-gecti/4170670": 1798187444.2272387,
-"https://www.aa.com.tr/tr/ekonomi/gazprom-cine-dogal-gaz-sevkiyatinda-bu-yil-rekor-bekliyor/4170101": 1798120857.0446966,
 "https://www.aa.com.tr/tr/ekonomi/gumruksuz-satis-magazalari-ile-depolar-arasindaki-esya-sevkiyatinda-refakat-zorunlulugu-kaldirildi/4170639": 1798185657.8380466,
 "https://www.aa.com.tr/tr/ekonomi/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek/4171470": 1798264852.9142814,
 "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-elektrik-caginin-one-cikan-ham-maddesi-olarak-bakiri-gosterdi/4170696": 1798189254.2756848,
@@ -2618,7 +2602,6 @@
 "https://www.aa.com.tr/tr/gundem/sivil-toplum-kuruluslarindan-galata-koprusunde-duzenlenecek-gazze-yuruyusune-katilim-cagrisi/4171074": 1798207256.5484626,
 "https://www.aa.com.tr/tr/gundem/tarim-ve-orman-bakanligindan-yilbasi-oncesinde-81-ilde-es-zamanli-gida-denetimi/4172912": 1798443046.0475638,
 "https://www.aa.com.tr/tr/gundem/tbmm-adalet-komisyonu-baskani-yuksel-terorsuz-turkiye-hedefi-ayni-zamanda-terorsuz-bolge-idealinin-en-guclu-teminatidir/4171958": 1798300872.1780312,
-"https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-bazi-dijital-platformlarin-turkiye-icin-milli-guvenlik-sorunu-oldugunun-farkindayiz/4170087": 1798120857.0446966,
 "https://www.aa.com.tr/tr/gundem/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-dondurulurken-bazilarina-yonelik-karar-kaldirildi/4171469": 1798264852.9142814,
 "https://www.aa.com.tr/tr/gundem/toki-bu-sene-199-bin-623-konutu-teslim-etti/4172365": 1798365654.3643534,
 "https://www.aa.com.tr/tr/gundem/toki-bu-yil-yaklasik-200-bin-konutu-hak-sahiplerine-teslim-etti/4170683": 1798186832.6099849,
@@ -3266,7 +3249,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says": 1798410034.5974393,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says": 1798213233.1173034,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tension-builds-iraq-after-kataib-hezbollah-members-arrested": 1798290636.4260578,
-"https://www.middleeasteye.net/live-blog/live-blog-update/three-indian-crew-members-injured-two-missing-tanker-attack-oman": 1798120857.0446966,
 "https://www.middleeasteye.net/live-blog/live-blog-update/three-killed-after-vehicle-explodes-syrian-capital-damascus": 1798131655.094083,
 "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says": 1798218054.2559009,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-liked-and-signed-killing-hezbollah-commander-report-says": 1798414835.423131,
@@ -3890,6 +3872,7 @@
 "https://www.trthaber.com/haber/savunma/tayfun-blok-3-tsk-envanterine-alindi-968120.html": 1798449634.3786368,
 "https://www.trthaber.com/haber/savunma/tayfunun-yeni-kabiliyetleri-turkiyenin-caydiricilik-gucunu-artiriyor-968153.html": 1798465418.5023377,
 "https://www.trthaber.com/haber/spor/milli-sporculardan-2026da-6-bin-801-madalya-967863.html": 1798189840.1993926,
+"https://www.trthaber.com/haber/spor/turkiye-kupasinda-son-16-turu-heyecani-12-ocakta-baslayacak-968154.html": 1798466472.6368518,
 "https://www.trthaber.com/haber/turk-dunyasi/kursad-zorlu-kaan-turk-milletinin-aklinin-gok-kubbedeki-zaferi-olmustur-967904.html": 1798211971.0907402,
 "https://www.trthaber.com/haber/turkiye/10-milyondan-fazla-vatandas-toki-ile-guvenli-yuvalarina-kavustu-968044.html": 1798380051.3332615,
 "https://www.trthaber.com/haber/turkiye/11-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-supheli-tutuklandi-967931.html": 1798235442.5042772,
@@ -3948,6 +3931,7 @@
 "https://www.trthaber.com/haber/turkiye/kuzey-marmara-otoyolunda-ters-yonde-ilerleyen-surucunun-ehliyetine-el-konuldu-967994.html": 1798308637.3689826,
 "https://www.trthaber.com/haber/turkiye/muglada-kontrolden-cikan-otomobil-is-yerine-daldi-968008.html": 1798343436.731326,
 "https://www.trthaber.com/haber/turkiye/muglada-yaylada-mahsur-kalan-10-kisi-kurtarildi-968061.html": 1798424446.2706814,
+"https://www.trthaber.com/haber/turkiye/navigasyona-uydular-camura-saplandilar-968155.html": 1798466472.6368518,
 "https://www.trthaber.com/haber/turkiye/ogrenemez-dediler-kuran-i-kerim-okuyarak-on-yargilari-yikti-968114.html": 1798448456.472518,
 "https://www.trthaber.com/haber/turkiye/park-halindeki-kamyona-carpan-otomobildeki-1-kisi-oldu-967815.html": 1798152634.0141995,
 "https://www.trthaber.com/haber/turkiye/putin-baskan-trumpa-guveniyorum-umarim-o-da-bana-guveniyordur-968071.html": 1798433437.2516258,
@@ -3968,7 +3952,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 99,
+"sayi": 100,
 "tarih": "2026-12-28"
 },
 "hatalar": {

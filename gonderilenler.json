@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"anlam",
-"calis",
-"egiti",
-"farki",
-"gazze",
-"ideal",
-"ndan",
-"vakfi"
-],
-1798378836.606258
-],
-[
-[
 "arap",
 "biri",
 "cidde",
@@ -1656,6 +1643,18 @@
 "washi"
 ],
 1798464647.1648226
+],
+[
+[
+"abd",
+"camil",
+"nefre",
+"saldi",
+"siste",
+"yonel",
+"yuzu"
+],
+1798465237.2250626
 ]
 ],
 "gorulen": {
@@ -1675,6 +1674,7 @@
 "https://dogruhaber.com.tr/abd-neden-kubayi-hedef-aldi": 1798449034.4543874,
 "https://dogruhaber.com.tr/abd-ussu-vuruldu-irak-hizbullahindan-misilleme": 1798231835.1250758,
 "https://dogruhaber.com.tr/abdde-200den-fazla-ucus-iptal-edildi": 1798138234.1918914,
+"https://dogruhaber.com.tr/abdde-sistematik-nefretin-yeni-yuzu-camilere-yonelik-saldirilar": 1798465237.2250626,
 "https://dogruhaber.com.tr/afganistan-imparatorluklar-mezarliginin-180-yillik-kronolojisi": 1798464036.2465537,
 "https://dogruhaber.com.tr/afganistan-irana-kursun-ve-cinko-cevheri-sevkiyati-yapti": 1798371050.6322486,
 "https://dogruhaber.com.tr/aidatta-2026-hesabi-masada-fazla-odenen-tutarlar-icin-cagri": 1798383674.7211194,
@@ -1754,7 +1754,6 @@
 "https://dogruhaber.com.tr/cocuklarin-yeni-favori-oyuncagi-alarm-veriyor-yurt-disinda-binlercesine-el-konuldu-turkiyede-satista": 1798368633.611686,
 "https://dogruhaber.com.tr/cuma-hutbesinde-yeni-yil-oncesi-kumar-uyarisi": 1798182052.300416,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-anayasa-mahkemesi-baskani-inceyi-kabul-etti": 1798132249.8975983,
-"https://dogruhaber.com.tr/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-4": 1798119068.41631,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-4": 1798219850.5009315,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-yarisi-bizden-kampanyamizi-izmirde-de-baslatiyoruz": 1798285835.838998,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogandan-izmirde-aciklamalarda-bulundu": 1798286787.49947,
@@ -2138,7 +2137,6 @@
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-saldiri-duzenlediklerini-duyurdu/4172917": 1798444234.3359578,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-olmamasi-durumunda-kubaya-ilave-saldiri-planlanmadigini-belirtti/4173575": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/abd-donanmasina-ait-savas-gemisinin-24-aralikta-kubaya-dogru-seyrettigi-iddiasi/4171482": 1798267245.3738663,
-"https://www.aa.com.tr/tr/dunya/abd-savunma-bakani-hegseth-esinin-israilli-milyarder-adelson-ile-iliskilendirilmesine-tepkili/4170043": 1798119068.41631,
 "https://www.aa.com.tr/tr/dunya/abd-savunma-bakanliginin-gocmenlere-yonelik-sinir-disi-ucuslara-destek-verecegi-iddia-edildi/4171051": 1798205422.962175,
 "https://www.aa.com.tr/tr/dunya/abdde-secmenlerin-yuzde-40i-yapay-zeka-kullanmadigini-belirten-baskan-adayini-tercih-ediyor/4170085": 1798122665.4121287,
 "https://www.aa.com.tr/tr/dunya/abdde-sih-tapinaginda-duzenlenen-silahli-saldirida-6-kisi-yaralandi/4172873": 1798439337.234485,
@@ -2278,6 +2276,7 @@
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-bakim-malzemesi-ve-yakit-girisini-engellemesi-hastanelerde-elektrik-krizini-derinlestiriyor/4172536": 1798380807.2079475,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-2-kisi-yaralandi/4173211": 1798450835.3663974,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirilarda-biri-cocuk-3-filistinli-hayatini-kaybetti/4172231": 1798358464.833046,
+"https://www.aa.com.tr/tr/dunya/israilin-gazzeye-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti/4173591": 1798465237.2250626,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-yonelik-saldirilarinda-3-filistinli-hayatini-kaybetti/4170213": 1798126257.8715818,
 "https://www.aa.com.tr/tr/dunya/israilin-hamasin-silahsizlandirilmasi-icin-15-nisan-2027ye-kadar-sure-verdigi-iddiasi/4171456": 1798239663.393673,
 "https://www.aa.com.tr/tr/dunya/israilin-yakit-girisini-engelledigi-gazzedeki-rantisi-hastanesinde-12-cocuk-olum-riskiyle-karsi-karsiya/4170226": 1798129247.2980719,
@@ -2359,7 +2358,6 @@
 "https://www.aa.com.tr/tr/dunya/yemenin-kusatma-altindaki-taiz-kentinde-derinlesen-insani-kriz-icin-bmye-acil-mudahale-cagrisi-yapildi/4173529": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/yunan-basini-kaanin-yeni-prototipinin-ilk-ucusunu-ve-hava-gucu-dengelerine-etkisini-degerlendirdi/4171225": 1798216246.1170893,
 "https://www.aa.com.tr/tr/dunya/yunan-dijital-bankasina-siber-saldirida-20-binden-fazla-musterinin-verileri-sizdirilmis-olabilir/4171883": 1798295448.61783,
-"https://www.aa.com.tr/tr/dunya/yunanistanda-bir-haftada-kovid-19-ve-grip-nedeniyle-33-kisi-hayatini-kaybetti/4170071": 1798119637.0186443,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-vakalarindaki-artis-hastanelerde-yogunluga-neden-oldu/4172585": 1798387265.9963243,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-vakalarindaki-artis-nedeniyle-hastaneler-alarma-gecti/4171043": 1798205422.962175,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-siddetli-yagis-sele-neden-oldu/4170181": 1798125634.4849517,
@@ -2711,7 +2709,6 @@
 "https://www.aa.com.tr/tr/spor/fenerbahcede-ilk-yarinin-en-golcu-ismi-mason-greenwood/4171537": 1798272635.4018664,
 "https://www.aa.com.tr/tr/spor/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown/4172294": 1798362078.5229528,
 "https://www.aa.com.tr/tr/spor/fenerbahcede-marco-asensio-ve-ognjen-mimovic-antalya-kamp-kadrosuna-dahil-edilmedi/4173373": 1798455657.7123098,
-"https://www.aa.com.tr/tr/spor/fenerbahceli-futbolcu-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi/4170066": 1798119068.41631,
 "https://www.aa.com.tr/tr/spor/fenerbahcenin-en-istikrarli-ismi-milan-skriniar/4171533": 1798272635.4018664,
 "https://www.aa.com.tr/tr/spor/feyzullah-akturk-guresin-her-dalinda-iddiali/4173142": 1798449034.4543874,
 "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoring-halkbank-kadinlar-turkiye-kupasinda-adini-finale-yazdirdi/4171200": 1798216246.1170893,
@@ -2940,6 +2937,7 @@
 "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains": 1798372241.470545,
 "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests": 1798443636.473316,
 "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers": 1798456236.3760753,
+"https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia": 1798465237.2250626,
 "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league": 1798378003.3222065,
 "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change": 1798286469.9273033,
 "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine": 1798144831.8712046,
@@ -2949,12 +2947,10 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226": 1798131032.5917606,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226": 1798143033.4428916,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc": 1798122665.4121287,
-"https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town": 1798119068.41631,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve": 1798128634.6476643,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve": 1798144831.8712046,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace": 1798148437.7778783,
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion": 1798143033.4428916,
-"https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon": 1798119637.0186443,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace": 1798161031.6606934,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested": 1798167656.1420553,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire": 1798172432.0750241,
@@ -3033,6 +3029,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health": 1798386053.6118004,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final": 1798452067.3297882,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai": 1798458632.4300964,
+"https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions": 1798465237.2250626,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba": 1798455657.7123098,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border": 1798443636.473316,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire": 1798443636.473316,
@@ -3243,7 +3240,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-senior-hezbollah-member": 1798314634.2937677,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-arrests-three-threats-against-eisenkot-golan-knesset": 1798344632.068155,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-say-29-people-arrested-anti-government-protests-31": 1798339232.7446024,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-rabbi-proposes-horrific-massacre-french-people-drive-islam-out": 1798119068.41631,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-attack-palestinian-farmer-ploughing-his-land-occupied": 1798227045.704174,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldier-faces-war-crimes-complaint-argentina-over-southern": 1798246852.6891441,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-child-wounds-several-others": 1798347654.882318,
@@ -3553,7 +3549,6 @@
 "https://www.milatgazetesi.com/turkiye-altin-uretiminde-yeni-yilda-40-tona-yaklasabilir": 1798365654.3643534,
 "https://www.milatgazetesi.com/turkiye-dahil-6-ulkeden-sudan-aciklamasi": 1798399846.7930605,
 "https://www.milatgazetesi.com/turkiye-tarimi-2026da-uretim-ve-rekor-ihracatla-one-cikti": 1798361435.258694,
-"https://www.milatgazetesi.com/turkiyede-salgin-var-mi-saglik-bakanligindan-ilk-aciklama": 1798119068.41631,
 "https://www.milatgazetesi.com/turkiyeden-caddaki-teror-saldirisina-tepki-1": 1798300231.9035146,
 "https://www.milatgazetesi.com/turkiyeden-gazze-icin-1000-yillik-proje": 1798447833.390986,
 "https://www.milatgazetesi.com/turkiyeden-kameruna-taziye": 1798457042.4357505,
@@ -3731,11 +3726,9 @@
 "https://www.trthaber.com/haber/dunya/yunan-basini-kaanin-yeni-prototipinin-ilk-ucusunu-ve-hava-gucu-dengelerine-etkisini-degerlendirdi-967909.html": 1798218054.2559009,
 "https://www.trthaber.com/haber/dunya/yunanistanda-bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi-967789.html": 1798123833.8872657,
 "https://www.trthaber.com/haber/dunya/yunanistanda-bir-haftada-covid-19-ve-grip-nedeniyle-33-kisi-hayatini-kaybetti-967778.html": 1798120232.779083,
-"https://www.trthaber.com/haber/dunya/yunanistanda-bir-haftada-kovid-19-ve-grip-nedeniyle-33-kisi-hayatini-kaybetti-967778.html": 1798119468.2920187,
 "https://www.trthaber.com/haber/dunya/yunanistanda-grip-ve-covid-19-vakalarindaki-artis-nedeniyle-hastaneler-alarma-gecti-967878.html": 1798198255.2483802,
 "https://www.trthaber.com/haber/dunya/zelenski-ve-putin-ateskesin-buyuk-olcude-surdugunu-soyledi-ukrayna-ve-muttefikleri-uzatilmasini-istedi-967826.html": 1798169046.1488345,
 "https://www.trthaber.com/haber/egitim/akran-zorbaligiyla-mucadele-calismalarinda-62-milyon-ogrenciye-ulasildi-967885.html": 1798200633.825682,
-"https://www.trthaber.com/haber/egitim/dinlemeizleme-ve-konusma-sinavlarina-yonelik-uygulama-kilavuzlari-yayimlandi-967777.html": 1798119068.41631,
 "https://www.trthaber.com/haber/egitim/kamu-kurumlarina-yerlestirilen-adaylar-belli-oldu-968150.html": 1798463436.671729,
 "https://www.trthaber.com/haber/egitim/meb-2nci-ortak-sinavlara-iliskin-kilavuz-yayimladi-967895.html": 1798205422.962175,
 "https://www.trthaber.com/haber/egitim/mebin-5-calismasi-oecdde-ornek-gosterildi-968137.html": 1798456236.3760753,
@@ -3782,7 +3775,6 @@
 "https://www.trthaber.com/haber/ekonomi/sifir-atik-projesi-ile-ekonomiye-365-milyar-lira-kazandirildi-968102.html": 1798445439.3647733,
 "https://www.trthaber.com/haber/ekonomi/spk-yatirimcilara-toplam-1995-milyar-tl-odeme-yapildi-968098.html": 1798445439.3647733,
 "https://www.trthaber.com/haber/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor-968123.html": 1798450245.6731682,
-"https://www.trthaber.com/haber/ekonomi/tanap-1811-kilometrelik-dogal-gaz-boru-hattinin-dijital-ikizini-olusturdu-967776.html": 1798119068.41631,
 "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemeleri-hesaplara-aktarilacak-967905.html": 1798213233.1173034,
 "https://www.trthaber.com/haber/ekonomi/teknolojik-urun-belgesi-sahibi-ar-ge-urunu-sayisi-600u-asti-967856.html": 1798187444.2272387,
 "https://www.trthaber.com/haber/ekonomi/teror-orgutleriyle-baglantili-9-kisi-ve-11-kurulusun-mal-varligi-donduruldu-967952.html": 1798267844.2750013,
@@ -3955,7 +3947,6 @@
 "https://www.trthaber.com/haber/turkiye/kahramanmarasta-iki-otomobil-carpisti-7-yarali-967942.html": 1798247435.9443293,
 "https://www.trthaber.com/haber/turkiye/karsta-ogretmenevinde-yangin-cikti-968049.html": 1798400438.3079145,
 "https://www.trthaber.com/haber/turkiye/kaza-yapan-alkollu-surucunun-ehliyetine-6-ay-el-konuldu-968005.html": 1798330235.0035641,
-"https://www.trthaber.com/haber/turkiye/kerem-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi-967779.html": 1798119468.2920187,
 "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-96-isci-alacak-968077.html": 1798437033.1684775,
 "https://www.trthaber.com/haber/turkiye/konyada-coken-binayla-ilgili-1-supheli-tutuklandi-967907.html": 1798215054.0951893,
 "https://www.trthaber.com/haber/turkiye/konyada-enkaz-altindayken-ekipleri-yonlendiren-7-yasindaki-mehmet-yasadiklarini-anlatti-967892.html": 1798203034.763533,
@@ -3982,7 +3973,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 97,
+"sayi": 98,
 "tarih": "2026-12-28"
 },
 "hatalar": {

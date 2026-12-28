@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"acti",
-"bati",
-"filis",
-"gasbe",
-"israi",
-"kunda",
-"seria",
-"topra",
-"yapiy",
-"yol"
-],
-1798404632.6252975
-],
-[
-[
 "abd",
 "aviv",
 "basin",
@@ -1929,7 +1914,6 @@
 "https://dogruhaber.com.tr/vanda-44-buyuklugunde-deprem-1": 1798438835.2319627,
 "https://dogruhaber.com.tr/vanda-konteynerlerin-kurulumu-suruyor": 1798370431.8564756,
 "https://dogruhaber.com.tr/vanin-bir-ilcesinde-2-ocaka-kadar-okullar-tatil": 1798314035.1278121,
-"https://dogruhaber.com.tr/vanin-muradiye-ilcesinde-son-durum-deprem-bolgesine-kac-konteyner-kuruldu": 1798145437.2818375,
 "https://dogruhaber.com.tr/vatandaslardan-yeni-asgari-ucrete-tepki": 1798278635.4423897,
 "https://dogruhaber.com.tr/vergi-borclarinda-son-gun-31-agustos": 1798274434.722346,
 "https://dogruhaber.com.tr/video/besiktas-sheva-macinda-filistin-krizi": 1798195832.2572722,
@@ -2565,6 +2549,7 @@
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-basladi/4172454": 1798374662.7374089,
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-tamamlandi/4172724": 1798404032.5175314,
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-basladi/4173556": 1798463436.671729,
+"https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-tamamlandi/4173953": 1798491055.1014762,
 "https://www.aa.com.tr/tr/spor/91-buyuk-ataturk-kosusu-yapildi/4172355": 1798369255.9722993,
 "https://www.aa.com.tr/tr/spor/arda-guler-maradona-odulunun-sahibi-oldu/4173951": 1798482647.2039118,
 "https://www.aa.com.tr/tr/spor/aston-villa-emiliano-buendianin-sozlesmesini-uzatti/4170941": 1798200058.436809,
@@ -2770,6 +2755,7 @@
 "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president": 1798445439.3647733,
 "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland": 1798483238.5499356,
 "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile": 1798468248.5320776,
+"https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california": 1798491055.1014762,
 "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china": 1798450245.6731682,
 "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case": 1798485040.6752074,
 "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12": 1798422033.4516072,
@@ -2781,6 +2767,7 @@
 "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts": 1798452648.3702831,
 "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president": 1798459279.200664,
 "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba": 1798459279.200664,
+"https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz": 1798491055.1014762,
 "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest": 1798470062.489997,
 "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz": 1798157362.4714735,
 "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port": 1798245047.0286992,
@@ -3102,7 +3089,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-security-source-denies-reported-strike-kataeb-hezbollah-groups-stronghold": 1798149032.5442204,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait": 1798229441.8192835,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-air-strike-kills-one-palestinian-gaza": 1798392647.1631722,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israel-attacks-target-industrial-facility-and-residential-building-gaza": 1798145437.2818375,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-freed-palestinian-prisoner-gaza-strike-reports-say": 1798312237.232264,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000": 1798476051.4425588,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-it-targeted-hezbollah-chief-staff-strike-south-beirut": 1798328434.7021346,
@@ -3140,10 +3126,10 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/report-israeli-military-data-shows-it-choked-aid-gaza-breach-trump-plan": 1798153834.30297,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait": 1798241446.0855827,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-attacks-targeted-civilians-killed-children-yemen-houthis-say": 1798479636.7301526,
+"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish": 1798491055.1014762,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-destroys-missile-headed-towards-riyadh": 1798286469.9273033,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-intercepts-two-houthi-drones-over-saudi-arabia": 1798358464.833046,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched": 1798413634.4025412,
-"https://www.middleeasteye.net/live-blog/live-blog-update/sources-close-kataeb-hezbollah-report-drone-strikes-inside-iraqi": 1798145437.2818375,
 "https://www.middleeasteye.net/live-blog/live-blog-update/syrias-assad-era-deputy-defence-minister-son-arrested": 1798254056.7945404,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says": 1798410034.5974393,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says": 1798213233.1173034,
@@ -3436,6 +3422,7 @@
 "https://www.milatgazetesi.com/umman-aciklarinda-bir-tanker-vuruldu": 1798482057.510608,
 "https://www.milatgazetesi.com/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti": 1798361435.258694,
 "https://www.milatgazetesi.com/vali-balci-vandaki-bilancoyu-acikladi": 1798318855.2357821,
+"https://www.milatgazetesi.com/van-ve-hakkaride-egitime-kar-engeli": 1798491055.1014762,
 "https://www.milatgazetesi.com/vanda-bir-deprem-daha": 1798439337.234485,
 "https://www.milatgazetesi.com/vanda-hasar-tespit-calismalari-tamamlandi": 1798356646.2648263,
 "https://www.milatgazetesi.com/vanda-konteynerlerin-kurulumu-suruyor": 1798369255.9722993,
@@ -3482,7 +3469,6 @@
 "https://www.trthaber.com/haber/dunya/abdli-senator-sanders-openai-ceosu-altmanin-kiyamet-senaryolarina-karsi-hazirliklarini-sorguladi-968082.html": 1798438235.077596,
 "https://www.trthaber.com/haber/dunya/abdnin-kubaya-yonelik-hava-saldirilarina-irandan-ilk-tepki-968101.html": 1798445439.3647733,
 "https://www.trthaber.com/haber/dunya/alman-basini-turkiye-kizilelma-ile-natoda-oncu-konumda-967891.html": 1798203034.763533,
-"https://www.trthaber.com/haber/dunya/avrupa-ve-kanadada-72-saatlik-siber-kriz-alarmi-967811.html": 1798145437.2818375,
 "https://www.trthaber.com/haber/dunya/avrupada-siber-saldirilar-son-ceyrekte-yuzde-207-artti-968103.html": 1798446037.4837089,
 "https://www.trthaber.com/haber/dunya/avustralyada-giyim-markasina-yonelik-siber-saldirida-binlerce-musterinin-kart-bilgileri-ele-gecirildi-967848.html": 1798182634.2917857,
 "https://www.trthaber.com/haber/dunya/bangladeste-eski-basbakan-hasinanin-donus-girisimi-nedeniyle-cikan-olaylarda-11-kisi-oldu-968174.html": 1798489863.867167,
@@ -3743,6 +3729,7 @@
 "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html": 1798356646.2648263,
 "https://www.trthaber.com/haber/kultur-sanat/mehmet-akif-ersoy-kabri-basinda-anildi-968031.html": 1798365654.3643534,
 "https://www.trthaber.com/haber/kultur-sanat/mesarikul-envarin-nebeviyye-eserinin-tipkibasimi-tanitildi-968138.html": 1798456236.3760753,
+"https://www.trthaber.com/haber/kultur-sanat/musterek-sergisi-31-aralika-kadar-ziyaretcileri-agirlayacak-968170.html": 1798491055.1014762,
 "https://www.trthaber.com/haber/kultur-sanat/muzelere-bu-yil-11-bin-300-eser-daha-kazandirildi-968032.html": 1798366832.6881175,
 "https://www.trthaber.com/haber/kultur-sanat/sinema-salonlari-yeniden-canlandi-2026-gisede-son-on-yilin-en-iyi-yili-oldu-967835.html": 1798174854.2099268,
 "https://www.trthaber.com/haber/kultur-sanat/turkiye-2026da-dunya-sahnelerinin-onemli-isimlerini-agirladi-968118.html": 1798449034.4543874,
@@ -3844,7 +3831,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 142,
+"sayi": 144,
 "tarih": "2026-12-28"
 },
 "hatalar": {

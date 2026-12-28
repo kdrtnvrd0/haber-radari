@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"attig",
-"beyru",
-"bomba",
-"deste",
-"gorev",
-"goste",
-"guven",
-"hizbu",
-"sonuc",
-"yaral"
-],
-1798407635.4383693
-],
-[
-[
 "belir",
 "bogaz",
 "deniz",
@@ -1487,6 +1472,18 @@
 "ugrad"
 ],
 1798490436.8060045
+],
+[
+[
+"bin",
+"geldi",
+"muham",
+"oldur",
+"soyle",
+"sudan",
+"zayed"
+],
+1798494035.8763387
 ]
 ],
 "gorulen": {
@@ -2972,6 +2969,7 @@
 "https://www.haksozhaber.net/kvkk-ya-yapilan-basvurularin-yuzde-95-i-sonuclandirildi-1252600h.htm": 1798278032.608942,
 "https://www.haksozhaber.net/lubnan-da-hizbullah-destekcileri-beyrut-ta-havalimanina-cikan-tum-yollari-trafige-kapatti-1252622h.htm": 1798309846.9663115,
 "https://www.haksozhaber.net/maldivler-israillilerin-ulkeye-girisini-yasakladi-ve-gayrimenkul-yatirimlarini-kisitladi-1252676h.htm": 1798449034.4543874,
+"https://www.haksozhaber.net/muhammed-bin-zayed-in-sudanlilari-oldurdugunu-soylemeye-geldim-1252698h.htm": 1798494035.8763387,
 "https://www.haksozhaber.net/mutluluk-sahip-oldugun-nimetleri-gorebildigin-gun-gelir-1252671h.htm": 1798444806.3173325,
 "https://www.haksozhaber.net/nato-ve-ab-den-hava-sahasi-ihlali-nedeniyle-finlandiya-ya-dayanisma-mesaji-1252585h.htm": 1798215054.0951893,
 "https://www.haksozhaber.net/nekbe-den-gazze-ye-israil-in-hic-bitmeyen-kan-karnavali-1252566h.htm": 1798184442.498179,
@@ -3799,11 +3797,10 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 0,
+"sayi": 1,
 "tarih": "2026-12-29"
 },
 "hatalar": {
-"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

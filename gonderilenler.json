@@ -1634,6 +1634,21 @@
 "tepki"
 ],
 1798466472.6368518
+],
+[
+[
+"abd",
+"acikl",
+"dair",
+"den",
+"edile",
+"kabul",
+"kuba",
+"nin",
+"parti",
+"saldi"
+],
+1798467034.7959578
 ]
 ],
 "gorulen": {
@@ -1658,6 +1673,7 @@
 "https://dogruhaber.com.tr/afganistan-irana-kursun-ve-cinko-cevheri-sevkiyati-yapti": 1798371050.6322486,
 "https://dogruhaber.com.tr/aidatta-2026-hesabi-masada-fazla-odenen-tutarlar-icin-cagri": 1798383674.7211194,
 "https://dogruhaber.com.tr/ak-parti-sozcusu-celikten-kilicdarogluna-iftira-atmasi-kabul-edilemez": 1798124460.3001833,
+"https://dogruhaber.com.tr/ak-partiden-abdnin-kubaya-saldirisina-dair-aciklama-kabul-edilemez": 1798467034.7959578,
 "https://dogruhaber.com.tr/akincidan-sahin-som-b1-seyir-fuzesiyle-ilk-atis": 1798295448.61783,
 "https://dogruhaber.com.tr/akrep-zehri-ile-yerli-panzehir-uretecek": 1798295448.61783,
 "https://dogruhaber.com.tr/alkollu-surucu-kaza-yapti-ehliyetine-el-konuldu": 1798348233.4708483,
@@ -2346,6 +2362,7 @@
 "https://www.aa.com.tr/tr/ekonomi/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti/4172306": 1798362631.1933908,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-24-aralik-2026/4170016": 1798121444.1368122,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-25-aralik-2026/4171041": 1798207850.8130004,
+"https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-28-aralik-2026/4173547": 1798467034.7959578,
 "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-beyaz-yakali-islerin-yurt-disina-kaydirilmasina-karsi-onlem-alinmasini-istedi/4170375": 1798138855.0242255,
 "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-elektrigin-sebekeye-verilmesi-icin-geri-sayim-basladi/4173241": 1798452648.3702831,
 "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-ilk-elektrigin-4-ay-icinde-sebekeye-verilmesi-planlaniyor/4173241": 1798453850.1692302,
@@ -2355,6 +2372,7 @@
 "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz/4171264": 1798220454.3510094,
 "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-kimya-sektorumuzun-ihracati-2026nin-ocak-kasim-doneminde-31-7-milyar-dolara-ulasti/4170180": 1798125634.4849517,
 "https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-is-sagligi-ve-guvenliginin-bir-yukumlulukten-ote-bir-yasam-kulturu-haline-gelmesini-istiyoruz/4173579": 1798463436.671729,
+"https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661": 1798467034.7959578,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-kalkinma-yolu-projesinde-mutabakat-zapti-imzalanmasini-degerlendirdi/4170242": 1798129377.2010005,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-yuzyilini-bilimde-teknolojide-ve-sanayide-tam-bagimsizligin-yuzyili-yapacagiz/4170992": 1798204835.4391594,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kurumdan-gaziantep-kuzeysehirdeki-afet-konutlarina-iliskin-paylasim/4171219": 1798215632.6325586,
@@ -3721,6 +3739,7 @@
 "https://www.trthaber.com/haber/ekonomi/apartman-ve-sitelerde-fazla-aidatin-2027den-dusulmesi-onerisi-968027.html": 1798361435.258694,
 "https://www.trthaber.com/haber/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz-967921.html": 1798224635.4945498,
 "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-968144.html": 1798458632.4300964,
+"https://www.trthaber.com/haber/ekonomi/bakan-kacir-kadin-girisimcilere-235-milyar-lira-destek-sunduk-968156.html": 1798467034.7959578,
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-eksik-kalacaktir-967930.html": 1798233632.253683,
 "https://www.trthaber.com/haber/ekonomi/bakan-simsek-eldeki-imkanlari-emeklilerimiz-icin-seferber-edecegiz-967807.html": 1798141834.5470755,
 "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html": 1798140210.5019,
@@ -3952,7 +3971,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 100,
+"sayi": 101,
 "tarih": "2026-12-28"
 },
 "hatalar": {

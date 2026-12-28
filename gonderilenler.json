@@ -2,43 +2,6 @@
 "basliklar": [
 [
 [
-"belir",
-"bogaz",
-"deniz",
-"hurmu",
-"ingil",
-"muhim",
-"nda",
-"opera",
-"tanke",
-"ticar",
-"vurul"
-],
-1798408248.1649804
-],
-[
-[
-"alarm",
-"birbi",
-"caldi",
-"girdi",
-"israi",
-"savas",
-"siyon",
-"soyki"
-],
-1798408248.1649804
-],
-[
-[
-"katle",
-"sivil",
-"yemen"
-],
-1798408248.1649804
-],
-[
-[
 "abd",
 "basin",
 "gonde",
@@ -1511,6 +1474,19 @@
 "yemen"
 ],
 1798494638.4414115
+],
+[
+[
+"alman",
+"bina",
+"calis",
+"coktu",
+"enkaz",
+"olule",
+"suruy",
+"var"
+],
+1798495255.440675
 ]
 ],
 "gorulen": {
@@ -1543,6 +1519,7 @@
 "https://dogruhaber.com.tr/akincidan-sahin-som-b1-seyir-fuzesiyle-ilk-atis": 1798295448.61783,
 "https://dogruhaber.com.tr/akrep-zehri-ile-yerli-panzehir-uretecek": 1798295448.61783,
 "https://dogruhaber.com.tr/alkollu-surucu-kaza-yapti-ehliyetine-el-konuldu": 1798348233.4708483,
+"https://dogruhaber.com.tr/almanyada-bina-coktu-oluler-var-enkaz-calismalari-suruyor": 1798495255.440675,
 "https://dogruhaber.com.tr/almanyada-yeni-dogan-bebeklere-en-cok-muhammed-ismi-verildi": 1798303232.7153382,
 "https://dogruhaber.com.tr/altin-fiyatlarinda-son-durum-68": 1798473659.6354566,
 "https://dogruhaber.com.tr/altin-gune-artisla-basladi": 1798182634.2917857,
@@ -1765,6 +1742,7 @@
 "https://dogruhaber.com.tr/kolombiya-cumhurbaskani-acikladi-trump-ile-harika-bir-gorusme-yapildi": 1798350631.1291869,
 "https://dogruhaber.com.tr/kombiyi-sonuna-kadar-acsaniz-da-eviniz-isinmiyorsa-sebebi-bu-olabilir": 1798458048.4153106,
 "https://dogruhaber.com.tr/komsu-alarma-gecti-grip-ve-kovid-19-icin-hastaneler-alarma-gecti": 1798197398.7492387,
+"https://dogruhaber.com.tr/komsu-ulkede-durum-daha-da-ciddilesiyor-maske-zorunlulugu-basladi": 1798495255.440675,
 "https://dogruhaber.com.tr/komsu-ulkede-grip-vakalari-artti-hastanelerde-yogunluk": 1798391321.972085,
 "https://dogruhaber.com.tr/komsu-ulkede-grip-ve-kovid-19-alarmi": 1798260634.5084722,
 "https://dogruhaber.com.tr/kongoda-ebola-salgininda-can-kaybi-7-bini-asti": 1798314035.1278121,
@@ -1848,7 +1826,6 @@
 "https://dogruhaber.com.tr/saraybosnada-restoran-yangini-3-kisi-hayatini-kaybetti": 1798212644.828395,
 "https://dogruhaber.com.tr/savasan-ulkelerdeki-fiyat-artisi-turkiyenin-gerisinde-kaldi-simsekten-enflasyon-savunmasi": 1798176587.280221,
 "https://dogruhaber.com.tr/seyh-hatip-yuksel-vefat-etti": 1798449034.4543874,
-"https://dogruhaber.com.tr/siber-saldirilarla-baslari-belada-72-saatlik-siber-kriz-alarmi": 1798149653.139434,
 "https://dogruhaber.com.tr/siber-suclara-yonelik-16-ilde-operasyon": 1798454439.4087834,
 "https://dogruhaber.com.tr/sirbistanda-cumhurbaskanligi-secimi": 1798358464.833046,
 "https://dogruhaber.com.tr/sirbistanda-halk-yarin-sandik-basina-gidecek": 1798282236.7411416,
@@ -3015,6 +2992,7 @@
 "https://www.haksozhaber.net/sirbistan-da-yeni-cumhurbaskani-radomir-saitchich-1252675h.htm": 1798449034.4543874,
 "https://www.haksozhaber.net/siyonist-isgalciler-bati-seria-da-filistinlilere-saldirdi-1252593h.htm": 1798233632.253683,
 "https://www.haksozhaber.net/siyonist-israil-bati-seria-da-44-donum-araziye-el-koyma-karari-aldi-1252634h.htm": 1798360852.001577,
+"https://www.haksozhaber.net/siyonistlerin-isgal-altindaki-bati-seria-nin-tubas-kentinde-actigi-ates-sonucu-2-filistinli-yaralandi-1252701h.htm": 1798495255.440675,
 "https://www.haksozhaber.net/siyonizm-in-ideolojik-yenilgisi-propagandayla-ortulemez-1252680h.htm": 1798454439.4087834,
 "https://www.haksozhaber.net/soykirimci-israil-de-siyonistler-birbirine-girdi-ic-savas-alarmi-caldilar-1252654h.htm": 1798408248.1649804,
 "https://www.haksozhaber.net/soykirimci-israil-den-bati-seria-da-filistinlilere-ait-79-donum-araziye-daha-el-koyma-karari-1252699h.htm": 1798494638.4414115,
@@ -3126,6 +3104,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-intercepts-two-houthi-drones-over-saudi-arabia": 1798358464.833046,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched": 1798413634.4025412,
 "https://www.middleeasteye.net/live-blog/live-blog-update/syrias-assad-era-deputy-defence-minister-son-arrested": 1798254056.7945404,
+"https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-unknown-projectile-hormuz-ukmto": 1798495255.440675,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says": 1798410034.5974393,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says": 1798213233.1173034,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tension-builds-iraq-after-kataib-hezbollah-members-arrested": 1798290636.4260578,
@@ -3226,7 +3205,6 @@
 "https://www.milatgazetesi.com/bati-seriada-2-filistinli-yaralandi": 1798492241.2977855,
 "https://www.milatgazetesi.com/bati-seriada-79-donum-arazi-daha-calindi": 1798477263.727481,
 "https://www.milatgazetesi.com/belcikada-siber-saldiri-dalgasi-siyasete-sicradi": 1798286469.9273033,
-"https://www.milatgazetesi.com/belcikanin-basi-dertte-siber-saldiri-resmen-duyuruldu": 1798149653.139434,
 "https://www.milatgazetesi.com/bilal-erdogan-putin-ile-gorustu": 1798190435.9724176,
 "https://www.milatgazetesi.com/bilgeden-yeni-yapay-zeka-modelleri-dogacak": 1798189840.1993926,
 "https://www.milatgazetesi.com/bir-dava-adami-mehmet-akif-ersoy": 1798357839.219722,
@@ -3826,7 +3804,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 4,
+"sayi": 5,
 "tarih": "2026-12-29"
 },
 "hatalar": {

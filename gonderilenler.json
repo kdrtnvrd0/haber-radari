@@ -2,50 +2,6 @@
 "basliklar": [
 [
 [
-"aliko",
-"birak",
-"cagri",
-"dokto",
-"ebu",
-"israi",
-"nden",
-"nin",
-"orgut",
-"safiy",
-"serbe",
-"ulusl",
-"yildi"
-],
-1798386053.6118004
-],
-[
-[
-"abd",
-"acikl",
-"basba",
-"dan",
-"hazir",
-"karsi",
-"kuba",
-"saldi"
-],
-1798386053.6118004
-],
-[
-[
-"afgan",
-"cozul",
-"edile",
-"geril",
-"kabul",
-"pakis",
-"talep",
-"yonel"
-],
-1798386637.1063144
-],
-[
-[
 "ankar",
 "opera",
 "suphe",
@@ -1625,7 +1581,6 @@
 "https://dogruhaber.com.tr/almanyada-yeni-dogan-bebeklere-en-cok-muhammed-ismi-verildi": 1798303232.7153382,
 "https://dogruhaber.com.tr/altin-gune-artisla-basladi": 1798182634.2917857,
 "https://dogruhaber.com.tr/altin-gunu-nasil-kapatti-4": 1798207256.5484626,
-"https://dogruhaber.com.tr/altin-gunu-nasil-kapatti-iste-fiyatlar": 1798127433.7586715,
 "https://dogruhaber.com.tr/altin-haftaya-dususle-basladi-5": 1798438235.077596,
 "https://dogruhaber.com.tr/altin-haftayi-nasil-tamamladi": 1798267844.2750013,
 "https://dogruhaber.com.tr/ankarada-bir-yilda-76-milyon-muayene-gerceklestirildi": 1798276834.7173445,
@@ -1670,6 +1625,7 @@
 "https://dogruhaber.com.tr/benzine-zam-geldi-guncel-akaryakit-fiyatlari-2": 1798128634.6476643,
 "https://dogruhaber.com.tr/besiktas-eskisehirspor-karsilasmasinda-ilk-11ler-belli-oldu": 1798133448.611709,
 "https://dogruhaber.com.tr/bilirkisilik-ucretleri-belli-oldu": 1798267245.3738663,
+"https://dogruhaber.com.tr/bir-binanin-d-100-kara-yoluna-dogru-yikilmasina-sorusturma": 1798473049.556411,
 "https://dogruhaber.com.tr/bir-sobadan-zehirlenme-vakasi-daha-evli-ciften-biri-hayatini-kaybetti": 1798401034.2059848,
 "https://dogruhaber.com.tr/bolu-belediyesi-davasinda-gerekceli-karar-aciklandi": 1798189254.2756848,
 "https://dogruhaber.com.tr/bosna-hersekte-restoran-yangini-cok-sayida-olu-ve-yarali-var": 1798209045.9982793,
@@ -1679,7 +1635,6 @@
 "https://dogruhaber.com.tr/bu-yil-795-arkeolojik-kazi-ve-arastirma-yapildi": 1798360246.822453,
 "https://dogruhaber.com.tr/bu-yil-yuzlerce-arkeolojik-kazi-ve-arastirma-yapildi": 1798360852.001577,
 "https://dogruhaber.com.tr/bulasik-makinesinde-yer-alan-uc-bolmenin-gorevi-nedir": 1798401915.7116494,
-"https://dogruhaber.com.tr/bursanin-manevi-simgelerinden-uftade-turbesinde-tepki-ceken-yikim": 1798126849.360629,
 "https://dogruhaber.com.tr/cadda-saldiri-56-asker-oldu-145-asker-yaralandi-disislerinden-taziye-mesaji": 1798304455.3953068,
 "https://dogruhaber.com.tr/cammu-kesmirde-cig-ve-heyelan-4-asker-ile-2-sivil-hayatini-kaybetti": 1798470634.1891978,
 "https://dogruhaber.com.tr/cekmekoyde-cuma-mescidi-bulunmayan-okul-kalmadi": 1798133448.611709,
@@ -2408,7 +2363,6 @@
 "https://www.aa.com.tr/tr/ekonomi/turkiyenin-krom-cevheri-ihracati-9-ayda-gecen-yilin-tamamini-asti/4173012": 1798445439.3647733,
 "https://www.aa.com.tr/tr/ekonomi/turkonfed-2027de-fiyat-istikrarindaki-kazanimlarin-uretim-ve-yatirimla-guclendirilmesini-oncelikli-goruyor/4170695": 1798189254.2756848,
 "https://www.aa.com.tr/tr/ekonomi/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun/4171559": 1798275671.5605097,
-"https://www.aa.com.tr/tr/ekonomi/yasa-disi-su-urunleri-avciligi-yapanlara-yaklasik-1-5-milyon-lira-para-cezasi-uygulandi/4170218": 1798127433.7586715,
 "https://www.aa.com.tr/tr/ekonomi/yased-2027de-ekonomik-kosullarin-iyilesmesiyle-yatirim-istahinin-artmasini-bekliyor/4171646": 1798280433.3361592,
 "https://www.aa.com.tr/tr/gundem/-yok-baskani-ozvar-mehmet-akif-ersoy-hic-suphesiz-tarihimizin-bizlere-armagan-ettigi-mustesna-sahsiyetlerden-biridir/4171054": 1798206633.966268,
 "https://www.aa.com.tr/tr/gundem/2026da-turk-dis-politikasinda-diplomasi-trafiginin-odagi-gazze-rusya-ukrayna-abd-iran-oldu/4173071": 1798449034.4543874,
@@ -2427,6 +2381,7 @@
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskanvekili-elitastan-petek-gondermeli-kaan-paylasimi/4171187": 1798213832.7051435,
 "https://www.aa.com.tr/tr/gundem/ak-parti-myk-toplandi/4173570": 1798462866.2932277,
 "https://www.aa.com.tr/tr/gundem/ak-parti-myk-toplantisi-yapildi/4173570": 1798468847.0139363,
+"https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celik-kubanin-egemenligine-ve-toprak-butunlugune-donuk-saldirilar-kabul-edilemez/4173806": 1798473049.556411,
 "https://www.aa.com.tr/tr/gundem/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-14-supheli-tutuklandi/4171349": 1798226436.9644163,
 "https://www.aa.com.tr/tr/gundem/anadoludaki-saga-cekirgelerinin-gecmisi-20-milyon-yil-oncesine-uzaniyor/4171581": 1798275032.4427614,
 "https://www.aa.com.tr/tr/gundem/ankara-barajlarina-gelen-yillik-su-miktari-son-10-yilin-en-yuksek-seviyesine-ulasti/4171538": 1798273238.0927556,
@@ -2628,6 +2583,7 @@
 "https://www.aa.com.tr/tr/spor/bahcesehir-koleji-bkt-avrupa-kupasinda-paoka-konuk-olacak/4172892": 1798440634.1241813,
 "https://www.aa.com.tr/tr/spor/bahcesehir-koleji-trabzonsporu-101-79-maglup-etti/4171291": 1798222161.3004675,
 "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-20-hafta-heyecani-yarin-baslayacak/4173128": 1798448456.472518,
+"https://www.aa.com.tr/tr/spor/basketbol-halkbank-kadinlar-turkiye-kupasi-finalinde-galatasaray-cagdas-faktoring-sampiyon-oldu/4173813": 1798473049.556411,
 "https://www.aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404": 1798141834.5470755,
 "https://www.aa.com.tr/tr/spor/besiktas-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170404": 1798140660.9372349,
 "https://www.aa.com.tr/tr/spor/besiktasin-gol-raporu/4170669": 1798186239.0700288,
@@ -3209,7 +3165,9 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/tension-builds-iraq-after-kataib-hezbollah-members-arrested": 1798290636.4260578,
 "https://www.middleeasteye.net/live-blog/live-blog-update/three-killed-after-vehicle-explodes-syrian-capital-damascus": 1798131655.094083,
 "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says": 1798218054.2559009,
+"https://www.middleeasteye.net/live-blog/live-blog-update/trump-describes-iran-shell-country": 1798473049.556411,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-liked-and-signed-killing-hezbollah-commander-report-says": 1798414835.423131,
+"https://www.middleeasteye.net/live-blog/live-blog-update/trump-we-are-not-fighting-now-iran": 1798473049.556411,
 "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report": 1798339835.962732,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-explode-near-oman-strait-hormuz-irgc": 1798462866.2932277,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-catch-fire-after-hitting-naval-mines-iran-says": 1798356646.2648263,
@@ -3269,13 +3227,12 @@
 "https://www.milatgazetesi.com/abdnin-kuba-planinda-dikkat-ceken-turkiyeye-surgun-iddiasi": 1798461048.3227167,
 "https://www.milatgazetesi.com/acil-saglik-filosuna-600-yeni-arac-takviyesi": 1798387265.9963243,
 "https://www.milatgazetesi.com/afyonkarahisarda-iki-kamyon-carpisti-1-olu": 1798304455.3953068,
-"https://www.milatgazetesi.com/ak-partiden-kilicdarogluna-sert-tepki": 1798126849.360629,
-"https://www.milatgazetesi.com/ak-partiden-kilicdarogluna-sert-tepki-1": 1798126849.360629,
 "https://www.milatgazetesi.com/akkuyu-ngsde-2nci-unitede-kritik-asama-tamamlandi": 1798192856.6677048,
 "https://www.milatgazetesi.com/akkuyuda-ilk-elektrik-icin-tarih-verildi": 1798455657.7123098,
 "https://www.milatgazetesi.com/alman-basini-turkiye-kizilelma-ile-natoda-oncu-konumda": 1798205422.962175,
 "https://www.milatgazetesi.com/almanyada-hava-krizi": 1798303232.7153382,
 "https://www.milatgazetesi.com/almanyanin-hacker-grubuna-siber-saldiri": 1798391449.115728,
+"https://www.milatgazetesi.com/altin-fiyatlarinda-son-durum-22": 1798473049.556411,
 "https://www.milatgazetesi.com/altin-gune-artisla-basladi-1": 1798180834.8144178,
 "https://www.milatgazetesi.com/altin-gunu-dususle-kapatti-1": 1798207256.5484626,
 "https://www.milatgazetesi.com/altin-haftaya-nasil-basladi-1": 1798440634.1241813,
@@ -3850,6 +3807,7 @@
 "https://www.trthaber.com/haber/turkiye/depremde-hasar-goren-sanliurfa-ulu-camii-yeniden-ibadete-hazirlaniyor-967965.html": 1798275032.4427614,
 "https://www.trthaber.com/haber/turkiye/diyarbakirda-iscilerin-kaldigi-konteynerde-yangin-cikti-967991.html": 1798304912.4389946,
 "https://www.trthaber.com/haber/turkiye/ege-denizinde-5-buyuklugunde-deprem-968062.html": 1798413035.097033,
+"https://www.trthaber.com/haber/turkiye/esenyurtta-binanin-d-100-kara-yoluna-dogru-yikilmasina-sorusturma-968161.html": 1798473049.556411,
 "https://www.trthaber.com/haber/turkiye/esenyurtta-yikimi-yapilan-bina-coktu-o-anlar-kamerada-968149.html": 1798465835.932763,
 "https://www.trthaber.com/haber/turkiye/evlilik-kredisinde-25-milyar-lirayi-asan-destek-968112.html": 1798447833.390986,
 "https://www.trthaber.com/haber/turkiye/fatihte-klima-unitesinin-patlamasi-sonucu-evde-yangin-cikti-968055.html": 1798398052.955196,
@@ -3903,7 +3861,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 109,
+"sayi": 111,
 "tarih": "2026-12-28"
 },
 "hatalar": {

@@ -2,25 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"duzen",
-"saldi",
-"sih",
-"silah",
-"tapin",
-"yaral"
-],
-1798439337.234485
-],
-[
-[
-"depre",
-"van"
-],
-1798439337.234485
-],
-[
-[
 "acikl",
 "ali",
 "hizbu",
@@ -1503,6 +1484,31 @@
 "yukse"
 ],
 1798525235.1221018
+],
+[
+[
+"abd",
+"azled",
+"baska",
+"isted",
+"kongr",
+"kuba",
+"neden",
+"saldi",
+"trump",
+"uyesi"
+],
+1798525845.5225134
+],
+[
+[
+"akary",
+"indir",
+"once",
+"sonra",
+"zam"
+],
+1798525845.5225134
 ]
 ],
 "gorulen": {
@@ -1522,6 +1528,7 @@
 "https://dogruhaber.com.tr/3-il-icin-icin-kuvvetli-kar-yagisi-uyarisi": 1798431032.4339917,
 "https://dogruhaber.com.tr/40-duzensiz-gocmen-yakalandi-1": 1798229441.8192835,
 "https://dogruhaber.com.tr/5-milyon-kisinin-tapu-engeli-kalkti": 1798361435.258694,
+"https://dogruhaber.com.tr/50-milyon-davaya-yapay-zeka-cozumu": 1798525845.5225134,
 "https://dogruhaber.com.tr/66-ilac-daha-geri-odeme-listesine-ekledi": 1798185035.1195219,
 "https://dogruhaber.com.tr/9-kurum-441-kadro-icin-ilana-cikti": 1798524059.5973763,
 "https://dogruhaber.com.tr/abd-cip-tasarisi-krizi-trumpin-imzalamama-gerekceleri-neler": 1798467632.7759755,
@@ -1538,11 +1545,13 @@
 "https://dogruhaber.com.tr/aidatta-2026-hesabi-masada-fazla-odenen-tutarlar-icin-cagri": 1798383674.7211194,
 "https://dogruhaber.com.tr/ak-partiden-abdnin-kubaya-saldirisina-dair-aciklama-kabul-edilemez": 1798467034.7959578,
 "https://dogruhaber.com.tr/akademi-dunyasinda-yapay-zeka-skandali-sahte-veriler-supheli-makaleler-ve-harvardin-kapali-arsivi": 1798487438.125436,
+"https://dogruhaber.com.tr/akaryakita-once-indirim-sonra-zam": 1798525845.5225134,
 "https://dogruhaber.com.tr/akincidan-sahin-som-b1-seyir-fuzesiyle-ilk-atis": 1798295448.61783,
 "https://dogruhaber.com.tr/akrep-zehri-ile-yerli-panzehir-uretecek": 1798295448.61783,
 "https://dogruhaber.com.tr/alkollu-surucu-kaza-yapti-ehliyetine-el-konuldu": 1798348233.4708483,
 "https://dogruhaber.com.tr/almanyada-bina-coktu-oluler-var-enkaz-calismalari-suruyor": 1798495255.440675,
 "https://dogruhaber.com.tr/almanyada-yeni-dogan-bebeklere-en-cok-muhammed-ismi-verildi": 1798303232.7153382,
+"https://dogruhaber.com.tr/altin-fiyatlarinda-dalgalanma-suruyor-1": 1798525845.5225134,
 "https://dogruhaber.com.tr/altin-fiyatlarinda-son-durum-68": 1798473659.6354566,
 "https://dogruhaber.com.tr/altin-gune-artisla-basladi": 1798182634.2917857,
 "https://dogruhaber.com.tr/altin-gunu-nasil-kapatti-4": 1798207256.5484626,
@@ -2008,6 +2017,7 @@
 "https://www.aa.com.tr/tr/dunya/abdde-sih-tapinaginda-duzenlenen-silahli-saldirida-6-kisi-yaralandi/4172873": 1798439337.234485,
 "https://www.aa.com.tr/tr/dunya/abdden-sudandaki-catismalarin-derhal-sona-erdirilmesi-cagrisi/4172173": 1798354232.9606993,
 "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyeleri-kubaya-olasi-askeri-saldiriya-karsi-tepkilerini-acikladi/4172627": 1798390234.7854567,
+"https://www.aa.com.tr/tr/dunya/abdli-kongre-uyesi-kuba-saldirilari-nedeniyle-baskan-trumpin-azledilmesini-istedi/4174155": 1798525845.5225134,
 "https://www.aa.com.tr/tr/dunya/abdli-senator-sanders-openai-ceosu-altmanin-kiyamet-senaryolarina-karsi-hazirliklarini-sorguladi/4172851": 1798437655.4274547,
 "https://www.aa.com.tr/tr/dunya/abdnin-beyrut-buyukelcisi-lubnana-olasi-askeri-mudahaleye-iliskin-konustu-/4170934": 1798199435.171993,
 "https://www.aa.com.tr/tr/dunya/abdnin-cesitli-kesimlerinde-siddetli-firtina-hayati-olumsuz-etkiledi/4170775": 1798189840.1993926,
@@ -2772,7 +2782,6 @@
 "https://www.aljazeera.com/opinions/2026/12/28/the-slow-death-of-media-freedom-in-pakistan": 1798463436.671729,
 "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos": 1798443636.473316,
 "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket": 1798182052.300416,
-"https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi": 1798180027.7423043,
 "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer": 1798183849.8761914,
 "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead": 1798265436.8839056,
 "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba": 1798270548.0865014,
@@ -2797,7 +2806,6 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips": 1798312539.5283732,
 "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control": 1798401915.7116494,
 "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india": 1798492241.2977855,
-"https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce": 1798180027.7423043,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake": 1798189840.1993926,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines": 1798243456.7231286,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226": 1798233034.0941808,
@@ -3188,6 +3196,7 @@
 "https://www.milatgazetesi.com/alman-basini-turkiye-kizilelma-ile-natoda-oncu-konumda": 1798205422.962175,
 "https://www.milatgazetesi.com/almanyada-hava-krizi": 1798303232.7153382,
 "https://www.milatgazetesi.com/almanyanin-hacker-grubuna-siber-saldiri": 1798391449.115728,
+"https://www.milatgazetesi.com/altin-fiyatlarinda-dalgalanma-suruyor-gune-yukselisle-basladi": 1798525845.5225134,
 "https://www.milatgazetesi.com/altin-fiyatlarinda-son-durum-22": 1798473049.556411,
 "https://www.milatgazetesi.com/altin-gune-artisla-basladi-1": 1798180834.8144178,
 "https://www.milatgazetesi.com/altin-gunu-dususle-kapatti-1": 1798207256.5484626,
@@ -3203,6 +3212,7 @@
 "https://www.milatgazetesi.com/arap-koalisyonu-husilerin-suudi-arabistana-gonderdigi-2-iha-imha-edildi": 1798357839.219722,
 "https://www.milatgazetesi.com/arda-guler-maradona-odulunun-sahibi-oldu": 1798483238.5499356,
 "https://www.milatgazetesi.com/aselsan-ile-tusas-arasinda-dev-imza": 1798439337.234485,
+"https://www.milatgazetesi.com/asgari-ucret-artisini-firsata-cevirmek-isteyenlere-taviz-yok": 1798525845.5225134,
 "https://www.milatgazetesi.com/asgari-ucret-tespit-komisyonu-karari-resmi-gazetede": 1798180834.8144178,
 "https://www.milatgazetesi.com/askeri-ustunlukte-koklu-degisim-israil-turkiyenin-askeri-gucunden-rahatsiz": 1798437655.4274547,
 "https://www.milatgazetesi.com/avrupada-siber-saldirilar-son-ceyrekte-yuzde-207-artti": 1798447240.1269686,
@@ -3416,7 +3426,6 @@
 "https://www.milatgazetesi.com/video/aselsan-tolun-f-tek-atista-dort-hedefi-vurdu": 1798195832.2572722,
 "https://www.milatgazetesi.com/video/en-uzun-geceyi-goksur-aydinlatti": 1798268456.0770624,
 "https://www.milatgazetesi.com/video/isgalci-teroristlerden-17-yasindaki-filistinli-gence-insanlik-disi-muamele": 1798195832.2572722,
-"https://www.milatgazetesi.com/video/kaan-1-gok-vatanda": 1798180027.7423043,
 "https://www.milatgazetesi.com/video/okan-buruktan-gazze-mesaji-insan-olarak-utanmaliyiz": 1798195832.2572722,
 "https://www.milatgazetesi.com/video/rusen-galatadaki-mitingin-tarihinden-rahatsiz-oldu": 1798450245.6731682,
 "https://www.milatgazetesi.com/video/soykirim-zihniyeti-boyle-yetisiyor-4-yasindaki-cocuga-ates-etmelisiniz": 1798268456.0770624,
@@ -3585,11 +3594,13 @@
 "https://www.trthaber.com/haber/egitim/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti-968024.html": 1798359754.2568383,
 "https://www.trthaber.com/haber/ekonomi/2027-yili-bilirkisilik-ucretleri-belli-oldu-967950.html": 1798267245.3738663,
 "https://www.trthaber.com/haber/ekonomi/akkuyunun-2nci-unitesinde-tasima-portalinin-yatay-kirisleri-monte-edildi-967869.html": 1798192235.7523687,
+"https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-dalgalanma-suruyor-gune-yukselisle-basladi-968212.html": 1798525845.5225134,
 "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968158.html": 1798468847.0139363,
 "https://www.trthaber.com/haber/ekonomi/altin-gune-artisla-basladi-967843.html": 1798181434.6260097,
 "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-kapatti-967900.html": 1798207256.5484626,
 "https://www.trthaber.com/haber/ekonomi/altin-haftaya-nasil-basladi-iste-fiyatlar-968087.html": 1798440634.1241813,
 "https://www.trthaber.com/haber/ekonomi/apartman-ve-sitelerde-fazla-aidatin-2027den-dusulmesi-onerisi-968027.html": 1798361435.258694,
+"https://www.trthaber.com/haber/ekonomi/asgari-ucret-artisini-firsata-cevirmek-isteyenlere-taviz-yok-968211.html": 1798525845.5225134,
 "https://www.trthaber.com/haber/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz-967921.html": 1798224635.4945498,
 "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-968144.html": 1798458632.4300964,
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-kadin-girisimcilere-235-milyar-lira-destek-sunduk-968156.html": 1798467034.7959578,
@@ -3819,7 +3830,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 23,
+"sayi": 25,
 "tarih": "2026-12-29"
 },
 "hatalar": {

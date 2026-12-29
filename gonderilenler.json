@@ -2,33 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"asker",
-"buyuk",
-"duzen",
-"gerek",
-"kuba",
-"nin",
-"saldi",
-"tahra"
-],
-1798475449.4399667
-],
-[
-[
-"brezi",
-"dan",
-"egeme",
-"kitan",
-"net",
-"saldi",
-"tepki",
-"tum"
-],
-1798475449.4399667
-],
-[
-[
 "ait",
 "altin",
 "arazi",
@@ -1501,6 +1474,15 @@
 "yangi"
 ],
 1798558250.316761
+],
+[
+[
+"calis",
+"depre",
+"murad",
+"yogun"
+],
+1798562435.984017
 ]
 ],
 "gorulen": {
@@ -1819,6 +1801,7 @@
 "https://dogruhaber.com.tr/muglada-korkutan-deprem-2": 1798455657.7123098,
 "https://dogruhaber.com.tr/muglada-uyusturucu-operasyonu-5": 1798267245.3738663,
 "https://dogruhaber.com.tr/muradiyede-19-bin-403-bagimsiz-bolumde-hasar-tespiti-yapildi-httpsilkhacomguncelmuradiye-de-19-bin-403-bagimsiz": 1798354853.3174694,
+"https://dogruhaber.com.tr/muradiyeye-618-konteyner-ve-1497-cadir-kuruldu": 1798562435.984017,
 "https://dogruhaber.com.tr/nafaka-duzenlemesinde-yeni-model": 1798273843.0547934,
 "https://dogruhaber.com.tr/nahhaleden-ebu-isa-icin-taziye-lubnan-ve-filistin-direnisi-ayni-cephede": 1798398961.350167,
 "https://dogruhaber.com.tr/nijeryada-kan-dokuluyor-gida-urunlerini-de-gasbettiler": 1798519836.0853603,
@@ -2285,6 +2268,7 @@
 "https://www.aa.com.tr/tr/ekonomi/migrosun-8-6-milyar-liraya-ulasan-9-aylik-yatirim-pastasinda-lider-teknoloji-oldu/4172262": 1798359754.2568383,
 "https://www.aa.com.tr/tr/ekonomi/milli-hizli-tren-tum-testleri-basariyla-tamamladi/4171574": 1798274434.722346,
 "https://www.aa.com.tr/tr/ekonomi/nhtsa-teslanin-kapi-kollarina-yonelik-sorusturmasini-genisletti/4174919": 1798560637.984828,
+"https://www.aa.com.tr/tr/ekonomi/nissan-geri-gorus-kamerasindaki-yazilim-hatasi-nedeniyle-abdde-196-bini-askin-araci-geri-cagiriyor/4174937": 1798562435.984017,
 "https://www.aa.com.tr/tr/ekonomi/osbler-ve-endustri-bolgeleri-icin-2027de-uygulanacak-elektrik-dagitim-bedelleri-belirlendi/4172178": 1798354853.3174694,
 "https://www.aa.com.tr/tr/ekonomi/petrol-piyasasinda-yeni-yilda-fiyatlarda-dusus-yatirimda-verimlilik-one-cikacak/4171531": 1798272635.4018664,
 "https://www.aa.com.tr/tr/ekonomi/rekabet-kurulu-yiyecek-ve-icecek-sektorunde-faaliyet-gosteren-27-tesebbus-hakkinda-sorusturma-baslatti/4171612": 1798277445.569176,
@@ -2361,6 +2345,7 @@
 "https://www.aa.com.tr/tr/gundem/bakan-gurlek-kadinlarimizin-korkulariyla-degil-umutlariyla-yasadigi-bir-turkiye-icin-calisiyoruz/4173743": 1798470062.489997,
 "https://www.aa.com.tr/tr/gundem/bakan-kurum-izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylarini-paylasti/4171779": 1798288833.2522933,
 "https://www.aa.com.tr/tr/gundem/bakan-kurum-tokinin-tuzlada-insa-ettigi-sosyal-konutlari-paylasti/4172508": 1798380051.3332615,
+"https://www.aa.com.tr/tr/gundem/bakan-kurumdan-bahcelievlerdeki-yarisi-bizden-kampanyasina-iliskin-paylasim/4174932": 1798562435.984017,
 "https://www.aa.com.tr/tr/gundem/bakan-kurumdan-bu-yil-cevre-alaninda-yurutulen-calismalara-iliskin-paylasim/4174375": 1798537834.1679847,
 "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-2027de-yerli-ve-milli-gokbey-helikopter-ambulansimizi-da-filomuza-dahil-edecegiz/4173709": 1798468847.0139363,
 "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-dijital-saglik-altyapisi-verilerini-paylasti/4174742": 1798551625.2574162,
@@ -3358,6 +3343,7 @@
 "https://www.milatgazetesi.com/milli-muharip-ucak-kaana-tubitak-imzasi": 1798233632.253683,
 "https://www.milatgazetesi.com/mitten-siber-suclarin-finansal-altyapisina-operasyon": 1798322818.247165,
 "https://www.milatgazetesi.com/mkeden-15-milyar-dolarlik-hamle-muhimmatta-disa-bagimlilik-bitiyor": 1798277445.569176,
+"https://www.milatgazetesi.com/muradiyede-deprem-sonrasi-yogun-calisma": 1798562435.984017,
 "https://www.milatgazetesi.com/muzelere-bu-yil-11-bin-300-eser-daha-kazandirildi": 1798366832.6881175,
 "https://www.milatgazetesi.com/noel-yasagindan-sonra-bir-darbe-de-israile": 1798306832.2493718,
 "https://www.milatgazetesi.com/on-binlerce-filistinli-cocugu-katleden-israil-unicef-yonetimine-giriyor": 1798549254.513261,
@@ -3871,7 +3857,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 118,
+"sayi": 119,
 "tarih": "2026-12-29"
 },
 "hatalar": {

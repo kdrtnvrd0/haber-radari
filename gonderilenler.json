@@ -1458,6 +1458,22 @@
 "tutuk"
 ],
 1798582835.1388774
+],
+[
+[
+"cocuk",
+"den",
+"filis",
+"icra",
+"israi",
+"katli",
+"kurul",
+"neden",
+"tepki",
+"unice",
+"uyeli"
+],
+1798586434.5012524
 ]
 ],
 "gorulen": {
@@ -2021,6 +2037,7 @@
 "https://www.aa.com.tr/tr/dunya/cin-dis-politikasinda-2026-da-abd-ile-stratejik-istikrar-arayisi-one-cikti/4173076": 1798453850.1692302,
 "https://www.aa.com.tr/tr/dunya/cin-ilk-yapay-zeka-yasa-taslagini-yasama-gundemine-aldi/4174892": 1798558250.316761,
 "https://www.aa.com.tr/tr/dunya/cinde-yapay-zeka-talebi-elektronik-ve-yuksek-teknoloji-imalatinda-karliligi-artirdi/4172196": 1798356034.7524397,
+"https://www.aa.com.tr/tr/dunya/cocuk-katliamlari-nedeniyle-israilin-unicef-icra-kurulu-uyeligine-filistinden-tepki/4175125": 1798586434.5012524,
 "https://www.aa.com.tr/tr/dunya/dominik-cumhuriyeti-kubaya-giden-gemide-70-bin-galon-dizel-yakita-el-koydu/4172176": 1798354853.3174694,
 "https://www.aa.com.tr/tr/dunya/dosya-avrupanin-tarihi-sembolleri-ve-sehirleri/4174489": 1798543552.8505492,
 "https://www.aa.com.tr/tr/dunya/dosya-hollywoodun-otekileri/4174171": 1798528836.210337,
@@ -2485,7 +2502,6 @@
 "https://www.aa.com.tr/tr/kultur/mesarikul-envarin-nebeviyye-eserinin-tipkibasimi-tanitildi/4173286": 1798453850.1692302,
 "https://www.aa.com.tr/tr/kultur/musterek-sergisi-31-aralika-kadar-ziyaretcileri-agirlayacak/4173937": 1798530034.8873608,
 "https://www.aa.com.tr/tr/kultur/muzelere-bu-yil-11-bin-300-eser-kazandirildi/4172316": 1798363233.8910794,
-"https://www.aa.com.tr/tr/kultur/piyanonun-cocuk-yetenekleri-ilk-kez-katildiklari-uluslararasi-yarismada-basariya-ulasti/4171436": 1798240832.679933,
 "https://www.aa.com.tr/tr/kultur/rap-sanatcisi-ceza-filistin-icin-mahcup-sarkisini-hazirladi/4175041": 1798571452.275867,
 "https://www.aa.com.tr/tr/kultur/sanayi-calisanlari-motor-seslerine-klasik-muzik-molasi-verdi/4171816": 1798292444.9630325,
 "https://www.aa.com.tr/tr/kultur/sanliurfa-ulu-cami-deprem-sonrasi-restorasyonla-yeniden-ibadete-hazirlaniyor/4171563": 1798278635.4423897,
@@ -3833,7 +3849,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 12,
+"sayi": 13,
 "tarih": "2026-12-30"
 },
 "hatalar": {

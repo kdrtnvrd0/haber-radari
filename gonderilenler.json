@@ -2,17 +2,6 @@
 "basliklar": [
 [
 [
-"afgan",
-"dan",
-"guant",
-"hayir",
-"hayru",
-"yonet"
-],
-1798489863.867167
-],
-[
-[
 "actig",
 "altin",
 "asker",
@@ -1465,6 +1454,15 @@
 "yerde"
 ],
 1798576246.5303235
+],
+[
+[
+"cocuk",
+"feci",
+"izmir",
+"kaza"
+],
+1798576833.4594362
 ]
 ],
 "gorulen": {
@@ -2522,10 +2520,12 @@
 "https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-yarin-dubaide-baslayacak/4172148": 1798352129.5513752,
 "https://www.aa.com.tr/tr/spor/emre-belozoglu-basariya-inaniyor/4174850": 1798556454.5687916,
 "https://www.aa.com.tr/tr/spor/erzurum-dunyanin-dort-bir-yanindan-genc-eskrimcileri-agirlamaya-hazirlaniyor/4174280": 1798534249.1562524,
+"https://www.aa.com.tr/tr/spor/eyupsporda-sportif-direktorluge-zafer-turan-getirildi/4175088": 1798576833.4594362,
 "https://www.aa.com.tr/tr/spor/eyupsporun-super-lig-performansi/4173020": 1798446037.4837089,
 "https://www.aa.com.tr/tr/spor/fabinho-ve-onana-trabzonsporda-basariya-odaklandi/4173971": 1798485040.6752074,
 "https://www.aa.com.tr/tr/spor/fenerbahce-mert-hakan-yandas-ile-yollarini-ayirdi/4172548": 1798381845.666657,
 "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-basketbol-avrupa-liginde-yarin-panathinaikosu-agirlayacak/4172889": 1798440634.1241813,
+"https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-yunanistan-temsilcisi-panathinaikosu-76-72-yendi/4175083": 1798576833.4594362,
 "https://www.aa.com.tr/tr/spor/fenerbahcede-ilk-yarinin-en-golcu-ismi-mason-greenwood/4171537": 1798272635.4018664,
 "https://www.aa.com.tr/tr/spor/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown/4172294": 1798362078.5229528,
 "https://www.aa.com.tr/tr/spor/fenerbahcede-marco-asensio-ve-ognjen-mimovic-antalya-kamp-kadrosuna-dahil-edilmedi/4173373": 1798455657.7123098,
@@ -2569,6 +2569,7 @@
 "https://www.aa.com.tr/tr/spor/turk-atletizmi-avrupa-sampiyonasina-60-sporcuyla-katilabilecek-seviyeye-ulasti/4174276": 1798534249.1562524,
 "https://www.aa.com.tr/tr/spor/turk-halteri-2026yi-120si-altin-olmak-uzere-307-madalyayla-tamamladi/4173079": 1798447833.390986,
 "https://www.aa.com.tr/tr/spor/turk-okculugunda-basari-citasi-2026da-yukseldi/4174275": 1798534249.1562524,
+"https://www.aa.com.tr/tr/spor/turk-telekom-london-lionsi-farkli-maglup-etti/4175043": 1798576833.4594362,
 "https://www.aa.com.tr/tr/spor/turkiye-atletizm-federasyonu-baskani-ahmet-karadag-ve-milli-sporcular-2026-yilini-degerlendirdi/4174718": 1798549836.378592,
 "https://www.aa.com.tr/tr/spor/turkiye-cimnastik-federasyonu-pilates-sorulari-icin-cagri-merkezi-kurmayi-planliyor/4173119": 1798447833.390986,
 "https://www.aa.com.tr/tr/spor/turkiye-sampiyonu-kadin-guresciler-belli-oldu/4172561": 1798383674.7211194,
@@ -3300,6 +3301,7 @@
 "https://www.milatgazetesi.com/istanbulda-kentsel-donusumde-1-milyon-esigi-asildi": 1798445439.3647733,
 "https://www.milatgazetesi.com/izmirde-11-ton-kacak-akaryakit-ele-gecirildi": 1798357839.219722,
 "https://www.milatgazetesi.com/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu": 1798290636.4260578,
+"https://www.milatgazetesi.com/izmirde-feci-kaza-1-cocuk-oldu": 1798576833.4594362,
 "https://www.milatgazetesi.com/izmirde-kentsel-donusume-1-milyon-750-bin-liraya-kadar-destek": 1798266645.299512,
 "https://www.milatgazetesi.com/kaan-p1in-ilk-ucusunda-havelsan-imzali-grafik-kutuphanesi-kullanildi": 1798273238.0927556,
 "https://www.milatgazetesi.com/kahramanmarasta-iki-otomobil-carpisti-7-yarali": 1798267245.3738663,
@@ -3829,7 +3831,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 144,
+"sayi": 145,
 "tarih": "2026-12-29"
 },
 "hatalar": {

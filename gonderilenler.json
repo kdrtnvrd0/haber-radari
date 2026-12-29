@@ -1471,6 +1471,18 @@
 "ureti"
 ],
 1798580436.7098475
+],
+[
+[
+"bogaz",
+"dan",
+"guney",
+"hurmu",
+"iran",
+"kore",
+"tepki"
+],
+1798581035.7972643
 ]
 ],
 "gorulen": {
@@ -1557,6 +1569,7 @@
 "https://dogruhaber.com.tr/bati-himalayalarda-kis-felaketi": 1798560637.984828,
 "https://dogruhaber.com.tr/batman-halkindan-sehrin-girisine-yapilan-195-milyonluk-tabelaya-tepki": 1798270832.3981218,
 "https://dogruhaber.com.tr/bazi-ilcelerde-egitime-kar-engeli-2": 1798401034.2059848,
+"https://dogruhaber.com.tr/bazi-ilcelerde-okula-ara-verildi": 1798581035.7972643,
 "https://dogruhaber.com.tr/bazi-kuba-ucuslari-askiya-aldi": 1798518036.1158051,
 "https://dogruhaber.com.tr/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak": 1798579251.4299695,
 "https://dogruhaber.com.tr/benzine-ve-motorine-zam-var-mi-akaryakit-fiyatlarinda-son-durum": 1798265436.8839056,
@@ -1700,6 +1713,7 @@
 "https://dogruhaber.com.tr/iran-ve-kuba-disisleri-bakanlari-gorustu": 1798362631.1933908,
 "https://dogruhaber.com.tr/irandan-abdnin-kubaya-yonelik-saldirisina-kinama": 1798446646.9905689,
 "https://dogruhaber.com.tr/irandan-abdyi-cildirtacak-hamle-pezeskiyan-duyurdu": 1798387841.4081812,
+"https://dogruhaber.com.tr/irandan-guney-koreye-hurmuz-bogazi-tepkisi": 1798581035.7972643,
 "https://dogruhaber.com.tr/irandan-iraktaki-gelismelere-iliskin-itidal-cagrisi": 1798315843.5785768,
 "https://dogruhaber.com.tr/irandan-nukleer-faaliyet-hamlesi": 1798385445.354416,
 "https://dogruhaber.com.tr/irandan-petrol-ihracatini-artirmaya-yonelik-hamle": 1798541506.704391,
@@ -3845,7 +3859,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 7,
+"sayi": 8,
 "tarih": "2026-12-30"
 },
 "hatalar": {

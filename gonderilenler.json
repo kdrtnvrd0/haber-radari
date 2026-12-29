@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"acikl",
-"dair",
-"den",
-"edile",
-"kabul",
-"kuba",
-"nin",
-"parti",
-"saldi"
-],
-1798467034.7959578
-],
-[
-[
 "basba",
 "deki",
 "devle",
@@ -1658,7 +1643,6 @@
 "https://dogruhaber.com.tr/iran-hurmuz-bogazi-bilancosunu-acikladi": 1798433437.2516258,
 "https://dogruhaber.com.tr/iran-ve-kuba-disisleri-bakanlari-gorustu": 1798362631.1933908,
 "https://dogruhaber.com.tr/irandan-abdnin-kubaya-yonelik-saldirisina-kinama": 1798446646.9905689,
-"https://dogruhaber.com.tr/irandan-abdye-yapay-zeka-tehdidi": 1798207850.8130004,
 "https://dogruhaber.com.tr/irandan-abdyi-cildirtacak-hamle-pezeskiyan-duyurdu": 1798387841.4081812,
 "https://dogruhaber.com.tr/irandan-iraktaki-gelismelere-iliskin-itidal-cagrisi": 1798315843.5785768,
 "https://dogruhaber.com.tr/irandan-nukleer-faaliyet-hamlesi": 1798385445.354416,
@@ -2147,7 +2131,6 @@
 "https://www.aa.com.tr/tr/dunya/yemen-ordusu-husilerin-taizde-yerinden-edilen-sivillerin-sigindigi-okula-saldirisinda-7-kisi-hayatini-kaybetti/4171845": 1798293657.1196673,
 "https://www.aa.com.tr/tr/dunya/yemen-ordusu-taizdeki-catismalarda-325-husi-olduruldu/4171206": 1798215430.6119642,
 "https://www.aa.com.tr/tr/dunya/yemende-agustos-ayindan-bu-yana-yasanan-catismalarda-2-bin-874-kisi-hayatini-kaybetti/4172570": 1798385445.354416,
-"https://www.aa.com.tr/tr/dunya/yemendeki-husiler-suudi-arabistanin-ras-isa-limanina-duzenledigi-saldirida-2-kisi-oldu/4171097": 1798207850.8130004,
 "https://www.aa.com.tr/tr/dunya/yemenin-kusatma-altindaki-taiz-kentinde-derinlesen-insani-kriz-icin-bmye-acil-mudahale-cagrisi-yapildi/4173529": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/yunan-basini-kaanin-yeni-prototipinin-ilk-ucusunu-ve-hava-gucu-dengelerine-etkisini-degerlendirdi/4171225": 1798216246.1170893,
 "https://www.aa.com.tr/tr/dunya/yunan-dijital-bankasina-siber-saldirida-20-binden-fazla-musterinin-verileri-sizdirilmis-olabilir/4171883": 1798295448.61783,
@@ -2157,7 +2140,6 @@
 "https://www.aa.com.tr/tr/dunya/yunanistanda-siddetli-yagislar-sele-neden-olurken-giritte-kirmizi-alarm-verildi/4172575": 1798386053.6118004,
 "https://www.aa.com.tr/tr/ekonomi/-borsa-gunu-dususle-tamamladi/4171183": 1798213233.1173034,
 "https://www.aa.com.tr/tr/ekonomi/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti/4172306": 1798362631.1933908,
-"https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-25-aralik-2026/4171041": 1798207850.8130004,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-28-aralik-2026/4173547": 1798467034.7959578,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-29-aralik-2026/4174733": 1798553433.8898506,
 "https://www.aa.com.tr/tr/ekonomi/aa-finansin-aralik-ayi-enflasyon-beklenti-anketi-sonuclandi/4174649": 1798546845.224538,
@@ -2895,7 +2877,6 @@
 "https://www.haksozhaber.net/hurmuz-bogazi-nda-mayinlara-carpan-3-petrol-tankerinde-yangin-cikti-1252678h.htm": 1798449034.4543874,
 "https://www.haksozhaber.net/husiler-suudi-arabistan-sana-daki-cumhurbaskanligi-sarayi-ni-hedef-aldi-1252632h.htm": 1798358464.833046,
 "https://www.haksozhaber.net/husilerin-baskent-riyad-a-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi-1252614h.htm": 1798299635.302576,
-"https://www.haksozhaber.net/iffetin-olmadigi-yerde-hakikat-de-barinamaz-2-1252582h.htm": 1798207850.8130004,
 "https://www.haksozhaber.net/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-rusvet-ve-irtikap-eylemlerinin-detaylari-anlatildi-1252589h.htm": 1798219850.5009315,
 "https://www.haksozhaber.net/ingiltere-de-kovid-19-vakalari-gecen-yilin-iki-katindan-fazla-1252584h.htm": 1798215054.0951893,
 "https://www.haksozhaber.net/insan-haklarinin-ici-bosaltilmasi-lana-nusseibeh-in-bm-genel-sekreterligi-adayligi-1252606h.htm": 1798281045.899267,
@@ -3595,6 +3576,7 @@
 "https://www.trthaber.com/haber/gundem/aymden-saglik-verisi-icin-emsal-karar-esi-de-olsa-ucuncu-kisi-sayilir-968284.html": 1798542636.2320108,
 "https://www.trthaber.com/haber/gundem/bahceli-2027-baris-yili-olsun-ilk-adima-talibiz-968012.html": 1798351253.269459,
 "https://www.trthaber.com/haber/gundem/bahceli-uluslararasi-sistem-orgorulemez-bir-evreye-girdi-968227.html": 1798530034.8873608,
+"https://www.trthaber.com/haber/gundem/bakan-bolat-abnin-made-in-eu-politikasi-icin-is-dunyasiyla-bir-araya-geldi-968313.html": 1798554034.597328,
 "https://www.trthaber.com/haber/gundem/bakan-ciftciden-gecerlilik-suresi-dolacak-kimlik-kartlari-icin-uyari-968179.html": 1798494638.4414115,
 "https://www.trthaber.com/haber/gundem/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-968171.html": 1798485639.131736,
 "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-gercek-dunyada-korudugumuz-gibi-dijital-dunyada-da-korumaliyiz-968054.html": 1798392647.1631722,

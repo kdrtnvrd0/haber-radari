@@ -2,32 +2,6 @@
 "basliklar": [
 [
 [
-"edild",
-"fon",
-"gelis",
-"isim",
-"sicak",
-"sorus",
-"tahli"
-],
-1798437655.4274547
-],
-[
-[
-"asker",
-"degis",
-"gucun",
-"israi",
-"koklu",
-"nin",
-"rahat",
-"turki",
-"ustun"
-],
-1798437655.4274547
-],
-[
-[
 "buyuk",
 "depre",
 "van"
@@ -1498,6 +1472,7 @@
 "https://dogruhaber.com.tr/40-duzensiz-gocmen-yakalandi-1": 1798229441.8192835,
 "https://dogruhaber.com.tr/5-milyon-kisinin-tapu-engeli-kalkti": 1798361435.258694,
 "https://dogruhaber.com.tr/66-ilac-daha-geri-odeme-listesine-ekledi": 1798185035.1195219,
+"https://dogruhaber.com.tr/9-kurum-441-kadro-icin-ilana-cikti": 1798524059.5973763,
 "https://dogruhaber.com.tr/abd-cip-tasarisi-krizi-trumpin-imzalamama-gerekceleri-neler": 1798467632.7759755,
 "https://dogruhaber.com.tr/abd-kubadaki-askeri-tesisleri-vurdu-iste-dakika-dakika-yasananlar": 1798469437.987033,
 "https://dogruhaber.com.tr/abd-kubaya-saldirdi-brezilya-devlet-baskani-lula-da-silva-bmgkyi-acil-toplantiya-cagirdi": 1798517441.1520467,
@@ -1785,6 +1760,7 @@
 "https://dogruhaber.com.tr/nahhaleden-ebu-isa-icin-taziye-lubnan-ve-filistin-direnisi-ayni-cephede": 1798398961.350167,
 "https://dogruhaber.com.tr/nijeryada-kan-dokuluyor-gida-urunlerini-de-gasbettiler": 1798519836.0853603,
 "https://dogruhaber.com.tr/nijeryada-kolera-salgininda-7-kisi-hayatini-kaybetti": 1798485639.131736,
+"https://dogruhaber.com.tr/nijeryada-ucak-dustu-oluler-var": 1798524059.5973763,
 "https://dogruhaber.com.tr/nusaybin-cizre-yolunda-zincirleme-kaza": 1798228235.307311,
 "https://dogruhaber.com.tr/onlarca-ilac-daha-sgk-kapsamina-alindi": 1798211434.2981207,
 "https://dogruhaber.com.tr/otomobil-tira-carpti-baba-ile-oglu-yasamini-yitirdi": 1798351253.269459,
@@ -2404,6 +2380,7 @@
 "https://www.aa.com.tr/tr/gundem/istanbul-tuzladaki-aslan-parkta-bulunan-hayvanlarin-uygun-tesislere-nakledilmesine-karar-verildi/4172669": 1798396267.3576925,
 "https://www.aa.com.tr/tr/gundem/istanbulda-bu-yil-253-bin-500-fidan-toprakla-bulusturuldu/4173010": 1798447240.1269686,
 "https://www.aa.com.tr/tr/gundem/istanbulda-donusumu-tamamlanan-bagimsiz-bolum-sayisi-1-milyonu-asti/4173024": 1798447240.1269686,
+"https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-tedbirleri-kapsaminda-52-bin-239-kolluk-kuvveti-gorev-yapacak/4174133": 1798524059.5973763,
 "https://www.aa.com.tr/tr/gundem/istanbulun-barajlarina-dusen-yagis-son-10-yilin-en-yuksek-seviyesinde/4173155": 1798449634.3786368,
 "https://www.aa.com.tr/tr/gundem/jak-timinden-2-bin-rakimda-sifirin-altinda-10-derecede-egitim/4173163": 1798452648.3702831,
 "https://www.aa.com.tr/tr/gundem/kahramanmarasta-7-bin-655-konutun-hak-sahipleri-belirlendi/4173706": 1798470634.1891978,
@@ -2616,7 +2593,6 @@
 "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country": 1798182052.300416,
 "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza": 1798192856.6677048,
 "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn": 1798185657.8380466,
-"https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war": 1798177847.4253113,
 "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue": 1798182634.2917857,
 "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing": 1798210875.5614877,
 "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government": 1798243456.7231286,
@@ -2909,7 +2885,6 @@
 "https://www.haksozhaber.net/boko-haram-dan-cad-ordusuna-saldiri-56-olu-145-yarali-1252631h.htm": 1798358464.833046,
 "https://www.haksozhaber.net/burkina-faso-da-rusya-destekli-despotizmin-teror-bahanesi-1252570h.htm": 1798190435.9724176,
 "https://www.haksozhaber.net/cad-da-egitim-krizi-bir-ogretmen-alti-sinifa-yetmeye-calisiyor-1252623h.htm": 1798309846.9663115,
-"https://www.haksozhaber.net/cihadini-sehadetle-taclandiran-komutan-zahran-allus-1252560h.htm": 1798177847.4253113,
 "https://www.haksozhaber.net/danisikli-tek-tip-fiyat-uygulamasi-yapan-27-zincir-markasina-sorusturma-1252607h.htm": 1798287634.4467592,
 "https://www.haksozhaber.net/devrik-despot-seyh-hasina-nin-sinirdaki-sovu-uzun-surmedi-1252693g.htm": 1798487438.125436,
 "https://www.haksozhaber.net/di-az-canel-abd-saldirganligina-boyun-egmeyecegiz-1252640h.htm": 1798374033.0429518,
@@ -3004,6 +2979,7 @@
 "https://www.haksozhaber.net/yemen-husilerin-taiz-kusatmasinin-kaldirilmasi-icin-acil-uluslararasi-adim-atilmasini-istedi-1252602h.htm": 1798278635.4423897,
 "https://www.haksozhaber.net/yemen-ordusu-husilerin-taiz-de-sivillerin-sigindigi-okula-saldirisinda-7-kisi-hayatini-kaybetti-1252618h.htm": 1798304455.3953068,
 "https://www.haksozhaber.net/yoksa-peygamberlerini-tanimadilar-da-onun-icin-mi-onu-inkar-ediyorlar-1252628h.htm": 1798355434.3286288,
+"https://www.haksozhaber.net/yoksa-sen-onlardan-bir-ucret-mi-istiyorsun-1252703h.htm": 1798524059.5973763,
 "https://www.haksozhaber.net/yunan-dijital-bankasina-siber-saldirida-20-binden-fazla-musterinin-verileri-sizdirilmis-olabilir-1252616h.htm": 1798304455.3953068,
 "https://www.haksozhaber.net/yunanistan-da-grip-vakalarindaki-artis-hastanelerde-yogunluga-neden-oldu-1252647h.htm": 1798395035.1401975,
 "https://www.haksozhaber.net/yunanistan-da-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi-1252700h.htm": 1798494638.4414115,

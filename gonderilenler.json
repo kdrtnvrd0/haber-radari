@@ -1438,6 +1438,21 @@
 "yogun"
 ],
 1798562435.984017
+],
+[
+[
+"1237",
+"863",
+"etkis",
+"getir",
+"hale",
+"husil",
+"opera",
+"ordus",
+"yemen",
+"yonel"
+],
+1798563654.21692
 ]
 ],
 "gorulen": {
@@ -2150,6 +2165,7 @@
 "https://www.aa.com.tr/tr/dunya/vodafone-ingiltere-siber-saldirida-bazi-musteri-bilgilerine-erisildigini-acikladi/4172733": 1798402235.2291203,
 "https://www.aa.com.tr/tr/dunya/yemen-baskanlik-konseyi-husilerin-taiz-kusatmasini-kirma-operasyonunu-yoneten-komutanin-oldugunu-duyurdu/4173880": 1798476636.052584,
 "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizdeki-keskin-nisanci-ve-topcu-saldirilarinda-5-sivil-oldu/4172782": 1798407045.870627,
+"https://www.aa.com.tr/tr/dunya/yemen-ordusu-husilere-yonelik-1237-operasyonda-863-kisi-etkisiz-hale-getirildi/4174945": 1798563654.21692,
 "https://www.aa.com.tr/tr/dunya/yemen-ordusu-husilerin-taizde-yerinden-edilen-sivillerin-sigindigi-okula-saldirisinda-7-kisi-hayatini-kaybetti/4171845": 1798293657.1196673,
 "https://www.aa.com.tr/tr/dunya/yemende-agustos-ayindan-bu-yana-yasanan-catismalarda-2-bin-874-kisi-hayatini-kaybetti/4172570": 1798385445.354416,
 "https://www.aa.com.tr/tr/dunya/yemenin-kusatma-altindaki-taiz-kentinde-derinlesen-insani-kriz-icin-bmye-acil-mudahale-cagrisi-yapildi/4173529": 1798463436.671729,
@@ -2993,6 +3009,7 @@
 "https://www.haksozhaber.net/zindan-ve-surgunun-ardindan-hamas-komutani-el-uyeyvi-gazze-de-sehit-oldu-1252633h.htm": 1798360246.822453,
 "https://www.middleeasteye.net/discover/american-doctors-furies-seven-best-middle-eastern-films-2026": 1798545655.443258,
 "https://www.middleeasteye.net/live-blog/live-blog-update/about-48-percent-gaza-households-went-bed-hungry-once-october-wfp-says": 1798249088.3836074,
+"https://www.middleeasteye.net/live-blog/live-blog-update/after-gaza-exposes-manpower-limits-israel-plans-army-robots-replace": 1798563654.21692,
 "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-hit-yemeni-capital-sanaa": 1798283437.0345533,
 "https://www.middleeasteye.net/live-blog/live-blog-update/al-jazeera-condemns-pakistan-ban-serious-escalation": 1798249831.1785498,
 "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us": 1798267245.3738663,
@@ -3079,6 +3096,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says": 1798218054.2559009,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-describes-iran-shell-country": 1798473049.556411,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-liked-and-signed-killing-hezbollah-commander-report-says": 1798414835.423131,
+"https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-iran-desperate-war-end-blames-democrats-obstructing-deal": 1798563654.21692,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-we-are-not-fighting-now-iran": 1798473049.556411,
 "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report": 1798339835.962732,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-explode-near-oman-strait-hormuz-irgc": 1798462866.2932277,
@@ -3183,6 +3201,7 @@
 "https://www.milatgazetesi.com/brent-petrolun-varili-9089-dolar": 1798528235.1763136,
 "https://www.milatgazetesi.com/celal-sengore-ogrencilerden-tepki": 1798444806.3173325,
 "https://www.milatgazetesi.com/cemil-tugay-ozele-ates-puskurdu-gazi-babama-haci-anneme-hakaret-etti": 1798375238.5562184,
+"https://www.milatgazetesi.com/cinden-abdye-kuba-cagrisi": 1798563654.21692,
 "https://www.milatgazetesi.com/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti": 1798290636.4260578,
 "https://www.milatgazetesi.com/cumhurbaskani-erdogan-yarisi-bizden-kampanyamizi-izmirde-de-baslatiyoruz": 1798285233.9786766,
 "https://www.milatgazetesi.com/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak": 1798440634.1241813,
@@ -3809,10 +3828,11 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 120,
+"sayi": 123,
 "tarih": "2026-12-29"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

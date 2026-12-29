@@ -1467,6 +1467,45 @@
 "yonel"
 ],
 1798556454.5687916
+],
+[
+[
+"abd",
+"anlas",
+"baska",
+"iran",
+"muhta",
+"oldug",
+"savun",
+"trump"
+],
+1798557644.4249153
+],
+[
+[
+"735",
+"basin",
+"bin",
+"calis",
+"gocme",
+"hayat",
+"ispan",
+"kaybe",
+"ulasm",
+"yana",
+"yil"
+],
+1798557644.4249153
+],
+[
+[
+"asti",
+"bini",
+"gazze",
+"sayis",
+"sehit"
+],
+1798557644.4249153
 ]
 ],
 "gorulen": {
@@ -1635,6 +1674,7 @@
 "https://dogruhaber.com.tr/ganada-otobus-faciasi-10-kisi-oldu-onlarca-yarali-var": 1798218634.4303787,
 "https://dogruhaber.com.tr/garzan-cayindaki-petrol-sizintisina-iliskin-tpaodan-aciklama": 1798221035.6852314,
 "https://dogruhaber.com.tr/gazze-kan-agliyor-sehit-sayisi-75-bine-dayandi": 1798284049.587825,
+"https://dogruhaber.com.tr/gazzede-sehit-sayisi-75-bini-asti": 1798557644.4249153,
 "https://dogruhaber.com.tr/gazzede-son-24-saatte-agir-kayip": 1798369645.5974958,
 "https://dogruhaber.com.tr/gazzeye-ragmen-bu-kimin-bayrami-bu-neyin-hazirligi-1": 1798225253.9248927,
 "https://dogruhaber.com.tr/genc-haksiad-yeni-donem-hedeflerini-acikladi": 1798372853.0587819,
@@ -1973,7 +2013,9 @@
 "https://www.aa.com.tr/tr/dunya/2025-yili-filistinli-cocuklara-yonelik-soykirim-raporu-aciklandi/4172527": 1798380635.9121382,
 "https://www.aa.com.tr/tr/dunya/2026da-uluslararasi-iliskilerde-diplomatik-krizler-derinlesti/4174253": 1798531835.461387,
 "https://www.aa.com.tr/tr/dunya/2026ya-israilin-gazze-deki-soykirimi-abd-israil-iran-savasi-catismalar-ve-gerilimler-damgasini-vurdu/4173013": 1798448456.472518,
+"https://www.aa.com.tr/tr/dunya/5-bin-735-gocmen-yil-basindan-bu-yana-ispanyaya-ulasmaya-calisirken-hayatini-kaybetti/4174845": 1798557644.4249153,
 "https://www.aa.com.tr/tr/dunya/5-bin-735-gocmen-yil-basindan-bu-yana-ispanyaya-ulasmaya-calisirken-oldu/4174845": 1798555834.4341145,
+"https://www.aa.com.tr/tr/dunya/abd-baskani-trump-iranin-anlasmaya-muhtac-oldugunu-savundu/4174874": 1798557644.4249153,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kuba-ya-karsi-askeri-saldiri-baslattiklarini-duyurdu/4172917": 1798442446.7524097,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-daha-fazla-saldiri-duzenleyebileceklerini-bildirdi/4173786": 1798471847.7282774,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-saldiri-duzenlediklerini-duyurdu/4172917": 1798444234.3359578,
@@ -2201,7 +2243,6 @@
 "https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-is-sagligi-ve-guvenliginin-bir-yukumlulukten-ote-bir-yasam-kulturu-haline-gelmesini-istiyoruz/4173579": 1798463436.671729,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661": 1798467034.7959578,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kurumdan-gaziantep-kuzeysehirdeki-afet-konutlarina-iliskin-paylasim/4171219": 1798215632.6325586,
-"https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177": 1798211971.0907402,
 "https://www.aa.com.tr/tr/ekonomi/bitcoin-yeniden-50-bin-dolarin-uzerine-cikti/4172761": 1798404032.5175314,
 "https://www.aa.com.tr/tr/ekonomi/bitkisel-uretim-rekorunda-yuzde-100un-uzerinde-artis-yasanan-meyveler-one-cikti/4171566": 1798275671.5605097,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4172908": 1798441833.3710732,
@@ -3074,7 +3115,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-young-girl-central-gaza": 1798384837.7870014,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shell-and-open-fire-two-southern-lebanese-towns": 1798551625.2574162,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shoot-dead-10-year-old-palestinian-girl-northern-gaza": 1798543845.4295354,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-wound-five-year-old-palestinian-child-during-raid-near": 1798211971.0907402,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-genocide-devastates-healthcare-gaza-records-more-6500": 1798389637.7448397,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-claims-militant-killed-strike-southern-syria": 1798340457.089772,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-senior-hezbollah-member": 1798314634.2937677,
@@ -3169,6 +3209,7 @@
 "https://www.milatgazetesi.com/abddeki-yapay-zeka-talebi-veri-merkezlerinin-su-ve-enerji-ihtiyacini-artiriyor": 1798273238.0927556,
 "https://www.milatgazetesi.com/abdnin-kuba-planinda-dikkat-ceken-turkiyeye-surgun-iddiasi": 1798461048.3227167,
 "https://www.milatgazetesi.com/abdnin-kuba-saldirisinin-hasari-uydudan-goruntulendi": 1798528235.1763136,
+"https://www.milatgazetesi.com/abdnin-kubaya-yonelik-saldirisina-tepkiler-buyuyor": 1798557644.4249153,
 "https://www.milatgazetesi.com/acil-saglik-filosuna-600-yeni-arac-takviyesi": 1798387265.9963243,
 "https://www.milatgazetesi.com/afyonkarahisarda-iki-kamyon-carpisti-1-olu": 1798304455.3953068,
 "https://www.milatgazetesi.com/akaryakitta-otv-zammi-yapilmayacak": 1798539633.4140217,
@@ -3245,7 +3286,6 @@
 "https://www.milatgazetesi.com/eyyup-azlaldan-yeni-deneme-kitabi-hur-fikrin-kalesinde": 1798322457.7202978,
 "https://www.milatgazetesi.com/fatih-sultan-mehmedin-defterindeki-yunanistanda-turk-koyu": 1798390234.7854567,
 "https://www.milatgazetesi.com/fatihte-klima-unitesi-patladi": 1798398052.955196,
-"https://www.milatgazetesi.com/finlandiya-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi": 1798211971.0907402,
 "https://www.milatgazetesi.com/foto-galeri/efes-2026-tatbikatindan-nefes-kesen-goruntuler": 1798542053.737633,
 "https://www.milatgazetesi.com/foto-galeri/gazzede-ramazan-enkazda-kuran": 1798542053.737633,
 "https://www.milatgazetesi.com/foto-galeri/gazzede-ramazan-sevinci": 1798542053.737633,
@@ -3752,7 +3792,6 @@
 "https://www.trthaber.com/haber/savunma/tayfun-blok-3-tsk-envanterine-alindi-968120.html": 1798449634.3786368,
 "https://www.trthaber.com/haber/savunma/tayfunun-yeni-kabiliyetleri-turkiyenin-caydiricilik-gucunu-artiriyor-968153.html": 1798465418.5023377,
 "https://www.trthaber.com/haber/spor/turkiye-kupasinda-son-16-turu-heyecani-12-ocakta-baslayacak-968154.html": 1798466472.6368518,
-"https://www.trthaber.com/haber/turk-dunyasi/kursad-zorlu-kaan-turk-milletinin-aklinin-gok-kubbedeki-zaferi-olmustur-967904.html": 1798211971.0907402,
 "https://www.trthaber.com/haber/turkiye/10-milyondan-fazla-vatandas-toki-ile-guvenli-yuvalarina-kavustu-968044.html": 1798380051.3332615,
 "https://www.trthaber.com/haber/turkiye/11-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-supheli-tutuklandi-967931.html": 1798235442.5042772,
 "https://www.trthaber.com/haber/turkiye/11-ilde-yeni-nesil-suc-orgutlerine-operasyon-32-supheli-gozaltina-alindi-967931.html": 1798233034.0941808,
@@ -3836,7 +3875,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 108,
+"sayi": 111,
 "tarih": "2026-12-29"
 },
 "hatalar": {

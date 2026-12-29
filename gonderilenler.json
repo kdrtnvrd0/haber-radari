@@ -2,51 +2,6 @@
 "basliklar": [
 [
 [
-"ailel",
-"cadir",
-"deste",
-"gazze",
-"kizil",
-"turk"
-],
-1798456236.3760753
-],
-[
-[
-"bina",
-"catla",
-"deniz",
-"edild",
-"olusa",
-"tahli"
-],
-1798456236.3760753
-],
-[
-[
-"dunya",
-"erdog",
-"fersa",
-"ileri",
-"sagli"
-],
-1798456236.3760753
-],
-[
-[
-"basar",
-"cifte",
-"hatip",
-"imam",
-"kiz",
-"ogren",
-"robot",
-"turnu"
-],
-1798456833.791377
-],
-[
-[
 "cumhu",
 "daval",
 "gecik",
@@ -1401,6 +1356,19 @@
 "yikti"
 ],
 1798542053.737633
+],
+[
+[
+"afgan",
+"anket",
+"bagim",
+"basla",
+"birey",
+"edile",
+"tespi",
+"uyust"
+],
+1798543236.7439222
 ]
 ],
 "gorulen": {
@@ -1437,6 +1405,7 @@
 "https://dogruhaber.com.tr/abdnin-kubaya-saldirisinin-ardindan-gozler-guantanamoya-cevrildi": 1798481437.1141257,
 "https://dogruhaber.com.tr/afganistan-imparatorluklar-mezarliginin-180-yillik-kronolojisi": 1798464036.2465537,
 "https://dogruhaber.com.tr/afganistan-irana-kursun-ve-cinko-cevheri-sevkiyati-yapti": 1798371050.6322486,
+"https://dogruhaber.com.tr/afganistan-uyusturucu-bagimlisi-bireyleri-tespit-etmek-icin-ulke-capinda-bir-anket-baslatacak": 1798543236.7439222,
 "https://dogruhaber.com.tr/aidatta-2026-hesabi-masada-fazla-odenen-tutarlar-icin-cagri": 1798383674.7211194,
 "https://dogruhaber.com.tr/ak-partiden-abdnin-kubaya-saldirisina-dair-aciklama-kabul-edilemez": 1798467034.7959578,
 "https://dogruhaber.com.tr/akademi-dunyasinda-yapay-zeka-skandali-sahte-veriler-supheli-makaleler-ve-harvardin-kapali-arsivi": 1798487438.125436,
@@ -1487,6 +1456,7 @@
 "https://dogruhaber.com.tr/bazi-kuba-ucuslari-askiya-aldi": 1798518036.1158051,
 "https://dogruhaber.com.tr/belcikadan-kieve-10-f-16-imzasi": 1798217431.1027467,
 "https://dogruhaber.com.tr/benzine-ve-motorine-zam-var-mi-akaryakit-fiyatlarinda-son-durum": 1798265436.8839056,
+"https://dogruhaber.com.tr/beynindeki-tumorden-kurtuldu-sag-gozu-yeniden-gordu": 1798543236.7439222,
 "https://dogruhaber.com.tr/bilirkisilik-ucretleri-belli-oldu": 1798267245.3738663,
 "https://dogruhaber.com.tr/bir-binanin-d-100-kara-yoluna-dogru-yikilmasina-sorusturma": 1798473049.556411,
 "https://dogruhaber.com.tr/bir-sobadan-zehirlenme-vakasi-daha-evli-ciften-biri-hayatini-kaybetti": 1798401034.2059848,
@@ -1608,7 +1578,6 @@
 "https://dogruhaber.com.tr/iceceklere-cay-kahve-ve-limonata-yeni-standartlar-geliyor-etiketlere-ve-icerige-gelen-yeni-kurallar-neler": 1798279798.2631605,
 "https://dogruhaber.com.tr/icisleri-ve-turizm-bakanlari-vize-uygulamalarini-gorustu": 1798482647.2039118,
 "https://dogruhaber.com.tr/icme-suyu-aritma-personeli-icin-sertifika-donemi": 1798265581.049389,
-"https://dogruhaber.com.tr/icra-sinavi-sonuclari-aciklandi": 1798197398.7492387,
 "https://dogruhaber.com.tr/ideal-egitim-vakfindan-gazze-icin-anlamli-farkindalik-calismasi": 1798378836.606258,
 "https://dogruhaber.com.tr/iha-ve-bombardimanlarda-4-kisi-katledildi": 1798381253.441501,
 "https://dogruhaber.com.tr/ikinci-el-arac-satisinda-gelisme": 1798213233.1173034,
@@ -1667,7 +1636,6 @@
 "https://dogruhaber.com.tr/kolombiya-cumhurbaskani-acikladi-trump-ile-harika-bir-gorusme-yapildi": 1798350631.1291869,
 "https://dogruhaber.com.tr/kolombiyanin-yeni-lideri-ile-eski-lideri-abdnin-kuba-saldirisi-nedeniyle-tartisti": 1798518646.2593248,
 "https://dogruhaber.com.tr/kombiyi-sonuna-kadar-acsaniz-da-eviniz-isinmiyorsa-sebebi-bu-olabilir": 1798458048.4153106,
-"https://dogruhaber.com.tr/komsu-alarma-gecti-grip-ve-kovid-19-icin-hastaneler-alarma-gecti": 1798197398.7492387,
 "https://dogruhaber.com.tr/komsu-ulkede-durum-daha-da-ciddilesiyor-maske-zorunlulugu-basladi": 1798495255.440675,
 "https://dogruhaber.com.tr/komsu-ulkede-grip-vakalari-artti-hastanelerde-yogunluk": 1798391321.972085,
 "https://dogruhaber.com.tr/komsu-ulkede-grip-ve-kovid-19-alarmi": 1798260634.5084722,
@@ -2351,7 +2319,6 @@
 "https://www.aa.com.tr/tr/gundem/mevsimsel-gribe-karsi-hijyen-ve-asi-cagrisi/4171546": 1798274434.722346,
 "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-dunyaya-evrensel-baris-cagrisi/4172271": 1798360246.822453,
 "https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-ara-tatilleri-kaldirmak-gundemimizde-yok-/4172747": 1798403447.371889,
-"https://www.aa.com.tr/tr/gundem/milli-istihbarat-akademisi-ilk-mezunlarini-verdi/4170910": 1798197632.3584683,
 "https://www.aa.com.tr/tr/gundem/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-birakti/4171875": 1798295448.61783,
 "https://www.aa.com.tr/tr/gundem/muglada-saganak-ve-kar-etkili-oldu/4172479": 1798384236.8608034,
 "https://www.aa.com.tr/tr/gundem/muglanin-seydikemer-ilcesinin-yuksek-kesimlerinde-kar-yagisi-etkili-oldu/4172479": 1798376452.7716928,
@@ -2543,7 +2510,6 @@
 "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing": 1798210875.5614877,
 "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government": 1798243456.7231286,
 "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations": 1798206032.9862313,
-"https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return": 1798197398.7492387,
 "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19": 1798222238.7898698,
 "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea": 1798216246.1170893,
 "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty": 1798199435.171993,
@@ -3058,7 +3024,6 @@
 "https://www.middleeasteye.net/news/israel-kills-hezbollah-chief-staff-bilal-abu-issa-airstrike-near-beirut": 1798368633.611686,
 "https://www.middleeasteye.net/news/israel-names-daniel-hagari-armys-voice-during-gaza-genocide-national-spokesperson": 1798464036.2465537,
 "https://www.middleeasteye.net/news/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000-children-gaza": 1798474233.785329,
-"https://www.middleeasteye.net/news/israel-restricted-gaza-aid-months-breach-trump-ceasefire-deal-military-data-shows": 1798197398.7492387,
 "https://www.middleeasteye.net/news/israel-strikes-hit-gaza-near-church-christians-mark-christmas-eve": 1798200058.436809,
 "https://www.middleeasteye.net/news/israeli-protesters-wave-flag-glorifying-jewish-settler-massacred-29-palestinians": 1798200058.436809,
 "https://www.middleeasteye.net/news/israeli-settler-violence-2026-reach-record-highs": 1798448456.472518,
@@ -3715,7 +3680,6 @@
 "https://www.trthaber.com/haber/turkiye/istanbulda-binadaki-patlamaya-iliskin-sorusturma-baslatildi-968020.html": 1798359035.3225806,
 "https://www.trthaber.com/haber/turkiye/istanbulda-bir-binada-patlama-968003.html": 1798323037.7653282,
 "https://www.trthaber.com/haber/turkiye/istanbulda-denize-dusen-bebegi-suya-atlayan-genc-kurtardi-967999.html": 1798316433.052118,
-"https://www.trthaber.com/haber/turkiye/istanbulda-fahis-fiyat-denetimleri-devam-ediyor-967877.html": 1798197398.7492387,
 "https://www.trthaber.com/haber/turkiye/istanbulda-is-haninin-cati-katinda-yangin-967943.html": 1798258832.1132474,
 "https://www.trthaber.com/haber/turkiye/istanbulda-uc-otomobilin-karistigi-kazada-9-kisi-yaralandi-968006.html": 1798341035.1381977,
 "https://www.trthaber.com/haber/turkiye/istanbulun-2026-afet-karnesi-her-3-ihbardan-2si-su-baskini-968248.html": 1798534249.1562524,
@@ -3757,7 +3721,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 68,
+"sayi": 69,
 "tarih": "2026-12-29"
 },
 "hatalar": {

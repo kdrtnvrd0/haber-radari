@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"2027",
-"2031",
-"donem",
-"gazet",
-"genel",
-"resmi",
-"tum",
-"yerle"
-],
-1798437033.1684775
-],
-[
-[
 "edild",
 "fon",
 "gelis",
@@ -1499,6 +1486,7 @@
 "https://dogruhaber.com.tr/11-daireye-gelen-60-bin-liralik-su-faturasi-soke-etti-iskiden-odemek-zorundasin-yaniti": 1798349461.8324952,
 "https://dogruhaber.com.tr/11-ilde-10-milyar-tllik-dolandiricilik-operasyonu": 1798281652.7186086,
 "https://dogruhaber.com.tr/11-kurulus-ve-9-kisinin-mal-varliklari-donduruldu": 1798234248.5215697,
+"https://dogruhaber.com.tr/19-kisiyi-olduren-saldirgan-idam-edildi": 1798523434.055372,
 "https://dogruhaber.com.tr/2-petrol-tankeri-daha-alev-aldi": 1798231235.2032785,
 "https://dogruhaber.com.tr/2026-kudus-bati-seria-ve-gazze-raporunda-on-binlerce-ihlal-baskin-ve-katliam-belgelendi": 1798478434.7680037,
 "https://dogruhaber.com.tr/2027-asgari-ucretiyle-telefon-araba-ve-ev-almak-kac-seneyi-buluyor-iste-dikkat-cekici-hesaplama": 1798372853.0587819,
@@ -1720,6 +1708,7 @@
 "https://dogruhaber.com.tr/istanbul-bogazinda-gemi-trafigi-acildi": 1798221653.6280138,
 "https://dogruhaber.com.tr/istanbul-bogazinda-gemi-trafigi-cift-yonlu-askiya-alindi-2": 1798204835.4391594,
 "https://dogruhaber.com.tr/istanbulda-trafik-yogunlugu-yuzde-76ya-cikti-2": 1798440634.1241813,
+"https://dogruhaber.com.tr/istanbulda-yilbasi-tedbirleri-kapsaminda-52-bin-personel-gorev-yapacak": 1798523434.055372,
 "https://dogruhaber.com.tr/izmire-ozel-kentsel-donusum-destegi": 1798264852.9142814,
 "https://dogruhaber.com.tr/japonya-ucuslari-askiya-alindi": 1798386053.6118004,
 "https://dogruhaber.com.tr/japonya-yaklasik-83-milyar-dolarlik-savunma-butcesini-onayladi": 1798272053.429043,
@@ -3521,9 +3510,11 @@
 "https://www.trthaber.com/haber/dunya/lubnanin-baskenti-beyrutta-patlama-sesleri-968067.html": 1798420833.6047525,
 "https://www.trthaber.com/haber/dunya/meksika-abdnin-kubaya-saldirisinin-ardindan-askeri-faaliyetlerin-derhal-durdurulmasini-istedi-968145.html": 1798460436.740059,
 "https://www.trthaber.com/haber/dunya/nijeryada-difteri-nedeniyle-118-kisi-hayatini-kaybetti-967938.html": 1798239032.5827694,
+"https://www.trthaber.com/haber/dunya/nijeryada-ucak-dustu-4-kisi-hayatini-kaybetti-968203.html": 1798523434.055372,
 "https://www.trthaber.com/haber/dunya/otegezegenden-ilk-kez-dogrudan-radyo-sinyali-saptandi-967954.html": 1798267844.2750013,
 "https://www.trthaber.com/haber/dunya/pentagon-gocmenlere-yonelik-sinir-disi-ucuslara-destek-verecegi-iddia-edildi-967897.html": 1798206032.9862313,
 "https://www.trthaber.com/haber/dunya/peruda-toprak-kaymasi-sonucu-can-kaybi-73e-yukseldi-967945.html": 1798260634.5084722,
+"https://www.trthaber.com/haber/dunya/putin-rus-fuzesinin-finlandiyaya-teknik-arizayla-dustugunu-acikladi-968202.html": 1798523434.055372,
 "https://www.trthaber.com/haber/dunya/rapor-abdnin-silah-stoklarini-cinle-olasi-savasa-yetecek-seviyeye-cikarmasi-5-10-yili-bulabilir-968089.html": 1798441257.9217134,
 "https://www.trthaber.com/haber/dunya/rusya-abdnin-kubaya-yonelik-saldirisini-kinadi-968130.html": 1798452067.3297882,
 "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-967936.html": 1798236054.3522887,

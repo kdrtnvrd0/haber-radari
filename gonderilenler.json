@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"afetl",
-"bati",
-"gunde",
-"hayat",
-"himal",
-"iki",
-"kaybe",
-"kayna",
-"yagis"
-],
-1798461633.3378017
-],
-[
-[
 "acil",
 "altin",
 "cagri",
@@ -1938,6 +1924,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/tayfun-yeni-yetenekleriyle-sahadaki-ve-masadaki-gucu-katlayacak/4173411": 1798457042.4357505,
 "https://www.aa.com.tr/tr/bilim-teknoloji/taykonot-cu-yangcu-cinin-uzayda-en-uzun-sure-kalma-rekorunu-kirdi/4172222": 1798357839.219722,
 "https://www.aa.com.tr/tr/bilim-teknoloji/trumpin-cip-ihracatina-dair-tasarinin-ucuncu-dunya-savasini-tetiklemesinden-endiselendigi-iddiasi/4172940": 1798444806.3173325,
+"https://www.aa.com.tr/tr/bilim-teknoloji/tuba-ve-tubitak-bilim-odulleri-toreni-yapildi/4174667": 1798548050.191474,
 "https://www.aa.com.tr/tr/bilim-teknoloji/turk-telekom-yeni-nesil-teknolojilerde-milli-cozumlere-odaklaniyor/4173283": 1798453850.1692302,
 "https://www.aa.com.tr/tr/bilim-teknoloji/turkiye-nin-genc-teknoloji-gelistiricileri-projelerini-81-ilde-sergiledi/4174083": 1798502460.6490805,
 "https://www.aa.com.tr/tr/bilim-teknoloji/turksat-6a-iki-yilda-dunyanin-cevresinde-732-tur-atti/4173089": 1798447240.1269686,
@@ -2033,7 +2020,6 @@
 "https://www.aa.com.tr/tr/dunya/idama-mahkum-edilen-eski-banglades-basbakani-hasinadan-ulkesine-donme-karari/4173028": 1798447833.390986,
 "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticaret-operasyonlari-umman-aciklarinda-bir-tanker-vuruldu/4173930": 1798480245.3472383,
 "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticareti-operasyonlari-hurmuz-bogazinda-bir-tanker-belirsiz-muhimmatla-vuruldu/4172750": 1798408248.1649804,
-"https://www.aa.com.tr/tr/dunya/ingilterede-kovid-19-vakalari-gecen-yilin-iki-katindan-fazla/4170942": 1798202436.647138,
 "https://www.aa.com.tr/tr/dunya/irak-taki-iran-destekli-ketaib-hizbullah-tan-kuveyt-teki-abd-ussune-saldiri/4171382": 1798230644.4156096,
 "https://www.aa.com.tr/tr/dunya/irak-taki-iran-destekli-sii-milis-gucu-hizbullah-kuveyt-teki-amerikan-askeri-ussune-saldiri-duzenlediklerini-acikladi/4171382": 1798230032.4248745,
 "https://www.aa.com.tr/tr/dunya/irakli-analistlere-gore-irak-turkiye-anlasmalari-kalkinma-yolu-projesini-ekonomik-ortakligin-merkezine-tasiyor/4173036": 1798447833.390986,
@@ -2210,7 +2196,6 @@
 "https://www.aa.com.tr/tr/ekonomi/hak-kararlariyla-3-bine-yakin-uretim-tesisinin-helal-belgesi-guvence-altina-alindi/4174272": 1798531835.461387,
 "https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakanligina-74-uzman-yardimcisi-alinacak/4174172": 1798527232.6552618,
 "https://www.aa.com.tr/tr/ekonomi/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek/4171470": 1798264852.9142814,
-"https://www.aa.com.tr/tr/ekonomi/ikinci-el-otomobil-satislarinda-yeni-duzenlemeyle-piyasada-hareketliligin-artmasi-bekleniyor/4170974": 1798202436.647138,
 "https://www.aa.com.tr/tr/ekonomi/ipard-projelerinde-ortopedik-engelli-yatirimcilara-pozitif-ayrimcilik-donemi/4172295": 1798366233.874984,
 "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-2026-yilini-86-milyon-yolcuyla-kapatacak/4174305": 1798533637.3342574,
 "https://www.aa.com.tr/tr/ekonomi/izmir-is-dunyasi-toplantisi-yapildi/4171977": 1798302646.0253758,
@@ -2930,6 +2915,7 @@
 "https://www.haksozhaber.net/japonya-da-640-milyona-yakin-kisisel-veri-kaydinin-sizdirilmis-olabilecegi-belirtildi-1252686h.htm": 1798464036.2465537,
 "https://www.haksozhaber.net/kadin-istihdami-ile-aile-politikalari-arasindaki-celiski-1252641h.htm": 1798374033.0429518,
 "https://www.haksozhaber.net/kendilerini-entellektuel-tanitanlarin-dunyasindan-ilginc-bir-yansima-1252668yy.htm": 1798440634.1241813,
+"https://www.haksozhaber.net/kuba-tehdidi-soyleminin-ardindaki-amerikan-zorbaligi-1252731h.htm": 1798548050.191474,
 "https://www.haksozhaber.net/kvkk-ya-yapilan-basvurularin-yuzde-95-i-sonuclandirildi-1252600h.htm": 1798278032.608942,
 "https://www.haksozhaber.net/latin-amerika-nin-bazi-ulkelerinde-abd-nin-kuba-ya-saldirisi-protesto-edildi-1252711h.htm": 1798533046.020896,
 "https://www.haksozhaber.net/lubnan-da-hizbullah-destekcileri-beyrut-ta-havalimanina-cikan-tum-yollari-trafige-kapatti-1252622h.htm": 1798309846.9663115,
@@ -3066,7 +3052,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-shocked-photo-israeli-officers-smiling-beside-her": 1798223445.8605154,
 "https://www.middleeasteye.net/live-blog/live-blog-update/pope-calls-end-darkness-humanity-prays-gaza-sudan-ukraine": 1798257654.589917,
 "https://www.middleeasteye.net/live-blog/live-blog-update/pro-netanyahu-protesters-clash-israeli-police-set-fire": 1798327231.2886453,
-"https://www.middleeasteye.net/live-blog/live-blog-update/recap-iran-steps-diplomatic-and-military-messaging-over-hormuz": 1798202436.647138,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait": 1798241446.0855827,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-attacks-targeted-civilians-killed-children-yemen-houthis-say": 1798479636.7301526,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-foreign-minster-discusses-regional-developments-syrian-turkish": 1798491055.1014762,
@@ -3215,7 +3200,6 @@
 "https://www.milatgazetesi.com/eyyup-azlaldan-yeni-deneme-kitabi-hur-fikrin-kalesinde": 1798322457.7202978,
 "https://www.milatgazetesi.com/fatih-sultan-mehmedin-defterindeki-yunanistanda-turk-koyu": 1798390234.7854567,
 "https://www.milatgazetesi.com/fatihte-klima-unitesi-patladi": 1798398052.955196,
-"https://www.milatgazetesi.com/feto-elebasinin-yegeninden-kan-donduran-itiraflar-cocuklari-zincirleyip-kirbaclardi": 1798202436.647138,
 "https://www.milatgazetesi.com/finlandiya-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi": 1798211971.0907402,
 "https://www.milatgazetesi.com/foto-galeri/efes-2026-tatbikatindan-nefes-kesen-goruntuler": 1798542053.737633,
 "https://www.milatgazetesi.com/foto-galeri/gazzede-ramazan-enkazda-kuran": 1798542053.737633,

@@ -1491,6 +1491,19 @@
 "sesi"
 ],
 1798517441.1520467
+],
+[
+[
+"berek",
+"degis",
+"ekmek",
+"fiyat",
+"tarla",
+"tezga",
+"yilda",
+"zam"
+],
+1798522245.8887506
 ]
 ],
 "gorulen": {
@@ -1614,6 +1627,7 @@
 "https://dogruhaber.com.tr/ege-denizinde-5-buyuklugunde-deprem-2": 1798431632.4843862,
 "https://dogruhaber.com.tr/eisenkot-trumpi-yalanladi-suriyenin-isgali-surecek-dedi": 1798310455.3359458,
 "https://dogruhaber.com.tr/eisenkottan-tartismali-atama-hastaneleri-hedef-gosteren-siyonist-sozcu-yapildi": 1798470062.489997,
+"https://dogruhaber.com.tr/ekmek-fiyatlarinda-zam-beklentisi": 1798522245.8887506,
 "https://dogruhaber.com.tr/ekrem-imamoglu-sorusturmasinda-bir-yeni-gelisme-daha": 1798222161.3004675,
 "https://dogruhaber.com.tr/endonezyada-55-buyuklugunde-deprem-1": 1798258245.054209,
 "https://dogruhaber.com.tr/epdk-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi": 1798182052.300416,
@@ -1765,6 +1779,7 @@
 "https://dogruhaber.com.tr/kubadan-abdye-mudahale-uyarisi-ne-teslimiyet-ne-de-surpriz-olacak": 1798348835.2864738,
 "https://dogruhaber.com.tr/kubadan-abdye-tepki-artik-diplomatik-iliski-yok": 1798471247.5829947,
 "https://dogruhaber.com.tr/kubadan-ilk-aciklama-ya-vatan-ya-olum-kazanacagiz": 1798452648.3702831,
+"https://dogruhaber.com.tr/kubadan-saldiri-hamlesi-gelecek-mi-kuba-lideri-diaz-canelden-aciklama": 1798522245.8887506,
 "https://dogruhaber.com.tr/kubanin-tahran-buyukelcisi-gerekirse-abdye-askeri-saldiri-duzenleyecegiz": 1798475449.4399667,
 "https://dogruhaber.com.tr/kumar-bagimliligi-intihara-surukluyor": 1798366233.874984,
 "https://dogruhaber.com.tr/kurt-analarinin-dinmeyen-gozyasi-roboski-katliami": 1798456833.791377,
@@ -1827,7 +1842,6 @@
 "https://dogruhaber.com.tr/saglik-bakanligi-genel-muduru-burstan-carpici-aciklama-ey-dunya": 1798495833.994365,
 "https://dogruhaber.com.tr/saglik-turizmi-yonetmeliginde-yeni-donem": 1798519836.0853603,
 "https://dogruhaber.com.tr/saraybosnada-restoran-yangini-3-kisi-hayatini-kaybetti": 1798212644.828395,
-"https://dogruhaber.com.tr/savasan-ulkelerdeki-fiyat-artisi-turkiyenin-gerisinde-kaldi-simsekten-enflasyon-savunmasi": 1798176587.280221,
 "https://dogruhaber.com.tr/seyh-hatip-yuksel-vefat-etti": 1798449034.4543874,
 "https://dogruhaber.com.tr/siber-suclara-yonelik-16-ilde-operasyon": 1798454439.4087834,
 "https://dogruhaber.com.tr/sirbistanda-cumhurbaskanligi-secimi": 1798358464.833046,
@@ -1882,7 +1896,6 @@
 "https://dogruhaber.com.tr/uludagda-telesiyej-arizasindan-mahsur-kalmistilar-sicak-gelisme": 1798291233.8669927,
 "https://dogruhaber.com.tr/uluslararasi-af-orgutunden-ebu-safiyye-cagrisi-derhal-kosulsuz-sekilde-serbest-birakin": 1798435846.344991,
 "https://dogruhaber.com.tr/uluslararasi-seviyede-aranan-sahis-antalyada-yakalandi": 1798273238.0927556,
-"https://dogruhaber.com.tr/uluslararasi-uzay-istasyonunda-kritik-ariza-astronotlar-saatlerce-uzayda-onarim-yapti": 1798176035.1318448,
 "https://dogruhaber.com.tr/umut-kervani-muradiyede-depremzedelerin-yaralarini-sariyor": 1798203034.763533,
 "https://dogruhaber.com.tr/umut-kervaninin-filistine-destegi-belgelendi": 1798200058.436809,
 "https://dogruhaber.com.tr/uzun-zaman-boyunca-oturmak-bacagimizin-neden-uyusmasina-yol-acar": 1798367448.8153243,
@@ -2906,7 +2919,6 @@
 "https://www.haksozhaber.net/asgari-ucret-tespit-komisyonu-karari-resmi-gazete-de-1252564h.htm": 1798182634.2917857,
 "https://www.haksozhaber.net/avm-lerde-ibadet-ambargosu-cuma-vakti-kapatmaya-ceza-kesiliyor-1252588h.htm": 1798218634.4303787,
 "https://www.haksozhaber.net/avrupa-ucuncu-dunya-savasi-nin-esiginde-mi-1252669h.htm": 1798442446.7524097,
-"https://www.haksozhaber.net/ayetlerim-size-okunuyordu-da-siz-topuklariniz-uzerinde-gerisin-geri-donuyordunuz-1252559h.htm": 1798176035.1318448,
 "https://www.haksozhaber.net/azerbaycanli-bahtiyar-iskandarov-serbest-birakildi-1252611h.htm": 1798295448.61783,
 "https://www.haksozhaber.net/banglades-bassavcisi-hasina-donerse-derhal-tutuklanacak-1252637h.htm": 1798366832.6881175,
 "https://www.haksozhaber.net/banglades-devrik-diktator-hasina-nin-ulkeye-ancak-iade-sureciyle-donebilecegini-hindistan-a-bildirdi-1252694h.htm": 1798488057.9229984,
@@ -3667,6 +3679,7 @@
 "https://www.trthaber.com/haber/gundem/imamoglunun-kisisel-verileri-hukuka-aykiri-olarak-yaymak-sucundan-yargilanmasina-baslandi-967880.html": 1798198835.6048002,
 "https://www.trthaber.com/haber/gundem/imamoglunun-sahte-diploma-iddiasiyla-yargilandigi-davada-dosya-mutalaa-icin-savciya-gonderildi-967874.html": 1798195236.602897,
 "https://www.trthaber.com/haber/gundem/istanbul-bir-kez-daha-gazzenin-sesi-olacak-968191.html": 1798517441.1520467,
+"https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html": 1798522245.8887506,
 "https://www.trthaber.com/haber/gundem/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-967984.html": 1798289434.4275215,
 "https://www.trthaber.com/haber/gundem/kaan-gokyuzunde-kazasiz-ilk-ucus-basarili-baslangic-968119.html": 1798458048.4153106,
 "https://www.trthaber.com/haber/gundem/kaanin-ucusu-gok-vatanda-bagimsizlik-bildirgesi-967894.html": 1798215054.0951893,
@@ -3679,6 +3692,7 @@
 "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html": 1798363844.3150773,
 "https://www.trthaber.com/haber/gundem/prof-dr-medaim-yanik-vefat-etti-968096.html": 1798444234.3359578,
 "https://www.trthaber.com/haber/gundem/saglik-filosuna-dev-takviye-600-ambulans-ve-umke-araci-968045.html": 1798381845.666657,
+"https://www.trthaber.com/haber/gundem/saglik-turizminde-yeni-donem-968200.html": 1798522245.8887506,
 "https://www.trthaber.com/haber/gundem/setanin-2026-turk-dis-politikasi-belgeseli-yayimlandi-968135.html": 1798455657.7123098,
 "https://www.trthaber.com/haber/gundem/seyh-hamdullahin-hattiyla-hazirlanan-eserin-tipkibasimi-erdogana-takdim-edildi-967865.html": 1798191043.9716797,
 "https://www.trthaber.com/haber/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-967937.html": 1798236054.3522887,
@@ -3778,6 +3792,7 @@
 "https://www.trthaber.com/haber/turkiye/kuzey-marmara-otoyolunda-ters-yonde-ilerleyen-surucunun-ehliyetine-el-konuldu-967994.html": 1798308637.3689826,
 "https://www.trthaber.com/haber/turkiye/muglada-kontrolden-cikan-otomobil-is-yerine-daldi-968008.html": 1798343436.731326,
 "https://www.trthaber.com/haber/turkiye/muglada-yaylada-mahsur-kalan-10-kisi-kurtarildi-968061.html": 1798424446.2706814,
+"https://www.trthaber.com/haber/turkiye/musta-ambulans-ucak-yenidogan-bebek-icin-havalandi-968199.html": 1798522245.8887506,
 "https://www.trthaber.com/haber/turkiye/navigasyona-uydular-camura-saplandilar-968155.html": 1798466472.6368518,
 "https://www.trthaber.com/haber/turkiye/ogrenemez-dediler-kuran-i-kerim-okuyarak-on-yargilari-yikti-968114.html": 1798448456.472518,
 "https://www.trthaber.com/haber/turkiye/putin-baskan-trumpa-guveniyorum-umarim-o-da-bana-guveniyordur-968071.html": 1798433437.2516258,
@@ -3797,7 +3812,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 17,
+"sayi": 18,
 "tarih": "2026-12-29"
 },
 "hatalar": {

@@ -2,33 +2,6 @@
 "basliklar": [
 [
 [
-"bakan",
-"bin",
-"burs",
-"dunya",
-"gazze",
-"genel",
-"mudur",
-"sagli",
-"sehid",
-"ulast"
-],
-1798494638.4414115
-],
-[
-[
-"aldi",
-"geri",
-"husil",
-"lahic",
-"teki",
-"tepel",
-"yemen"
-],
-1798494638.4414115
-],
-[
-[
 "alman",
 "bina",
 "calis",
@@ -2000,6 +1973,7 @@
 "https://www.aa.com.tr/tr/dunya/abdde-2026da-muslumanlar-dahil-bazi-gruplara-yonelik-nefret-suclari-en-yuksek-seviyeye-cikti/4174352": 1798534852.3663793,
 "https://www.aa.com.tr/tr/dunya/abdde-beyaz-sarayin-onunde-toplanan-kalabalik-kuba-saldirisini-protesto-etti/4174164": 1798549254.513261,
 "https://www.aa.com.tr/tr/dunya/abdde-demokratlardan-kubaya-saldirilari-hakli-cikaracak-yakin-bir-tehdit-bulunmuyor-aciklamasi/4174177": 1798527657.2269902,
+"https://www.aa.com.tr/tr/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-/4175132": 1798581651.2337549,
 "https://www.aa.com.tr/tr/dunya/abdde-sih-tapinaginda-duzenlenen-silahli-saldirida-6-kisi-yaralandi/4172873": 1798439337.234485,
 "https://www.aa.com.tr/tr/dunya/abdden-sudandaki-catismalarin-derhal-sona-erdirilmesi-cagrisi/4172173": 1798354232.9606993,
 "https://www.aa.com.tr/tr/dunya/abdli-demokrat-senator-rubioyu-kuba-ve-iran-konusunda-kongrede-ifade-vermeye-cagirdi/4174175": 1798527232.6552618,
@@ -2724,6 +2698,7 @@
 "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba": 1798567836.799054,
 "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties": 1798527033.325199,
 "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report": 1798526437.7262769,
+"https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine": 1798581651.2337549,
 "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack": 1798542636.2320108,
 "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile": 1798560637.984828,
 "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger": 1798542636.2320108,
@@ -2889,6 +2864,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath": 1798510836.0227005,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short": 1798560637.984828,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes": 1798576246.5303235,
+"https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group": 1798581651.2337549,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba": 1798558000.1179807,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people": 1798564236.5029979,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election": 1798536035.1252217,
@@ -3231,6 +3207,7 @@
 "https://www.milatgazetesi.com/bati-seria-ilhak-ediliyor": 1798321239.4534204,
 "https://www.milatgazetesi.com/bati-seriada-2-filistinli-yaralandi": 1798492241.2977855,
 "https://www.milatgazetesi.com/bati-seriada-79-donum-arazi-daha-calindi": 1798477263.727481,
+"https://www.milatgazetesi.com/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak": 1798581651.2337549,
 "https://www.milatgazetesi.com/belcikada-siber-saldiri-dalgasi-siyasete-sicradi": 1798286469.9273033,
 "https://www.milatgazetesi.com/bir-dava-adami-mehmet-akif-ersoy": 1798357839.219722,
 "https://www.milatgazetesi.com/bm-helikopteri-turk-hava-sahasina-girdi": 1798475134.3963244,
@@ -3661,7 +3638,6 @@
 "https://www.trthaber.com/haber/gundem/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-968171.html": 1798485639.131736,
 "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-gercek-dunyada-korudugumuz-gibi-dijital-dunyada-da-korumaliyiz-968054.html": 1798392647.1631722,
 "https://www.trthaber.com/haber/gundem/bakan-guler-ulkemizin-fuze-teknolojilerinde-ulastigi-yetkinligin-guzide-orneklerinden-biridir-968308.html": 1798552878.1371863,
-"https://www.trthaber.com/haber/gundem/bakan-gurlekten-diploma-aciklamasi-butun-kamera-kayitlarini-inceledik-boyle-bir-sey-yok-967935.html": 1798235442.5042772,
 "https://www.trthaber.com/haber/gundem/bakan-kacir-2027de-bilim-ve-teknoloji-yolculugumuzda-yeni-adimlar-atacagiz-968297.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/gundem/bakan-kurum-cop31de-dunyaya-ilham-veren-sifir-atik-ile-yeni-bir-asamaya-gectik-968259.html": 1798535434.804875,
 "https://www.trthaber.com/haber/gundem/bakan-kurum-dijital-donusumle-mulkiyet-haklarini-guclendiren-adimlari-bir-yila-sigdirdik-968287.html": 1798544437.4157357,
@@ -3773,7 +3749,6 @@
 "https://www.trthaber.com/haber/spor/turkiye-kupasinda-son-16-turu-heyecani-12-ocakta-baslayacak-968154.html": 1798466472.6368518,
 "https://www.trthaber.com/haber/trt-akademi/film-fikrini-projeye-donusturmek-isteyenlere-trt-akademiden-egitim-968327.html": 1798560637.984828,
 "https://www.trthaber.com/haber/turkiye/10-milyondan-fazla-vatandas-toki-ile-guvenli-yuvalarina-kavustu-968044.html": 1798380051.3332615,
-"https://www.trthaber.com/haber/turkiye/11-ilde-yeni-nesil-suc-orgutlerine-operasyon-24-supheli-tutuklandi-967931.html": 1798235442.5042772,
 "https://www.trthaber.com/haber/turkiye/16-ilde-siber-suc-operasyonu-80-tutuklama-968142.html": 1798457042.4357505,
 "https://www.trthaber.com/haber/turkiye/2027-buz-tirmanisi-turkiye-sampiyonasi-erzurumda-yapilacak-968250.html": 1798535434.804875,
 "https://www.trthaber.com/haber/turkiye/395-internet-sitesine-erisim-engellendi-968222.html": 1798528235.1763136,

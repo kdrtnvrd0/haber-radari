@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"bin",
-"geldi",
-"muham",
-"oldur",
-"soyle",
-"sudan",
-"zayed"
-],
-1798494035.8763387
-],
-[
-[
 "bakan",
 "bin",
 "burs",
@@ -1471,6 +1459,18 @@
 "siste"
 ],
 1798578634.321603
+],
+[
+[
+"adana",
+"fabri",
+"gozal",
+"kacak",
+"opera",
+"sigar",
+"ureti"
+],
+1798580436.7098475
 ]
 ],
 "gorulen": {
@@ -2145,7 +2145,6 @@
 "https://www.aa.com.tr/tr/dunya/ogrencilerinin-israili-protesto-eylemleriyle-gundeme-gelen-columbia-universitesi-tel-avivde-merkez-acti/4174984": 1798566634.8334014,
 "https://www.aa.com.tr/tr/dunya/orta-avrupa-ulkelerinden-abdnin-kubaya-saldirisina-tepki/4173826": 1798473659.6354566,
 "https://www.aa.com.tr/tr/dunya/paristeki-eylemlerde-28-kisi-gozaltina-alindi/4172490": 1798377633.840953,
-"https://www.aa.com.tr/tr/dunya/peruda-toprak-kaymasi-sonucu-olenlerin-sayisi-73e-yukseldi/4171445": 1798234833.0889797,
 "https://www.aa.com.tr/tr/dunya/polonya-rusyanin-hava-sahamizi-ihlal-etmesi-cevapsiz-kalmayacak/4173270": 1798452648.3702831,
 "https://www.aa.com.tr/tr/dunya/populer-kulturun-kitalari-asan-yeni-yesil-icecegi-matcha-imparatorlugu/4173021": 1798449034.4543874,
 "https://www.aa.com.tr/tr/dunya/putin-avrupa-ile-iliskilerin-avrupalilara-bagli-oldugunu-belirtti-/4173902": 1798478434.7680037,
@@ -2442,7 +2441,6 @@
 "https://www.aa.com.tr/tr/gundem/sayilarla-2026da-turk-dis-politikasi/4174289": 1798534852.3663793,
 "https://www.aa.com.tr/tr/gundem/setada-suriyenin-gelecegi-baslikli-konferansi-yapildi/4174405": 1798537235.1944869,
 "https://www.aa.com.tr/tr/gundem/sivasin-zara-ilcesinde-egitime-1-gun-ara-verildi/4175097": 1798578056.517407,
-"https://www.aa.com.tr/tr/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi/4171448": 1798234833.0889797,
 "https://www.aa.com.tr/tr/gundem/tarim-ve-orman-bakanligindan-yilbasi-oncesinde-81-ilde-es-zamanli-gida-denetimi/4172912": 1798443046.0475638,
 "https://www.aa.com.tr/tr/gundem/tayfun-fuzesinin-turk-silahli-kuvvetlerine-teslimine-iliskin-toren-duzenlendi/4174507": 1798542636.2320108,
 "https://www.aa.com.tr/tr/gundem/tbmm-adalet-komisyonu-baskani-yuksel-terorsuz-turkiye-hedefi-ayni-zamanda-terorsuz-bolge-idealinin-en-guclu-teminatidir/4171958": 1798300872.1780312,
@@ -2724,6 +2722,7 @@
 "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role": 1798533046.020896,
 "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war": 1798503714.879496,
 "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks": 1798576246.5303235,
+"https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says": 1798580436.7098475,
 "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt": 1798531254.2177587,
 "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz": 1798527033.325199,
 "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap": 1798551050.2294054,
@@ -2872,6 +2871,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says": 1798545035.4502373,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars": 1798545655.443258,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack": 1798541506.704391,
+"https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir": 1798580436.7098475,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath": 1798510836.0227005,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short": 1798560637.984828,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes": 1798576246.5303235,
@@ -3003,6 +3003,7 @@
 "https://www.haksozhaber.net/soykirimci-israil-in-gazze-ye-saldirilarinda-sehid-olan-filistinlilerin-sayisi-75-bine-ulasti-1252689h.htm": 1798475134.3963244,
 "https://www.haksozhaber.net/stockholm-de-israil-e-destek-veren-isvec-basbakani-rahibe-esi-ve-disisleri-bakani-protesto-edildi-1252612h.htm": 1798299049.8254418,
 "https://www.haksozhaber.net/suriye-de-deas-a-yonelik-operasyonlarda-10-ayda-38-hucre-dagitildi-874-kisi-gozaltina-alindi-1252638h.htm": 1798367448.8153243,
+"https://www.haksozhaber.net/suudi-arabistan-in-cazan-kentinde-erken-uyari-sistemi-devreye-girdi-1252746h.htm": 1798580436.7098475,
 "https://www.haksozhaber.net/teksas-ta-camiler-hedefte-muslumanlar-islamofobiye-karsi-mucadele-ediyor-1252639h.htm": 1798373340.9196563,
 "https://www.haksozhaber.net/ticaret-bakanligi-ndan-cuma-namazi-engeli-cikaran-avm-lere-ibadet-genelgesi-1252673h.htm": 1798447240.1269686,
 "https://www.haksozhaber.net/tihek-ten-cuma-namazi-vaktine-ders-ve-sinav-koyan-dort-kuruma-ayrimcilik-cezasi-1252735h.htm": 1798549836.378592,
@@ -3297,6 +3298,7 @@
 "https://www.milatgazetesi.com/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek": 1798269644.6430414,
 "https://www.milatgazetesi.com/iki-imparatorluk-iki-sefir-bir-nehir": 1798561846.7370105,
 "https://www.milatgazetesi.com/imam-hatipli-kiz-ogrencilerden-robotik-turnuvasinda-cifte-basari": 1798456833.791377,
+"https://www.milatgazetesi.com/ingiltere-2027de-yaslaniyor": 1798580436.7098475,
 "https://www.milatgazetesi.com/ingilterenin-basi-farelerle-dertte": 1798565080.3788242,
 "https://www.milatgazetesi.com/irakta-askeri-hareketlilik-guvenlik-gucleri-konuslandirildi": 1798389043.0877452,
 "https://www.milatgazetesi.com/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi": 1798372241.470545,
@@ -3645,7 +3647,6 @@
 "https://www.trthaber.com/haber/gundem/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-968171.html": 1798485639.131736,
 "https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-gercek-dunyada-korudugumuz-gibi-dijital-dunyada-da-korumaliyiz-968054.html": 1798392647.1631722,
 "https://www.trthaber.com/haber/gundem/bakan-guler-ulkemizin-fuze-teknolojilerinde-ulastigi-yetkinligin-guzide-orneklerinden-biridir-968308.html": 1798552878.1371863,
-"https://www.trthaber.com/haber/gundem/bakan-gurlek-denizli-adliyesinde-yargi-mensuplariyla-degerlendirme-toplantisi-yapti-967934.html": 1798234833.0889797,
 "https://www.trthaber.com/haber/gundem/bakan-gurlekten-diploma-aciklamasi-butun-kamera-kayitlarini-inceledik-boyle-bir-sey-yok-967935.html": 1798235442.5042772,
 "https://www.trthaber.com/haber/gundem/bakan-kacir-2027de-bilim-ve-teknoloji-yolculugumuzda-yeni-adimlar-atacagiz-968297.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/gundem/bakan-kurum-cop31de-dunyaya-ilham-veren-sifir-atik-ile-yeni-bir-asamaya-gectik-968259.html": 1798535434.804875,
@@ -3765,6 +3766,7 @@
 "https://www.trthaber.com/haber/turkiye/5-milyon-kisinin-tapu-engeli-kalkti-968026.html": 1798360852.001577,
 "https://www.trthaber.com/haber/turkiye/6-ilde-duzenlenen-operasyonlarda-11i-doktor-21-kisi-yakalandi-967990.html": 1798304455.3953068,
 "https://www.trthaber.com/haber/turkiye/98-binden-fazla-kisi-kimlik-kartini-567-binden-fazla-kisi-ehliyetini-yenilemedi-968299.html": 1798548637.8784277,
+"https://www.trthaber.com/haber/turkiye/adanada-kacak-sigara-uretilen-fabrikaya-operasyon-32-gozalti-968350.html": 1798580436.7098475,
 "https://www.trthaber.com/haber/turkiye/allahuekber-daglarinda-sarikamis-sehitleri-icin-anlamli-tirmanis-968241.html": 1798533046.020896,
 "https://www.trthaber.com/haber/turkiye/ankarada-otomobilin-tira-carpmasi-sonucu-2-kisi-yasamini-yitirdi-968011.html": 1798352129.5513752,
 "https://www.trthaber.com/haber/turkiye/ankarada-sanal-tetik-operasyonlarinda-11-kisi-gozaltina-alindi-967946.html": 1798263044.0819876,
@@ -3843,7 +3845,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 5,
+"sayi": 7,
 "tarih": "2026-12-30"
 },
 "hatalar": {

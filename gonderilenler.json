@@ -2142,7 +2142,6 @@
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrut-havalimanina-cikan-yollari-kapatma-eylemine-ara-verdi/4172187": 1798355434.3286288,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyruttaki-bazi-yollari-trafige-kapatarak-protestolarini-surdurdu/4175025": 1798570237.271459,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-protestosu-nedeniyle-beyrutta-ogleden-onceki-ucuslar-askiya-alindi/4172115": 1798320654.8481562,
-"https://www.aa.com.tr/tr/dunya/lubnanda-noel-arasinin-ardindan-hukumet-sarayi-cevresinde-yeniden-olaylar-cikti/4171460": 1798242035.330508,
 "https://www.aa.com.tr/tr/dunya/lubnanin-baskenti-beyrutta-dahiye-bolgesinde-patlama-sesleri-duyuldu-/4172817": 1798416054.7405696,
 "https://www.aa.com.tr/tr/dunya/malezyadaki-seller-nedeniyle-6-bin-575-kisi-tahliye-edildi/4174637": 1798546845.224538,
 "https://www.aa.com.tr/tr/dunya/misir-sudana-saldiri-planlari-misira-dogrudan-saldiri-anlamina-gelecek/4172992": 1798444806.3173325,
@@ -2616,7 +2615,6 @@
 "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba": 1798528836.210337,
 "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians": 1798267844.2750013,
 "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter": 1798561517.204809,
-"https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert": 1798242035.330508,
 "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government": 1798243456.7231286,
 "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides": 1798256434.883201,
 "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios": 1798288833.2522933,
@@ -2725,6 +2723,7 @@
 "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily": 1798570857.3848867,
 "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace": 1798538456.8944128,
 "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control": 1798559436.6940064,
+"https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz": 1798588235.3818603,
 "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children": 1798573233.8177073,
 "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state": 1798551050.2294054,
 "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role": 1798533046.020896,
@@ -2744,6 +2743,7 @@
 "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law": 1798573233.8177073,
 "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh": 1798546845.224538,
 "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba": 1798510836.0227005,
+"https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba": 1798588235.3818603,
 "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act": 1798549254.513261,
 "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba": 1798557037.9375072,
 "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf": 1798546235.9408693,
@@ -3853,7 +3853,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 14,
+"sayi": 15,
 "tarih": "2026-12-30"
 },
 "hatalar": {

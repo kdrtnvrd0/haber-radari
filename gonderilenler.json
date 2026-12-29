@@ -2330,6 +2330,7 @@
 "https://www.aa.com.tr/tr/gundem/mebin-yapay-zeka-calismalari-oecdde-ornek-gosterildi/4173075": 1798452648.3702831,
 "https://www.aa.com.tr/tr/gundem/mehmetcik-2026da-85-ulusal-ve-uluslararasi-tatbikata-katilarak-harbe-hazirlik-seviyesini-korudu/4172274": 1798360852.001577,
 "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351": 1798226436.9644163,
+"https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545": 1798543845.4295354,
 "https://www.aa.com.tr/tr/gundem/mevsimsel-gribe-karsi-hijyen-ve-asi-cagrisi/4171546": 1798274434.722346,
 "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-dunyaya-evrensel-baris-cagrisi/4172271": 1798360246.822453,
 "https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-ara-tatilleri-kaldirmak-gundemimizde-yok-/4172747": 1798403447.371889,
@@ -2407,6 +2408,7 @@
 "https://www.aa.com.tr/tr/kultur/setanin-2026-turk-dis-politikasi-belgeseli-yayimlandi/4171809": 1798291450.3369303,
 "https://www.aa.com.tr/tr/kultur/somut-olmayan-kulturel-mirasi-muzede-uygulamali-olarak-gelecege-tasiyorlar/4173344": 1798455036.0349953,
 "https://www.aa.com.tr/tr/kultur/tbmm-baskani-kurtulmus-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172209": 1798356646.2648263,
+"https://www.aa.com.tr/tr/kultur/trt-2-yeni-yili-iki-ozel-konserle-karsiliyor/4174542": 1798543845.4295354,
 "https://www.aa.com.tr/tr/kultur/turk-dunyasi-kutuphaneciler-vakfi-ortak-alfabe-ve-mufredat-icin-calisiyor/4174081": 1798501836.0740821,
 "https://www.aa.com.tr/tr/kultur/turk-yapay-zeka-filmi-uyuyan-kadin-47-fantasportoda-yarisacak/4173306": 1798454439.4087834,
 "https://www.aa.com.tr/tr/kultur/turkiye-bu-yil-dunya-sahnelerinin-onemli-isimlerini-agirladi/4173015": 1798446646.9905689,
@@ -2973,6 +2975,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-fire-tear-gas-during-friday-prayers-occupied-west-bank": 1798206633.966268,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-child-gaza": 1798294834.661608,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-young-girl-central-gaza": 1798384837.7870014,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shoot-dead-10-year-old-palestinian-girl-northern-gaza": 1798543845.4295354,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-wound-five-year-old-palestinian-child-during-raid-near": 1798211971.0907402,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-genocide-devastates-healthcare-gaza-records-more-6500": 1798389637.7448397,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-claims-militant-killed-strike-southern-syria": 1798340457.089772,
@@ -3505,6 +3508,7 @@
 "https://www.trthaber.com/haber/ekonomi/kamu-konutlarinin-2027-aylik-kira-bedelleri-belirlendi-968213.html": 1798527033.325199,
 "https://www.trthaber.com/haber/ekonomi/kamulastirilmadan-agaclandirilan-araziye-es-deger-tasinmaz-verilecek-967959.html": 1798270548.0865014,
 "https://www.trthaber.com/haber/ekonomi/kiraz-kayisi-ve-seftalide-yuzde-100u-asan-artis-ureticiyi-mutlu-etti-967964.html": 1798275032.4427614,
+"https://www.trthaber.com/haber/ekonomi/korfez-ulkelerinden-abye-enerji-tedarik-guvenligi-uyarisi-968286.html": 1798543845.4295354,
 "https://www.trthaber.com/haber/ekonomi/kuresel-komur-talebinde-rekor-beklentisi-968244.html": 1798533046.020896,
 "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-karisik-seyrediyor-968208.html": 1798525235.1221018,
 "https://www.trthaber.com/haber/ekonomi/kuresel-ticaret-ve-yatirimlarda-yapay-zeka-ve-jeopolitik-riskler-one-cikti-968260.html": 1798535434.804875,
@@ -3736,7 +3740,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 69,
+"sayi": 70,
 "tarih": "2026-12-29"
 },
 "hatalar": {

@@ -1443,6 +1443,21 @@
 "tepki"
 ],
 1798581035.7972643
+],
+[
+[
+"esir",
+"eski",
+"filis",
+"hapis",
+"hayat",
+"israi",
+"kadin",
+"kanse",
+"kaybe",
+"tutuk"
+],
+1798582835.1388774
 ]
 ],
 "gorulen": {
@@ -2067,6 +2082,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-devlet-televizyonu-eisenkot-iranin-kimyasal-silah-programini-oncelikli-tehdit-olarak-gormuyor/4171731": 1798285835.838998,
 "https://www.aa.com.tr/tr/dunya/israil-dis-temsilciliklerine-yabanci-ulkelerdeki-secim-kampanyalarina-mudahale-etmeme-talimati-verdi/4173533": 1798464036.2465537,
 "https://www.aa.com.tr/tr/dunya/israil-gazzede-yaklasik-22-bin-cocugun-olduruldugu-saldirilara-ragmen-unicef-icra-kurulunda-yer-alacak/4174653": 1798546845.224538,
+"https://www.aa.com.tr/tr/dunya/israil-hapishanesinde-tutukluyken-kanser-olan-eski-filistinli-kadin-esir-hayatini-kaybetti/4175137": 1798582835.1388774,
 "https://www.aa.com.tr/tr/dunya/israil-hukumeti-152-bine-kadar-yedek-askeri-seferber-etme-yetkisinin-uzatilmasini-onayladi/4172695": 1798398961.350167,
 "https://www.aa.com.tr/tr/dunya/israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti/4174832": 1798555237.4143689,
 "https://www.aa.com.tr/tr/dunya/israil-isgal-altindaki-bati-seriada-31-donumden-fazla-araziye-el-koyma-karari-aldi/4171577": 1798274434.722346,
@@ -2764,7 +2780,6 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india": 1798492241.2977855,
 "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now": 1798578056.517407,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines": 1798243456.7231286,
-"https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan": 1798237232.053921,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador": 1798267245.3738663,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire": 1798256434.883201,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions": 1798264236.439906,
@@ -3819,7 +3834,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 8,
+"sayi": 9,
 "tarih": "2026-12-30"
 },
 "hatalar": {

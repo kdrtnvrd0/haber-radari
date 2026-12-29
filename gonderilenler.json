@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"almad",
-"den",
-"ingil",
-"kuba",
-"nin",
-"opera",
-"saldi",
-"tepki",
-"yer"
-],
-1798471247.5829947
-],
-[
-[
 "aykir",
 "ele",
 "gecir",
@@ -1506,6 +1491,36 @@
 "sehit"
 ],
 1798557644.4249153
+],
+[
+[
+"ait",
+"bildi",
+"ele",
+"gecir",
+"gemin",
+"googl",
+"kodla",
+"model",
+"saldi",
+"siber"
+],
+1798558000.1179807
+],
+[
+[
+"bursa",
+"cagri",
+"daki",
+"hukuk",
+"islam",
+"larda",
+"onces",
+"opera",
+"stk",
+"yilba"
+],
+1798558000.1179807
 ]
 ],
 "gorulen": {
@@ -1606,6 +1621,7 @@
 "https://dogruhaber.com.tr/bu-yil-795-arkeolojik-kazi-ve-arastirma-yapildi": 1798360246.822453,
 "https://dogruhaber.com.tr/bu-yil-yuzlerce-arkeolojik-kazi-ve-arastirma-yapildi": 1798360852.001577,
 "https://dogruhaber.com.tr/bulasik-makinesinde-yer-alan-uc-bolmenin-gorevi-nedir": 1798401915.7116494,
+"https://dogruhaber.com.tr/bursadaki-yilbasi-oncesi-operasyonlara-islami-stklardan-hukuk-cagrisi": 1798558000.1179807,
 "https://dogruhaber.com.tr/cadda-saldiri-56-asker-oldu-145-asker-yaralandi-disislerinden-taziye-mesaji": 1798304455.3953068,
 "https://dogruhaber.com.tr/cammu-kesmirde-cig-ve-heyelan-4-asker-ile-2-sivil-hayatini-kaybetti": 1798470634.1891978,
 "https://dogruhaber.com.tr/cetelesme-ve-uyusturucu-tehdidi-buyuyor": 1798223445.8605154,
@@ -1977,6 +1993,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/girisim-ekosisteminde-2027nin-yatirim-rotasi-yapay-zeka-olacak/4172300": 1798362078.5229528,
 "https://www.aa.com.tr/tr/bilim-teknoloji/gokbeyin-gorev-alani-saglik-hizmetleriyle-genisliyor/4173957": 1798483238.5499356,
 "https://www.aa.com.tr/tr/bilim-teknoloji/gokturk-1-turkiyenin-simge-noktalarini-uzaydan-fotografladi/4174294": 1798534249.1562524,
+"https://www.aa.com.tr/tr/bilim-teknoloji/google-gemini-modellerine-ait-kodlarin-siber-saldirida-ele-gecirildigini-bildirdi/4174888": 1798558000.1179807,
 "https://www.aa.com.tr/tr/bilim-teknoloji/google-gemininin-kriptografik-yontemlerin-guvenligini-zayiflatmak-icin-kullanimini-kisitlayacak/4172829": 1798421449.1147552,
 "https://www.aa.com.tr/tr/bilim-teknoloji/havelsanin-gelistirdigi-grafik-kutuphanesi-kaan-p1in-ilk-ucusunda-kullanildi/4171509": 1798271436.4809945,
 "https://www.aa.com.tr/tr/bilim-teknoloji/ingilizlerin-yuzde-60i-akilli-gozluk-kullanimindan-rahatsiz-oluyor/4171325": 1798224052.7312858,
@@ -2568,6 +2585,7 @@
 "https://www.aa.com.tr/tr/spor/cristiano-ronaldodan-arda-gulere-ovgu/4174000": 1798488057.9229984,
 "https://www.aa.com.tr/tr/spor/dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ilk-gun-tamamlandi/4172095": 1798318855.2357821,
 "https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-dubaide-basladi/4173633": 1798465835.932763,
+"https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-sona-erdi/4174883": 1798558000.1179807,
 "https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-yarin-dubaide-baslayacak/4172148": 1798352129.5513752,
 "https://www.aa.com.tr/tr/spor/emre-belozoglu-basariya-inaniyor/4174850": 1798556454.5687916,
 "https://www.aa.com.tr/tr/spor/erzurum-dunyanin-dort-bir-yanindan-genc-eskrimcileri-agirlamaya-hazirlaniyor/4174280": 1798534249.1562524,
@@ -2579,6 +2597,7 @@
 "https://www.aa.com.tr/tr/spor/fenerbahcede-ilk-yarinin-en-golcu-ismi-mason-greenwood/4171537": 1798272635.4018664,
 "https://www.aa.com.tr/tr/spor/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown/4172294": 1798362078.5229528,
 "https://www.aa.com.tr/tr/spor/fenerbahcede-marco-asensio-ve-ognjen-mimovic-antalya-kamp-kadrosuna-dahil-edilmedi/4173373": 1798455657.7123098,
+"https://www.aa.com.tr/tr/spor/fenerbahcede-super-kupa-motivasyonu/4174887": 1798558000.1179807,
 "https://www.aa.com.tr/tr/spor/fenerbahcenin-en-istikrarli-ismi-milan-skriniar/4171533": 1798272635.4018664,
 "https://www.aa.com.tr/tr/spor/feyzullah-akturk-guresin-her-dalinda-iddiali/4173142": 1798449034.4543874,
 "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoring-halkbank-kadinlar-turkiye-kupasinda-adini-finale-yazdirdi/4171200": 1798216246.1170893,
@@ -2910,6 +2929,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars": 1798545655.443258,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack": 1798541506.704391,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath": 1798510836.0227005,
+"https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba": 1798558000.1179807,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election": 1798536035.1252217,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes": 1798522850.839662,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests": 1798504247.3407393,
@@ -3875,7 +3895,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 111,
+"sayi": 113,
 "tarih": "2026-12-29"
 },
 "hatalar": {

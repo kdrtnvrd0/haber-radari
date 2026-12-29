@@ -1392,6 +1392,45 @@
 "petro"
 ],
 1798552878.1371863
+],
+[
+[
+"ardin",
+"binan",
+"coken",
+"gozal",
+"konya",
+"suphe"
+],
+1798553433.8898506
+],
+[
+[
+"494",
+"bin",
+"ele",
+"gecir",
+"muste",
+"piyan",
+"saldi",
+"siber",
+"singa",
+"sirke",
+"veril",
+"yonel"
+],
+1798553433.8898506
+],
+[
+[
+"binay",
+"coken",
+"gelis",
+"ilisk",
+"konya",
+"sicak"
+],
+1798553433.8898506
 ]
 ],
 "gorulen": {
@@ -1591,6 +1630,7 @@
 "https://dogruhaber.com.tr/hizbullahin-kalesi-olarak-bilinen-dahiye-bolgesinde-patlama": 1798432248.5019763,
 "https://dogruhaber.com.tr/hizbullahtan-sehit-muhammed-ali-serefe-iliskin-aciklama": 1798440048.721037,
 "https://dogruhaber.com.tr/hsiber-zorbaligin-artik-cocuklarin-yalnizca-okulda-karsilastigi-bir-sorun-olmadigini-belirten-uzmanlar-telefon-sosyal": 1798453850.1692302,
+"https://dogruhaber.com.tr/huda-pardan-abdnin-kuba-saldirisina-tepki": 1798553433.8898506,
 "https://dogruhaber.com.tr/huda-pardan-rosboski-aciklamasi-bu-cografyada-katliamlarin-karsiligi-cezasizlik-olmamali": 1798450835.3663974,
 "https://dogruhaber.com.tr/hukuk-davalarinda-2027-yili-gider-avansi-ve-tanik-ucretleri-belirlendi": 1798269050.095996,
 "https://dogruhaber.com.tr/hurmuz-bogazinda-4-petrol-tankerinde-yangin-cikti": 1798269644.6430414,
@@ -1667,6 +1707,7 @@
 "https://dogruhaber.com.tr/kongoda-ebola-salgininda-can-kaybi-7-bini-asti": 1798314035.1278121,
 "https://dogruhaber.com.tr/kontrollu-yikimda-bir-bina-e-5e-dogru-devrildi": 1798464036.2465537,
 "https://dogruhaber.com.tr/konyada-coken-bina-hakkinda-sicak-gelisme": 1798215054.0951893,
+"https://dogruhaber.com.tr/konyada-coken-binayla-iliskin-sicak-gelisme": 1798553433.8898506,
 "https://dogruhaber.com.tr/kopru-coktu-cig-yolu-kesti-20-kisi-nehre-dustu": 1798385445.354416,
 "https://dogruhaber.com.tr/korfezde-700-milyon-dolarlik-fatura-tankerlere-13-ihali-saldiri": 1798213233.1173034,
 "https://dogruhaber.com.tr/korkutan-hareketlilik-ege-denizinde-24-saatte-onlarca-deprem": 1798479049.3264031,
@@ -2118,7 +2159,9 @@
 "https://www.aa.com.tr/tr/ekonomi/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti/4172306": 1798362631.1933908,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-25-aralik-2026/4171041": 1798207850.8130004,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-28-aralik-2026/4173547": 1798467034.7959578,
+"https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-29-aralik-2026/4174733": 1798553433.8898506,
 "https://www.aa.com.tr/tr/ekonomi/aa-finansin-aralik-ayi-enflasyon-beklenti-anketi-sonuclandi/4174649": 1798546845.224538,
+"https://www.aa.com.tr/tr/ekonomi/abdnin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-olarak-halka-satmaya-hazirlaniyor/4174790": 1798553433.8898506,
 "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-elektrigin-sebekeye-verilmesi-icin-geri-sayim-basladi/4173241": 1798452648.3702831,
 "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-ilk-elektrigin-4-ay-icinde-sebekeye-verilmesi-planlaniyor/4173241": 1798453850.1692302,
 "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilen-ilk-elektrigin-sebekeye-verilmesi-icin-geri-sayim-basladi/4173241": 1798452067.3297882,
@@ -2397,6 +2440,7 @@
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesindeki-depremlerin-ardindan-hasar-tespit-calismalari-tamamlandi/4172287": 1798361435.258694,
 "https://www.aa.com.tr/tr/gundem/yavru-fok-aydinda-balikcilarin-agina-takildi/4171652": 1798281045.899267,
 "https://www.aa.com.tr/tr/gundem/yeni-nesil-suc-orgutlerine-yonelik-ankara-merkezli-operasyonda-24-supheli-tutuklandi/4171440": 1798233632.253683,
+"https://www.aa.com.tr/tr/gundem/yeni-yilda-hava-parcali-bulutlu-olacak-/4174773": 1798553433.8898506,
 "https://www.aa.com.tr/tr/gundem/yilbasi-oncesinde-haksiz-fiyat-artisina-yonelik-11-bin-289-isletme-denetlendi/4174173": 1798527657.2269902,
 "https://www.aa.com.tr/tr/gundem/yilbasi-tatiline-gidecek-suruculere-gizli-buzlanma-ve-lastik-uyarisi/4174255": 1798533046.020896,
 "https://www.aa.com.tr/tr/gundem/yurt-genelindeki-operasyonlarda-13-yasa-disi-icki-imalathanesi-tespit-edildi/4171866": 1798312237.232264,
@@ -2648,6 +2692,7 @@
 "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk": 1798507255.5721254,
 "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow": 1798519233.9351366,
 "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise": 1798510836.0227005,
+"https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it": 1798553433.8898506,
 "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents": 1798517441.1520467,
 "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh": 1798546845.224538,
 "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba": 1798510836.0227005,
@@ -2687,6 +2732,7 @@
 "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers": 1798456236.3760753,
 "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia": 1798465237.2250626,
 "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window": 1798491654.4675748,
+"https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form": 1798553433.8898506,
 "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump": 1798536035.1252217,
 "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league": 1798378003.3222065,
 "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change": 1798286469.9273033,
@@ -3446,6 +3492,7 @@
 "https://www.trthaber.com/haber/dunya/saraybosnadaki-restoran-yangininda-3-kisi-hayatini-kaybetti-967903.html": 1798212644.828395,
 "https://www.trthaber.com/haber/dunya/sarimsak-kaslari-genc-tutabilir-mi-968223.html": 1798528836.210337,
 "https://www.trthaber.com/haber/dunya/singapurda-megaspeede-nvidia-cipleri-nedeniyle-cezai-suclama-yoneltildi-968078.html": 1798437033.1684775,
+"https://www.trthaber.com/haber/dunya/singapurda-piyango-sirketine-yonelik-siber-saldirida-494-bin-musterinin-verileri-ele-gecirildi-968311.html": 1798553433.8898506,
 "https://www.trthaber.com/haber/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi-968116.html": 1798448456.472518,
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-unicef-icra-kurulunda-yer-alacak-968298.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilin-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti-968152.html": 1798464647.1648226,
@@ -3716,6 +3763,7 @@
 "https://www.trthaber.com/haber/turkiye/kaza-yapan-alkollu-surucunun-ehliyetine-6-ay-el-konuldu-968005.html": 1798330235.0035641,
 "https://www.trthaber.com/haber/turkiye/kirsehirde-otomobil-ile-tirin-carpismasi-sonucu-4-kisi-oldu-968165.html": 1798478631.2514796,
 "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-96-isci-alacak-968077.html": 1798437033.1684775,
+"https://www.trthaber.com/haber/turkiye/konyada-coken-binanin-ardindan-3-supheli-daha-gozaltinda-968312.html": 1798553433.8898506,
 "https://www.trthaber.com/haber/turkiye/konyada-coken-binayla-ilgili-1-supheli-tutuklandi-967907.html": 1798215054.0951893,
 "https://www.trthaber.com/haber/turkiye/kuzey-marmara-otoyolunda-ters-yonde-ilerleyen-surucunun-ehliyetine-el-konuldu-967994.html": 1798308637.3689826,
 "https://www.trthaber.com/haber/turkiye/mardinde-4-yasindaki-cocuk-kalp-krizi-gecirdi-968261.html": 1798535434.804875,
@@ -3745,7 +3793,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 97,
+"sayi": 100,
 "tarih": "2026-12-29"
 },
 "hatalar": {

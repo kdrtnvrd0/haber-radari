@@ -2,15 +2,6 @@
 "basliklar": [
 [
 [
-"duzen",
-"gocme",
-"kirkl",
-"opera"
-],
-1798479636.7301526
-],
-[
-[
 "ailel",
 "baska",
 "bayra",
@@ -1409,6 +1400,23 @@
 "tekli"
 ],
 1798566033.5805488
+],
+[
+[
+"acti",
+"aviv",
+"colum",
+"eylem",
+"gelen",
+"gunde",
+"israi",
+"merke",
+"ogren",
+"prote",
+"tel",
+"unive"
+],
+1798566634.8334014
 ]
 ],
 "gorulen": {
@@ -1543,6 +1551,7 @@
 "https://dogruhaber.com.tr/diyarbakirlilar-tarihi-sur-ilcesine-akin-etti": 1798377633.840953,
 "https://dogruhaber.com.tr/dolar-yukseldi-avro-geriledi": 1798440048.721037,
 "https://dogruhaber.com.tr/dominik-cumhuriyeti-kubaya-giden-gemide-70-bin-galon-dizel-yakita-el-koydu": 1798356646.2648263,
+"https://dogruhaber.com.tr/dsoden-korkutan-aciklama-bir-sonraki-salgin-her-an-baslayabilir": 1798566634.8334014,
 "https://dogruhaber.com.tr/ege-denizinde-24-saatte-38-deprem-kaydedildi": 1798479049.3264031,
 "https://dogruhaber.com.tr/ege-denizinde-48-buyuklugunde-deprem-1": 1798462233.8992887,
 "https://dogruhaber.com.tr/ege-denizinde-5-buyuklugunde-deprem-2": 1798431632.4843862,
@@ -2085,6 +2094,7 @@
 "https://www.aa.com.tr/tr/dunya/netanyahu-eisenkot-icin-ayrilan-basbakanlik-konutunu-bosaltmiyor/4174563": 1798545035.4502373,
 "https://www.aa.com.tr/tr/dunya/nijeryada-trafik-kazasinda-41-kisi-hayatini-kaybetti-71-kisi-yaralandi/4174648": 1798546845.224538,
 "https://www.aa.com.tr/tr/dunya/nijeryanin-kano-eyaletinde-difteri-nedeniyle-118-kisi-hayatini-kaybetti/4171457": 1798239663.393673,
+"https://www.aa.com.tr/tr/dunya/ogrencilerinin-israili-protesto-eylemleriyle-gundeme-gelen-columbia-universitesi-tel-avivde-merkez-acti/4174984": 1798566634.8334014,
 "https://www.aa.com.tr/tr/dunya/orta-avrupa-ulkelerinden-abdnin-kubaya-saldirisina-tepki/4173826": 1798473659.6354566,
 "https://www.aa.com.tr/tr/dunya/paristeki-eylemlerde-28-kisi-gozaltina-alindi/4172490": 1798377633.840953,
 "https://www.aa.com.tr/tr/dunya/peruda-toprak-kaymasi-sonucu-olenlerin-sayisi-73e-yukseldi/4171445": 1798234833.0889797,
@@ -2139,7 +2149,6 @@
 "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-ilk-elektrigin-4-ay-icinde-sebekeye-verilmesi-planlaniyor/4173241": 1798453850.1692302,
 "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilen-ilk-elektrigin-sebekeye-verilmesi-icin-geri-sayim-basladi/4173241": 1798452067.3297882,
 "https://www.aa.com.tr/tr/ekonomi/atak-tan-gokbey-e-turkiye-nin-helikopter-vizyonu/4174970": 1798565449.5455222,
-"https://www.aa.com.tr/tr/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz/4171264": 1798220454.3510094,
 "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-temel-onceligimiz-ab-ile-insa-ettigimiz-rekabetci-uretim-ve-tedarik-zincirlerinin-korunmasidir/4174830": 1798556454.5687916,
 "https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-is-sagligi-ve-guvenliginin-bir-yukumlulukten-ote-bir-yasam-kulturu-haline-gelmesini-istiyoruz/4173579": 1798463436.671729,
 "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-78-binden-fazla-kadin-girisimciye-23-5-milyar-lira-destek-sunduk/4173661": 1798467034.7959578,
@@ -3076,7 +3085,6 @@
 "https://www.middleeasteye.net/news/another-illegal-war-us-military-aggression-cuba-draws-global-condemnation": 1798461048.3227167,
 "https://www.middleeasteye.net/news/blairs-uk-government-crafted-guidance-media-islamic-terrorism-documents-suggest": 1798455657.7123098,
 "https://www.middleeasteye.net/news/egypt-sisi-initiated-contact-eisenkot-hope-strengthen-israel-ties-sources-say": 1798276233.5856826,
-"https://www.middleeasteye.net/news/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations": 1798220454.3510094,
 "https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor": 1798539033.7950466,
 "https://www.middleeasteye.net/news/gaza-records-more-6500-miscarriages-israeli-genocide-devastates-healthcare": 1798387265.9963243,
 "https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report": 1798539633.4140217,
@@ -3437,7 +3445,6 @@
 "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bati-seriada-filistinlilere-saldirdi-967923.html": 1798227634.2520652,
 "https://www.trthaber.com/haber/dunya/israil-ateskese-ragmen-lubnana-hava-saldirilari-duzenledi-968310.html": 1798552878.1371863,
 "https://www.trthaber.com/haber/dunya/israilde-iran-adina-casusluk-yaptigi-one-surulen-kisiye-55-yil-hapis-cezasi-verildi-968303.html": 1798551625.2574162,
-"https://www.trthaber.com/haber/dunya/israilli-eski-bakan-ve-milletvekilleri-asiri-sagcilarin-israil-vatandasi-filistinlilere-saldirilarini-kinadi-967913.html": 1798220454.3510094,
 "https://www.trthaber.com/haber/dunya/israilli-hak-orgutu-btselem-israil-2026da-ortalama-her-34-saatte-bir-filistinli-cocuk-oldurdu-968307.html": 1798552239.4068322,
 "https://www.trthaber.com/haber/dunya/italyada-elektrik-kesintisi-nedeniyle-tatil-edilen-macin-son-25-saniyesi-2027de-oynanacak-968109.html": 1798446646.9905689,
 "https://www.trthaber.com/haber/dunya/japon-hukumetinin-dosya-paylasim-sistemine-siber-saldirida-yaklasik-61-bin-veri-sizdirilmis-olabilir-968276.html": 1798541506.704391,
@@ -3457,7 +3464,6 @@
 "https://www.trthaber.com/haber/dunya/kuba-disisleri-bakan-yardimcisi-cossio-ya-vatan-ya-olum-kazanacagiz-968121.html": 1798449634.3786368,
 "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-abdnin-olasi-mudahale-tehditlerinin-farkindayiz-968010.html": 1798347036.6837246,
 "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-kuba-abdye-ya-da-baska-herhangi-bir-ulusa-asla-saldirmayacaktir-968196.html": 1798521035.0410683,
-"https://www.trthaber.com/haber/dunya/kuveyt-iha-saldirisinin-iraktaki-silahli-milislerden-kaynaklandigini-acikladi-967914.html": 1798220454.3510094,
 "https://www.trthaber.com/haber/dunya/latin-amerika-ulkelerinden-abdye-destek-kinama-ve-itidal-mesajlari-968184.html": 1798515047.829888,
 "https://www.trthaber.com/haber/dunya/latin-amerikanin-bazi-ulkelerinde-abdnin-kubaya-saldirisi-protesto-edildi-968187.html": 1798516234.2358646,
 "https://www.trthaber.com/haber/dunya/lubnanin-baskenti-beyrutta-patlama-sesleri-968067.html": 1798420833.6047525,
@@ -3649,6 +3655,7 @@
 "https://www.trthaber.com/haber/gundem/prof-dr-medaim-yanik-vefat-etti-968096.html": 1798444234.3359578,
 "https://www.trthaber.com/haber/gundem/saglik-filosuna-dev-takviye-600-ambulans-ve-umke-araci-968045.html": 1798381845.666657,
 "https://www.trthaber.com/haber/gundem/saglik-turizminde-yeni-donem-968200.html": 1798522245.8887506,
+"https://www.trthaber.com/haber/gundem/sanliurfada-ortak-gelecekte-biriz-calistayi-duzenlendi-968334.html": 1798566634.8334014,
 "https://www.trthaber.com/haber/gundem/setadan-suriyenin-gelecegi-baslikli-konferans-968269.html": 1798538456.8944128,
 "https://www.trthaber.com/haber/gundem/setanin-2026-turk-dis-politikasi-belgeseli-yayimlandi-968135.html": 1798455657.7123098,
 "https://www.trthaber.com/haber/gundem/sifir-atik-vakfindan-sifir-atik-ve-geri-donusum-farkindaligina-iliskin-kamu-spotu-968302.html": 1798555237.4143689,
@@ -3688,6 +3695,7 @@
 "https://www.trthaber.com/haber/savunma/aselsan-ile-tusas-arasinda-549-milyon-dolarlik-imza-968084.html": 1798439337.234485,
 "https://www.trthaber.com/haber/savunma/aselsan-ve-tusas-arasinda-5493-milyon-dolarlik-sozlesme-968085.html": 1798440048.721037,
 "https://www.trthaber.com/haber/savunma/atakla-basladi-gokbey-ve-milli-motorla-taclandi-turkiyenin-helikopter-vizyonu-968333.html": 1798565449.5455222,
+"https://www.trthaber.com/haber/savunma/bangladesin-amiral-gemisi-aselsanin-savas-sistemleriyle-modernize-edilecek-968335.html": 1798566634.8334014,
 "https://www.trthaber.com/haber/savunma/kaan-p1in-ilk-ucusunda-havelsan-imzali-grafik-kutuphanesi-kullanildi-967957.html": 1798269644.6430414,
 "https://www.trthaber.com/haber/savunma/kaan-ve-hurjette-gelisen-yetenekler-turkiyeden-uluslararasi-oyuncular-cikariyor-968104.html": 1798446037.4837089,
 "https://www.trthaber.com/haber/savunma/milli-muharip-ucak-kaana-tubitak-imzasi-967933.html": 1798233632.253683,
@@ -3785,7 +3793,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 127,
+"sayi": 128,
 "tarih": "2026-12-29"
 },
 "hatalar": {

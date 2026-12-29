@@ -2,30 +2,6 @@
 "basliklar": [
 [
 [
-"hurmu",
-"patla",
-"petro",
-"saatl",
-"sicak",
-"tanke"
-],
-1798470062.489997
-],
-[
-[
-"asker",
-"cammu",
-"cig",
-"hayat",
-"heyel",
-"kaybe",
-"kesmi",
-"sivil"
-],
-1798470634.1891978
-],
-[
-[
 "abd",
 "almad",
 "den",
@@ -1788,7 +1764,6 @@
 "https://dogruhaber.com.tr/kurt-analarinin-dinmeyen-gozyasi-roboski-katliami": 1798456833.791377,
 "https://dogruhaber.com.tr/kurtulmus-kubaya-yapilan-askeri-mudahaleyi-endiseyle-takip-ediyoruz": 1798485040.6752074,
 "https://dogruhaber.com.tr/kuryeler-icin-son-tarih-1-temmuz-2027": 1798532433.4996693,
-"https://dogruhaber.com.tr/kuzey-egede-hafta-sonu-firtina-alarmi": 1798210875.5614877,
 "https://dogruhaber.com.tr/malatyada-dogal-gaz-zehirlenmesi-3-kisi-hastanelik-oldu": 1798453850.1692302,
 "https://dogruhaber.com.tr/malatyada-dogal-gaz-zehirlenmesi-hastanelik-etti": 1798456236.3760753,
 "https://dogruhaber.com.tr/maldivlerden-siyonist-rejime-tarihi-karar-siyonistlere-giris-yasagi": 1798302646.0253758,
@@ -1818,7 +1793,6 @@
 "https://dogruhaber.com.tr/nijeryada-ucak-dustu-oluler-var": 1798524059.5973763,
 "https://dogruhaber.com.tr/nilufer-apartmani-davasinin-firarisi-turkiyeye-getirildi": 1798527657.2269902,
 "https://dogruhaber.com.tr/nusaybin-cizre-yolunda-zincirleme-kaza": 1798228235.307311,
-"https://dogruhaber.com.tr/onlarca-ilac-daha-sgk-kapsamina-alindi": 1798211434.2981207,
 "https://dogruhaber.com.tr/otomobil-tira-carpti-baba-ile-oglu-yasamini-yitirdi": 1798351253.269459,
 "https://dogruhaber.com.tr/papa-leodan-gazze-uyarisi": 1798282236.7411416,
 "https://dogruhaber.com.tr/pazar-alisverisine-cikan-diyarbakirli-vatandaslardan-asgari-ucret-tepkisi": 1798455036.0349953,
@@ -1932,7 +1906,6 @@
 "https://dogruhaber.com.tr/yilbasini-kutlamak-ve-milli-piyango-bileti-almak-haramdir-kulturel-isgal-ile-kimliksizlestirme": 1798412471.0030138,
 "https://dogruhaber.com.tr/yolcu-treni-fil-surusune-carpti": 1798369645.5974958,
 "https://dogruhaber.com.tr/yolcu-ucaginda-tasinabilir-sarj-cihazinin-alev-almasi-panige-neden-oldu": 1798228853.2593331,
-"https://dogruhaber.com.tr/yunanistanda-grip-ve-covid-19-alarmi": 1798210875.5614877,
 "https://dogruhaber.com.tr/yunanistanda-sel-giritte-kirmizi-alarm": 1798396267.3576925,
 "https://dogruhaber.com.tr/zelenskiyden-saldiri-tepkisi-ateskesin-bitisinden-hemen-sonra-fuze-ve-bombalar-yagdi": 1798306832.2493718,
 "https://dogruhaber.com.tr/zulum-suruyor-bati-seriada-cok-sayida-baskin": 1798275671.5605097,
@@ -2068,7 +2041,6 @@
 "https://www.aa.com.tr/tr/dunya/filistinden-israili-savunan-arjantin-devlet-baskani-mileiye-tepki/4171316": 1798223445.8605154,
 "https://www.aa.com.tr/tr/dunya/filistinden-yeni-israil-hukumetine-saldiri-politikalarini-surdurme-tepkisi/4173669": 1798466472.6368518,
 "https://www.aa.com.tr/tr/dunya/filistinlilerin-topraklarini-gasbeden-israilliler-bati-seriada-bir-yapiyi-kundakladi-ve-yeni-yol-acti/4172769": 1798404632.6252975,
-"https://www.aa.com.tr/tr/dunya/finlandiya-cumhurbaskani-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi/4171158": 1798210875.5614877,
 "https://www.aa.com.tr/tr/dunya/fransada-salginlar-nedeniyle-hastanelerin-acil-servislerinde-yogunluk-yasaniyor/4173532": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063": 1798500039.1875248,
 "https://www.aa.com.tr/tr/dunya/gazzede-cadir-bezlerine-asilan-2027-hayalleri-filistinli-cocuklar-oyuncak-degil-yasam-hakki-diledi/4172464": 1798380051.3332615,
@@ -2515,6 +2487,7 @@
 "https://www.aa.com.tr/tr/kultur/dunya-sahnelerinin-unlu-isimleri-2027de-muzikseverlerle-bulusacak/4174263": 1798533046.020896,
 "https://www.aa.com.tr/tr/kultur/dunyanin-farkli-sehirlerinde-bu-hafta-bircok-etkinlik-sanatseverlerle-bulusacak/4173251": 1798453235.210214,
 "https://www.aa.com.tr/tr/kultur/fransada-gelecege-miras-kultur-ve-sanatla-buyuyen-nesiller-projesi-duzenlendi/4172014": 1798308054.5928745,
+"https://www.aa.com.tr/tr/kultur/gokhan-kelesin-fantazmagorya-sergisi-dijital-cagin-gozetim-ve-yalnizligini-sorguluyor/4174449": 1798557037.9375072,
 "https://www.aa.com.tr/tr/kultur/hollandada-turk-dunyasini-bulusturan-ipek-yolu-festivali-basladi/4171286": 1798222161.3004675,
 "https://www.aa.com.tr/tr/kultur/kalemini-milletinin-mucadelesine-adayan-sair-mehmet-akif-ersoy/4171622": 1798279251.7418518,
 "https://www.aa.com.tr/tr/kultur/kazakistanin-baskenti-astana-yeni-yili-isil-isil-karsiliyor/4174271": 1798533637.3342574,
@@ -2641,7 +2614,6 @@
 "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile": 1798212644.828395,
 "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade": 1798223445.8605154,
 "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake": 1798237850.4043396,
-"https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing": 1798210875.5614877,
 "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government": 1798243456.7231286,
 "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19": 1798222238.7898698,
 "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea": 1798216246.1170893,
@@ -2760,6 +2732,7 @@
 "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh": 1798546845.224538,
 "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba": 1798510836.0227005,
 "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act": 1798549254.513261,
+"https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba": 1798557037.9375072,
 "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf": 1798546235.9408693,
 "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port": 1798245047.0286992,
 "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert": 1798330849.27692,
@@ -2798,6 +2771,7 @@
 "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window": 1798491654.4675748,
 "https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form": 1798553433.8898506,
 "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump": 1798536035.1252217,
+"https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series": 1798557037.9375072,
 "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league": 1798378003.3222065,
 "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change": 1798286469.9273033,
 "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba": 1798471847.7282774,
@@ -2807,7 +2781,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines": 1798243456.7231286,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226": 1798233034.0941808,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan": 1798237232.053921,
-"https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites": 1798210875.5614877,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo": 1798233034.0941808,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza": 1798226554.2734737,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base": 1798225253.9248927,
@@ -3477,7 +3450,6 @@
 "https://www.trthaber.com/haber/dunya/ekvadorda-heyelan-17-kisi-hayatini-kaybetti-967947.html": 1798263044.0819876,
 "https://www.trthaber.com/haber/dunya/endonezyada-55-buyuklugunde-deprem-967941.html": 1798245047.0286992,
 "https://www.trthaber.com/haber/dunya/filistinden-abd-saldirisi-sonrasi-kubaya-dayanisma-mesaji-968274.html": 1798540258.320987,
-"https://www.trthaber.com/haber/dunya/finlandiya-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi-967902.html": 1798210875.5614877,
 "https://www.trthaber.com/haber/dunya/fransiz-siyasetcilerden-macrona-abdnin-kuba-saldirisini-kinamasi-cagrisi-968124.html": 1798450649.8236642,
 "https://www.trthaber.com/haber/dunya/gadi-eisenkot-hukumet-karsiti-protestolar-nedeniyle-davos-zirvesine-katilmayacak-968290.html": 1798547444.9744356,
 "https://www.trthaber.com/haber/dunya/ganada-otobus-faciasi-10-kisi-oldu-50-kisi-yaralandi-967910.html": 1798218054.2559009,

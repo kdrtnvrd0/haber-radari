@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"alman",
-"bina",
-"calis",
-"coktu",
-"enkaz",
-"olule",
-"suruy",
-"var"
-],
-1798495255.440675
-],
-[
-[
 "ait",
 "araci",
 "bogaz",
@@ -2362,6 +2349,7 @@
 "https://www.aa.com.tr/tr/gundem/genelkurmay-baskani-bayraktaroglu-sehit-aileleri-ve-gazi-derneklerinin-baskanlarini-kabul-etti/4173927": 1798480245.3472383,
 "https://www.aa.com.tr/tr/gundem/hakkari-ve-vanda-kar-nedeniyle-bazi-bolgelerde-egitime-bir-gun-ara-verildi/4174001": 1798489863.867167,
 "https://www.aa.com.tr/tr/gundem/hakkaride-etkili-olan-kar-nedeniyle-egitime-bir-gun-ara-verildi/4174001": 1798488057.9229984,
+"https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135": 1798582236.9346223,
 "https://www.aa.com.tr/tr/gundem/hatayda-bebegin-emzigini-agzina-bantladigi-iddia-edilen-hemsire-gorevden-uzaklastirildi/4175056": 1798573834.171938,
 "https://www.aa.com.tr/tr/gundem/hataydaki-nilufer-apartmani-davasinin-firari-suphelisi-iraktan-turkiyeye-getirildi/4174178": 1798527657.2269902,
 "https://www.aa.com.tr/tr/gundem/hava-kuvvetleri-komutanligina-ait-ucaklar-romanya-hava-sahasinda-egitim-ucusuna-katildi/4171617": 1798278032.608942,
@@ -2888,7 +2876,6 @@
 "https://www.haksozhaber.net/abd-nin-kuba-ya-saldirisi-iki-ulke-arasindaki-67-yillik-gerilimi-yeniden-alevlendirdi-1252697h.htm": 1798492505.34154,
 "https://www.haksozhaber.net/afganistan-da-mayinlarin-en-agir-bedelini-cocuklar-oduyor-1252625h.htm": 1798313448.1886628,
 "https://www.haksozhaber.net/afganistan-pakistan-in-gerilimin-cozulmesine-yonelik-talepleri-kabul-edilemez-1252644h.htm": 1798390234.7854567,
-"https://www.haksozhaber.net/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-14-supheli-tutuklandi-1252595h.htm": 1798236633.0934494,
 "https://www.haksozhaber.net/almanya-da-afd-nin-onergesiyle-muslumanlarin-cuma-namazi-kildigi-salonun-kullanimi-yasaklandi-1252745h.htm": 1798574456.6525214,
 "https://www.haksozhaber.net/anket-abd-halkinin-cogunlugu-kuba-ya-saldirilari-onaylamiyor-1252722h.htm": 1798537834.1679847,
 "https://www.haksozhaber.net/anket-bati-avrupalilar-ve-abd-liler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor-1252651h.htm": 1798402235.2291203,
@@ -3528,7 +3515,6 @@
 "https://www.trthaber.com/haber/dunya/putin-rus-fuzesinin-finlandiyaya-teknik-arizayla-dustugunu-acikladi-968202.html": 1798523434.055372,
 "https://www.trthaber.com/haber/dunya/rapor-abdnin-silah-stoklarini-cinle-olasi-savasa-yetecek-seviyeye-cikarmasi-5-10-yili-bulabilir-968089.html": 1798441257.9217134,
 "https://www.trthaber.com/haber/dunya/rusya-abdnin-kubaya-yonelik-saldirisini-kinadi-968130.html": 1798452067.3297882,
-"https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-967936.html": 1798236054.3522887,
 "https://www.trthaber.com/haber/dunya/sarimsak-kaslari-genc-tutabilir-mi-968223.html": 1798528836.210337,
 "https://www.trthaber.com/haber/dunya/singapurda-megaspeede-nvidia-cipleri-nedeniyle-cezai-suclama-yoneltildi-968078.html": 1798437033.1684775,
 "https://www.trthaber.com/haber/dunya/singapurda-piyango-sirketine-yonelik-siber-saldirida-494-bin-musterinin-verileri-ele-gecirildi-968311.html": 1798553433.8898506,
@@ -3701,7 +3687,6 @@
 "https://www.trthaber.com/haber/gundem/setadan-suriyenin-gelecegi-baslikli-konferans-968269.html": 1798538456.8944128,
 "https://www.trthaber.com/haber/gundem/setanin-2026-turk-dis-politikasi-belgeseli-yayimlandi-968135.html": 1798455657.7123098,
 "https://www.trthaber.com/haber/gundem/sifir-atik-vakfindan-sifir-atik-ve-geri-donusum-farkindaligina-iliskin-kamu-spotu-968302.html": 1798555237.4143689,
-"https://www.trthaber.com/haber/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-967937.html": 1798236054.3522887,
 "https://www.trthaber.com/haber/gundem/tuba-ve-tubitak-bilim-odulleri-sahiplerine-takdim-edildi-968301.html": 1798550437.6235468,
 "https://www.trthaber.com/haber/gundem/turk-dis-politikasi-2026ya-damga-vurdu-968238.html": 1798533046.020896,
 "https://www.trthaber.com/haber/gundem/turk-kizilaydan-gazzeye-cadir-destegi-968140.html": 1798456833.791377,

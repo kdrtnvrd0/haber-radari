@@ -1426,6 +1426,19 @@
 "tepki"
 ],
 1798567836.799054
+],
+[
+[
+"ahlak",
+"celis",
+"hamas",
+"icra",
+"israi",
+"kurul",
+"secil",
+"unice"
+],
+1798569632.5978184
 ]
 ],
 "gorulen": {
@@ -1607,6 +1620,7 @@
 "https://dogruhaber.com.tr/guterresten-abdye-kinama-kuba-saldirisi-uluslararasi-hukukun-ihlali-1": 1798476636.052584,
 "https://dogruhaber.com.tr/hakkaride-egitime-kar-engeli-1": 1798485040.6752074,
 "https://dogruhaber.com.tr/haksiad-genel-baskani-turguttan-genc-is-insanlarina-cagri": 1798284645.8838122,
+"https://dogruhaber.com.tr/hamas-israilin-unicef-icra-kuruluna-secilmesi-ahlaki-bir-celiski": 1798569632.5978184,
 "https://dogruhaber.com.tr/hamas-lideri-el-hayyeden-hizbullah-ile-dayanisma-mesaji": 1798530649.3736303,
 "https://dogruhaber.com.tr/hamasin-lubnan-temsilcisi-abdulhadi-siyonist-rejim-sunni-sii-fitnesini-korukluyor": 1798225848.4559875,
 "https://dogruhaber.com.tr/hangi-odeme-ne-kadar-artacak-emekli-memur-ve-kiracilar-bu-haberi-okumadan-gecmesin": 1798436432.3545735,
@@ -2339,6 +2353,7 @@
 "https://www.aa.com.tr/tr/gundem/hava-kuvvetlerine-ait-ambulans-ucakla-istanbuldan-ankaraya-karaciger-grefti-ulastirildi/4171882": 1798295448.61783,
 "https://www.aa.com.tr/tr/gundem/havacilik-bilgi-yonetimi-ekipleri-ucus-emniyetinin-saglanmasinda-kritik-rol-oynuyor/4172248": 1798360852.001577,
 "https://www.aa.com.tr/tr/gundem/havalimanlarinda-gorev-yapan-ramp-ekipleri-ucaklari-karsilayarak-bir-sonraki-sefere-hazirliyor/4174292": 1798535434.804875,
+"https://www.aa.com.tr/tr/gundem/hollandali-bianca-manavgatta-musluman-olup-zeynep-ismini-aldi/4175029": 1798569632.5978184,
 "https://www.aa.com.tr/tr/gundem/hukuk-muhakemelerindeki-gider-avansi-ve-taniklik-ucret-tarifeleri-resmi-gazetede/4171620": 1798282862.271564,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4172238": 1798360246.822453,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-yaklasik-107-bin-motokuryeye-guvenli-surus-uyarisi/4174471": 1798541506.704391,
@@ -3795,7 +3810,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 132,
+"sayi": 133,
 "tarih": "2026-12-29"
 },
 "hatalar": {

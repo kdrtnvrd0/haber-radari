@@ -1469,6 +1469,35 @@
 "topla"
 ],
 1798509038.6125708
+],
+[
+[
+"abd",
+"eski",
+"kolom",
+"kuba",
+"lider",
+"neden",
+"nin",
+"saldi",
+"tarti"
+],
+1798516234.2358646
+],
+[
+[
+"abd",
+"ameri",
+"bazi",
+"edild",
+"kuba",
+"latin",
+"nin",
+"prote",
+"saldi",
+"ulkel"
+],
+1798516234.2358646
 ]
 ],
 "gorulen": {
@@ -3490,6 +3519,7 @@
 "https://www.trthaber.com/haber/dunya/katil-israilin-eski-savunma-bakani-katz-gazzenin-kalan-yuzde-30unu-da-yok-etme-tehdidinde-bulundu-968108.html": 1798446646.9905689,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-biri-cocuk-3-filistinli-hayatini-kaybetti-968033.html": 1798367448.8153243,
 "https://www.trthaber.com/haber/dunya/katil-israilin-yikima-ugrattigi-gazzede-yeni-yagisli-hava-dalgasi-nedeniyle-alarm-seviyesi-en-ust-duzeye-cikarildi-968069.html": 1798431032.4339917,
+"https://www.trthaber.com/haber/dunya/kolombiyanin-yeni-lideri-ile-eski-lideri-abdnin-kuba-saldirisi-nedeniyle-tartisti-968189.html": 1798516234.2358646,
 "https://www.trthaber.com/haber/dunya/kongo-demokratik-cumhuriyetinde-ebola-vakalari-14-bini-asti-968076.html": 1798437033.1684775,
 "https://www.trthaber.com/haber/dunya/kongo-demokratik-cumhuriyetindeki-selde-en-az-115-kisi-hayatini-kaybetti-967832.html": 1798171850.6381402,
 "https://www.trthaber.com/haber/dunya/kuba-abd-ile-diplomatik-iliskilerini-kestigini-duyurdu-968157.html": 1798468248.5320776,
@@ -3498,6 +3528,7 @@
 "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-abdnin-olasi-mudahale-tehditlerinin-farkindayiz-968010.html": 1798347036.6837246,
 "https://www.trthaber.com/haber/dunya/kuveyt-iha-saldirisinin-iraktaki-silahli-milislerden-kaynaklandigini-acikladi-967914.html": 1798220454.3510094,
 "https://www.trthaber.com/haber/dunya/latin-amerika-ulkelerinden-abdye-destek-kinama-ve-itidal-mesajlari-968184.html": 1798515047.829888,
+"https://www.trthaber.com/haber/dunya/latin-amerikanin-bazi-ulkelerinde-abdnin-kubaya-saldirisi-protesto-edildi-968187.html": 1798516234.2358646,
 "https://www.trthaber.com/haber/dunya/lubnanin-baskenti-beyrutta-patlama-sesleri-968067.html": 1798420833.6047525,
 "https://www.trthaber.com/haber/dunya/meksika-abdnin-kubaya-saldirisinin-ardindan-askeri-faaliyetlerin-derhal-durdurulmasini-istedi-968145.html": 1798460436.740059,
 "https://www.trthaber.com/haber/dunya/nijeryada-difteri-nedeniyle-118-kisi-hayatini-kaybetti-967938.html": 1798239032.5827694,
@@ -3634,6 +3665,7 @@
 "https://www.trthaber.com/haber/gundem/erdogan-turkiye-maruz-kaldigi-onca-saldiriya-ragmen-guven-ve-istikrarini-korudu-967988.html": 1798297850.4041822,
 "https://www.trthaber.com/haber/gundem/galata-koprusundeki-tarihi-bulusma-icin-hazirlanan-sarki-yayimlandi-967906.html": 1798215054.0951893,
 "https://www.trthaber.com/haber/gundem/gokbeyin-gorev-alani-saglik-hizmetleriyle-genisliyor-968172.html": 1798485999.3247502,
+"https://www.trthaber.com/haber/gundem/hava-sicakliklari-persembe-gununden-itibaren-artacak-968188.html": 1798516234.2358646,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-binlerce-yurek-1-ocakta-galata-koprusunde-vicdanin-sesi-olacak-968168.html": 1798479636.7301526,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-istanbulda-medya-temsilcileriyle-bir-araya-geldi-967896.html": 1798205422.962175,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-mehmet-akif-ersoy-tarihimize-silinmez-bir-muhur-vurmustur-968043.html": 1798375838.6646886,
@@ -3776,7 +3808,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 14,
+"sayi": 16,
 "tarih": "2026-12-29"
 },
 "hatalar": {

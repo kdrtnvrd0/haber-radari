@@ -1420,6 +1420,36 @@
 "var"
 ],
 1798495255.440675
+],
+[
+[
+"ait",
+"araci",
+"bogaz",
+"centc",
+"deniz",
+"edild",
+"hurmu",
+"imha",
+"insan",
+"iran",
+"nda"
+],
+1798503635.403019
+],
+[
+[
+"arac",
+"cikti",
+"corum",
+"gordu",
+"halin",
+"park",
+"trakt",
+"yangi",
+"zarar"
+],
+1798503635.403019
 ]
 ],
 "gorulen": {
@@ -3385,6 +3415,7 @@
 "https://www.trthaber.com/haber/dunya/brent-petrol-noel-tatili-nedeniyle-9059-dolarda-sabit-kaldi-967840.html": 1798180246.165277,
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9088-dolardan-islem-goruyor-968086.html": 1798440634.1241813,
 "https://www.trthaber.com/haber/dunya/cadda-teror-orgutu-boko-haramin-duzenledigi-saldirida-56-asker-hayatini-kaybetti-967993.html": 1798307436.9872875,
+"https://www.trthaber.com/haber/dunya/centcom-hurmuz-bogazinda-irana-ait-insansiz-deniz-araci-imha-edildi-968183.html": 1798503635.403019,
 "https://www.trthaber.com/haber/dunya/cinde-yapay-zeka-hamlesi-sosyal-bilimler-ve-sanat-bolumlerini-kapatiyor-967983.html": 1798289434.4275215,
 "https://www.trthaber.com/haber/dunya/diaz-canel-abdnin-kubaya-yonelik-olasi-saldirisinin-hicbir-hakli-gerekcesi-olamaz-968065.html": 1798415433.928262,
 "https://www.trthaber.com/haber/dunya/dunyada-cevre-alaninda-2026-boyle-gecti-968106.html": 1798446037.4837089,
@@ -3670,6 +3701,7 @@
 "https://www.trthaber.com/haber/turkiye/bolu-belediyesine-yonelik-irtikap-davasinda-gerekceli-karar-aciklandi-967862.html": 1798188631.3137953,
 "https://www.trthaber.com/haber/turkiye/bursada-silahli-kavgada-1-kisi-yaralandi-967838.html": 1798179035.863318,
 "https://www.trthaber.com/haber/turkiye/cop-evden-8-kamyonet-atik-cikarildi-968042.html": 1798374033.0429518,
+"https://www.trthaber.com/haber/turkiye/corumda-park-halindeki-traktorde-yangin-cikti-4-arac-zarar-gordu-968182.html": 1798503635.403019,
 "https://www.trthaber.com/haber/turkiye/depremde-hasar-goren-sanliurfa-ulu-camii-yeniden-ibadete-hazirlaniyor-967965.html": 1798275032.4427614,
 "https://www.trthaber.com/haber/turkiye/diyarbakirda-iscilerin-kaldigi-konteynerde-yangin-cikti-967991.html": 1798304912.4389946,
 "https://www.trthaber.com/haber/turkiye/ege-denizinde-5-buyuklugunde-deprem-968062.html": 1798413035.097033,
@@ -3730,7 +3762,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 8,
+"sayi": 10,
 "tarih": "2026-12-29"
 },
 "hatalar": {

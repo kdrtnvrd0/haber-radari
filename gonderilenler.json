@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"2026",
-"baski",
-"bati",
-"belge",
-"binle",
-"gazze",
-"ihlal",
-"katli",
-"kudus",
-"rapor",
-"seria"
-],
-1798478434.7680037
-],
-[
-[
 "abd",
 "alevl",
 "arasi",
@@ -1468,6 +1452,7 @@
 "https://dogruhaber.com.tr/11-ilde-10-milyar-tllik-dolandiricilik-operasyonu": 1798281652.7186086,
 "https://dogruhaber.com.tr/11-kurulus-ve-9-kisinin-mal-varliklari-donduruldu": 1798234248.5215697,
 "https://dogruhaber.com.tr/112-kisiyi-tasiyan-kamyon-devrildi-41-olu": 1798545655.443258,
+"https://dogruhaber.com.tr/114-bin-tonu-askin-insani-yardim-malzemesi-gazzeye-ulastirildi": 1798564836.3043585,
 "https://dogruhaber.com.tr/19-kisiyi-olduren-saldirgan-idam-edildi": 1798523434.055372,
 "https://dogruhaber.com.tr/2-petrol-tankeri-daha-alev-aldi": 1798231235.2032785,
 "https://dogruhaber.com.tr/2026-kudus-bati-seria-ve-gazze-raporunda-on-binlerce-ihlal-baskin-ve-katliam-belgelendi": 1798478434.7680037,
@@ -1683,7 +1668,6 @@
 "https://dogruhaber.com.tr/iran-abd-kubaya-saldirarak-iran-karsisinda-ugradigi-stratejik-yenilgileri-ortbas-etmeye-calisiyor": 1798531254.2177587,
 "https://dogruhaber.com.tr/iran-disisleri-bakani-arakciden-ateskese-iliskin-aciklama": 1798273238.0927556,
 "https://dogruhaber.com.tr/iran-disisleri-bakani-erakci-nukleer-politikamiz-degismedi": 1798309236.091281,
-"https://dogruhaber.com.tr/iran-duyurdu-amerikan-savasi-cikmaza-girdi": 1798218973.78677,
 "https://dogruhaber.com.tr/iran-duyurdu-hurmuz-bogazinda-3-petrol-tankeri-daha-mayina-carpti": 1798530034.8873608,
 "https://dogruhaber.com.tr/iran-hurmuz-bogazi-bilancosunu-acikladi": 1798433437.2516258,
 "https://dogruhaber.com.tr/iran-ve-kuba-disisleri-bakanlari-gorustu": 1798362631.1933908,
@@ -2871,6 +2855,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba": 1798503714.879496,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its": 1798478434.7680037,
 "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a": 1798392647.1631722,
+"https://www.haksozhaber.net/5-bin-735-gocmen-yil-basindan-bu-yana-ispanya-ya-ulasmaya-calisirken-hayatini-kaybetti-1252740h.htm": 1798564836.3043585,
 "https://www.haksozhaber.net/7-ekim-i-sorgulayan-al-arabiya-sunucusuna-gazi-hamad-dan-sert-tepki-1252643h.htm": 1798383674.7211194,
 "https://www.haksozhaber.net/abd-de-2026-da-muslumanlar-dahil-bazi-gruplara-yonelik-nefret-suclari-en-yuksek-seviyeye-cikti-1252724h.htm": 1798539986.7269573,
 "https://www.haksozhaber.net/abd-de-beyaz-saray-in-onunde-toplanan-kalabalik-kuba-saldirisini-protesto-etti-1252715h.htm": 1798533637.3342574,
@@ -2917,6 +2902,7 @@
 "https://www.haksozhaber.net/gazze-nin-ablukasini-lanetleyip-taiz-in-kusatmasina-susanlar-1252613h.htm": 1798299049.8254418,
 "https://www.haksozhaber.net/gazze-nin-en-uzun-sureli-esiri-belbisi-aclik-yuzunden-eriyor-1252733h.htm": 1798554669.4794393,
 "https://www.haksozhaber.net/girit-aciklarinda-gocmen-teknesi-batti-3-olu-1252652h.htm": 1798404032.5175314,
+"https://www.haksozhaber.net/google-gemini-modellerine-ait-kodlarin-siber-saldirida-ele-gecirildigini-bildirdi-1252739h.htm": 1798564836.3043585,
 "https://www.haksozhaber.net/guantanamo-dan-afganistan-da-yoneticilige-hayrullah-hayirhah-1252696v.htm": 1798489863.867167,
 "https://www.haksozhaber.net/guney-kore-adalet-bakanligina-siber-saldirida-398-bin-yabancinin-verileri-sizdirildi-1252728h.htm": 1798545035.4502373,
 "https://www.haksozhaber.net/halep-te-toplu-mezar-bulundu-insan-kalintilari-cikarildi-1252621h.htm": 1798309846.9663115,
@@ -2984,6 +2970,7 @@
 "https://www.haksozhaber.net/siyonizm-in-ideolojik-yenilgisi-propagandayla-ortulemez-1252680h.htm": 1798454439.4087834,
 "https://www.haksozhaber.net/soykirimci-israil-de-siyonistler-birbirine-girdi-ic-savas-alarmi-caldilar-1252654h.htm": 1798408248.1649804,
 "https://www.haksozhaber.net/soykirimci-israil-den-bati-seria-da-filistinlilere-ait-79-donum-araziye-daha-el-koyma-karari-1252699h.htm": 1798494638.4414115,
+"https://www.haksozhaber.net/soykirimci-israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti-1252741h.htm": 1798564836.3043585,
 "https://www.haksozhaber.net/soykirimci-israil-in-gazze-ye-saldirilarinda-sehid-olan-filistinlilerin-sayisi-75-bine-ulasti-1252689h.htm": 1798475134.3963244,
 "https://www.haksozhaber.net/stockholm-de-israil-e-destek-veren-isvec-basbakani-rahibe-esi-ve-disisleri-bakani-protesto-edildi-1252612h.htm": 1798299049.8254418,
 "https://www.haksozhaber.net/suriye-de-deas-a-yonelik-operasyonlarda-10-ayda-38-hucre-dagitildi-874-kisi-gozaltina-alindi-1252638h.htm": 1798367448.8153243,
@@ -3646,7 +3633,6 @@
 "https://www.trthaber.com/haber/gundem/bakan-yumakli-vanda-depremden-etkilenen-aileleri-ziyaret-etti-968041.html": 1798372853.0587819,
 "https://www.trthaber.com/haber/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi-968169.html": 1798482647.2039118,
 "https://www.trthaber.com/haber/gundem/collesmeye-karsi-11-milyon-metrekare-hazine-arazisi-agaclandirildi-968249.html": 1798534249.1562524,
-"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-967911.html": 1798218973.78677,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti-968314.html": 1798554669.4794393,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmir-valiligini-ziyaret-etti-967982.html": 1798289434.4275215,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-izmirde-967982.html": 1798293034.9213765,

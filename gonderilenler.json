@@ -1397,6 +1397,18 @@
 "yardi"
 ],
 1798564236.5029979
+],
+[
+[
+"hamle",
+"kanun",
+"katar",
+"rejim",
+"siyon",
+"sundu",
+"tekli"
+],
+1798566033.5805488
 ]
 ],
 "gorulen": {
@@ -1512,7 +1524,6 @@
 "https://dogruhaber.com.tr/cinin-uygur-dili-yasagi-protesto-edildi-dil-bir-milletin-varolus-kalesidir": 1798374033.0429518,
 "https://dogruhaber.com.tr/cnnden-carpici-aciklama-kuba-somurgeci-abd-icin-bir-tehdit-olusturmuyormus": 1798530034.8873608,
 "https://dogruhaber.com.tr/cocuklarin-yeni-favori-oyuncagi-alarm-veriyor-yurt-disinda-binlercesine-el-konuldu-turkiyede-satista": 1798368633.611686,
-"https://dogruhaber.com.tr/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-4": 1798219850.5009315,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogan-yarisi-bizden-kampanyamizi-izmirde-de-baslatiyoruz": 1798285835.838998,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogandan-izmirde-aciklamalarda-bulundu": 1798286787.49947,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogandan-yapay-zeka-uyarisi": 1798546235.9408693,
@@ -1762,6 +1773,7 @@
 "https://dogruhaber.com.tr/sivil-havacilik-genel-muduru-gorevden-alindi": 1798233632.253683,
 "https://dogruhaber.com.tr/siyonist-elebasi-eisenkottan-gazze-ve-lubnan-icin-saldirilara-devam-mesaji": 1798368034.607384,
 "https://dogruhaber.com.tr/siyonist-hahamdan-fransada-katliam-onerisi": 1798231235.2032785,
+"https://dogruhaber.com.tr/siyonist-rejimden-katar-hamlesi-kanun-teklifi-sundular": 1798566033.5805488,
 "https://dogruhaber.com.tr/son-10-yilin-en-yogun-kar-yagisi-10-kisi-hayatini-kaybetti": 1798387265.9963243,
 "https://dogruhaber.com.tr/son-dakika-akaryakitta-otv-artisi-uygulanmayacak": 1798537834.1679847,
 "https://dogruhaber.com.tr/soykirimci-katzdan-hamas-silahlarini-teslim-etmezse-diyerek-alcak-tehdit": 1798444806.3173325,
@@ -1791,7 +1803,6 @@
 "https://dogruhaber.com.tr/turkiyeden-17-yardim-kurulusuna-hamas-suclamasi-umut-kervani-ile-ihh-dort-basligin-tamaminda": 1798313448.1886628,
 "https://dogruhaber.com.tr/turkiyeden-abdnin-kuba-saldirisina-tepki": 1798477263.727481,
 "https://dogruhaber.com.tr/turkiyeden-kameruna-taziye": 1798459836.2136552,
-"https://dogruhaber.com.tr/turkiyeden-kongo-demokratik-cumhuriyetine-taziye-mesaji": 1798219850.5009315,
 "https://dogruhaber.com.tr/turkiyeden-kubaya-yonelik-guvenlik-ve-seyahat-uyarisi": 1798472435.2906737,
 "https://dogruhaber.com.tr/turkiyenin-de-aralarinda-bulundugu-6-ulkeden-sudan-aciklamasi": 1798402836.8377042,
 "https://dogruhaber.com.tr/turkiyenin-dijital-ciftcileri-universitelerde-yetisiyor": 1798291848.6594994,
@@ -1846,6 +1857,7 @@
 "https://www.aa.com.tr/tr/analiz/sifirlanan-siyaset-sirbistanda-iki-ayda-iki-secim-ve-yeni-iktidar-denklemi/4173077": 1798450245.6731682,
 "https://www.aa.com.tr/tr/analiz/sudan-etiyopya-geriliminde-yeni-esik-gallabat-krizi-ve-bolgesel-tepkiler/4174285": 1798532433.4996693,
 "https://www.aa.com.tr/tr/analiz/tahranin-2027-ajandasi-krizler-baskilar-ve-yeni-dengeler/4173098": 1798447833.390986,
+"https://www.aa.com.tr/tr/bilim-teknoloji/abdde-onde-gelen-yapay-zeka-sirketlerinin-ceolari-kongre-karsisina-cikacak/4174978": 1798566033.5805488,
 "https://www.aa.com.tr/tr/bilim-teknoloji/abddeki-yapay-zeka-talebi-veri-merkezlerinin-su-ve-enerji-ihtiyacini-artiriyor/4171528": 1798273238.0927556,
 "https://www.aa.com.tr/tr/bilim-teknoloji/aile-ve-sosyal-hizmetler-bakanligi-bu-yil-dijital-ortamdaki-472-zararli-icerige-mudahale-etti/4174325": 1798533637.3342574,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anket-bati-avrupalilar-ve-abdliler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor/4172710": 1798401034.2059848,
@@ -2231,7 +2243,6 @@
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-29-aralik-2026/4174732": 1798554669.4794393,
 "https://www.aa.com.tr/tr/gundem/98-bin-89-kisi-kimlik-kartini-567-bin-613-kisi-ehliyetini-henuz-yenilemedi/4174731": 1798550437.6235468,
 "https://www.aa.com.tr/tr/gundem/aa-genel-muduru-karagoz-kanit-kitabi-soykirima-sahit-olan-bir-insanin-kendisini-sorumlu-hissedip-yapmis-oldugu-bir-is/4171787": 1798292444.9630325,
-"https://www.aa.com.tr/tr/gundem/aa-ile-ytb-isbirliginde-duzenlenen-nj101-egitimi-sertifika-toreni-yapildi/4171240": 1798219850.5009315,
 "https://www.aa.com.tr/tr/gundem/ak-parti-myk-toplandi/4173570": 1798462866.2932277,
 "https://www.aa.com.tr/tr/gundem/ak-parti-myk-toplantisi-yapildi/4173570": 1798468847.0139363,
 "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celik-kubanin-egemenligine-ve-toprak-butunlugune-donuk-saldirilar-kabul-edilemez/4173806": 1798473049.556411,
@@ -2870,7 +2881,6 @@
 "https://www.haksozhaber.net/hurmuz-bogazi-nda-mayinlara-carpan-3-petrol-tankerinde-yangin-cikti-1252678h.htm": 1798449034.4543874,
 "https://www.haksozhaber.net/husiler-suudi-arabistan-sana-daki-cumhurbaskanligi-sarayi-ni-hedef-aldi-1252632h.htm": 1798358464.833046,
 "https://www.haksozhaber.net/husilerin-baskent-riyad-a-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi-1252614h.htm": 1798299635.302576,
-"https://www.haksozhaber.net/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-rusvet-ve-irtikap-eylemlerinin-detaylari-anlatildi-1252589h.htm": 1798219850.5009315,
 "https://www.haksozhaber.net/insan-haklarinin-ici-bosaltilmasi-lana-nusseibeh-in-bm-genel-sekreterligi-adayligi-1252606h.htm": 1798281045.899267,
 "https://www.haksozhaber.net/irak-ta-yonetim-ile-iran-destekli-ketaib-hizbullah-gerilimi-buyuyor-1252653h.htm": 1798404032.5175314,
 "https://www.haksozhaber.net/irak-taki-iran-destekli-ketaib-hizbullah-tan-kuveyt-teki-abd-ussune-saldiri-1252594h.htm": 1798234248.5215697,
@@ -3175,7 +3185,6 @@
 "https://www.milatgazetesi.com/endonezyada-55-buyuklugunde-deprem": 1798267844.2750013,
 "https://www.milatgazetesi.com/epdk-elektrik-piyasasinda-2027-icin-lisans-bedellerini-belirledi": 1798354232.9606993,
 "https://www.milatgazetesi.com/erdogan-enerji-faturasi-azalacak-finansman-iyilesecek": 1798298432.7339869,
-"https://www.milatgazetesi.com/erdogan-guterres-ile-gorustu": 1798219850.5009315,
 "https://www.milatgazetesi.com/erdogan-milli-sair-mehmet-akif-ersoyu-andi": 1798386637.1063144,
 "https://www.milatgazetesi.com/erdogan-saglikta-dunyadan-fersah-fersah-ilerideyiz": 1798456236.3760753,
 "https://www.milatgazetesi.com/erdogandan-cemil-tugayin-makaminda-ziyaret": 1798302033.327068,
@@ -3223,7 +3232,6 @@
 "https://www.milatgazetesi.com/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek": 1798269644.6430414,
 "https://www.milatgazetesi.com/iki-imparatorluk-iki-sefir-bir-nehir": 1798561846.7370105,
 "https://www.milatgazetesi.com/imam-hatipli-kiz-ogrencilerden-robotik-turnuvasinda-cifte-basari": 1798456833.791377,
-"https://www.milatgazetesi.com/imamoglu-davasinin-mutalaasinda-rusvet-ve-irtikap-eylemlerinin-detaylari-anlatildi": 1798219850.5009315,
 "https://www.milatgazetesi.com/ingilterenin-basi-farelerle-dertte": 1798565080.3788242,
 "https://www.milatgazetesi.com/irakta-askeri-hareketlilik-guvenlik-gucleri-konuslandirildi": 1798389043.0877452,
 "https://www.milatgazetesi.com/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi": 1798372241.470545,
@@ -3304,7 +3312,6 @@
 "https://www.milatgazetesi.com/turkiyeden-caddaki-teror-saldirisina-tepki-1": 1798300231.9035146,
 "https://www.milatgazetesi.com/turkiyeden-gazze-icin-1000-yillik-proje": 1798447833.390986,
 "https://www.milatgazetesi.com/turkiyeden-kameruna-taziye": 1798457042.4357505,
-"https://www.milatgazetesi.com/turkiyeden-kongo-demokratik-cumhuriyetine-taziye-mesaji": 1798219850.5009315,
 "https://www.milatgazetesi.com/turkiyeden-kuba-uyarisi-tedbirli-olun": 1798471247.5829947,
 "https://www.milatgazetesi.com/turkiyeden-paraguaya-bassagligi-mesaji": 1798354853.3174694,
 "https://www.milatgazetesi.com/turkiyenin-dahil-6-ulkeden-sudan-aciklamasi": 1798399230.8617005,
@@ -3651,7 +3658,6 @@
 "https://www.trthaber.com/haber/gundem/turk-kizilaydan-gazzeye-cadir-destegi-968140.html": 1798456833.791377,
 "https://www.trthaber.com/haber/gundem/turkiyeden-caddaki-teror-saldirisina-tepki-967989.html": 1798299049.8254418,
 "https://www.trthaber.com/haber/gundem/turkiyeden-kameruna-taziye-968139.html": 1798456833.791377,
-"https://www.trthaber.com/haber/gundem/turkiyeden-kongo-demokratik-cumhuriyetine-taziye-mesaji-967912.html": 1798219850.5009315,
 "https://www.trthaber.com/haber/gundem/turkiyeden-kubaya-yonelik-guvenlik-ve-seyahat-duyurusu-968159.html": 1798468847.0139363,
 "https://www.trthaber.com/haber/gundem/turkiyeden-paraguaya-bassagligi-mesaji-968015.html": 1798354232.9606993,
 "https://www.trthaber.com/haber/gundem/turkiyeden-suudi-arabistana-yonelik-saldiriya-tepki-968002.html": 1798321833.3738441,
@@ -3779,7 +3785,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 126,
+"sayi": 127,
 "tarih": "2026-12-29"
 },
 "hatalar": {

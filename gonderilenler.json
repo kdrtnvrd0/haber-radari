@@ -1540,6 +1540,22 @@
 "tarih"
 ],
 1798527033.325199
+],
+[
+[
+"abd",
+"cagir",
+"demok",
+"ifade",
+"iran",
+"kongr",
+"konus",
+"kuba",
+"rubio",
+"senat",
+"verme"
+],
+1798527232.6552618
 ]
 ],
 "gorulen": {
@@ -2046,6 +2062,7 @@
 "https://www.aa.com.tr/tr/dunya/abd-savunma-bakanliginin-gocmenlere-yonelik-sinir-disi-ucuslara-destek-verecegi-iddia-edildi/4171051": 1798205422.962175,
 "https://www.aa.com.tr/tr/dunya/abdde-sih-tapinaginda-duzenlenen-silahli-saldirida-6-kisi-yaralandi/4172873": 1798439337.234485,
 "https://www.aa.com.tr/tr/dunya/abdden-sudandaki-catismalarin-derhal-sona-erdirilmesi-cagrisi/4172173": 1798354232.9606993,
+"https://www.aa.com.tr/tr/dunya/abdli-demokrat-senator-rubioyu-kuba-ve-iran-konusunda-kongrede-ifade-vermeye-cagirdi/4174175": 1798527232.6552618,
 "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyeleri-kubaya-olasi-askeri-saldiriya-karsi-tepkilerini-acikladi/4172627": 1798390234.7854567,
 "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyesi-kuba-saldirilari-nedeniyle-baskan-trumpin-azledilmesini-istedi/4174155": 1798525845.5225134,
 "https://www.aa.com.tr/tr/dunya/abdli-senator-sanders-openai-ceosu-altmanin-kiyamet-senaryolarina-karsi-hazirliklarini-sorguladi/4172851": 1798437655.4274547,
@@ -2302,11 +2319,11 @@
 "https://www.aa.com.tr/tr/ekonomi/enerji-ve-tabii-kaynaklar-bakanligi-63-yasinda/4171543": 1798273238.0927556,
 "https://www.aa.com.tr/tr/ekonomi/enerjide-2026-boyle-gecti/4170666": 1798186239.0700288,
 "https://www.aa.com.tr/tr/ekonomi/epdk-elektrik-piyasasinda-2027-icin-lisans-bedellerini-belirledi/4172153": 1798352434.3022313,
-"https://www.aa.com.tr/tr/ekonomi/epdk-enerji-piyasalarinda-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi/4170577": 1798181434.6260097,
 "https://www.aa.com.tr/tr/ekonomi/faizsiz-evlilik-kredisinden-260-bine-yakin-genc-yararlandi/4173049": 1798446037.4837089,
 "https://www.aa.com.tr/tr/ekonomi/fedin-2026da-faiz-artirimlarina-donmesinin-ardindan-2027de-de-siki-durusunu-surdurmesi-bekleniyor/4171536": 1798272635.4018664,
 "https://www.aa.com.tr/tr/ekonomi/finansal-piyasalarda-2026-boyle-gecti/4170670": 1798187444.2272387,
 "https://www.aa.com.tr/tr/ekonomi/gumruksuz-satis-magazalari-ile-depolar-arasindaki-esya-sevkiyatinda-refakat-zorunlulugu-kaldirildi/4170639": 1798185657.8380466,
+"https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakanligina-74-uzman-yardimcisi-alinacak/4174172": 1798527232.6552618,
 "https://www.aa.com.tr/tr/ekonomi/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek/4171470": 1798264852.9142814,
 "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-elektrik-caginin-one-cikan-ham-maddesi-olarak-bakiri-gosterdi/4170696": 1798189254.2756848,
 "https://www.aa.com.tr/tr/ekonomi/ikinci-el-aracta-6-aylik-satis-kisitlamasi-4-aya-indirildi-6-bin-kilometre-sarti-kaldirildi/4170747": 1798188036.6156168,
@@ -2846,7 +2863,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo": 1798233034.0941808,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza": 1798226554.2734737,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base": 1798225253.9248927,
-"https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate": 1798181434.6260097,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad": 1798228853.2593331,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass": 1798189840.1993926,
 "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u": 1798201844.705612,
@@ -2965,7 +2981,6 @@
 "https://www.haksozhaber.net/banglades-bassavcisi-hasina-donerse-derhal-tutuklanacak-1252637h.htm": 1798366832.6881175,
 "https://www.haksozhaber.net/banglades-devrik-diktator-hasina-nin-ulkeye-ancak-iade-sureciyle-donebilecegini-hindistan-a-bildirdi-1252694h.htm": 1798488057.9229984,
 "https://www.haksozhaber.net/banglades-halkinin-tepkisiyle-karsilasan-devrik-despot-seyh-hasina-hindistan-a-geri-kacti-1252695h.htm": 1798488636.6209772,
-"https://www.haksozhaber.net/barbar-israilli-polis-filistinli-yasli-kadini-darbettikten-sonra-fotografini-ovunerek-sosyal-medyada-paylasti-1252562h.htm": 1798181434.6260097,
 "https://www.haksozhaber.net/basaksehir-ozgur-der-de-kotulukler-karsisinda-muslumanlarin-tavri-muzakere-edildi-1252645h.htm": 1798391321.972085,
 "https://www.haksozhaber.net/bbc-gazze-yi-haber-yapsa-bile-israil-in-soykirimini-ortbas-ediyor-1252599h.htm": 1798269644.6430414,
 "https://www.haksozhaber.net/belcika-da-dijital-guvenlik-ihlali-nedeniyle-universiteler-gecici-sistemler-olusturdu-1252683h.htm": 1798462233.8992887,
@@ -3059,7 +3074,6 @@
 "https://www.haksozhaber.net/teksas-ta-camiler-hedefte-muslumanlar-islamofobiye-karsi-mucadele-ediyor-1252639h.htm": 1798373340.9196563,
 "https://www.haksozhaber.net/ticaret-bakanligi-ndan-cuma-namazi-engeli-cikaran-avm-lere-ibadet-genelgesi-1252673h.htm": 1798447240.1269686,
 "https://www.haksozhaber.net/trump-abd-ordusu-kuba-ya-nokta-atisi-saldiri-duzenledi-1252679h.htm": 1798449034.4543874,
-"https://www.haksozhaber.net/trump-gelismis-ciplerin-ihracatini-kisitlayan-yasa-tasarisini-imzalayacagini-soyledi-1252561h.htm": 1798181434.6260097,
 "https://www.haksozhaber.net/trump-kuba-ya-daha-fazla-saldiri-duzenleyebileceklerini-bildirdi-1252690h.htm": 1798472435.2906737,
 "https://www.haksozhaber.net/trump-somali-ye-para-transferlerini-yasaklamaya-hazirlaniyor-1252681h.htm": 1798457446.3729143,
 "https://www.haksozhaber.net/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-1252586h.htm": 1798216246.1170893,
@@ -3359,7 +3373,6 @@
 "https://www.milatgazetesi.com/kaan-1in-yeni-goruntuleri-paylasildi": 1798213233.1173034,
 "https://www.milatgazetesi.com/kaan-p1in-ilk-ucusunda-havelsan-imzali-grafik-kutuphanesi-kullanildi": 1798273238.0927556,
 "https://www.milatgazetesi.com/kaan-yunan-basininda-mansetlerde-turkiyenin-gorunmez-ucagi-ucusa-gecti": 1798204835.4391594,
-"https://www.milatgazetesi.com/kaanin-basarisi-dunya-basininda-yanki-uyandirdi": 1798181434.6260097,
 "https://www.milatgazetesi.com/kahramanmarasta-iki-otomobil-carpisti-7-yarali": 1798267245.3738663,
 "https://www.milatgazetesi.com/kahramanmarasta-konut-kurasi-cekildi": 1798480245.3472383,
 "https://www.milatgazetesi.com/kamu-konutlarinin-2027-aylik-kira-bedelleri-belirlendi": 1798527033.325199,
@@ -3409,6 +3422,7 @@
 "https://www.milatgazetesi.com/spkdan-fon-yatirimcilarina-yeni-aciklama-31-aralika-kadar-odeme-yapilacak": 1798445439.3647733,
 "https://www.milatgazetesi.com/suriyede-devrik-rejimin-eski-bakan-yardimcisi-yakalandi": 1798222837.8399992,
 "https://www.milatgazetesi.com/suudi-arabistandan-yemene-hava-saldirisi-sana-ve-ras-isa-limani-hedef-alindi": 1798267245.3738663,
+"https://www.milatgazetesi.com/tarihi-eser-kacakciligi-operasyonunda-67-obje-ile-60-sikke-ele-gecirildi": 1798527232.6552618,
 "https://www.milatgazetesi.com/tarim-ve-orman-bakanligindan-81-ilde-es-zamanli-gida-denetimi": 1798443046.0475638,
 "https://www.milatgazetesi.com/tarimsal-destek-odemeleri-hesaplara-aktarilacak": 1798216246.1170893,
 "https://www.milatgazetesi.com/tarladan-markete-davasinda-41-sanik-hakim-karsisina-cikiyor": 1798293034.9213765,
@@ -3598,7 +3612,6 @@
 "https://www.trthaber.com/haber/dunya/trump-abd-kubayi-vurdu-968092.html": 1798443046.0475638,
 "https://www.trthaber.com/haber/dunya/trump-aciklama-yapiyor-968160.html": 1798470062.489997,
 "https://www.trthaber.com/haber/dunya/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalamayacak-968063.html": 1798414247.8416934,
-"https://www.trthaber.com/haber/dunya/trump-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-yasa-tasarisini-imzalayacagini-belirtti-967844.html": 1798181434.6260097,
 "https://www.trthaber.com/haber/dunya/trump-kuba-ciddi-oldugumuzu-anlamali-968160.html": 1798470634.1891978,
 "https://www.trthaber.com/haber/dunya/trump-ulkemizin-en-buyuk-ve-en-tehlikeli-dusmani-feddir-968066.html": 1798420833.6047525,
 "https://www.trthaber.com/haber/dunya/trumptan-kubaya-misilleme-mesaji-hic-gormedikleri-bir-gucle-karsilik-veririz-968160.html": 1798474834.6687815,
@@ -3624,7 +3637,6 @@
 "https://www.trthaber.com/haber/ekonomi/akkuyunun-2nci-unitesinde-tasima-portalinin-yatay-kirisleri-monte-edildi-967869.html": 1798192235.7523687,
 "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-dalgalanma-suruyor-gune-yukselisle-basladi-968212.html": 1798525845.5225134,
 "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968158.html": 1798468847.0139363,
-"https://www.trthaber.com/haber/ekonomi/altin-gune-artisla-basladi-967843.html": 1798181434.6260097,
 "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-kapatti-967900.html": 1798207256.5484626,
 "https://www.trthaber.com/haber/ekonomi/altin-haftaya-nasil-basladi-iste-fiyatlar-968087.html": 1798440634.1241813,
 "https://www.trthaber.com/haber/ekonomi/apartman-ve-sitelerde-fazla-aidatin-2027den-dusulmesi-onerisi-968027.html": 1798361435.258694,
@@ -3859,7 +3871,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 28,
+"sayi": 29,
 "tarih": "2026-12-29"
 },
 "hatalar": {

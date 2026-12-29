@@ -2,23 +2,6 @@
 "basliklar": [
 [
 [
-"alan",
-"bati",
-"canli",
-"filis",
-"genc",
-"gozal",
-"israi",
-"kalka",
-"kizi",
-"kulla",
-"ordus",
-"seria"
-],
-1798452648.3702831
-],
-[
-[
 "canli",
 "cumhu",
 "erdog",
@@ -2967,6 +2950,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/assassinations-wont-break-will-palestinians-hamas-condemns-top-fighters": 1798351837.7407873,
 "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-heads-special-committee-rights-child-knesset": 1798477263.727481,
 "https://www.middleeasteye.net/live-blog/live-blog-update/british-doctor-suspended-over-not-enough-palestinian-baby-killing": 1798269644.6430414,
+"https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israels-genocide-gaza-exceeds-75000": 1798539633.4140217,
 "https://www.middleeasteye.net/live-blog/live-blog-update/drone-strikes-kill-three-sudan-army-says-rsf-attacked-ethiopia": 1798265436.8839056,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations": 1798238435.390699,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports": 1798387841.4081812,
@@ -3067,6 +3051,7 @@
 "https://www.middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil": 1798205422.962175,
 "https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor": 1798539033.7950466,
 "https://www.middleeasteye.net/news/gaza-records-more-6500-miscarriages-israeli-genocide-devastates-healthcare": 1798387265.9963243,
+"https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report": 1798539633.4140217,
 "https://www.middleeasteye.net/news/health-authorities-warn-comprehensive-collapse-gazas-hospitals-third-generator-fails": 1798462866.2932277,
 "https://www.middleeasteye.net/news/how-israeli-universities-are-looking-expand-their-footprint-india": 1798230644.4156096,
 "https://www.middleeasteye.net/news/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy-leave": 1798301433.7564938,
@@ -3107,6 +3092,7 @@
 "https://www.milatgazetesi.com/abdnin-kuba-saldirisinin-hasari-uydudan-goruntulendi": 1798528235.1763136,
 "https://www.milatgazetesi.com/acil-saglik-filosuna-600-yeni-arac-takviyesi": 1798387265.9963243,
 "https://www.milatgazetesi.com/afyonkarahisarda-iki-kamyon-carpisti-1-olu": 1798304455.3953068,
+"https://www.milatgazetesi.com/akaryakitta-otv-zammi-yapilmayacak": 1798539633.4140217,
 "https://www.milatgazetesi.com/akifin-cizgisi-sanatseverlerle-bulustu": 1798484457.7508407,
 "https://www.milatgazetesi.com/akkuyuda-ilk-elektrik-icin-tarih-verildi": 1798455657.7123098,
 "https://www.milatgazetesi.com/alman-basini-turkiye-kizilelma-ile-natoda-oncu-konumda": 1798205422.962175,
@@ -3552,6 +3538,7 @@
 "https://www.trthaber.com/haber/ekonomi/src-kurye-belgesi-icin-sure-1-temmuz-2027ye-kadar-uzatildi-968235.html": 1798531835.461387,
 "https://www.trthaber.com/haber/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor-968123.html": 1798450245.6731682,
 "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemeleri-hesaplara-aktarilacak-967905.html": 1798213233.1173034,
+"https://www.trthaber.com/haber/ekonomi/telefon-numarasi-tasima-sayisi-turkiye-nufusunun-25-katini-gecti-968273.html": 1798539633.4140217,
 "https://www.trthaber.com/haber/ekonomi/teror-orgutleriyle-baglantili-9-kisi-ve-11-kurulusun-mal-varligi-donduruldu-967952.html": 1798267844.2750013,
 "https://www.trthaber.com/haber/ekonomi/thyden-avantajli-bilet-kampanyasi-968148.html": 1798462233.8992887,
 "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-cuma-namazi-genelgesi-968079.html": 1798437655.4274547,
@@ -3765,7 +3752,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 58,
+"sayi": 60,
 "tarih": "2026-12-29"
 },
 "hatalar": {

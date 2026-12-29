@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"ailel",
-"baska",
-"bayra",
-"derne",
-"gazi",
-"genel",
-"kabul",
-"sehit"
-],
-1798480245.3472383
-],
-[
-[
 "kaza",
 "kirse",
 "korku"
@@ -1417,6 +1404,34 @@
 "unive"
 ],
 1798566634.8334014
+],
+[
+[
+"alman",
+"cleve",
+"duzen",
+"platf",
+"posta",
+"saldi",
+"siber"
+],
+1798567254.4098396
+],
+[
+[
+"abd",
+"cagri",
+"guter",
+"hukuk",
+"kinay",
+"kuba",
+"nin",
+"saldi",
+"saygi",
+"ulusl",
+"yapti"
+],
+1798567254.4098396
 ]
 ],
 "gorulen": {
@@ -1583,7 +1598,6 @@
 "https://dogruhaber.com.tr/foto-galeri/uc-aylarin-baslangici-hangi-gune-denk-geliyor": 1798542053.737633,
 "https://dogruhaber.com.tr/fransada-hastanelerde-salgin-alarmi": 1798487438.125436,
 "https://dogruhaber.com.tr/futbol-takimlarindan-galataya-davet": 1798533637.3342574,
-"https://dogruhaber.com.tr/garzan-cayindaki-petrol-sizintisina-iliskin-tpaodan-aciklama": 1798221035.6852314,
 "https://dogruhaber.com.tr/gazze-kan-agliyor-sehit-sayisi-75-bine-dayandi": 1798284049.587825,
 "https://dogruhaber.com.tr/gazzede-sehit-sayisi-75-bini-asti": 1798557644.4249153,
 "https://dogruhaber.com.tr/gazzede-son-24-saatte-agir-kayip": 1798369645.5974958,
@@ -1660,7 +1674,6 @@
 "https://dogruhaber.com.tr/ispanya-krali-feijooyu-basbakan-adayi-olarak-gosterdi": 1798555834.4341145,
 "https://dogruhaber.com.tr/isparta-merkezli-6-ilde-operasyon-11i-doktor-21-kisi-yakalandi": 1798301433.7564938,
 "https://dogruhaber.com.tr/israil-gazzeye-yonelik-bombardimanini-yogunlastiriyor": 1798556454.5687916,
-"https://dogruhaber.com.tr/istanbul-bogazinda-gemi-trafigi-acildi": 1798221653.6280138,
 "https://dogruhaber.com.tr/istanbulda-trafik-yogunlugu-yuzde-76ya-cikti-2": 1798440634.1241813,
 "https://dogruhaber.com.tr/istanbulda-yilbasi-tedbirleri-kapsaminda-52-bin-personel-gorev-yapacak": 1798523434.055372,
 "https://dogruhaber.com.tr/izmire-ozel-kentsel-donusum-destegi": 1798264852.9142814,
@@ -1869,6 +1882,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-onde-gelen-yapay-zeka-sirketlerinin-ceolari-kongre-karsisina-cikacak/4174978": 1798566033.5805488,
 "https://www.aa.com.tr/tr/bilim-teknoloji/abddeki-yapay-zeka-talebi-veri-merkezlerinin-su-ve-enerji-ihtiyacini-artiriyor/4171528": 1798273238.0927556,
 "https://www.aa.com.tr/tr/bilim-teknoloji/aile-ve-sosyal-hizmetler-bakanligi-bu-yil-dijital-ortamdaki-472-zararli-icerige-mudahale-etti/4174325": 1798533637.3342574,
+"https://www.aa.com.tr/tr/bilim-teknoloji/alman-e-posta-platformu-cleverreache-siber-saldiri-duzenlendi/4174996": 1798567254.4098396,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anket-bati-avrupalilar-ve-abdliler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor/4172710": 1798401034.2059848,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeda-kullanicilarin-tepkisine-yol-acan-veri-toplama-testini-kaldirdi/4174220": 1798530034.8873608,
 "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-ve-tusas-arasinda-549-3-milyon-dolarlik-sozlesmeler-imzalandi/4172872": 1798439337.234485,
@@ -2000,6 +2014,7 @@
 "https://www.aa.com.tr/tr/dunya/gazzede-cadir-bezlerine-asilan-2027-hayalleri-filistinli-cocuklar-oyuncak-degil-yasam-hakki-diledi/4172464": 1798380051.3332615,
 "https://www.aa.com.tr/tr/dunya/gkryde-hastaneler-grip-kovid-19-ve-rsv-vakalarindan-dolayi-doldu/4172322": 1798363844.3150773,
 "https://www.aa.com.tr/tr/dunya/guney-kore-adalet-bakanligina-siber-saldirida-yaklasik-398-bin-yabancinin-kisisel-verileri-sizdirildi/4174560": 1798544437.4157357,
+"https://www.aa.com.tr/tr/dunya/guterres-abdnin-kubaya-saldirisini-kinayarak-uluslararasi-hukuka-saygi-cagrisi-yapti/4174992": 1798567254.4098396,
 "https://www.aa.com.tr/tr/dunya/hizbullah-askeri-komutani-muhammed-ali-serefin-israil-saldirisinda-hayatini-kaybettigini-duyurdu/4172147": 1798351837.7407873,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-gucleri-yemenin-sana-ve-taiz-kentlerine-saldiri-duzenledi/4172224": 1798357839.219722,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-yemendeki-salif-limanina-hava-saldirilari-duzenledi/4171662": 1798282236.7411416,
@@ -3157,6 +3172,7 @@
 "https://www.milatgazetesi.com/bakan-kacir-2027de-bilim-ve-teknoloji-yolculugumuzda-yeni-adimlar-atacagiz": 1798549836.378592,
 "https://www.milatgazetesi.com/bakan-kurum-duyurdu-bir-yilda-200-bine-yakin-yuva": 1798365654.3643534,
 "https://www.milatgazetesi.com/bakan-kurumdan-gaziantep-kuzeysehirdeki-afet-konutlarina-iliskin-paylasim": 1798225253.9248927,
+"https://www.milatgazetesi.com/bangladesin-amiral-gemisi-aselsana-emanet": 1798567254.4098396,
 "https://www.milatgazetesi.com/bati-seria-ilhak-ediliyor": 1798321239.4534204,
 "https://www.milatgazetesi.com/bati-seriada-2-filistinli-yaralandi": 1798492241.2977855,
 "https://www.milatgazetesi.com/bati-seriada-79-donum-arazi-daha-calindi": 1798477263.727481,
@@ -3233,6 +3249,7 @@
 "https://www.milatgazetesi.com/hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-1": 1798356646.2648263,
 "https://www.milatgazetesi.com/hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-2": 1798456236.3760753,
 "https://www.milatgazetesi.com/hurmuzde-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi": 1798441257.9217134,
+"https://www.milatgazetesi.com/hurmuzde-petrol-tankeri-patladi": 1798567254.4098396,
 "https://www.milatgazetesi.com/hurmuzun-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi": 1798230644.4156096,
 "https://www.milatgazetesi.com/husiler-elektrik-santralini-vurdu": 1798384837.7870014,
 "https://www.milatgazetesi.com/ibb-sorusturmasinda-kripto-para-operasyonu-19-supheliye-tutuklama-talebi": 1798222161.3004675,
@@ -3489,7 +3506,6 @@
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-unicef-icra-kurulunda-yer-alacak-968298.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilin-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti-968152.html": 1798464647.1648226,
 "https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-yandaslari-israili-karistirdi-968007.html": 1798343436.731326,
-"https://www.trthaber.com/haber/dunya/suriyede-devrik-rejimin-savunma-bakan-yardimcisi-talal-tlas-ve-oglu-yakalandi-967916.html": 1798221653.6280138,
 "https://www.trthaber.com/haber/dunya/suudi-arabistanin-cidde-kentindeki-elektrik-santrali-husilerce-hedef-alindi-968046.html": 1798381845.666657,
 "https://www.trthaber.com/haber/dunya/suudi-arabistanin-yemene-yonelik-saldirilarinda-1-cocuk-hayatini-kaybetti-968064.html": 1798414835.423131,
 "https://www.trthaber.com/haber/dunya/taylandda-mahsur-kalan-iranli-yolcular-alternatif-guzergahlardan-ulkelerine-dondurulecek-967908.html": 1798227045.704174,
@@ -3635,7 +3651,6 @@
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-terorsuz-bolge-hedefi-yine-terorsuz-turkiye-vizyonumuzun-ayrilmaz-bir-parcasidir-968295.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinin-mutalaasinda-bogazicindeki-rusvet-ve-irtikap-eylemlerinin-detaylari-anlatildi-967922.html": 1798226554.2734737,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-14-supheli-tutuklandi-967915.html": 1798228853.2593331,
-"https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-19-supheliye-tutuklama-talebi-967915.html": 1798221035.6852314,
 "https://www.trthaber.com/haber/gundem/istanbul-bir-kez-daha-gazzenin-sesi-olacak-968191.html": 1798517441.1520467,
 "https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html": 1798522245.8887506,
 "https://www.trthaber.com/haber/gundem/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-967984.html": 1798289434.4275215,
@@ -3743,7 +3758,6 @@
 "https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-motokuryeler-icin-guvenli-surus-uyarisi-968278.html": 1798541506.704391,
 "https://www.trthaber.com/haber/turkiye/isparta-ve-konyanin-bazi-ilcelerinde-egitime-kar-engeli-968057.html": 1798400438.3079145,
 "https://www.trthaber.com/haber/turkiye/istanbul-2-nolu-barosu-5-bin-uyeye-ulasti-968325.html": 1798559436.6940064,
-"https://www.trthaber.com/haber/turkiye/istanbul-bogazinda-gemi-trafigi-acildi-967917.html": 1798221653.6280138,
 "https://www.trthaber.com/haber/turkiye/istanbulda-1-milyon-65-bin-bagimsiz-bolumun-donusumu-tamamlandi-968111.html": 1798446646.9905689,
 "https://www.trthaber.com/haber/turkiye/istanbulda-112-cagrilarinin-yarisindan-fazlasi-asilsiz-968270.html": 1798538456.8944128,
 "https://www.trthaber.com/haber/turkiye/istanbulda-binadaki-patlamaya-iliskin-sorusturma-baslatildi-968020.html": 1798359035.3225806,
@@ -3793,7 +3807,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 128,
+"sayi": 130,
 "tarih": "2026-12-29"
 },
 "hatalar": {

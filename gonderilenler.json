@@ -1450,6 +1450,25 @@
 "zarar"
 ],
 1798503635.403019
+],
+[
+[
+"abd",
+"acil",
+"baska",
+"bmgk",
+"brezi",
+"cagir",
+"devle",
+"kuba",
+"lula",
+"neden",
+"nin",
+"saldi",
+"silva",
+"topla"
+],
+1798509038.6125708
 ]
 ],
 "gorulen": {
@@ -1988,6 +2007,7 @@
 "https://www.aa.com.tr/tr/dunya/bm-sudanin-mavi-nil-eyaletinde-yerinden-edilenlerin-sayisi-378-bini-asti/4171100": 1798208450.674752,
 "https://www.aa.com.tr/tr/dunya/bmden-nijeryanin-kuzeyindeki-6-eyalette-8-5-milyon-kisinin-gida-guvensizligi-yasadigi-uyarisi/4173500": 1798460664.8051708,
 "https://www.aa.com.tr/tr/dunya/bolivyada-el-nino-baglantili-sicak-hava-dalgasi-nedeniyle-13-kisi-hayatini-kaybetti/4173206": 1798450835.3663974,
+"https://www.aa.com.tr/tr/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi/4174098": 1798509038.6125708,
 "https://www.aa.com.tr/tr/dunya/bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-olumunun-42-yilinda-kircaalide-anildi/4172080": 1798316433.052118,
 "https://www.aa.com.tr/tr/dunya/cadda-teror-orgutu-boko-haramin-duzenledigi-saldirida-56-asker-hayatini-kaybetti/4171999": 1798305636.7691724,
 "https://www.aa.com.tr/tr/dunya/cin-dis-politikasinda-2026-da-abd-ile-stratejik-istikrar-arayisi-one-cikti/4173076": 1798453850.1692302,
@@ -3761,7 +3781,7 @@
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686
 },
 "gunluk": {
-"sayi": 11,
+"sayi": 12,
 "tarih": "2026-12-29"
 },
 "hatalar": {

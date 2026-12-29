@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"anlar",
-"bina",
-"coktu",
-"eseny",
-"kamer",
-"yapil",
-"yikim"
-],
-1798465835.932763
-],
-[
-[
 "den",
 "filis",
 "hukum",
@@ -1370,6 +1358,22 @@
 "yil"
 ],
 1798551625.2574162
+],
+[
+[
+"2026",
+"cocuk",
+"filis",
+"hak",
+"her",
+"israi",
+"oldur",
+"orgut",
+"ortal",
+"saatt",
+"tsele"
+],
+1798552239.4068322
 ]
 ],
 "gorulen": {
@@ -1541,7 +1545,6 @@
 "https://dogruhaber.com.tr/gaziantepte-sahte-para-operasyonu": 1798209636.566394,
 "https://dogruhaber.com.tr/gazze-kan-agliyor-sehit-sayisi-75-bine-dayandi": 1798284049.587825,
 "https://dogruhaber.com.tr/gazzede-son-24-saatte-agir-kayip": 1798369645.5974958,
-"https://dogruhaber.com.tr/gazzeli-gaziden-islam-dunyasina-cagri-filistinin-size-ihtiyaci-var": 1798206633.966268,
 "https://dogruhaber.com.tr/gazzeye-ragmen-bu-kimin-bayrami-bu-neyin-hazirligi-1": 1798225253.9248927,
 "https://dogruhaber.com.tr/genc-haksiad-yeni-donem-hedeflerini-acikladi": 1798372853.0587819,
 "https://dogruhaber.com.tr/genc-haksiadin-genclik-kampi-istanbulda-basladi": 1798267844.2750013,
@@ -1728,6 +1731,7 @@
 "https://dogruhaber.com.tr/saglik-bakanligi-alimlarinda-kontenjan-ve-brans-dagilimi-belli-oldu": 1798546845.224538,
 "https://dogruhaber.com.tr/saglik-bakanligi-genel-muduru-burstan-carpici-aciklama-ey-dunya": 1798495833.994365,
 "https://dogruhaber.com.tr/saglik-turizmi-yonetmeliginde-yeni-donem": 1798519836.0853603,
+"https://dogruhaber.com.tr/salgin-alarmi-hastanelerde-maske-zorunlulugu-geri-dondugunu-duyurdular": 1798552239.4068322,
 "https://dogruhaber.com.tr/saraybosnada-restoran-yangini-3-kisi-hayatini-kaybetti": 1798212644.828395,
 "https://dogruhaber.com.tr/seyh-hatip-yuksel-vefat-etti": 1798449034.4543874,
 "https://dogruhaber.com.tr/siber-suclara-yonelik-16-ilde-operasyon": 1798454439.4087834,
@@ -2190,7 +2194,7 @@
 "https://www.aa.com.tr/tr/ekonomi/turkiyenin-krom-cevheri-ihracati-9-ayda-gecen-yilin-tamamini-asti/4173012": 1798445439.3647733,
 "https://www.aa.com.tr/tr/ekonomi/uretici-birlikleri-yeni-cig-sut-sozlesmelerinden-memnun/4171559": 1798275671.5605097,
 "https://www.aa.com.tr/tr/ekonomi/yased-2027de-ekonomik-kosullarin-iyilesmesiyle-yatirim-istahinin-artmasini-bekliyor/4171646": 1798280433.3361592,
-"https://www.aa.com.tr/tr/gundem/-yok-baskani-ozvar-mehmet-akif-ersoy-hic-suphesiz-tarihimizin-bizlere-armagan-ettigi-mustesna-sahsiyetlerden-biridir/4171054": 1798206633.966268,
+"https://www.aa.com.tr/tr/ekonomi/yeka-ges-2026-ve-res-2026-yarismalarinin-sozlesmeleri-imzalandi/4174775": 1798552239.4068322,
 "https://www.aa.com.tr/tr/gundem/2026da-turk-dis-politikasinda-diplomasi-trafiginin-odagi-gazze-rusya-ukrayna-abd-iran-oldu/4173071": 1798449034.4543874,
 "https://www.aa.com.tr/tr/gundem/2027-mkenin-atilim-yili-olacak/4171547": 1798275032.4427614,
 "https://www.aa.com.tr/tr/gundem/395-internet-sitesine-erisim-engeli-getirildi/4174183": 1798528235.1763136,
@@ -2968,7 +2972,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-killed-4397-killed-lebanon-last-march-report-says": 1798408248.1649804,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-bombardment-gaza-targeted-area-near-church-christian-worshippers": 1798217431.1027467,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-defence-minister-seeks-probe-netanyahus-last-minute-iran-attack": 1798261833.233658,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-fire-tear-gas-during-friday-prayers-occupied-west-bank": 1798206633.966268,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-child-gaza": 1798294834.661608,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-young-girl-central-gaza": 1798384837.7870014,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shell-and-open-fire-two-southern-lebanese-towns": 1798551625.2574162,
@@ -2988,6 +2991,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-183": 1798272635.4018664,
 "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-184": 1798359035.3225806,
 "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-16-injured-air-strike-sanaa": 1798294834.661608,
+"https://www.middleeasteye.net/live-blog/live-blog-update/over-100-international-law-experts-condemn-us-attack-cuba-act-aggression": 1798552239.4068322,
 "https://www.middleeasteye.net/live-blog/live-blog-update/over-100-palestinians-killed-dahieh-doctrine-general-eisenkot-took": 1798326644.173361,
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-death-toll-gaza-reached-75000-health-ministry": 1798473659.6354566,
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-detainee-hospitalized-after-stabbing-israeli-soldiers-during": 1798499947.3580692,
@@ -3189,7 +3193,6 @@
 "https://www.milatgazetesi.com/iskur-programlarindaki-gunluk-odeme-yuzde-30-artti": 1798459279.200664,
 "https://www.milatgazetesi.com/israilden-lubnanda-suikast-iddiasi": 1798408853.954371,
 "https://www.milatgazetesi.com/istanbul-bogazinda-gemi-trafigi-acildi": 1798222161.3004675,
-"https://www.milatgazetesi.com/istanbul-bogazinda-gemi-trafigi-askiya-alindi-7": 1798206633.966268,
 "https://www.milatgazetesi.com/istanbul-havalimaninda-yilda-110-120-bin-esya-unutuluyor": 1798278635.4423897,
 "https://www.milatgazetesi.com/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-8-ilceye-arac-kisitlamasi": 1798526437.7262769,
 "https://www.milatgazetesi.com/istanbulda-denize-dusen-bebek-kurtarildi": 1798321833.3738441,
@@ -3231,7 +3234,6 @@
 "https://www.milatgazetesi.com/on-binlerce-filistinli-cocugu-katleden-israil-unicef-yonetimine-giriyor": 1798549254.513261,
 "https://www.milatgazetesi.com/ozgur-ozelden-kaan-savas-ucagi-icin-tebrik-telefonu": 1798222238.7898698,
 "https://www.milatgazetesi.com/paristeki-eylemlerde-28-kisi-gozaltina-alindi": 1798377633.840953,
-"https://www.milatgazetesi.com/pentagon-gocmenlere-yonelik-sinir-disi-ucuslara-destek-verecegi-iddia-edildi": 1798206633.966268,
 "https://www.milatgazetesi.com/peruda-toprak-kaymasi-sonucu-can-kaybi-73e-yukseldi": 1798267245.3738663,
 "https://www.milatgazetesi.com/premier-ligde-manchester-united-son-siradan-kurtuldu": 1798401653.0436337,
 "https://www.milatgazetesi.com/prof-dr-medaim-yanik-vefat-etti": 1798444806.3173325,
@@ -3390,6 +3392,7 @@
 "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bati-seriada-filistinlilere-saldirdi-967923.html": 1798227634.2520652,
 "https://www.trthaber.com/haber/dunya/israilde-iran-adina-casusluk-yaptigi-one-surulen-kisiye-55-yil-hapis-cezasi-verildi-968303.html": 1798551625.2574162,
 "https://www.trthaber.com/haber/dunya/israilli-eski-bakan-ve-milletvekilleri-asiri-sagcilarin-israil-vatandasi-filistinlilere-saldirilarini-kinadi-967913.html": 1798220454.3510094,
+"https://www.trthaber.com/haber/dunya/israilli-hak-orgutu-btselem-israil-2026da-ortalama-her-34-saatte-bir-filistinli-cocuk-oldurdu-968307.html": 1798552239.4068322,
 "https://www.trthaber.com/haber/dunya/italyada-elektrik-kesintisi-nedeniyle-tatil-edilen-macin-son-25-saniyesi-2027de-oynanacak-968109.html": 1798446646.9905689,
 "https://www.trthaber.com/haber/dunya/japon-hukumetinin-dosya-paylasim-sistemine-siber-saldirida-yaklasik-61-bin-veri-sizdirilmis-olabilir-968276.html": 1798541506.704391,
 "https://www.trthaber.com/haber/dunya/japonyada-19-kisiyi-olduren-saldirgan-idam-edildi-968194.html": 1798521035.0410683,
@@ -3681,7 +3684,6 @@
 "https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-motokuryeler-icin-guvenli-surus-uyarisi-968278.html": 1798541506.704391,
 "https://www.trthaber.com/haber/turkiye/isparta-ve-konyanin-bazi-ilcelerinde-egitime-kar-engeli-968057.html": 1798400438.3079145,
 "https://www.trthaber.com/haber/turkiye/istanbul-bogazinda-gemi-trafigi-acildi-967917.html": 1798221653.6280138,
-"https://www.trthaber.com/haber/turkiye/istanbul-bogazinda-gemi-trafigi-askiya-alindi-967898.html": 1798206633.966268,
 "https://www.trthaber.com/haber/turkiye/istanbulda-1-milyon-65-bin-bagimsiz-bolumun-donusumu-tamamlandi-968111.html": 1798446646.9905689,
 "https://www.trthaber.com/haber/turkiye/istanbulda-112-cagrilarinin-yarisindan-fazlasi-asilsiz-968270.html": 1798538456.8944128,
 "https://www.trthaber.com/haber/turkiye/istanbulda-binadaki-patlamaya-iliskin-sorusturma-baslatildi-968020.html": 1798359035.3225806,
@@ -3729,7 +3731,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 94,
+"sayi": 95,
 "tarih": "2026-12-29"
 },
 "hatalar": {

@@ -2,76 +2,6 @@
 "basliklar": [
 [
 [
-"atesk",
-"belde",
-"cevre",
-"duzen",
-"guney",
-"hava",
-"israi",
-"lubna",
-"muhay",
-"ragme",
-"saldi"
-],
-1798552878.1371863
-],
-[
-[
-"abd",
-"abluk",
-"aciyo",
-"dusen",
-"halka",
-"ihrac",
-"iran",
-"neden",
-"nin",
-"petro"
-],
-1798552878.1371863
-],
-[
-[
-"ardin",
-"binan",
-"coken",
-"gozal",
-"konya",
-"suphe"
-],
-1798553433.8898506
-],
-[
-[
-"494",
-"bin",
-"ele",
-"gecir",
-"muste",
-"piyan",
-"saldi",
-"siber",
-"singa",
-"sirke",
-"veril",
-"yonel"
-],
-1798553433.8898506
-],
-[
-[
-"binay",
-"coken",
-"gelis",
-"ilisk",
-"konya",
-"sicak"
-],
-1798553433.8898506
-],
-[
-[
 "aksak",
 "baska",
 "cumhu",
@@ -2076,6 +2006,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-ve-tusas-arasinda-549-3-milyon-dolarlik-sozlesmeler-imzalandi/4172872": 1798439337.234485,
 "https://www.aa.com.tr/tr/bilim-teknoloji/atak-helikopterinin-ihracat-basarilarina-banglades-eklendi/4174296": 1798532433.4996693,
 "https://www.aa.com.tr/tr/bilim-teknoloji/bakan-kacir-lojistik-sektorune-yonelik-dijital-donusum-programini-baslattiklarini-duyurdu/4172432": 1798372241.470545,
+"https://www.aa.com.tr/tr/bilim-teknoloji/cin-2026da-uzaya-99-firlatis-yaparak-ulusal-rekorunu-kirdi/4175943": 1798639836.4771872,
 "https://www.aa.com.tr/tr/bilim-teknoloji/cin-ayin-guney-kutbunu-inceleyecek-cangi-7-kesif-aracini-2027de-uzaya-gonderecek/4171904": 1798297257.317884,
 "https://www.aa.com.tr/tr/bilim-teknoloji/cinde-yapay-zeka-talebi-elektronik-ve-yuksek-teknoloji-imalatinda-karliligi-artirdi/4172196": 1798357235.378843,
 "https://www.aa.com.tr/tr/bilim-teknoloji/deneyap-ogrencilerinin-gelistirdigi-yenilikci-projeler-havacilik-ve-uzay-bilimleri-senliginde-sergilendi/4172498": 1798378836.606258,
@@ -2169,7 +2100,6 @@
 "https://www.aa.com.tr/tr/dunya/almanyanin-onde-gelen-hacker-grubu-ccc-siber-saldirinin-hedefi-oldu/4172631": 1798390857.4426224,
 "https://www.aa.com.tr/tr/dunya/anket-abd-halkinin-cogunlugu-kubaya-saldirilari-onaylamiyor-/4174309": 1798533046.020896,
 "https://www.aa.com.tr/tr/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi/4175319": 1798614637.8635054,
-"https://www.aa.com.tr/tr/dunya/arap-birligi-ve-iitden-israili-savunan-arjantin-devlet-baskani-mileiye-sozlerini-geri-alma-cagrisi/4171855": 1798294222.464026,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-ciddedeki-elektrik-santralindeki-transformatorlerden-biri-husilerin-saldirisina-ugradi/4172511": 1798379434.2736025,
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistanin-cidde-kentindeki-elektrik-santrali-husilerce-hedef-alindi/4172511": 1798380051.3332615,
 "https://www.aa.com.tr/tr/dunya/asiri-sagci-netanyahu-hukumetinin-bati-seriadaki-toprak-gasplari-eisenkot-doneminde-de-suruyor/4175695": 1798629054.9181325,
@@ -2375,7 +2305,6 @@
 "https://www.aa.com.tr/tr/dunya/yemen-baskanlik-konseyi-husilerin-taiz-kusatmasini-kirma-operasyonunu-yoneten-komutanin-oldugunu-duyurdu/4173880": 1798476636.052584,
 "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizdeki-keskin-nisanci-ve-topcu-saldirilarinda-5-sivil-oldu/4172782": 1798407045.870627,
 "https://www.aa.com.tr/tr/dunya/yemen-ordusu-husilere-yonelik-1237-operasyonda-863-kisi-etkisiz-hale-getirildi/4174945": 1798563654.21692,
-"https://www.aa.com.tr/tr/dunya/yemen-ordusu-husilerin-taizde-yerinden-edilen-sivillerin-sigindigi-okula-saldirisinda-7-kisi-hayatini-kaybetti/4171845": 1798293657.1196673,
 "https://www.aa.com.tr/tr/dunya/yemende-agustos-ayindan-bu-yana-yasanan-catismalarda-2-bin-874-kisi-hayatini-kaybetti/4172570": 1798385445.354416,
 "https://www.aa.com.tr/tr/dunya/yemenin-kusatma-altindaki-taiz-kentinde-derinlesen-insani-kriz-icin-bmye-acil-mudahale-cagrisi-yapildi/4173529": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/yunan-dijital-bankasina-siber-saldirida-20-binden-fazla-musterinin-verileri-sizdirilmis-olabilir/4171883": 1798295448.61783,
@@ -2389,6 +2318,7 @@
 "https://www.aa.com.tr/tr/ekonomi/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti/4172306": 1798362631.1933908,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-28-aralik-2026/4173547": 1798467034.7959578,
 "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-29-aralik-2026/4174733": 1798553433.8898506,
+"https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-30-aralik-2026/4175919": 1798639836.4771872,
 "https://www.aa.com.tr/tr/ekonomi/aa-finansin-aralik-ayi-enflasyon-beklenti-anketi-sonuclandi/4174649": 1798546845.224538,
 "https://www.aa.com.tr/tr/ekonomi/abdnin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-olarak-halka-satmaya-hazirlaniyor/4174790": 1798553433.8898506,
 "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-uretilecek-elektrigin-sebekeye-verilmesi-icin-geri-sayim-basladi/4173241": 1798452648.3702831,
@@ -2418,9 +2348,7 @@
 "https://www.aa.com.tr/tr/ekonomi/celebi-havacilik-2026da-yaklasik-40-milyon-yolcu-ve-200-bin-ucusa-hizmet-verdi/4172253": 1798362078.5229528,
 "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129": 1798330849.27692,
 "https://www.aa.com.tr/tr/ekonomi/deik-baskani-olpaktan-made-in-eu-duzenlemesine-iliskin-mutekabiliyet-mesaji/4175416": 1798618235.6647587,
-"https://www.aa.com.tr/tr/ekonomi/deik-kuresel-enerji-donusumunde-turkiyenin-rolune-odaklandi/4171840": 1798293657.1196673,
 "https://www.aa.com.tr/tr/ekonomi/e-ruhsat-uygulamasinin-konut-uretiminde-hizi-artirmasi-burokratik-yuku-azaltmasi-bekleniyor/4174291": 1798533206.3522613,
-"https://www.aa.com.tr/tr/ekonomi/ebebek-ve-vitadoza-kurucusu-erdogmus-ticaret-mektebi-derneginin-soylesisinde-deneyimlerini-aktardi/4171850": 1798293657.1196673,
 "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914": 1798456833.791377,
 "https://www.aa.com.tr/tr/ekonomi/elektrikte-serbest-tuketici-limiti-2027de-300-kilovatsaat-olacak/4172155": 1798353047.5696783,
 "https://www.aa.com.tr/tr/ekonomi/emtia-piyasasinda-bu-hafta-faiz-endiseleri-jeopolitik-gelismeler-ve-kuresel-arz-riskleri-belirleyici-oldu/4172264": 1798360246.822453,
@@ -2512,10 +2440,10 @@
 "https://www.aa.com.tr/tr/gundem/10-ildeki-silah-kacakciligi-operasyonlarinda-23-supheli-hakkinda-islem-yapildi/4175533": 1798621835.1354837,
 "https://www.aa.com.tr/tr/gundem/2026da-turk-dis-politikasinda-diplomasi-trafiginin-odagi-gazze-rusya-ukrayna-abd-iran-oldu/4173071": 1798449034.4543874,
 "https://www.aa.com.tr/tr/gundem/395-internet-sitesine-erisim-engeli-getirildi/4174183": 1798528235.1763136,
-"https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-26-aralik-2026/4171805": 1798294222.464026,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-27-aralik-2026/4172472": 1798380635.9121382,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-28-aralik-2026/4173550": 1798467632.7759755,
 "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-29-aralik-2026/4174732": 1798554669.4794393,
+"https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-30-aralik-2026/4175922": 1798639836.4771872,
 "https://www.aa.com.tr/tr/gundem/7-ildeki-organize-suclarla-mucadele-operasyonlarinda-81-supheli-tutuklandi/4175823": 1798634434.3771465,
 "https://www.aa.com.tr/tr/gundem/98-bin-89-kisi-kimlik-kartini-567-bin-613-kisi-ehliyetini-henuz-yenilemedi/4174731": 1798550437.6235468,
 "https://www.aa.com.tr/tr/gundem/aa-cevre-forumunun-ikincisi-8-ocakta-yapilacak/4175517": 1798621835.1354837,
@@ -2565,7 +2493,6 @@
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2027-ulkemiz-icin-insallah-cok-daha-iyi-bir-yil-olacak/4171820": 1798297257.317884,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2027-yilinda-milli-gururumuz-gokbey-helikopter-ambulansimiz-milletimizin-hizmetinde-olacak/4173242": 1798454439.4087834,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti/4174844": 1798555834.4341145,
-"https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-izmir-buyuksehir-belediyesini-ziyaret-etti/4171852": 1798293657.1196673,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172571": 1798385445.354416,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiyenin-potansiyelini-kucumseyen-kibir-abidelerine-en-guzel-cevabi-kaanimizla-verdik/4174440": 1798545655.443258,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi/4172075": 1798316433.052118,
@@ -3708,6 +3635,7 @@
 "https://www.trthaber.com/haber/dunya/cnn-kubanin-iha-kapasitesi-henuz-baslangic-asamasinda-ve-abd-icin-ciddi-bir-tehdit-olusturmuyor-968206.html": 1798524639.3889737,
 "https://www.trthaber.com/haber/dunya/cok-sayida-edebiyat-odulu-kazanan-avustralyali-yazar-kapsamli-yapay-zeka-kullanimiyla-suclaniyor-968368.html": 1798603835.7574148,
 "https://www.trthaber.com/haber/dunya/diaz-canel-abdnin-kubaya-yonelik-olasi-saldirisinin-hicbir-hakli-gerekcesi-olamaz-968065.html": 1798415433.928262,
+"https://www.trthaber.com/haber/dunya/dunya-nufusunun-yeni-yila-yaklasik-834-milyarla-girmesi-bekleniyor-968487.html": 1798639836.4771872,
 "https://www.trthaber.com/haber/dunya/dunyada-cevre-alaninda-2026-boyle-gecti-968106.html": 1798446037.4837089,
 "https://www.trthaber.com/haber/dunya/filistinden-abd-saldirisi-sonrasi-kubaya-dayanisma-mesaji-968274.html": 1798540258.320987,
 "https://www.trthaber.com/haber/dunya/finlandiya-rusyanin-hava-sahasi-ihlalinin-ardindan-anti-dron-radar-sistemi-satin-aliyor-968406.html": 1798615853.9974616,
@@ -3887,7 +3815,6 @@
 "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-karisik-seyrediyor-968208.html": 1798525235.1221018,
 "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-dalgalanma-suruyor-968401.html": 1798614637.8635054,
 "https://www.trthaber.com/haber/ekonomi/kuresel-ticaret-ve-yatirimlarda-yapay-zeka-ve-jeopolitik-riskler-one-cikti-968260.html": 1798535434.804875,
-"https://www.trthaber.com/haber/ekonomi/mitten-siber-suclarin-finansal-altyapisina-operasyon-967986.html": 1798294222.464026,
 "https://www.trthaber.com/haber/ekonomi/nail-olpak-oncelikli-hedefimiz-made-in-eu-duzenlemesi-kapsamina-alinmak-968453.html": 1798628479.0754747,
 "https://www.trthaber.com/haber/ekonomi/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip-968110.html": 1798446646.9905689,
 "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html": 1798579866.6500516,
@@ -3966,6 +3893,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-yardimcisi-yilmazdan-birlik-ve-kardeslik-vurgusu-968457.html": 1798629462.4564178,
 "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak-968081.html": 1798437655.4274547,
 "https://www.trthaber.com/haber/gundem/disisleri-sorunlarin-uluslararasi-hukuk-temelinde-ve-diyalog-yoluyla-cozulmesini-destekliyoruz-968164.html": 1798478434.7680037,
+"https://www.trthaber.com/haber/gundem/dmmden-turk-f-16larinin-somaliden-cekildigi-iddialarina-yalanlama-968486.html": 1798639836.4771872,
 "https://www.trthaber.com/haber/gundem/e-ruhsat-ile-insaatta-zaman-ve-maliyet-kaybi-azalacak-968267.html": 1798537834.1679847,
 "https://www.trthaber.com/haber/gundem/ege-denizinde-48-buyuklugunde-deprem-968147.html": 1798461633.3378017,
 "https://www.trthaber.com/haber/gundem/egitimde-2026ya-pisa-ve-akademi-damgasi-968256.html": 1798535434.804875,
@@ -3986,6 +3914,7 @@
 "https://www.trthaber.com/haber/gundem/istanbul-bir-kez-daha-gazzenin-sesi-olacak-968191.html": 1798517441.1520467,
 "https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html": 1798522245.8887506,
 "https://www.trthaber.com/haber/gundem/kaan-gokyuzunde-kazasiz-ilk-ucus-basarili-baslangic-968119.html": 1798458048.4153106,
+"https://www.trthaber.com/haber/gundem/kaan-p1in-ucusuna-vatandaslardan-destek-yorumlari-968485.html": 1798639836.4771872,
 "https://www.trthaber.com/haber/gundem/kuryelerin-belge-zorunlulugu-1-temmuz-2027ye-uzatildi-968246.html": 1798533637.3342574,
 "https://www.trthaber.com/haber/gundem/mehmetcik-2026da-harbe-hazirlik-seviyesini-korudu-968023.html": 1798359754.2568383,
 "https://www.trthaber.com/haber/gundem/memur-ve-emeklinin-gozu-4-ocakta-aciklanacak-enflasyon-rakamlarinda-968233.html": 1798530649.3736303,

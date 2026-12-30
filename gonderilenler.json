@@ -1447,6 +1447,20 @@
 "yuruy"
 ],
 1798651848.190047
+],
+[
+[
+"190",
+"aktar",
+"bakan",
+"bolge",
+"ciftc",
+"depre",
+"kayna",
+"lira",
+"milyo"
+],
+1798654465.0256686
 ]
 ],
 "gorulen": {
@@ -2665,7 +2679,6 @@
 "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown": 1798327231.2886453,
 "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know": 1798330849.27692,
 "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast": 1798318855.2357821,
-"https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies": 1798308637.3689826,
 "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv": 1798329033.131062,
 "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding": 1798315253.9362206,
 "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations": 1798321239.4534204,
@@ -3087,7 +3100,6 @@
 "https://www.haksozhaber.net/turkiye-dahil-6-ulke-sudan-in-dogu-sinirinda-yasanan-son-gelismelerden-endise-duydugunu-bildirdi-1252650h.htm": 1798401653.0436337,
 "https://www.haksozhaber.net/turkiye-den-kuba-daki-gelismelere-iliskin-diyalog-ve-hukuk-vurgusu-1252691h.htm": 1798477263.727481,
 "https://www.haksozhaber.net/turkye-deki-gocmenlerin-gidisiyle-olusacak-ekonomik-bosluk-1252619h.htm": 1798309846.9663115,
-"https://www.haksozhaber.net/turkye-deki-ocmenlerin-gidisiyle-olusacak-ekonomik-bosluk-1252619h.htm": 1798308637.3689826,
 "https://www.haksozhaber.net/ukmto-hurmuz-bogazi-nda-bir-tanker-kimligi-belirsiz-bir-muhimmatla-vuruldu-1252719h.htm": 1798536035.1252217,
 "https://www.haksozhaber.net/uluslararasi-af-orgutu-nden-dr-ebu-safiyye-nin-serbest-birakilmasi-cagrisi-1252648h.htm": 1798393853.948068,
 "https://www.haksozhaber.net/ummetin-ortak-mirasi-etnik-sinirlara-hapsedilemez-1252725h.htm": 1798543552.8505492,
@@ -3704,6 +3716,7 @@
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-kadin-girisimcilere-235-milyar-lira-destek-sunduk-968156.html": 1798467034.7959578,
 "https://www.trthaber.com/haber/ekonomi/bakan-kurum-ilbank-ile-282-milyar-lira-yatirim-gerceklestirdik-968481.html": 1798637819.083896,
 "https://www.trthaber.com/haber/ekonomi/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968345.html": 1798578634.321603,
+"https://www.trthaber.com/haber/ekonomi/bddkdan-bankacilik-islemlerinde-parasal-sinir-artisi-968504.html": 1798654465.0256686,
 "https://www.trthaber.com/haber/ekonomi/borsa-gune-1107016-puandan-basladi-968221.html": 1798528235.1763136,
 "https://www.trthaber.com/haber/ekonomi/borsa-gune-1150399-puandan-basladi-968398.html": 1798614637.8635054,
 "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968321.html": 1798558250.316761,
@@ -3775,6 +3788,7 @@
 "https://www.trthaber.com/haber/gundem/bahceliden-ankara-merkezli-kuresel-baris-komisyonu-onerisi-968462.html": 1798630837.1613665,
 "https://www.trthaber.com/haber/gundem/bakan-bolat-abnin-made-in-eu-politikasi-icin-is-dunyasiyla-bir-araya-geldi-968313.html": 1798554034.597328,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-114-bin-tonu-askin-insani-yardim-malzemesini-gazzeye-ulastirdik-968332.html": 1798564236.5029979,
+"https://www.trthaber.com/haber/gundem/bakan-ciftci-deprem-bolgesine-190-milyon-lira-kaynak-aktarildi-968503.html": 1798654465.0256686,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-depremzedelerle-bir-araya-geldi-968490.html": 1798643435.8525176,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-vatandasimizi-eylul-ayi-itibariyla-evlerine-kavusturacagiz-968467.html": 1798632055.5205593,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html": 1798617033.3204372,
@@ -3967,7 +3981,6 @@
 "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-96-isci-alacak-968077.html": 1798437033.1684775,
 "https://www.trthaber.com/haber/turkiye/kocaelide-kaldirim-dorduncu-kez-coktu-1-kisi-mahsur-kaldi-968475.html": 1798635036.1168518,
 "https://www.trthaber.com/haber/turkiye/konyada-coken-binanin-ardindan-3-supheli-daha-gozaltinda-968312.html": 1798553433.8898506,
-"https://www.trthaber.com/haber/turkiye/kuzey-marmara-otoyolunda-ters-yonde-ilerleyen-surucunun-ehliyetine-el-konuldu-967994.html": 1798308637.3689826,
 "https://www.trthaber.com/haber/turkiye/mardinde-4-yasindaki-cocuk-kalp-krizi-gecirdi-968261.html": 1798535434.804875,
 "https://www.trthaber.com/haber/turkiye/muglada-kontrolden-cikan-otomobil-is-yerine-daldi-968008.html": 1798343436.731326,
 "https://www.trthaber.com/haber/turkiye/muglada-yaylada-mahsur-kalan-10-kisi-kurtarildi-968061.html": 1798424446.2706814,
@@ -3998,7 +4011,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 133,
+"sayi": 134,
 "tarih": "2026-12-30"
 },
 "hatalar": {

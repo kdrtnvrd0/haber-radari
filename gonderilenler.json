@@ -1461,6 +1461,20 @@
 "siber"
 ],
 1798658957.2634532
+],
+[
+[
+"balis",
+"duzen",
+"fuze",
+"hukum",
+"husil",
+"saldi",
+"taiz",
+"yaral",
+"yemen"
+],
+1798660253.5511794
 ]
 ],
 "gorulen": {
@@ -2215,6 +2229,7 @@
 "https://www.aa.com.tr/tr/dunya/vodafone-ingiltere-siber-saldirida-bazi-musteri-bilgilerine-erisildigini-acikladi/4172733": 1798402235.2291203,
 "https://www.aa.com.tr/tr/dunya/yemen-baskanlik-konseyi-husilerin-taiz-kusatmasini-kirma-operasyonunu-yoneten-komutanin-oldugunu-duyurdu/4173880": 1798476636.052584,
 "https://www.aa.com.tr/tr/dunya/yemen-disisleri-bakanindan-uluslararasi-topluma-taiz-kusatmasinin-kaldirilmasi-icin-acil-adim-atma-cagrisi/4176165": 1798654843.0853467,
+"https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizde-duzenledigi-balistik-fuze-saldirisinda-1-kisi-oldu-52-kisi-yaralandi/4176229": 1798660253.5511794,
 "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizdeki-keskin-nisanci-ve-topcu-saldirilarinda-5-sivil-oldu/4172782": 1798407045.870627,
 "https://www.aa.com.tr/tr/dunya/yemen-ordusu-husilere-yonelik-1237-operasyonda-863-kisi-etkisiz-hale-getirildi/4174945": 1798563654.21692,
 "https://www.aa.com.tr/tr/dunya/yemende-agustos-ayindan-bu-yana-yasanan-catismalarda-2-bin-874-kisi-hayatini-kaybetti/4172570": 1798385445.354416,
@@ -2945,6 +2960,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black": 1798578634.321603,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba": 1798503714.879496,
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire": 1798646460.6653795,
+"https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226": 1798660253.5511794,
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226": 1798600240.251877,
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba": 1798626645.7364726,
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria": 1798604433.6874247,
@@ -3159,7 +3175,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shoot-dead-10-year-old-palestinian-girl-northern-gaza": 1798543845.4295354,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-genocide-devastates-healthcare-gaza-records-more-6500": 1798389637.7448397,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-claims-militant-killed-strike-southern-syria": 1798340457.089772,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-senior-hezbollah-member": 1798314634.2937677,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended": 1798650059.61513,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-arrests-three-threats-against-eisenkot-golan-knesset": 1798344632.068155,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-say-29-people-arrested-anti-government-protests-31": 1798339232.7446024,
@@ -3934,6 +3949,7 @@
 "https://www.trthaber.com/haber/turkiye/2-ilde-egitime-kar-engeli-968507.html": 1798658957.2634532,
 "https://www.trthaber.com/haber/turkiye/2027-buz-tirmanisi-turkiye-sampiyonasi-erzurumda-yapilacak-968250.html": 1798535434.804875,
 "https://www.trthaber.com/haber/turkiye/395-internet-sitesine-erisim-engellendi-968222.html": 1798528235.1763136,
+"https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-engeli-968507.html": 1798660253.5511794,
 "https://www.trthaber.com/haber/turkiye/5-milyon-kisinin-tapu-engeli-kalkti-968026.html": 1798360852.001577,
 "https://www.trthaber.com/haber/turkiye/98-binden-fazla-kisi-kimlik-kartini-567-binden-fazla-kisi-ehliyetini-yenilemedi-968299.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/turkiye/adanada-kacak-sigara-uretilen-fabrikaya-operasyon-32-gozalti-968350.html": 1798580436.7098475,
@@ -4018,7 +4034,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 141,
+"sayi": 143,
 "tarih": "2026-12-30"
 },
 "hatalar": {

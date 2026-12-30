@@ -1490,6 +1490,20 @@
 "uyari"
 ],
 1798607435.5317833
+],
+[
+[
+"abd",
+"cumhu",
+"deste",
+"espri",
+"kolom",
+"kuba",
+"nin",
+"saldi",
+"yinel"
+],
+1798609237.9435847
 ]
 ],
 "gorulen": {
@@ -1531,6 +1545,7 @@
 "https://dogruhaber.com.tr/aidatta-2026-hesabi-masada-fazla-odenen-tutarlar-icin-cagri": 1798383674.7211194,
 "https://dogruhaber.com.tr/ak-partiden-abdnin-kubaya-saldirisina-dair-aciklama-kabul-edilemez": 1798467034.7959578,
 "https://dogruhaber.com.tr/akademi-dunyasinda-yapay-zeka-skandali-sahte-veriler-supheli-makaleler-ve-harvardin-kapali-arsivi": 1798487438.125436,
+"https://dogruhaber.com.tr/akaryakita-indirim-bekleniyor-2": 1798609237.9435847,
 "https://dogruhaber.com.tr/akaryakita-once-indirim-sonra-zam": 1798525845.5225134,
 "https://dogruhaber.com.tr/akincidan-sahin-som-b1-seyir-fuzesiyle-ilk-atis": 1798295448.61783,
 "https://dogruhaber.com.tr/akrep-zehri-ile-yerli-panzehir-uretecek": 1798295448.61783,
@@ -1543,7 +1558,6 @@
 "https://dogruhaber.com.tr/altin-haftaya-dususle-basladi-5": 1798438235.077596,
 "https://dogruhaber.com.tr/altin-haftayi-nasil-tamamladi": 1798267844.2750013,
 "https://dogruhaber.com.tr/ankarada-bir-yilda-76-milyon-muayene-gerceklestirildi": 1798276834.7173445,
-"https://dogruhaber.com.tr/ankarada-sanal-tetik-operasyonlari-11-supheli-gozaltina-alindi": 1798263634.0114048,
 "https://dogruhaber.com.tr/ankarada-uyusturucu-operasyonu-2": 1798391321.972085,
 "https://dogruhaber.com.tr/antalyada-2-bina-bosaltildi": 1798390857.4426224,
 "https://dogruhaber.com.tr/antalyada-saganak-yagis-etkili-oldu": 1798369255.9722993,
@@ -3536,6 +3550,7 @@
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-biri-cocuk-3-filistinli-hayatini-kaybetti-968033.html": 1798367448.8153243,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-3-filistinli-hayatini-kaybetti-968254.html": 1798534852.3663793,
 "https://www.trthaber.com/haber/dunya/katil-israilin-yikima-ugrattigi-gazzede-yeni-yagisli-hava-dalgasi-nedeniyle-alarm-seviyesi-en-ust-duzeye-cikarildi-968069.html": 1798431032.4339917,
+"https://www.trthaber.com/haber/dunya/kolombiya-cumhurbaskani-de-la-espriella-abdnin-kubaya-saldirisina-destegini-yineledi-968382.html": 1798609237.9435847,
 "https://www.trthaber.com/haber/dunya/kolombiyanin-yeni-lideri-ile-eski-lideri-abdnin-kuba-saldirisi-nedeniyle-tartisti-968189.html": 1798516234.2358646,
 "https://www.trthaber.com/haber/dunya/kongo-demokratik-cumhuriyetinde-ebola-vakalari-14-bini-asti-968076.html": 1798437033.1684775,
 "https://www.trthaber.com/haber/dunya/kuba-abd-ile-diplomatik-iliskilerini-kestigini-duyurdu-968157.html": 1798468248.5320776,
@@ -3867,12 +3882,13 @@
 "https://www.trthaber.com/haber/turkiye/vanin-baskale-ve-hakkarinin-semdinli-ilcelerinde-tasimali-egitime-ara-verildi-968177.html": 1798490436.8060045,
 "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-2-ocaka-kadar-tatil-edildi-967992.html": 1798306247.0924342,
 "https://www.trthaber.com/haber/turkiye/yeni-yilda-hava-nasil-olacak-968300.html": 1798550437.6235468,
+"https://www.trthaber.com/haber/turkiye/yeni-yilda-hava-nasil-olacak-968381.html": 1798609237.9435847,
 "https://www.trthaber.com/haber/turkiye/zehir-ticaretinde-hava-yolu-denemesi-polise-takildi-967958.html": 1798270245.3805184,
 "https://www.trthaber.com/haber/yasam/genclerin-ekonomik-firsat-puani-5-yilda-72-puan-yukseldi-968035.html": 1798368633.611686,
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 26,
+"sayi": 27,
 "tarih": "2026-12-30"
 },
 "hatalar": {

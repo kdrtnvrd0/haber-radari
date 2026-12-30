@@ -2,46 +2,6 @@
 "basliklar": [
 [
 [
-"aksak",
-"baska",
-"cumhu",
-"dsp",
-"erdog",
-"genel",
-"kabul"
-],
-1798554669.4794393
-],
-[
-[
-"aclik",
-"belbi",
-"eriyo",
-"esiri",
-"gazze",
-"nin",
-"surel",
-"uzun",
-"yuzun"
-],
-1798554669.4794393
-],
-[
-[
-"bogaz",
-"cikti",
-"eden",
-"hurmu",
-"isabe",
-"muhim",
-"nda",
-"tanke",
-"yangi"
-],
-1798554669.4794393
-],
-[
-[
 "barin",
 "basti",
 "cadir",
@@ -1616,7 +1576,6 @@
 "https://dogruhaber.com.tr/ankarada-uyusturucu-operasyonu-2": 1798391321.972085,
 "https://dogruhaber.com.tr/antalyada-2-bina-bosaltildi": 1798390857.4426224,
 "https://dogruhaber.com.tr/antalyada-saganak-yagis-etkili-oldu": 1798369255.9722993,
-"https://dogruhaber.com.tr/arap-birligi-ve-iitden-arjantin-devlet-baskani-mileiye-sozlerini-geri-alma-cagrisi": 1798296033.6418002,
 "https://dogruhaber.com.tr/aselsan-ile-tusas-arasinda-5493-milyon-dolarlik-sozlesme": 1798444806.3173325,
 "https://dogruhaber.com.tr/atik-yaglari-bos-araziye-doken-isletmeye-ceza-yagdi": 1798629054.9181325,
 "https://dogruhaber.com.tr/avrupa-hastaliklarla-calkalaniyor": 1798481437.1141257,
@@ -1753,6 +1712,7 @@
 "https://dogruhaber.com.tr/hizbullahtan-sehit-muhammed-ali-serefe-iliskin-aciklama": 1798440048.721037,
 "https://dogruhaber.com.tr/hsiber-zorbaligin-artik-cocuklarin-yalnizca-okulda-karsilastigi-bir-sorun-olmadigini-belirten-uzmanlar-telefon-sosyal": 1798453850.1692302,
 "https://dogruhaber.com.tr/huda-par-genel-baskan-yardimcisi-sahin-masumiyet-karinesi-ve-lekelenmeme-hakki-korunmali": 1798555834.4341145,
+"https://dogruhaber.com.tr/huda-par-milletvekili-demir-her-turlu-bahis-felakettir-devlet-eliyle-de-bahis-oynatilmamali": 1798641636.0980878,
 "https://dogruhaber.com.tr/huda-pardan-abdnin-kuba-saldirisina-tepki": 1798553433.8898506,
 "https://dogruhaber.com.tr/huda-pardan-islami-kesimlere-yonelik-operasyonlarina-tepki": 1798639254.910634,
 "https://dogruhaber.com.tr/huda-pardan-rosboski-aciklamasi-bu-cografyada-katliamlarin-karsiligi-cezasizlik-olmamali": 1798450835.3663974,
@@ -2060,6 +2020,7 @@
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-saldiri-duzenlediklerini-duyurdu/4172917": 1798444234.3359578,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-olmamasi-durumunda-kubaya-ilave-saldiri-planlanmadigini-belirtti/4173575": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-yapmasi-halinde-kubaya-daha-agir-sekilde-saldiracaklarini-bildirdi/4173796": 1798472435.2906737,
+"https://www.aa.com.tr/tr/dunya/abd-baskani-trump-putin-ile-gorusmesinin-ardindan-yeni-esir-takasi-yapilacagini-duyurdu/4175979": 1798641636.0980878,
 "https://www.aa.com.tr/tr/dunya/abd-ekonomisi-2027ye-girerken-buyumesini-surdurse-de-enflasyon-baskisi-devam-ediyor/4175440": 1798621835.1354837,
 "https://www.aa.com.tr/tr/dunya/abd-li-demokratlardan-israil-in-alikoydugu-filistin-asilli-abd-vatandasinin-serbest-birakilmasi-cagrisi/4175605": 1798625439.1446881,
 "https://www.aa.com.tr/tr/dunya/abd-yeni-uzay-stratejisinde-rakip-guclerin-yorungesel-tehditlerine-misilleme-hakkini-vurguladi/4175596": 1798626645.7364726,
@@ -2483,7 +2444,6 @@
 "https://www.aa.com.tr/tr/gundem/bazi-rayli-sistemlerle-ulasim-yeni-yilin-ilk-gunu-ucretsiz-olacak/4175226": 1798611901.498955,
 "https://www.aa.com.tr/tr/gundem/boluda-atv-kazasinda-mhp-myk-yedek-uyesi-mesut-gonul-hayatini-kaybetti/4172019": 1798309846.9663115,
 "https://www.aa.com.tr/tr/gundem/cahit-arfin-istanbul-erkek-lisesi-arsivinden-cikan-ilkokul-dosyasi-cocukluk-yillarina-isik-tutuyor/4174258": 1798533637.3342574,
-"https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4171820": 1798296033.6418002,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4173242": 1798453235.210214,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4174440": 1798544437.4157357,
 "https://www.aa.com.tr/tr/gundem/collesmeyle-mucadele-kapsaminda-yaklasik-11-milyon-metrekare-hazine-arazisi-agaclandirildi/4174315": 1798533637.3342574,
@@ -2743,6 +2703,7 @@
 "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine": 1798560637.984828,
 "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country": 1798570857.3848867,
 "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models": 1798612246.9187474,
+"https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts": 1798641636.0980878,
 "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty": 1798378003.3222065,
 "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer": 1798454439.4087834,
 "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs": 1798478434.7680037,
@@ -3321,6 +3282,7 @@
 "https://www.middleeasteye.net/opinion/how-pro-israel-hawks-keep-inventing-hezbollah-threat-latin-america": 1798367448.8153243,
 "https://www.middleeasteye.net/opinion/joe-bidens-memoir-cannot-write-him-out-gaza-genocide": 1798470062.489997,
 "https://www.middleeasteye.net/opinion/trump-bombing-cuba-save-his-presidency": 1798552878.1371863,
+"https://www.middleeasteye.net/opinion/under-new-management-its-business-usual-apartheid-israel": 1798641636.0980878,
 "https://www.middleeasteye.net/video/will-israel-lose-its-genocide-case-icj-lawyer-palestine-and-gambia-explains": 1798372241.470545,
 "https://www.milatgazetesi.com/10-ilde-kacakcilik-operasyonu-cok-sayida-silah-ve-muhimmat-ele-gecirildi": 1798621257.3894613,
 "https://www.milatgazetesi.com/16-ilde-siber-suc-operasyonu-80-tutuklama": 1798457446.3729143,
@@ -3696,6 +3658,7 @@
 "https://www.trthaber.com/haber/dunya/japonyada-yeni-secilen-vali-yabancilarin-gunluk-yasamlarini-izleyecek-gorevliler-atamayi-planliyor-968464.html": 1798631438.1960363,
 "https://www.trthaber.com/haber/dunya/johnson-johnsonin-talk-davalarinda-55-milyar-dolarlik-uzlasma-sureci-ilerliyor-968356.html": 1798601196.3915076,
 "https://www.trthaber.com/haber/dunya/kamerunda-konserde-cikan-izdihamda-en-az-10-kisi-oldu-968021.html": 1798359634.0604565,
+"https://www.trthaber.com/haber/dunya/katil-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-2-filistinli-hayatini-kaybetti-968488.html": 1798641636.0980878,
 "https://www.trthaber.com/haber/dunya/katil-israilin-eski-savunma-bakani-katz-gazzenin-kalan-yuzde-30unu-da-yok-etme-tehdidinde-bulundu-968108.html": 1798446646.9905689,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-biri-cocuk-3-filistinli-hayatini-kaybetti-968033.html": 1798367448.8153243,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-3-filistinli-hayatini-kaybetti-968254.html": 1798534852.3663793,
@@ -3886,7 +3849,6 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-uluslararasi-zirvelere-ev-sahipligi-yapti-968424.html": 1798620636.509041,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi-968000.html": 1798317042.2777455,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-medaim-yanik-icin-bassagligi-mesaji-968100.html": 1798445439.3647733,
-"https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967988.html": 1798296033.6418002,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-yardimcisi-yilmazdan-birlik-ve-kardeslik-vurgusu-968457.html": 1798629462.4564178,
 "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak-968081.html": 1798437655.4274547,
 "https://www.trthaber.com/haber/gundem/disisleri-sorunlarin-uluslararasi-hukuk-temelinde-ve-diyalog-yoluyla-cozulmesini-destekliyoruz-968164.html": 1798478434.7680037,
@@ -4080,7 +4042,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 116,
+"sayi": 117,
 "tarih": "2026-12-30"
 },
 "hatalar": {

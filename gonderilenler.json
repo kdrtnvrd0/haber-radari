@@ -1474,6 +1474,22 @@
 "uyeli"
 ],
 1798586434.5012524
+],
+[
+[
+"2026",
+"baski",
+"bati",
+"belge",
+"binle",
+"gazze",
+"ihlal",
+"katli",
+"kudus",
+"rapor",
+"seria"
+],
+1798588858.7875075
 ]
 ],
 "gorulen": {
@@ -1484,6 +1500,7 @@
 "https://dogruhaber.com.tr/112-kisiyi-tasiyan-kamyon-devrildi-41-olu": 1798545655.443258,
 "https://dogruhaber.com.tr/114-bin-tonu-askin-insani-yardim-malzemesi-gazzeye-ulastirildi": 1798564836.3043585,
 "https://dogruhaber.com.tr/19-kisiyi-olduren-saldirgan-idam-edildi": 1798523434.055372,
+"https://dogruhaber.com.tr/2026-kudus-bati-seria-ve-gazze-raporu-on-binlerce-ihlal-baskin-ve-katliam-belgelendi": 1798588858.7875075,
 "https://dogruhaber.com.tr/2026-kudus-bati-seria-ve-gazze-raporunda-on-binlerce-ihlal-baskin-ve-katliam-belgelendi": 1798478434.7680037,
 "https://dogruhaber.com.tr/2027-asgari-ucretiyle-telefon-araba-ve-ev-almak-kac-seneyi-buluyor-iste-dikkat-cekici-hesaplama": 1798372853.0587819,
 "https://dogruhaber.com.tr/2027-yili-arabuluculuk-ucret-tarifesi-belli-oldu": 1798519233.9351366,
@@ -3853,7 +3870,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 15,
+"sayi": 16,
 "tarih": "2026-12-30"
 },
 "hatalar": {

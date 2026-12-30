@@ -1473,6 +1473,19 @@
 "yanin"
 ],
 1798665416.575101
+],
+[
+[
+"altin",
+"enkaz",
+"kalan",
+"kiev",
+"kriti",
+"nokta",
+"olabi",
+"patla"
+],
+1798665635.4759834
 ]
 ],
 "gorulen": {
@@ -1731,6 +1744,7 @@
 "https://dogruhaber.com.tr/karsta-egitime-1-gun-ara-verildi": 1798653656.1800866,
 "https://dogruhaber.com.tr/kartal-dr-lutfi-kirdar-sehir-hastanesi-1": 1798491654.4675748,
 "https://dogruhaber.com.tr/kassam-tugaylari-duyurmustu-ittihadul-ulemadan-yilin-son-gununu-ibadetle-gecirin-cagrisi": 1798648834.6804032,
+"https://dogruhaber.com.tr/kievde-kritik-noktada-patlama-enkaz-altinda-kalanlar-olabilir": 1798665635.4759834,
 "https://dogruhaber.com.tr/kilauea-yanardaginin-patlamasi-rekor-kiran-lav-fiskirma-olayina-sahne-oldu": 1798623636.0452335,
 "https://dogruhaber.com.tr/kilicdaroglundan-yeni-partiye-gonderme-kul-hakki-yiyenler-yanimizda-degil": 1798546845.224538,
 "https://dogruhaber.com.tr/kimlik-yenileme-son-tarih-ne-zaman": 1798551050.2294054,
@@ -4038,7 +4052,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 4,
+"sayi": 5,
 "tarih": "2026-12-31"
 },
 "hatalar": {

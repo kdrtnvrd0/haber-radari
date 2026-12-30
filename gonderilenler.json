@@ -1441,6 +1441,20 @@
 "seria"
 ],
 1798588858.7875075
+],
+[
+[
+"abd",
+"bmgk",
+"cin",
+"deste",
+"kinan",
+"kuba",
+"rusya",
+"saldi",
+"topla"
+],
+1798600834.2738283
 ]
 ],
 "gorulen": {
@@ -3101,7 +3115,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-envoy-un-alleges-cubas-weapons-mirror-iranian-designs": 1798579866.6500516,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-mission-saudi-issues-security-alert-americans-middle-east": 1798587634.8761003,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-seeks-hold-syria-israel-talks-next-month-israeli-media-reports": 1798484457.7508407,
-"https://www.middleeasteye.net/live-blog/live-blog-update/video-shared-israeli-group-shows-settlers-setting-car-ablaze-west-bank": 1798255114.7191603,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-say-they-have-neutralised-863-houthi-fighters": 1798565449.5455222,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports": 1798585256.2465599,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia": 1798579251.4299695,
@@ -3491,6 +3504,7 @@
 "https://www.trthaber.com/haber/dunya/kuba-disisleri-bakan-yardimcisi-cossio-ya-vatan-ya-olum-kazanacagiz-968121.html": 1798449634.3786368,
 "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-abdnin-olasi-mudahale-tehditlerinin-farkindayiz-968010.html": 1798347036.6837246,
 "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-kuba-abdye-ya-da-baska-herhangi-bir-ulusa-asla-saldirmayacaktir-968196.html": 1798521035.0410683,
+"https://www.trthaber.com/haber/dunya/kuba-rusya-ve-cinin-destegiyle-toplanan-bmgkde-abd-saldirisi-kinandi-968354.html": 1798600834.2738283,
 "https://www.trthaber.com/haber/dunya/latin-amerika-ulkelerinden-abdye-destek-kinama-ve-itidal-mesajlari-968184.html": 1798515047.829888,
 "https://www.trthaber.com/haber/dunya/latin-amerikanin-bazi-ulkelerinde-abdnin-kubaya-saldirisi-protesto-edildi-968187.html": 1798516234.2358646,
 "https://www.trthaber.com/haber/dunya/lubnanin-baskenti-beyrutta-patlama-sesleri-968067.html": 1798420833.6047525,
@@ -3811,7 +3825,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 18,
+"sayi": 19,
 "tarih": "2026-12-30"
 },
 "hatalar": {

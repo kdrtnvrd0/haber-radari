@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"bolge",
-"esik",
-"etiyo",
-"galla",
-"geril",
-"krizi",
-"sudan",
-"tepki"
-],
-1798532433.4996693
-],
-[
-[
 "degis",
 "gazet",
 "resmi",
@@ -1456,6 +1443,18 @@
 "gazze"
 ],
 1798617658.7743168
+],
+[
+[
+"2026",
+"cumhu",
+"erdog",
+"sahip",
+"ulusl",
+"yapti",
+"zirve"
+],
+1798618835.1649065
 ]
 ],
 "gorulen": {
@@ -1781,6 +1780,7 @@
 "https://dogruhaber.com.tr/pendikteki-patlamaya-iliskin-valilikten-aciklama": 1798360246.822453,
 "https://dogruhaber.com.tr/peteklerdeki-camurlasmis-tortular-hem-isinmayi-hem-de-butceyi-etkiliyor": 1798461048.3227167,
 "https://dogruhaber.com.tr/peygamber-sevdalilarindan-halka-siyer-yarismasina-katilim-cagrisi": 1798528836.210337,
+"https://dogruhaber.com.tr/pezeskiyan-kuresel-ekonominin-nabzi-hurmuz-bogazindan-gecer": 1798618835.1649065,
 "https://dogruhaber.com.tr/pezeskiyandan-azerbaycan-mesaji-dis-mudahaleler-iliskimize-zarar-veremez": 1798310455.3359458,
 "https://dogruhaber.com.tr/pezeskiyandan-fuze-ve-iha-aciklamasi-uretim-kesintisiz-surduruluyor": 1798360246.822453,
 "https://dogruhaber.com.tr/polonya-rusyanin-kesif-ucagini-onledigini-duyurdu": 1798314035.1278121,
@@ -1946,6 +1946,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/taykonot-cu-yangcu-cinin-uzayda-en-uzun-sure-kalma-rekorunu-kirdi/4172222": 1798357839.219722,
 "https://www.aa.com.tr/tr/bilim-teknoloji/trumpin-cip-ihracatina-dair-tasarinin-ucuncu-dunya-savasini-tetiklemesinden-endiselendigi-iddiasi/4172940": 1798444806.3173325,
 "https://www.aa.com.tr/tr/bilim-teknoloji/tuba-ve-tubitak-bilim-odulleri-toreni-yapildi/4174667": 1798548050.191474,
+"https://www.aa.com.tr/tr/bilim-teknoloji/tubitaktan-guvenlik-gucleri-icin-gorunmezlik-pelerini-cagrisi/4175473": 1798618835.1649065,
 "https://www.aa.com.tr/tr/bilim-teknoloji/turk-telekom-yeni-nesil-teknolojilerde-milli-cozumlere-odaklaniyor/4173283": 1798453850.1692302,
 "https://www.aa.com.tr/tr/bilim-teknoloji/turkiye-nin-genc-teknoloji-gelistiricileri-projelerini-81-ilde-sergiledi/4174083": 1798502460.6490805,
 "https://www.aa.com.tr/tr/bilim-teknoloji/turksat-6a-iki-yilda-dunyanin-cevresinde-732-tur-atti/4173089": 1798447240.1269686,
@@ -2265,6 +2266,7 @@
 "https://www.aa.com.tr/tr/ekonomi/osbler-ve-endustri-bolgeleri-icin-2027de-uygulanacak-elektrik-dagitim-bedelleri-belirlendi/4172178": 1798354853.3174694,
 "https://www.aa.com.tr/tr/ekonomi/rekabet-kurulu-yiyecek-ve-icecek-sektorunde-faaliyet-gosteren-27-tesebbus-hakkinda-sorusturma-baslatti/4171612": 1798277445.569176,
 "https://www.aa.com.tr/tr/ekonomi/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip/4173027": 1798446037.4837089,
+"https://www.aa.com.tr/tr/ekonomi/reklam-kurulu-gelecek-yil-da-tuketicileri-yaniltan-yapay-zeka-destekli-tanitimlari-radarina-alacak/4175450": 1798618835.1649065,
 "https://www.aa.com.tr/tr/ekonomi/rolls-royce-ucus-saatlerini-milyarlarca-sterlinlik-gelire-donusturuyor/4174448": 1798539033.7950466,
 "https://www.aa.com.tr/tr/ekonomi/rusya-lng-tankerlerinde-kritik-depolama-sistemini-seri-uretmeye-hazirlaniyor/4174729": 1798550437.6235468,
 "https://www.aa.com.tr/tr/ekonomi/rusyanin-petrol-ve-dogal-gaz-gelirleri-hedefin-1-trilyon-ruble-altinda-kalacak/4174828": 1798554669.4794393,
@@ -2292,6 +2294,7 @@
 "https://www.aa.com.tr/tr/ekonomi/turkiye-ingiltere-ticari-iliskilerinin-odaginda-2027de-sta-muzakerelerinin-tamamlanmasi-yer-alacak/4174329": 1798534249.1562524,
 "https://www.aa.com.tr/tr/ekonomi/turkiye-seker-fabrikalari-as-259-surekli-isci-alacak/4172584": 1798387265.9963243,
 "https://www.aa.com.tr/tr/ekonomi/turkiye-seyahat-acentalari-birligi-baskani-baglikaya-rakiplerimizle-rekabet-edebilecek-gucteyiz/4173110": 1798447833.390986,
+"https://www.aa.com.tr/tr/ekonomi/turkiyede-dogrudan-turizm-amacli-istihdam-5-yilda-yuzde-51-5-artti/4175451": 1798618835.1649065,
 "https://www.aa.com.tr/tr/ekonomi/turkiyede-elektrikli-araclarin-sarj-tuketimi-kasimda-yillik-bazda-yuzde-79-6-artti/4174303": 1798533046.020896,
 "https://www.aa.com.tr/tr/ekonomi/turkiyede-enerji-depolama-yatirimlarinin-yeni-yilda-artmasi-bekleniyor/4171564": 1798273843.0547934,
 "https://www.aa.com.tr/tr/ekonomi/turkiyede-tarim-alaninda-2026-boyle-gecti/4172257": 1798359634.0604565,
@@ -2360,6 +2363,7 @@
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4173242": 1798453235.210214,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4174440": 1798544437.4157357,
 "https://www.aa.com.tr/tr/gundem/collesmeyle-mucadele-kapsaminda-yaklasik-11-milyon-metrekare-hazine-arazisi-agaclandirildi/4174315": 1798533637.3342574,
+"https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2026da-uluslararasi-zirvelere-ev-sahipligi-yapti/4175429": 1798618835.1649065,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2027-ulkemiz-icin-insallah-cok-daha-iyi-bir-yil-olacak/4171820": 1798297257.317884,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2027-yilinda-milli-gururumuz-gokbey-helikopter-ambulansimiz-milletimizin-hizmetinde-olacak/4173242": 1798454439.4087834,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti/4174844": 1798555834.4341145,
@@ -3739,9 +3743,11 @@
 "https://www.trthaber.com/haber/gundem/setadan-suriyenin-gelecegi-baslikli-konferans-968269.html": 1798538456.8944128,
 "https://www.trthaber.com/haber/gundem/setanin-2026-turk-dis-politikasi-belgeseli-yayimlandi-968135.html": 1798455657.7123098,
 "https://www.trthaber.com/haber/gundem/sifir-atik-vakfindan-sifir-atik-ve-geri-donusum-farkindaligina-iliskin-kamu-spotu-968302.html": 1798555237.4143689,
+"https://www.trthaber.com/haber/gundem/tek-ucak-yuzlerce-yerli-firma-kaanin-ardindaki-kahramanlar-968409.html": 1798618835.1649065,
 "https://www.trthaber.com/haber/gundem/tuba-ve-tubitak-bilim-odulleri-sahiplerine-takdim-edildi-968301.html": 1798550437.6235468,
 "https://www.trthaber.com/haber/gundem/turk-dis-politikasi-2026ya-damga-vurdu-968238.html": 1798533046.020896,
 "https://www.trthaber.com/haber/gundem/turk-kizilaydan-gazzeye-cadir-destegi-968140.html": 1798456833.791377,
+"https://www.trthaber.com/haber/gundem/turkiye-2026da-diplomasinin-merkezlerinden-oldu-968418.html": 1798618835.1649065,
 "https://www.trthaber.com/haber/gundem/turkiyeden-caddaki-teror-saldirisina-tepki-967989.html": 1798299049.8254418,
 "https://www.trthaber.com/haber/gundem/turkiyeden-kameruna-taziye-968139.html": 1798456833.791377,
 "https://www.trthaber.com/haber/gundem/turkiyeden-kubaya-yonelik-guvenlik-ve-seyahat-duyurusu-968159.html": 1798468847.0139363,
@@ -3878,7 +3884,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 48,
+"sayi": 49,
 "tarih": "2026-12-30"
 },
 "hatalar": {

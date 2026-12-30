@@ -1536,6 +1536,19 @@
 "uzatt"
 ],
 1798668058.5568898
+],
+[
+[
+"abd",
+"basin",
+"gorus",
+"iran",
+"kabin",
+"konus",
+"trump",
+"uyele"
+],
+1798669856.0643425
 ]
 ],
 "gorulen": {
@@ -2042,6 +2055,7 @@
 "https://www.aa.com.tr/tr/dunya/5-bin-735-gocmen-yil-basindan-bu-yana-ispanyaya-ulasmaya-calisirken-hayatini-kaybetti/4174845": 1798557644.4249153,
 "https://www.aa.com.tr/tr/dunya/5-bin-735-gocmen-yil-basindan-bu-yana-ispanyaya-ulasmaya-calisirken-oldu/4174845": 1798555834.4341145,
 "https://www.aa.com.tr/tr/dunya/ab-ormansizlasmaya-neden-olan-urunlere-pazarini-kapatiyor/4175621": 1798626041.9667387,
+"https://www.aa.com.tr/tr/dunya/abd-basini-trump-kabine-uyeleriyle-iran-konusunu-gorusuyor/4176333": 1798669856.0643425,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-iranin-anlasmaya-muhtac-oldugunu-savundu/4174874": 1798557644.4249153,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kuba-ya-karsi-askeri-saldiri-baslattiklarini-duyurdu/4172917": 1798442446.7524097,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-daha-fazla-saldiri-duzenleyebileceklerini-bildirdi/4173786": 1798471847.7282774,
@@ -3596,6 +3610,7 @@
 "https://www.trthaber.com/haber/dunya/2026da-uluslararasi-iliskilerde-diplomatik-krizler-derinlesti-968251.html": 1798534249.1562524,
 "https://www.trthaber.com/haber/dunya/2026ya-katil-israilin-gazzedeki-soykirimi-iran-savasi-ve-gerilimler-damgasini-vurdu-968107.html": 1798446646.9905689,
 "https://www.trthaber.com/haber/dunya/ab-abdnin-kuba-saldirisi-sonrasi-uluslararasi-hukuka-uyulmasi-cagrisi-yapti-968166.html": 1798479049.3264031,
+"https://www.trthaber.com/haber/dunya/abd-basini-trump-kabine-uyeleriyle-iran-konusunu-gorusuyor-968520.html": 1798669856.0643425,
 "https://www.trthaber.com/haber/dunya/abd-baskani-trump-iranin-anlasmaya-muhtac-oldugunu-savundu-968323.html": 1798558836.1307511,
 "https://www.trthaber.com/haber/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongreye-resmi-bildirimde-bulundu-968515.html": 1798668647.2690732,
 "https://www.trthaber.com/haber/dunya/abd-baskani-trump-misilleme-olmamasi-durumunda-kubaya-ilave-saldiri-planlanmadigini-belirtti-968122.html": 1798449634.3786368,
@@ -4112,7 +4127,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 16,
+"sayi": 17,
 "tarih": "2026-12-31"
 },
 "hatalar": {

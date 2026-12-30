@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"adana",
-"fabri",
-"gozal",
-"kacak",
-"opera",
-"sigar",
-"ureti"
-],
-1798580436.7098475
-],
-[
-[
 "bogaz",
 "dan",
 "guney",
@@ -1501,6 +1489,31 @@
 "yilba"
 ],
 1798666246.263542
+],
+[
+[
+"bakan",
+"disis",
+"gerce",
+"kinad",
+"mozam",
+"saldi",
+"sidde",
+"teror"
+],
+1798666854.8843722
+],
+[
+[
+"den",
+"gerce",
+"mozam",
+"saldi",
+"tepki",
+"teror",
+"turki"
+],
+1798666854.8843722
 ]
 ],
 "gorulen": {
@@ -2156,7 +2169,6 @@
 "https://www.aa.com.tr/tr/dunya/israil-hapishanesinde-tutukluyken-kanser-olan-eski-filistinli-kadin-esir-hayatini-kaybetti/4175137": 1798582835.1388774,
 "https://www.aa.com.tr/tr/dunya/israil-hukumeti-152-bine-kadar-yedek-askeri-seferber-etme-yetkisinin-uzatilmasini-onayladi/4172695": 1798398961.350167,
 "https://www.aa.com.tr/tr/dunya/israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti/4174832": 1798555237.4143689,
-"https://www.aa.com.tr/tr/dunya/israil-ordusu-hizbullah-in-askeri-kanadinin-liderini-hedef-aldigini-ileri-surdu/4172072": 1798320654.8481562,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-14-filistinliyi-gozaltina-aldi/4172354": 1798365033.016633,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanin-dogusunda-saldiri-tehdidinde-bulundugu-binayi-bombaladi/4172266": 1798360246.822453,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanin-kuzeyindeki-trablus-kentinde-seyir-halindeki-otobuse-iha-saldirisi-duzenledi/4176007": 1798643435.8525176,
@@ -2197,7 +2209,6 @@
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrut-havalimanina-cikan-yollari-kapatma-eylemine-ara-verdi/4172187": 1798355434.3286288,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatti/4175750": 1798632055.5205593,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyruttaki-bazi-yollari-trafige-kapatarak-protestolarini-surdurdu/4175025": 1798570237.271459,
-"https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-protestosu-nedeniyle-beyrutta-ogleden-onceki-ucuslar-askiya-alindi/4172115": 1798320654.8481562,
 "https://www.aa.com.tr/tr/dunya/lubnanin-baskenti-beyrutta-dahiye-bolgesinde-patlama-sesleri-duyuldu-/4172817": 1798416054.7405696,
 "https://www.aa.com.tr/tr/dunya/macaristanda-avroya-gecis-takviminin-2027de-hazirlanmasi-planlaniyor/4175724": 1798630837.1613665,
 "https://www.aa.com.tr/tr/dunya/malezyadaki-seller-nedeniyle-6-bin-575-kisi-tahliye-edildi/4174637": 1798546845.224538,
@@ -2463,6 +2474,7 @@
 "https://www.aa.com.tr/tr/gundem/depremden-etkilenen-muradiyede-konteyner-kurulumu-suruyor/4175329": 1798614637.8635054,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-arap-birligi-genel-sekreteri-fehmi-ile-telefonda-gorustu/4176021": 1798644053.6167881,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-suudi-arabistan-disisleri-bakani-bin-ferhan-ile-telefonda-konustu/4174086": 1798502460.6490805,
+"https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-mozambikte-gerceklestirilen-teror-saldirilarini-siddetle-kinadi/4176310": 1798666854.8843722,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-paraguayda-meydana-gelen-sel-felaketine-iliskin-aciklama/4172167": 1798353637.4673624,
 "https://www.aa.com.tr/tr/gundem/dmmden-turkiyeye-ait-f-16-savas-ucaklarinin-somaliden-geri-cekildigi-iddialarina-yalanlama/4175932": 1798639254.910634,
 "https://www.aa.com.tr/tr/gundem/dogu-akdeniz-icin-kuvvetli-yagis-uyarisi/4173391": 1798456236.3760753,
@@ -2726,7 +2738,6 @@
 "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown": 1798327231.2886453,
 "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know": 1798330849.27692,
 "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv": 1798329033.131062,
-"https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations": 1798321239.4534204,
 "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable": 1798376452.7716928,
 "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet": 1798337453.9336247,
 "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms": 1798414247.8416934,
@@ -2921,7 +2932,6 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india": 1798492241.2977855,
 "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now": 1798578056.517407,
 "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan": 1798666246.263542,
-"https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226": 1798321239.4534204,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks": 1798323037.7653282,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon": 1798323037.7653282,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink": 1798390234.7854567,
@@ -3347,7 +3357,6 @@
 "https://www.milatgazetesi.com/bakirkoy-12-asliye-ceza-mahkemesi": 1798664455.9754128,
 "https://www.milatgazetesi.com/bangladesin-amiral-gemisi-aselsana-emanet": 1798567254.4098396,
 "https://www.milatgazetesi.com/baskentte-yilbasi-gecesi-32-bin-361-personel-gorev-yapacak": 1798612246.9187474,
-"https://www.milatgazetesi.com/bati-seria-ilhak-ediliyor": 1798321239.4534204,
 "https://www.milatgazetesi.com/bati-seriada-2-filistinli-yaralandi": 1798492241.2977855,
 "https://www.milatgazetesi.com/bati-seriada-79-donum-arazi-daha-calindi": 1798477263.727481,
 "https://www.milatgazetesi.com/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak": 1798581651.2337549,
@@ -3935,6 +3944,7 @@
 "https://www.trthaber.com/haber/gundem/turkiyede-atik-su-aritma-tesisi-sayisi-9-kat-artti-968446.html": 1798626102.799937,
 "https://www.trthaber.com/haber/gundem/turkiyeden-kameruna-taziye-968139.html": 1798456833.791377,
 "https://www.trthaber.com/haber/gundem/turkiyeden-kubaya-yonelik-guvenlik-ve-seyahat-duyurusu-968159.html": 1798468847.0139363,
+"https://www.trthaber.com/haber/gundem/turkiyeden-mozambikte-gerceklestirilen-teror-saldirilarina-tepki-968513.html": 1798666854.8843722,
 "https://www.trthaber.com/haber/gundem/turkiyeden-paraguaya-bassagligi-mesaji-968015.html": 1798354232.9606993,
 "https://www.trthaber.com/haber/gundem/turkiyeden-suudi-arabistana-yonelik-saldiriya-tepki-968002.html": 1798321833.3738441,
 "https://www.trthaber.com/haber/gundem/turkiyenin-de-aralarinda-bulundugu-6-ulkeden-sudan-aciklamasi-968056.html": 1798398961.350167,
@@ -4071,7 +4081,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 8,
+"sayi": 10,
 "tarih": "2026-12-31"
 },
 "hatalar": {

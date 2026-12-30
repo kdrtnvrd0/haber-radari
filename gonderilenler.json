@@ -3190,6 +3190,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-we-are-not-fighting-now-iran": 1798473049.556411,
 "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report": 1798339835.962732,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-explode-near-oman-strait-hormuz-irgc": 1798462866.2932277,
+"https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central": 1798663233.2547982,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-catch-fire-after-hitting-naval-mines-iran-says": 1798356646.2648263,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-says-it-cannot-support-us-strikes-cuba": 1798544437.4157357,
 "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz": 1798477835.0092578,
@@ -3249,6 +3250,7 @@
 "https://www.milatgazetesi.com/98-binden-fazla-kisi-kimlik-kartini-567-binden-fazla-kisi-ehliyetini-yenilemedi": 1798549836.378592,
 "https://www.milatgazetesi.com/abd-kubaya-operasyon-baslatti-trump-deniz-ussunu-yok-ettik-diyerek-duyurdu": 1798443046.0475638,
 "https://www.milatgazetesi.com/abd-kubaya-seyahat-uyarisini-3uncu-seviyeye-yukseltti": 1798528235.1763136,
+"https://www.milatgazetesi.com/abdden-f-35-aciklamasi": 1798663233.2547982,
 "https://www.milatgazetesi.com/abdnin-kuba-planinda-dikkat-ceken-turkiyeye-surgun-iddiasi": 1798461048.3227167,
 "https://www.milatgazetesi.com/abdnin-kuba-saldirisinin-hasari-uydudan-goruntulendi": 1798528235.1763136,
 "https://www.milatgazetesi.com/abdnin-kubaya-yonelik-saldirisina-tepkiler-buyuyor": 1798557644.4249153,
@@ -4014,10 +4016,11 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 145,
+"sayi": 146,
 "tarih": "2026-12-30"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

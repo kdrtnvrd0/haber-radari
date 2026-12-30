@@ -1461,6 +1461,23 @@
 "milyo"
 ],
 1798654465.0256686
+],
+[
+[
+"acil",
+"adim",
+"atma",
+"bakan",
+"cagri",
+"disis",
+"kaldi",
+"kusat",
+"taiz",
+"toplu",
+"ulusl",
+"yemen"
+],
+1798654843.0853467
 ]
 ],
 "gorulen": {
@@ -1681,7 +1698,6 @@
 "https://dogruhaber.com.tr/ingiltereden-abdnin-kuba-saldirisina-tepki-operasyonda-yer-almadik": 1798471247.5829947,
 "https://dogruhaber.com.tr/insanligin-ortak-degeri-mi-uluslararasi-prestij-ve-siyaset-araci-mi": 1798621835.1354837,
 "https://dogruhaber.com.tr/iran-abd-kubaya-saldirarak-iran-karsisinda-ugradigi-stratejik-yenilgileri-ortbas-etmeye-calisiyor": 1798531254.2177587,
-"https://dogruhaber.com.tr/iran-disisleri-bakani-erakci-nukleer-politikamiz-degismedi": 1798309236.091281,
 "https://dogruhaber.com.tr/iran-duyurdu-hurmuz-bogazinda-3-petrol-tankeri-daha-mayina-carpti": 1798530034.8873608,
 "https://dogruhaber.com.tr/iran-hurmuz-bogazi-bilancosunu-acikladi": 1798433437.2516258,
 "https://dogruhaber.com.tr/iran-lideri-mucteba-hamaneyden-abdnin-kuba-saldirisina-tepki": 1798568252.9922464,
@@ -2216,6 +2232,7 @@
 "https://www.aa.com.tr/tr/dunya/vance-israil-ulusal-guvenlik-konseyi-baskani-ile-irana-karsi-olasi-yeni-saldirilari-ele-aldi/4175377": 1798616437.0935152,
 "https://www.aa.com.tr/tr/dunya/vodafone-ingiltere-siber-saldirida-bazi-musteri-bilgilerine-erisildigini-acikladi/4172733": 1798402235.2291203,
 "https://www.aa.com.tr/tr/dunya/yemen-baskanlik-konseyi-husilerin-taiz-kusatmasini-kirma-operasyonunu-yoneten-komutanin-oldugunu-duyurdu/4173880": 1798476636.052584,
+"https://www.aa.com.tr/tr/dunya/yemen-disisleri-bakanindan-uluslararasi-topluma-taiz-kusatmasinin-kaldirilmasi-icin-acil-adim-atma-cagrisi/4176165": 1798654843.0853467,
 "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizdeki-keskin-nisanci-ve-topcu-saldirilarinda-5-sivil-oldu/4172782": 1798407045.870627,
 "https://www.aa.com.tr/tr/dunya/yemen-ordusu-husilere-yonelik-1237-operasyonda-863-kisi-etkisiz-hale-getirildi/4174945": 1798563654.21692,
 "https://www.aa.com.tr/tr/dunya/yemende-agustos-ayindan-bu-yana-yasanan-catismalarda-2-bin-874-kisi-hayatini-kaybetti/4172570": 1798385445.354416,
@@ -4011,7 +4028,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 134,
+"sayi": 135,
 "tarih": "2026-12-30"
 },
 "hatalar": {

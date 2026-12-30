@@ -2,15 +2,6 @@
 "basliklar": [
 [
 [
-"cocuk",
-"feci",
-"izmir",
-"kaza"
-],
-1798576833.4594362
-],
-[
-[
 "bakan",
 "devam",
 "egiti",
@@ -1458,6 +1449,41 @@
 "yemen"
 ],
 1798660253.5511794
+],
+[
+[
+"400",
+"alan",
+"cogun",
+"evler",
+"hayat",
+"hedef",
+"iran",
+"israi",
+"kaybe",
+"nyt",
+"saldi",
+"sivil"
+],
+1798663833.80772
+],
+[
+[
+"alarm",
+"basin",
+"durum",
+"geleb",
+"hizbu",
+"iran",
+"israi",
+"karsi",
+"olasi",
+"saldi",
+"suruy",
+"tan",
+"yukse"
+],
+1798663833.80772
 ]
 ],
 "gorulen": {
@@ -2104,6 +2130,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkottan-gazze-ve-lubnanda-saldirilarin-surecegi-mesaji/4172361": 1798365654.3643534,
 "https://www.aa.com.tr/tr/dunya/israil-basini-abd-lubnandaki-suikast-icin-tel-aviv-yonetimine-yesil-isik-yakti/4172781": 1798406436.131926,
 "https://www.aa.com.tr/tr/dunya/israil-basini-abd-tel-aviv-ve-sam-yonetimlerine-iletisim-kanali-kurulmasi-icin-baski-uyguluyor/4175749": 1798632055.5205593,
+"https://www.aa.com.tr/tr/dunya/israil-basini-iran-veya-hizbullahtan-gelebilecek-olasi-saldirilara-karsi-yuksek-alarm-durumu-suruyor/4176272": 1798663833.80772,
 "https://www.aa.com.tr/tr/dunya/israil-cumhurbaskani-herzog-netanyahuyu-davalarina-iliskin-sureci-geciktirmekle-sucladi/4173417": 1798457446.3729143,
 "https://www.aa.com.tr/tr/dunya/israil-destekcilerinin-hedefindeki-filistin-kampi-londrada-eylemlerini-surdurecek/4175441": 1798626645.7364726,
 "https://www.aa.com.tr/tr/dunya/israil-dis-temsilciliklerine-yabanci-ulkelerdeki-secim-kampanyalarina-mudahale-etmeme-talimati-verdi/4173533": 1798464036.2465537,
@@ -2113,7 +2140,6 @@
 "https://www.aa.com.tr/tr/dunya/israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti/4174832": 1798555237.4143689,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-hizbullah-in-askeri-kanadinin-liderini-hedef-aldigini-ileri-surdu/4172072": 1798320654.8481562,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-14-filistinliyi-gozaltina-aldi/4172354": 1798365033.016633,
-"https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanda-ust-duzey-hizbullah-mensubunu-hava-saldirisiyla-hedef-aldigini-one-surdu/4172072": 1798317634.172184,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanin-dogusunda-saldiri-tehdidinde-bulundugu-binayi-bombaladi/4172266": 1798360246.822453,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanin-kuzeyindeki-trablus-kentinde-seyir-halindeki-otobuse-iha-saldirisi-duzenledi/4176007": 1798643435.8525176,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-guneyinde-toprak-ihlallerini-surduruyor-/4175935": 1798639254.910634,
@@ -2142,7 +2168,6 @@
 "https://www.aa.com.tr/tr/dunya/kktcde-yeni-kabine-ctp-genel-baskani-incirli-tarafindan-cumhurbaskani-erhurmana-sunuldu-/4174396": 1798537834.1679847,
 "https://www.aa.com.tr/tr/dunya/kongo-demokratik-cumhuriyetinde-ebola-salgininda-olu-sayisi-7-bini-asti/4173589": 1798464036.2465537,
 "https://www.aa.com.tr/tr/dunya/korfez-ulkeleri-iran-savasiyla-2026da-7-binden-fazla-fuze-ve-iha-saldirisina-maruz-kaldi/4173363": 1798455657.7123098,
-"https://www.aa.com.tr/tr/dunya/kuba-alzheimer-icin-gelistirilen-ilaca-onay-verdi/4172065": 1798317634.172184,
 "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz/4174094": 1798501243.3163943,
 "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canelden-abd-saldirisina-iliskin-aciklama/4173474": 1798459279.200664,
 "https://www.aa.com.tr/tr/dunya/kuba-disisleri-bakani-rodriguez-abdyi-kirli-siyaset-yurutmekle-sucladi/4172839": 1798431632.4843862,
@@ -2164,6 +2189,7 @@
 "https://www.aa.com.tr/tr/dunya/nepalde-helikopterin-daglik-alana-dusmesi-sonucu-4-kisi-hayatini-kaybetti/4172483": 1798377035.2250576,
 "https://www.aa.com.tr/tr/dunya/netanyahu-eisenkot-icin-ayrilan-basbakanlik-konutunu-bosaltmiyor/4174563": 1798545035.4502373,
 "https://www.aa.com.tr/tr/dunya/nijeryada-trafik-kazasinda-41-kisi-hayatini-kaybetti-71-kisi-yaralandi/4174648": 1798546845.224538,
+"https://www.aa.com.tr/tr/dunya/nyt-israilin-iranda-cogunlukla-evleri-hedef-alan-saldirilarinda-en-az-400-sivil-hayatini-kaybetti/4176280": 1798663833.80772,
 "https://www.aa.com.tr/tr/dunya/ogrencilerinin-israili-protesto-eylemleriyle-gundeme-gelen-columbia-universitesi-tel-avivde-merkez-acti/4174984": 1798566634.8334014,
 "https://www.aa.com.tr/tr/dunya/orta-avrupa-ulkelerinden-abdnin-kubaya-saldirisina-tepki/4173826": 1798473659.6354566,
 "https://www.aa.com.tr/tr/dunya/papa-14-leodan-abd-ve-kubanin-samimi-ve-yapici-diyalog-kurmasi-cagrisi/4175722": 1798630837.1613665,
@@ -2519,6 +2545,7 @@
 "https://www.aa.com.tr/tr/gundem/turkiyenin-iklim-ve-saglik-politikalari-dso-platformunda-yayimlandi/4175549": 1798622433.888184,
 "https://www.aa.com.tr/tr/gundem/turkiyenin-tatli-su-tuketiminin-2050de-mevcut-potansiyeli-asabilecegi-ongoruluyor/4175736": 1798630837.1613665,
 "https://www.aa.com.tr/tr/gundem/turkiyenin-yerli-ultrasonlari-yeni-yilda-hastanelerde/4174185": 1798531254.2177587,
+"https://www.aa.com.tr/tr/gundem/uc-ilde-kar-nedeniyle-egitime-bir-gun-ara-verildi/4176135": 1798663833.80772,
 "https://www.aa.com.tr/tr/gundem/uc-tup-kan-kok-hucre-nakli-bekleyen-hastalarin-yasam-umudunu-artiriyor/4172109": 1798329644.4387596,
 "https://www.aa.com.tr/tr/gundem/ulusal-is-sagligi-ve-guvenligi-politika-belgesi-yayimlandi/4173933": 1798481437.1141257,
 "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151": 1798653035.1781497,
@@ -4016,11 +4043,10 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 146,
+"sayi": 148,
 "tarih": "2026-12-30"
 },
 "hatalar": {
-"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

@@ -1596,6 +1596,21 @@
 "yalan"
 ],
 1798632651.696303
+],
+[
+[
+"aktar",
+"deger",
+"gazet",
+"ilisk",
+"rapor",
+"resmi",
+"tapuy",
+"tasin",
+"veril",
+"yonet"
+],
+1798633238.7620866
 ]
 ],
 "gorulen": {
@@ -2622,6 +2637,7 @@
 "https://www.aa.com.tr/tr/gundem/sivasin-zara-ilcesinde-egitime-1-gun-ara-verildi/4175097": 1798578056.517407,
 "https://www.aa.com.tr/tr/gundem/super-lig-maclari-diyarbakirin-turizmine-ivme-katti/4175704": 1798629635.6426773,
 "https://www.aa.com.tr/tr/gundem/tarim-ve-orman-bakanligindan-yilbasi-oncesinde-81-ilde-es-zamanli-gida-denetimi/4172912": 1798443046.0475638,
+"https://www.aa.com.tr/tr/gundem/tasinmaz-degerleme-raporu-verilerinin-tapuya-aktarilmasina-iliskin-yonetmelik-resmi-gazetede/4175801": 1798633238.7620866,
 "https://www.aa.com.tr/tr/gundem/tayfun-fuzesinin-turk-silahli-kuvvetlerine-teslimine-iliskin-toren-duzenlendi/4174507": 1798542636.2320108,
 "https://www.aa.com.tr/tr/gundem/tbmm-adalet-komisyonu-baskani-yuksel-terorsuz-turkiye-hedefi-ayni-zamanda-terorsuz-bolge-idealinin-en-guclu-teminatidir/4171958": 1798300872.1780312,
 "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmustan-abdnin-kubaya-yonelik-saldirisina-iliskin-aciklama/4173881": 1798477263.727481,
@@ -3110,7 +3126,6 @@
 "https://www.haksozhaber.net/boko-haram-dan-cad-ordusuna-saldiri-56-olu-145-yarali-1252631h.htm": 1798358464.833046,
 "https://www.haksozhaber.net/cad-da-egitim-krizi-bir-ogretmen-alti-sinifa-yetmeye-calisiyor-1252623h.htm": 1798309846.9663115,
 "https://www.haksozhaber.net/cin-in-egitim-burslarinin-ardindaki-siyasi-hesaplar-1252754h.htm": 1798622433.888184,
-"https://www.haksozhaber.net/danisikli-tek-tip-fiyat-uygulamasi-yapan-27-zincir-markasina-sorusturma-1252607h.htm": 1798287634.4467592,
 "https://www.haksozhaber.net/dem-parti-simdi-de-taziye-evlerini-ifsat-etmek-istiyor-1252709h.htm": 1798531254.2177587,
 "https://www.haksozhaber.net/devrik-despot-seyh-hasina-nin-sinirdaki-sovu-uzun-surmedi-1252693g.htm": 1798487438.125436,
 "https://www.haksozhaber.net/di-az-canel-abd-saldirganligina-boyun-egmeyecegiz-1252640h.htm": 1798374033.0429518,
@@ -3337,7 +3352,6 @@
 "https://www.middleeasteye.net/news/israel-names-daniel-hagari-armys-voice-during-gaza-genocide-national-spokesperson": 1798464036.2465537,
 "https://www.middleeasteye.net/news/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000-children-gaza": 1798474233.785329,
 "https://www.middleeasteye.net/news/israeli-settler-violence-2026-reach-record-highs": 1798448456.472518,
-"https://www.middleeasteye.net/news/israeli-settler-violence-turns-school-daily-ordeal-palestinian-children": 1798287634.4467592,
 "https://www.middleeasteye.net/news/lebanon-braces-turbulent-new-year-hezbollah-standoff-collides-israeli-escalation": 1798630247.1761065,
 "https://www.middleeasteye.net/news/middle-east-eye-picks-year-2026": 1798534852.3663793,
 "https://www.middleeasteye.net/news/netanyahu-refuses-vacate-state-owned-prime-ministerial-apartment": 1798550437.6235468,
@@ -3587,7 +3601,6 @@
 "https://www.milatgazetesi.com/vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi": 1798361435.258694,
 "https://www.milatgazetesi.com/vanin-muradiye-ilcesinde-egitime-4-gun-ara-verildi": 1798306832.2493718,
 "https://www.milatgazetesi.com/video/abdnin-kuba-saldirisinin-goruntuleri-ortaya-cikti": 1798448456.472518,
-"https://www.milatgazetesi.com/video/akincidan-sahin-som-b1-seyir-fuzesi-ile-tam-isabet": 1798287634.4467592,
 "https://www.milatgazetesi.com/video/arsivden-cikti-ceza-o-gun-de-filistini-desteklemis": 1798365033.016633,
 "https://www.milatgazetesi.com/video/en-uzun-geceyi-goksur-aydinlatti": 1798614637.8635054,
 "https://www.milatgazetesi.com/video/kaan-1-gok-vatanda": 1798526437.7262769,
@@ -4101,7 +4114,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 97,
+"sayi": 98,
 "tarih": "2026-12-30"
 },
 "hatalar": {

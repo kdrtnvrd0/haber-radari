@@ -2,33 +2,6 @@
 "basliklar": [
 [
 [
-"427",
-"bati",
-"birim",
-"disi",
-"etmey",
-"insa",
-"isgal",
-"planl",
-"rejim",
-"seria",
-"yasa",
-"yerle"
-],
-1798556454.5687916
-],
-[
-[
-"bomba",
-"gazze",
-"israi",
-"yogun",
-"yonel"
-],
-1798556454.5687916
-],
-[
-[
 "abd",
 "anlas",
 "baska",
@@ -1492,6 +1465,17 @@
 "yonel"
 ],
 1798639254.910634
+],
+[
+[
+"alman",
+"binad",
+"can",
+"coken",
+"kaybi",
+"yukse"
+],
+1798642855.4722176
 ]
 ],
 "gorulen": {
@@ -1542,6 +1526,7 @@
 "https://dogruhaber.com.tr/alkollu-surucu-kaza-yapti-ehliyetine-el-konuldu": 1798348233.4708483,
 "https://dogruhaber.com.tr/alman-e-posta-platformu-cleverreache-siber-saldiri": 1798572035.8292003,
 "https://dogruhaber.com.tr/almanyada-bina-coktu-oluler-var-enkaz-calismalari-suruyor": 1798495255.440675,
+"https://dogruhaber.com.tr/almanyada-coken-binada-can-kaybi-8e-yukseldi": 1798642855.4722176,
 "https://dogruhaber.com.tr/almanyada-yeni-dogan-bebeklere-en-cok-muhammed-ismi-verildi": 1798303232.7153382,
 "https://dogruhaber.com.tr/altin-5-haftanin-dibini-gordu": 1798610455.7447102,
 "https://dogruhaber.com.tr/altin-fiyatlarinda-dalgalanma-suruyor-1": 1798525845.5225134,
@@ -2559,6 +2544,7 @@
 "https://www.aa.com.tr/tr/gundem/yilbasi-tatiline-gidecek-suruculere-gizli-buzlanma-ve-lastik-uyarisi/4174255": 1798533046.020896,
 "https://www.aa.com.tr/tr/gundem/yilbasi-tedbirleri-kapsaminda-310-bin-548-guvenlik-personeli-gorev-yapacak/4175476": 1798619468.9956021,
 "https://www.aa.com.tr/tr/gundem/yilin-son-gununde-bazi-kayak-merkezlerinde-kar-akdeniz-kiyilarinda-az-bulutlu-hava-bekleniyor/4175646": 1798626041.9667387,
+"https://www.aa.com.tr/tr/gundem/yok-yuksekogretim-veri-portalini-kullanima-acti/4175995": 1798642855.4722176,
 "https://www.aa.com.tr/tr/gundem/yurt-genelindeki-operasyonlarda-13-yasa-disi-icki-imalathanesi-tespit-edildi/4171866": 1798312237.232264,
 "https://www.aa.com.tr/tr/kultur/bakan-ersoy-2026-yilinin-kelimesinin-gerceklik-oldugunu-duyurdu/4175625": 1798626041.9667387,
 "https://www.aa.com.tr/tr/kultur/bakan-ersoy-alevilik-ve-bektasilik-ansiklopedisinin-2-bin-800-maddesinin-yazarlara-dagitimi-yapildi/4175513": 1798623636.0452335,
@@ -3696,6 +3682,7 @@
 "https://www.trthaber.com/haber/dunya/trumptan-macrona-kuba-tepkisi-fransiz-devrimiyle-ilgilen-968217.html": 1798527033.325199,
 "https://www.trthaber.com/haber/dunya/tunusta-gannusiye-adil-yargilanma-engeli-suruyor-968228.html": 1798530649.3736303,
 "https://www.trthaber.com/haber/dunya/ucakta-elektronik-sarj-cihazinin-yaktigi-kisi-hastaneye-kaldirildi-968375.html": 1798607435.5317833,
+"https://www.trthaber.com/haber/dunya/ukrayna-esir-takaslarinin-surdurulmesi-cok-onemlidir-968489.html": 1798642855.4722176,
 "https://www.trthaber.com/haber/dunya/ukrayna-rusyada-balistik-ve-hipersonik-fuzeler-icin-bilesenler-ureten-tesise-saldiri-duzenledik-968047.html": 1798383032.7371821,
 "https://www.trthaber.com/haber/dunya/ukrayna-rusyada-havacilik-fabrikasina-saldiri-duzenledik-968167.html": 1798479049.3264031,
 "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-saldirilarinda-11-kisi-hayatini-kaybetti-968317.html": 1798555834.4341145,
@@ -4018,11 +4005,10 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 117,
+"sayi": 118,
 "tarih": "2026-12-30"
 },
 "hatalar": {
-"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

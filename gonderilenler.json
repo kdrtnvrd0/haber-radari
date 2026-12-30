@@ -1458,6 +1458,21 @@
 "yetki"
 ],
 1798664455.9754128
+],
+[
+[
+"anlam",
+"ensar",
+"israi",
+"mesaj",
+"nin",
+"olaca",
+"savas",
+"tan",
+"turki",
+"yanin"
+],
+1798665416.575101
 ]
 ],
 "gorulen": {
@@ -1599,6 +1614,7 @@
 "https://dogruhaber.com.tr/eisenkottan-tartismali-atama-hastaneleri-hedef-gosteren-siyonist-sozcu-yapildi": 1798470062.489997,
 "https://dogruhaber.com.tr/ekmek-fiyatlarinda-zam-beklentisi": 1798522245.8887506,
 "https://dogruhaber.com.tr/el-ezherden-gazze-icin-acil-cagri": 1798617658.7743168,
+"https://dogruhaber.com.tr/ensarullahtan-anlamli-turkiye-mesaji-israil-ile-savasirsa-turkiyenin-yaninda-olacagiz": 1798665416.575101,
 "https://dogruhaber.com.tr/evde-cekmecede-telefon-bulunduranlara-uyari-cuma-gunu-milyonlarca-telefon-kapanacak-mi": 1798656036.5976825,
 "https://dogruhaber.com.tr/evlilik-kredisinden-260-bine-yakin-genc-yararlandi": 1798453235.210214,
 "https://dogruhaber.com.tr/faizsiz-evlilik-kredisi-ne-kadar-oldu-basvuru-sartlari-nedir": 1798368034.607384,
@@ -3160,6 +3176,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shell-and-open-fire-two-southern-lebanese-towns": 1798551625.2574162,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shoot-dead-10-year-old-palestinian-girl-northern-gaza": 1798543845.4295354,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-genocide-devastates-healthcare-gaza-records-more-6500": 1798389637.7448397,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-helicopter-fire-wounds-civilian-syrias-daraa": 1798665416.575101,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-claims-militant-killed-strike-southern-syria": 1798340457.089772,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended": 1798650059.61513,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-arrests-three-threats-against-eisenkot-golan-knesset": 1798344632.068155,
@@ -3250,6 +3267,7 @@
 "https://www.milatgazetesi.com/395-internet-sitesine-erisim-engellendi": 1798528235.1763136,
 "https://www.milatgazetesi.com/5-ile-sari-kodlu-uyari-saganak-ve-kar-geliyor": 1798354853.3174694,
 "https://www.milatgazetesi.com/5-milyon-kisinin-tapu-engeli-kalkti": 1798361435.258694,
+"https://www.milatgazetesi.com/6-ilde-egitime-kar-engeli": 1798665416.575101,
 "https://www.milatgazetesi.com/7-ilde-organize-suclarla-mucadele-operasyonu-81-tutuklama": 1798633849.484217,
 "https://www.milatgazetesi.com/98-binden-fazla-kisi-kimlik-kartini-567-binden-fazla-kisi-ehliyetini-yenilemedi": 1798549836.378592,
 "https://www.milatgazetesi.com/abd-kubaya-operasyon-baslatti-trump-deniz-ussunu-yok-ettik-diyerek-duyurdu": 1798443046.0475638,
@@ -3701,6 +3719,7 @@
 "https://www.trthaber.com/haber/dunya/zayiflama-ilaclari-yaslanmayi-yavaslatabilir-968192.html": 1798519836.0853603,
 "https://www.trthaber.com/haber/egitim/afrikali-gencler-duygularini-turkce-siirlerle-ifade-ediyor-968263.html": 1798536603.7852757,
 "https://www.trthaber.com/haber/egitim/kamu-kurumlarina-yerlestirilen-adaylar-belli-oldu-968150.html": 1798463436.671729,
+"https://www.trthaber.com/haber/egitim/lisansustu-basvuru-sistemi-universitelerin-kullanimina-acildi-968512.html": 1798665416.575101,
 "https://www.trthaber.com/haber/egitim/mebin-5-calismasi-oecdde-ornek-gosterildi-968137.html": 1798456236.3760753,
 "https://www.trthaber.com/haber/egitim/saglik-bakanligi-sozlesmeli-personel-alimi-icin-tercihler-yarin-basliyor-968289.html": 1798545035.4502373,
 "https://www.trthaber.com/haber/egitim/universitelerde-yapay-zeka-temali-proje-sayisi-4-bine-yaklasti-968024.html": 1798359754.2568383,
@@ -4019,7 +4038,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 2,
+"sayi": 4,
 "tarih": "2026-12-31"
 },
 "hatalar": {

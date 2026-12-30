@@ -1476,6 +1476,23 @@
 "yukse"
 ],
 1798642855.4722176
+],
+[
+[
+"duzen",
+"halin",
+"iha",
+"israi",
+"kenti",
+"kuzey",
+"lubna",
+"ordus",
+"otobu",
+"saldi",
+"seyir",
+"trabl"
+],
+1798643435.8525176
 ]
 ],
 "gorulen": {
@@ -1751,7 +1768,6 @@
 "https://dogruhaber.com.tr/kpss-sonuclari-aciklandi-2": 1798462866.2932277,
 "https://dogruhaber.com.tr/kuba-abd-ile-diplomatik-iliskilerini-kesti": 1798472435.2906737,
 "https://dogruhaber.com.tr/kuba-abd-saldirilarina-karsi-hazirlikta-basbakandan-aciklama": 1798386053.6118004,
-"https://dogruhaber.com.tr/kuba-aciklarinda-kritik-gelisme-abd-gemisi-goruntulendi": 1798297257.317884,
 "https://dogruhaber.com.tr/kuba-devlet-baskani-diaz-canelden-olasi-abd-saldirisina-iliskin-aciklama": 1798434632.8274205,
 "https://dogruhaber.com.tr/kuba-devlet-baskanindan-abdnin-diyalog-iddialarina-iliskin-aciklama": 1798519233.9351366,
 "https://dogruhaber.com.tr/kuba-vuruldu-paris-gerildi-trumptan-macrona-fransiz-devrimi-gondermesi": 1798488636.6209772,
@@ -1926,7 +1942,6 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/atak-helikopterinin-ihracat-basarilarina-banglades-eklendi/4174296": 1798532433.4996693,
 "https://www.aa.com.tr/tr/bilim-teknoloji/bakan-kacir-lojistik-sektorune-yonelik-dijital-donusum-programini-baslattiklarini-duyurdu/4172432": 1798372241.470545,
 "https://www.aa.com.tr/tr/bilim-teknoloji/cin-2026da-uzaya-99-firlatis-yaparak-ulusal-rekorunu-kirdi/4175943": 1798639836.4771872,
-"https://www.aa.com.tr/tr/bilim-teknoloji/cin-ayin-guney-kutbunu-inceleyecek-cangi-7-kesif-aracini-2027de-uzaya-gonderecek/4171904": 1798297257.317884,
 "https://www.aa.com.tr/tr/bilim-teknoloji/cinde-yapay-zeka-talebi-elektronik-ve-yuksek-teknoloji-imalatinda-karliligi-artirdi/4172196": 1798357235.378843,
 "https://www.aa.com.tr/tr/bilim-teknoloji/deneyap-ogrencilerinin-gelistirdigi-yenilikci-projeler-havacilik-ve-uzay-bilimleri-senliginde-sergilendi/4172498": 1798378836.606258,
 "https://www.aa.com.tr/tr/bilim-teknoloji/fnssnin-yapay-zeka-destekli-is-guvenligi-uygulamasi-gozcuye-odul/4174437": 1798538456.8944128,
@@ -2128,6 +2143,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-14-filistinliyi-gozaltina-aldi/4172354": 1798365033.016633,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanda-ust-duzey-hizbullah-mensubunu-hava-saldirisiyla-hedef-aldigini-one-surdu/4172072": 1798317634.172184,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanin-dogusunda-saldiri-tehdidinde-bulundugu-binayi-bombaladi/4172266": 1798360246.822453,
+"https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanin-kuzeyindeki-trablus-kentinde-seyir-halindeki-otobuse-iha-saldirisi-duzenledi/4176007": 1798643435.8525176,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-guneyinde-toprak-ihlallerini-surduruyor-/4175935": 1798639254.910634,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-guneyindeki-israil-askeri-noktasi-yakinlarinda-silah-sesleri-duyuldu/4172126": 1798327843.2252169,
 "https://www.aa.com.tr/tr/dunya/israil-tanklari-suriyenin-kuneytra-kirsalinda-100den-fazla-meyve-agacini-tahrip-etti/4173091": 1798451435.2177722,
@@ -2406,7 +2422,6 @@
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4174440": 1798544437.4157357,
 "https://www.aa.com.tr/tr/gundem/collesmeyle-mucadele-kapsaminda-yaklasik-11-milyon-metrekare-hazine-arazisi-agaclandirildi/4174315": 1798533637.3342574,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2026da-uluslararasi-zirvelere-ev-sahipligi-yapti/4175429": 1798618835.1649065,
-"https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2027-ulkemiz-icin-insallah-cok-daha-iyi-bir-yil-olacak/4171820": 1798297257.317884,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2027-yilinda-milli-gururumuz-gokbey-helikopter-ambulansimiz-milletimizin-hizmetinde-olacak/4173242": 1798454439.4087834,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti/4174844": 1798555834.4341145,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172571": 1798385445.354416,
@@ -2462,6 +2477,7 @@
 "https://www.aa.com.tr/tr/gundem/istanbulda-afada-2026da-en-cok-sel-ve-su-baskini-ihbari-ulasti/4174331": 1798534249.1562524,
 "https://www.aa.com.tr/tr/gundem/istanbulda-bu-yil-253-bin-500-fidan-toprakla-bulusturuldu/4173010": 1798447240.1269686,
 "https://www.aa.com.tr/tr/gundem/istanbulda-donusumu-tamamlanan-bagimsiz-bolum-sayisi-1-milyonu-asti/4173024": 1798447240.1269686,
+"https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-dolayisiyla-26-bin-616-saglik-calisani-gorev-yapacak/4176005": 1798643435.8525176,
 "https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-tedbirleri-kapsaminda-52-bin-239-kolluk-kuvveti-gorev-yapacak/4174133": 1798524059.5973763,
 "https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-tedbirleri-ve-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak/4175375": 1798616437.0935152,
 "https://www.aa.com.tr/tr/gundem/istanbuldaki-orman-yanginlarinin-yuzde-77si-ihmal-ve-dikkatsizlikten-kaynaklandi/4175486": 1798620636.509041,
@@ -2875,7 +2891,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy": 1798317042.2777455,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon": 1798323037.7653282,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children": 1798299049.8254418,
-"https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism": 1798297257.317884,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day": 1798306832.2493718,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya": 1798299049.8254418,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink": 1798390234.7854567,
@@ -3270,6 +3285,7 @@
 "https://www.milatgazetesi.com/almanyanin-hacker-grubuna-siber-saldiri": 1798391449.115728,
 "https://www.milatgazetesi.com/altin-fiyatlarinda-dalgalanma-suruyor-gune-yukselisle-basladi": 1798525845.5225134,
 "https://www.milatgazetesi.com/altin-fiyatlarinda-son-durum-22": 1798473049.556411,
+"https://www.milatgazetesi.com/altin-gunu-dususle-kapatti-2": 1798643435.8525176,
 "https://www.milatgazetesi.com/altin-haftaya-nasil-basladi-1": 1798440634.1241813,
 "https://www.milatgazetesi.com/altinin-kilogram-fiyati-5-milyon-930-bin-liraya-dustu": 1798637449.0907986,
 "https://www.milatgazetesi.com/alzheimer-icin-gelistirilen-ilaca-onay": 1798316433.052118,
@@ -3784,6 +3800,7 @@
 "https://www.trthaber.com/haber/gundem/bahceliden-ankara-merkezli-kuresel-baris-komisyonu-onerisi-968462.html": 1798630837.1613665,
 "https://www.trthaber.com/haber/gundem/bakan-bolat-abnin-made-in-eu-politikasi-icin-is-dunyasiyla-bir-araya-geldi-968313.html": 1798554034.597328,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-114-bin-tonu-askin-insani-yardim-malzemesini-gazzeye-ulastirdik-968332.html": 1798564236.5029979,
+"https://www.trthaber.com/haber/gundem/bakan-ciftci-depremzedelerle-bir-araya-geldi-968490.html": 1798643435.8525176,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-vatandasimizi-eylul-ayi-itibariyla-evlerine-kavusturacagiz-968467.html": 1798632055.5205593,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html": 1798617033.3204372,
 "https://www.trthaber.com/haber/gundem/bakan-ciftciden-gecerlilik-suresi-dolacak-kimlik-kartlari-icin-uyari-968179.html": 1798494638.4414115,
@@ -3808,7 +3825,6 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-gururumuz-gokbey-2027de-milletimizin-hizmetinde-olacak-968132.html": 1798454439.4087834,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-sair-mehmet-akif-ersoyu-andi-968048.html": 1798384837.7870014,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html": 1798546235.9408693,
-"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-daha-da-buyutecegiz-967988.html": 1798297257.317884,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-uluslararasi-zirvelere-ev-sahipligi-yapti-968424.html": 1798620636.509041,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi-968000.html": 1798317042.2777455,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-medaim-yanik-icin-bassagligi-mesaji-968100.html": 1798445439.3647733,
@@ -4005,7 +4021,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 118,
+"sayi": 119,
 "tarih": "2026-12-30"
 },
 "hatalar": {

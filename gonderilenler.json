@@ -2,46 +2,6 @@
 "basliklar": [
 [
 [
-"kazas",
-"nijer",
-"trafi",
-"yaral"
-],
-1798548637.8784277
-],
-[
-[
-"asker",
-"bagla",
-"birli",
-"dahil",
-"edilm",
-"harek",
-"hasdi",
-"irak",
-"kesil",
-"nuceb",
-"sabi",
-"talim",
-"yle"
-],
-1798549254.513261
-],
-[
-[
-"binle",
-"cocug",
-"filis",
-"giriy",
-"israi",
-"katle",
-"unice",
-"yonet"
-],
-1798549254.513261
-],
-[
-[
 "baska",
 "butun",
 "deste",
@@ -1608,6 +1568,33 @@
 "mahsu"
 ],
 1798635036.1168518
+],
+[
+[
+"bolge",
+"gorun",
+"iha",
+"mosko",
+"nde",
+"nin",
+"rusya",
+"saldi",
+"yasak",
+"yayim"
+],
+1798635655.632521
+],
+[
+[
+"bogaz",
+"gemi",
+"hurmu",
+"nda",
+"rekor",
+"saldi",
+"ugrad"
+],
+1798635655.632521
 ]
 ],
 "gorulen": {
@@ -1810,6 +1797,7 @@
 "https://dogruhaber.com.tr/huda-pardan-rosboski-aciklamasi-bu-cografyada-katliamlarin-karsiligi-cezasizlik-olmamali": 1798450835.3663974,
 "https://dogruhaber.com.tr/huda-pardan-yilbasi-bahanesiyle-islami-stklara-duzenlenen-operasyonlarina-tepki": 1798621835.1354837,
 "https://dogruhaber.com.tr/hurmuz-bogazinda-muhimmat-isabet-eden-tankerde-yangin-cikti": 1798554669.4794393,
+"https://dogruhaber.com.tr/hurmuz-bogazinda-rekor-sayida-gemi-saldiriya-ugradi": 1798635655.632521,
 "https://dogruhaber.com.tr/hurmuzde-hareketlilik-2-tanker-mayina-carpti": 1798368034.607384,
 "https://dogruhaber.com.tr/hurmuzde-sicak-saatler-2-petrol-tankerinde-patlama": 1798470062.489997,
 "https://dogruhaber.com.tr/icisleri-ve-turizm-bakanlari-vize-uygulamalarini-gorustu": 1798482647.2039118,
@@ -2934,6 +2922,8 @@
 "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike": 1798587634.8761003,
 "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return": 1798629462.4564178,
 "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row": 1798619468.9956021,
+"https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate": 1798635655.632521,
+"https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report": 1798635655.632521,
 "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group": 1798630247.1761065,
 "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank": 1798618235.6647587,
 "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy": 1798593036.223267,
@@ -2992,6 +2982,7 @@
 "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba": 1798611036.0169663,
 "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia": 1798613437.1267874,
 "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket": 1798614637.8635054,
+"https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio": 1798635655.632521,
 "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league": 1798378003.3222065,
 "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba": 1798471847.7282774,
 "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips": 1798312539.5283732,
@@ -3108,6 +3099,7 @@
 "https://www.haksozhaber.net/afganistan-da-mayinlarin-en-agir-bedelini-cocuklar-oduyor-1252625h.htm": 1798313448.1886628,
 "https://www.haksozhaber.net/afganistan-pakistan-in-gerilimin-cozulmesine-yonelik-talepleri-kabul-edilemez-1252644h.htm": 1798390234.7854567,
 "https://www.haksozhaber.net/almanya-da-afd-nin-onergesiyle-muslumanlarin-cuma-namazi-kildigi-salonun-kullanimi-yasaklandi-1252745h.htm": 1798574456.6525214,
+"https://www.haksozhaber.net/amasya-da-degisen-dunyada-degismeyen-sorumluluklarimiz-aile-ve-genclik-konusuldu-1252767h.htm": 1798635655.632521,
 "https://www.haksozhaber.net/anket-abd-halkinin-cogunlugu-kuba-ya-saldirilari-onaylamiyor-1252722h.htm": 1798537834.1679847,
 "https://www.haksozhaber.net/anket-bati-avrupalilar-ve-abd-liler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor-1252651h.htm": 1798402235.2291203,
 "https://www.haksozhaber.net/arap-birligi-ve-iit-den-israil-i-savunan-arjantin-devlet-baskani-milei-ye-sozlerini-geri-alma-cagrisi-1252617h.htm": 1798304455.3953068,
@@ -3345,6 +3337,7 @@
 "https://www.middleeasteye.net/news/ethiopian-soldiers-attacking-sudans-gedaref-alongside-rsf-witnesses-say": 1798573834.171938,
 "https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor": 1798539033.7950466,
 "https://www.middleeasteye.net/news/gaza-records-more-6500-miscarriages-israeli-genocide-devastates-healthcare": 1798387265.9963243,
+"https://www.middleeasteye.net/news/gazas-2026-year-death-displacement-and-deepening-despair": 1798635655.632521,
 "https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report": 1798539633.4140217,
 "https://www.middleeasteye.net/news/health-authorities-warn-comprehensive-collapse-gazas-hospitals-third-generator-fails": 1798462866.2932277,
 "https://www.middleeasteye.net/news/how-spain-right-wing-shift-exposes-contradictions-morocco-foreign-policy": 1798621835.1354837,
@@ -3780,6 +3773,7 @@
 "https://www.trthaber.com/haber/dunya/putin-rus-fuzesinin-finlandiyaya-teknik-arizayla-dustugunu-acikladi-968202.html": 1798523434.055372,
 "https://www.trthaber.com/haber/dunya/rapor-abdnin-silah-stoklarini-cinle-olasi-savasa-yetecek-seviyeye-cikarmasi-5-10-yili-bulabilir-968089.html": 1798441257.9217134,
 "https://www.trthaber.com/haber/dunya/rusya-abdnin-kubaya-yonelik-saldirisini-kinadi-968130.html": 1798452067.3297882,
+"https://www.trthaber.com/haber/dunya/rusyanin-moskova-bolgesinde-iha-saldirilarinin-goruntulenmesi-ve-yayimlanmasi-yasaklandi-968476.html": 1798635655.632521,
 "https://www.trthaber.com/haber/dunya/sarimsak-kaslari-genc-tutabilir-mi-968223.html": 1798528836.210337,
 "https://www.trthaber.com/haber/dunya/singapurda-megaspeede-nvidia-cipleri-nedeniyle-cezai-suclama-yoneltildi-968078.html": 1798437033.1684775,
 "https://www.trthaber.com/haber/dunya/singapurda-piyango-sirketine-yonelik-siber-saldirida-494-bin-musterinin-verileri-ele-gecirildi-968311.html": 1798553433.8898506,
@@ -4122,7 +4116,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 103,
+"sayi": 106,
 "tarih": "2026-12-30"
 },
 "hatalar": {

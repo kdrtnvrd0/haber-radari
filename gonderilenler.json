@@ -2,48 +2,6 @@
 "basliklar": [
 [
 [
-"abide",
-"cevab",
-"cumhu",
-"erdog",
-"guzel",
-"imizl",
-"kaan",
-"kibir",
-"kucum",
-"nin",
-"potan",
-"turki",
-"verdi"
-],
-1798545655.443258
-],
-[
-[
-"112",
-"devri",
-"kamyo",
-"kisiy",
-"olu",
-"tasiy"
-],
-1798545655.443258
-],
-[
-[
-"alinm",
-"dan",
-"ele",
-"erdog",
-"sinir",
-"uyari",
-"yapay",
-"zeka"
-],
-1798545655.443258
-],
-[
-[
 "cumhu",
 "erdog",
 "guclu",
@@ -1608,6 +1566,38 @@
 "yahud"
 ],
 1798631438.1960363
+],
+[
+[
+"atesk",
+"devam",
+"eden",
+"filis",
+"gazze",
+"hayat",
+"israi",
+"kaybe",
+"ragme",
+"saldi"
+],
+1798632055.5205593
+],
+[
+[
+"abd",
+"aviv",
+"basin",
+"baski",
+"ileti",
+"israi",
+"kanal",
+"kurul",
+"sam",
+"tel",
+"uygul",
+"yonet"
+],
+1798632055.5205593
 ]
 ],
 "gorulen": {
@@ -2199,6 +2189,7 @@
 "https://www.aa.com.tr/tr/dunya/fransada-salginlar-nedeniyle-hastanelerin-acil-servislerinde-yogunluk-yasaniyor/4173532": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi/4175593": 1798624853.5377731,
 "https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063": 1798500039.1875248,
+"https://www.aa.com.tr/tr/dunya/gazzede-ateskese-ragmen-devam-eden-israil-saldirilarinda-bir-filistinli-hayatini-kaybetti/4175765": 1798632055.5205593,
 "https://www.aa.com.tr/tr/dunya/gazzede-cadir-bezlerine-asilan-2027-hayalleri-filistinli-cocuklar-oyuncak-degil-yasam-hakki-diledi/4172464": 1798380051.3332615,
 "https://www.aa.com.tr/tr/dunya/gkryde-hastaneler-grip-kovid-19-ve-rsv-vakalarindan-dolayi-doldu/4172322": 1798363844.3150773,
 "https://www.aa.com.tr/tr/dunya/guney-kore-adalet-bakanligina-siber-saldirida-yaklasik-398-bin-yabancinin-kisisel-verileri-sizdirildi/4174560": 1798544437.4157357,
@@ -2243,6 +2234,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-gazzedeki-hastaneleri-hedef-gosteren-ordu-sozcusunu-yeni-devlet-sozcusu-yapti/4173693": 1798468248.5320776,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkottan-gazze-ve-lubnanda-saldirilarin-surecegi-mesaji/4172361": 1798365654.3643534,
 "https://www.aa.com.tr/tr/dunya/israil-basini-abd-lubnandaki-suikast-icin-tel-aviv-yonetimine-yesil-isik-yakti/4172781": 1798406436.131926,
+"https://www.aa.com.tr/tr/dunya/israil-basini-abd-tel-aviv-ve-sam-yonetimlerine-iletisim-kanali-kurulmasi-icin-baski-uyguluyor/4175749": 1798632055.5205593,
 "https://www.aa.com.tr/tr/dunya/israil-bati-seriada-44-donum-araziye-el-koyma-karari-aldi/4172082": 1798317042.2777455,
 "https://www.aa.com.tr/tr/dunya/israil-cumhurbaskani-herzog-netanyahuyu-davalarina-iliskin-sureci-geciktirmekle-sucladi/4173417": 1798457446.3729143,
 "https://www.aa.com.tr/tr/dunya/israil-destekcilerinin-hedefindeki-filistin-kampi-londrada-eylemlerini-surdurecek/4175441": 1798626645.7364726,
@@ -2290,6 +2282,7 @@
 "https://www.aa.com.tr/tr/dunya/latin-amerika-ulkelerinde-abdnin-kubaya-saldirisi-protesto-edildi/4174113": 1798518646.2593248,
 "https://www.aa.com.tr/tr/dunya/letonya-baltik-savunma-hattinin-23-kilometrelik-kismini-tamamladigini-duyurdu/4175718": 1798630247.1761065,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrut-havalimanina-cikan-yollari-kapatma-eylemine-ara-verdi/4172187": 1798355434.3286288,
+"https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatti/4175750": 1798632055.5205593,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyruttaki-bazi-yollari-trafige-kapatarak-protestolarini-surdurdu/4175025": 1798570237.271459,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-protestosu-nedeniyle-beyrutta-ogleden-onceki-ucuslar-askiya-alindi/4172115": 1798320654.8481562,
 "https://www.aa.com.tr/tr/dunya/lubnanin-baskenti-beyrutta-dahiye-bolgesinde-patlama-sesleri-duyuldu-/4172817": 1798416054.7405696,
@@ -2354,6 +2347,7 @@
 "https://www.aa.com.tr/tr/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak/4175689": 1798628479.0754747,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-vakalarindaki-artis-hastanelerde-yogunluga-neden-oldu/4172585": 1798387265.9963243,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi/4174043": 1798490436.8060045,
+"https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-vakalarindaki-artis-nedeniyle-hastanelerde-yeni-tedbirler-alindi/4175766": 1798632055.5205593,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-israil-baglantili-dinleme-skandali-gundemdeki-yerini-koruyor/4174021": 1798489235.3400862,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-siddetli-yagislar-sele-neden-olurken-giritte-kirmizi-alarm-verildi/4172575": 1798386053.6118004,
 "https://www.aa.com.tr/tr/dunya/zelenskiy-rusyanin-saldirilarinda-420-binden-fazla-aile-elektriksiz-kaldi/4175725": 1798631438.1960363,
@@ -2753,6 +2747,7 @@
 "https://www.aa.com.tr/tr/spor/milli-basketbolcu-omer-kutluay-el-clasico-tarihinin-en-genc-3-oyuncusu-oldu/4172798": 1798408853.954371,
 "https://www.aa.com.tr/tr/spor/milli-sporcu-eray-kilic-turk-satranccilarin-gelisimi-icin-sampiyonayi-cok-onemli-buluyor/4172814": 1798413634.4025412,
 "https://www.aa.com.tr/tr/spor/milli-sporcu-tuananin-hedefi-judoda-ilk-turk-kadin-olimpiyat-sampiyonu-olmak/4175122": 1798585256.2465599,
+"https://www.aa.com.tr/tr/spor/modern-pentatlonda-hedef-4-olimpiyat-kotasi/4175752": 1798632055.5205593,
 "https://www.aa.com.tr/tr/spor/nba-all-star-oylamasinda-ilk-sonuclar-aciklandi/4175040": 1798571452.275867,
 "https://www.aa.com.tr/tr/spor/nbade-boston-celtics-ust-uste-12-galibiyetini-aldi/4174218": 1798531254.2177587,
 "https://www.aa.com.tr/tr/spor/nbade-mavericks-cooper-flaggin-tarihe-gecen-performansiyla-sunsi-yendi/4172212": 1798356646.2648263,
@@ -3530,6 +3525,7 @@
 "https://www.milatgazetesi.com/milli-ve-ozgun-muhimmat-mizrak-gokyuzunde": 1798627832.8566072,
 "https://www.milatgazetesi.com/mitten-siber-suclarin-finansal-altyapisina-operasyon": 1798322818.247165,
 "https://www.milatgazetesi.com/msb-duyurdu-s-400-sistemleri-turkiyeden-ayrildi": 1798617658.7743168,
+"https://www.milatgazetesi.com/muhittin-bocek-ve-ogluna-rusvet-suclamasiyla-yeni-dava-acildi": 1798632055.5205593,
 "https://www.milatgazetesi.com/muradiyede-deprem-sonrasi-yogun-calisma": 1798562435.984017,
 "https://www.milatgazetesi.com/muzelere-bu-yil-11-bin-300-eser-daha-kazandirildi": 1798366832.6881175,
 "https://www.milatgazetesi.com/noel-yasagindan-sonra-bir-darbe-de-israile": 1798306832.2493718,
@@ -3885,6 +3881,7 @@
 "https://www.trthaber.com/haber/gundem/bahceliden-ankara-merkezli-kuresel-baris-komisyonu-onerisi-968462.html": 1798630837.1613665,
 "https://www.trthaber.com/haber/gundem/bakan-bolat-abnin-made-in-eu-politikasi-icin-is-dunyasiyla-bir-araya-geldi-968313.html": 1798554034.597328,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-114-bin-tonu-askin-insani-yardim-malzemesini-gazzeye-ulastirdik-968332.html": 1798564236.5029979,
+"https://www.trthaber.com/haber/gundem/bakan-ciftci-vatandasimizi-eylul-ayi-itibariyla-evlerine-kavusturacagiz-968467.html": 1798632055.5205593,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html": 1798617033.3204372,
 "https://www.trthaber.com/haber/gundem/bakan-ciftciden-gecerlilik-suresi-dolacak-kimlik-kartlari-icin-uyari-968179.html": 1798494638.4414115,
 "https://www.trthaber.com/haber/gundem/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-968171.html": 1798485639.131736,
@@ -4106,7 +4103,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 94,
+"sayi": 96,
 "tarih": "2026-12-30"
 },
 "hatalar": {

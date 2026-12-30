@@ -2,87 +2,6 @@
 "basliklar": [
 [
 [
-"deniz",
-"iran",
-"kacak",
-"koydu",
-"nde",
-"tasiy",
-"tekne",
-"umman",
-"yaban",
-"yakit"
-],
-1798541506.704391
-],
-[
-[
-"baris",
-"elest",
-"hamas",
-"kurul",
-"nun",
-"sessi"
-],
-1798541506.704391
-],
-[
-[
-"artir",
-"dan",
-"hamle",
-"ihrac",
-"iran",
-"petro",
-"yonel"
-],
-1798541506.704391
-],
-[
-[
-"alman",
-"arama",
-"binan",
-"calis",
-"coken",
-"enkaz",
-"kalan",
-"katli",
-"kurta",
-"mahsu",
-"suruy"
-],
-1798542053.737633
-],
-[
-[
-"abd",
-"gerek",
-"goste",
-"konus",
-"kuba",
-"nin",
-"saldi",
-"silah",
-"tarti"
-],
-1798542053.737633
-],
-[
-[
-"ait",
-"cenin",
-"filis",
-"isgal",
-"islet",
-"israi",
-"ordus",
-"yikti"
-],
-1798542053.737633
-],
-[
-[
 "afgan",
 "anket",
 "bagim",
@@ -1732,7 +1651,6 @@
 "https://dogruhaber.com.tr/bakan-gurlek-suresiz-nafaka-hukuka-aykiridir": 1798626645.7364726,
 "https://dogruhaber.com.tr/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-artti": 1798459279.200664,
 "https://dogruhaber.com.tr/bakan-kurumdan-yarisi-bizden-paylasimi-18-ayda-guvenli-yuvalarina-kavustular": 1798564236.5029979,
-"https://dogruhaber.com.tr/bakan-uraloglu-hizli-tren-tum-testlerden-gecti": 1798282236.7411416,
 "https://dogruhaber.com.tr/bakan-yumakli-duyurdu-bir-ilce-afet-bolgesi-ilan-edildi": 1798361435.258694,
 "https://dogruhaber.com.tr/bakan-yumakli-vanda-depremden-etkilenen-aileleri-ziyaret-etti": 1798374033.0429518,
 "https://dogruhaber.com.tr/bakanlar-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi": 1798487438.125436,
@@ -1975,7 +1893,6 @@
 "https://dogruhaber.com.tr/nijeryada-ucak-dustu-oluler-var": 1798524059.5973763,
 "https://dogruhaber.com.tr/nilufer-apartmani-davasinin-firarisi-turkiyeye-getirildi": 1798527657.2269902,
 "https://dogruhaber.com.tr/otomobil-tira-carpti-baba-ile-oglu-yasamini-yitirdi": 1798351253.269459,
-"https://dogruhaber.com.tr/papa-leodan-gazze-uyarisi": 1798282236.7411416,
 "https://dogruhaber.com.tr/pazar-alisverisine-cikan-diyarbakirli-vatandaslardan-asgari-ucret-tepkisi": 1798455036.0349953,
 "https://dogruhaber.com.tr/pendikte-bir-binada-korkutan-patlama-1i-agir-4-kisi-yaralandi": 1798350631.1291869,
 "https://dogruhaber.com.tr/pendikteki-patlamaya-iliskin-valilikten-aciklama": 1798360246.822453,
@@ -2009,7 +1926,6 @@
 "https://dogruhaber.com.tr/seyh-hatip-yuksel-vefat-etti": 1798449034.4543874,
 "https://dogruhaber.com.tr/siber-suclara-yonelik-16-ilde-operasyon": 1798454439.4087834,
 "https://dogruhaber.com.tr/sirbistanda-cumhurbaskanligi-secimi": 1798358464.833046,
-"https://dogruhaber.com.tr/sirbistanda-halk-yarin-sandik-basina-gidecek": 1798282236.7411416,
 "https://dogruhaber.com.tr/sisli-belediye-baskanligi-6": 1798318855.2357821,
 "https://dogruhaber.com.tr/siyonist-elebasi-eisenkottan-gazze-ve-lubnan-icin-saldirilara-devam-mesaji": 1798368034.607384,
 "https://dogruhaber.com.tr/siyonist-rejimden-katar-hamlesi-kanun-teklifi-sundular": 1798566033.5805488,
@@ -2263,7 +2179,6 @@
 "https://www.aa.com.tr/tr/dunya/hizbullah-askeri-komutani-muhammed-ali-serefin-israil-saldirisinda-hayatini-kaybettigini-duyurdu/4172147": 1798351837.7407873,
 "https://www.aa.com.tr/tr/dunya/hizbullah-beyruttaki-patlamalarin-yasandigi-yerde-iha-uretim-tesisi-bulundugu-iddialarini-yalanladi/4175080": 1798576246.5303235,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-gucleri-yemenin-sana-ve-taiz-kentlerine-saldiri-duzenledi/4172224": 1798357839.219722,
-"https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-yemendeki-salif-limanina-hava-saldirilari-duzenledi/4171662": 1798282236.7411416,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-cesitli-bolgelerinde-4-farkli-noktayi-hedef-aldik/4175114": 1798578634.321603,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-1-cocuk-hayatini-kaybetti-4-kisi-yaralandi/4172821": 1798415433.928262,
 "https://www.aa.com.tr/tr/dunya/husilerin-baskent-riyada-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi/4171886": 1798296633.8699858,
@@ -2330,7 +2245,6 @@
 "https://www.aa.com.tr/tr/dunya/katarda-2026-yili-iranin-saldirilari-hurmuz-bogazi-krizi-ve-arabuluculuk-girisimleriyle-gecti/4173054": 1798446037.4837089,
 "https://www.aa.com.tr/tr/dunya/ketaib-hizbullah-tan-irak-basbakani-zeydi-ye-yonelik-tehdit-iceren-aciklama/4171735": 1798286469.9273033,
 "https://www.aa.com.tr/tr/dunya/kibrista-rum-katliamlarinda-40-yakinini-yitiren-hasan-ergec-52-yil-onceki-zulmu-anlatti/4172240": 1798360852.001577,
-"https://www.aa.com.tr/tr/dunya/kiev-belediye-baskani-klicko-rusyanin-baskente-fuzeli-saldiri-duzenledigini-belirtti/4171664": 1798282236.7411416,
 "https://www.aa.com.tr/tr/dunya/kirgizistanda-uretimi-durma-noktasina-gelen-lamba-fabrikasi-sanayi-parkina-donusuyor/4175443": 1798622433.888184,
 "https://www.aa.com.tr/tr/dunya/kktcde-bm-helikopterinin-ihlali-ercan-havalimaninda-ucus-guvenligini-tehlikeye-dusurdu/4173530": 1798462233.8992887,
 "https://www.aa.com.tr/tr/dunya/kktcde-yeni-kabine-ctp-genel-baskani-incirli-tarafindan-cumhurbaskani-erhurmana-sunuldu-/4174396": 1798537834.1679847,
@@ -2403,6 +2317,7 @@
 "https://www.aa.com.tr/tr/dunya/yemende-agustos-ayindan-bu-yana-yasanan-catismalarda-2-bin-874-kisi-hayatini-kaybetti/4172570": 1798385445.354416,
 "https://www.aa.com.tr/tr/dunya/yemenin-kusatma-altindaki-taiz-kentinde-derinlesen-insani-kriz-icin-bmye-acil-mudahale-cagrisi-yapildi/4173529": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/yunan-dijital-bankasina-siber-saldirida-20-binden-fazla-musterinin-verileri-sizdirilmis-olabilir/4171883": 1798295448.61783,
+"https://www.aa.com.tr/tr/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak/4175689": 1798628479.0754747,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-vakalarindaki-artis-hastanelerde-yogunluga-neden-oldu/4172585": 1798387265.9963243,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi/4174043": 1798490436.8060045,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-israil-baglantili-dinleme-skandali-gundemdeki-yerini-koruyor/4174021": 1798489235.3400862,
@@ -2551,7 +2466,6 @@
 "https://www.aa.com.tr/tr/gundem/apartman-ve-sitelerde-yil-sonunda-olusan-butce-fazlasinin-aidattan-dusulmesi-onerisi/4172260": 1798359634.0604565,
 "https://www.aa.com.tr/tr/gundem/arabuluculukta-2027-ucret-tarifesi-belirlendi/4174384": 1798536035.1252217,
 "https://www.aa.com.tr/tr/gundem/ataturk-bagimsizlik-mucadelesinin-merkezi-olacak-ankaraya-107-yil-once-geldi/4172277": 1798360852.001577,
-"https://www.aa.com.tr/tr/gundem/aydinda-balikcilarin-aglarina-yavru-akdeniz-foku-takildi/4171652": 1798282862.271564,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vanin-muradiye-ilcesinde-kalici-konutlarin-yapimina-ilkbaharda-baslanacak/4174954": 1798564236.5029979,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975": 1798486836.2659607,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama/4172447": 1798373340.9196563,
@@ -2572,7 +2486,6 @@
 "https://www.aa.com.tr/tr/gundem/boluda-atv-kazasinda-mhp-myk-yedek-uyesi-mesut-gonul-hayatini-kaybetti/4172019": 1798309846.9663115,
 "https://www.aa.com.tr/tr/gundem/cahit-arfin-istanbul-erkek-lisesi-arsivinden-cikan-ilkokul-dosyasi-cocukluk-yillarina-isik-tutuyor/4174258": 1798533637.3342574,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-izmiri-ikinci-sehir-hastanemizle-bulusturmaya-hazirlaniyoruz/4171644": 1798285233.9786766,
-"https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4171644": 1798282236.7411416,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4171820": 1798296033.6418002,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4173242": 1798453235.210214,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4174440": 1798544437.4157357,
@@ -2616,7 +2529,6 @@
 "https://www.aa.com.tr/tr/gundem/havacilik-bilgi-yonetimi-ekipleri-ucus-emniyetinin-saglanmasinda-kritik-rol-oynuyor/4172248": 1798360852.001577,
 "https://www.aa.com.tr/tr/gundem/havalimanlarinda-gorev-yapan-ramp-ekipleri-ucaklari-karsilayarak-bir-sonraki-sefere-hazirliyor/4174292": 1798535434.804875,
 "https://www.aa.com.tr/tr/gundem/hollandali-bianca-manavgatta-musluman-olup-zeynep-ismini-aldi/4175029": 1798569632.5978184,
-"https://www.aa.com.tr/tr/gundem/hukuk-muhakemelerindeki-gider-avansi-ve-taniklik-ucret-tarifeleri-resmi-gazetede/4171620": 1798282862.271564,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4172238": 1798360246.822453,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-yaklasik-107-bin-motokuryeye-guvenli-surus-uyarisi/4174471": 1798541506.704391,
 "https://www.aa.com.tr/tr/gundem/igdirda-uyduyla-izlenen-bozkir-delicesinin-53-bin-916-kilometrelik-yolculugu/4174380": 1798547444.9744356,
@@ -3405,6 +3317,7 @@
 "https://www.middleeasteye.net/video/will-israel-lose-its-genocide-case-icj-lawyer-palestine-and-gambia-explains": 1798372241.470545,
 "https://www.milatgazetesi.com/10-ilde-kacakcilik-operasyonu-cok-sayida-silah-ve-muhimmat-ele-gecirildi": 1798621257.3894613,
 "https://www.milatgazetesi.com/16-ilde-siber-suc-operasyonu-80-tutuklama": 1798457446.3729143,
+"https://www.milatgazetesi.com/2026-yilinin-kelimesi-belli-oldu": 1798628479.0754747,
 "https://www.milatgazetesi.com/395-internet-sitesine-erisim-engellendi": 1798528235.1763136,
 "https://www.milatgazetesi.com/5-ile-sari-kodlu-uyari-saganak-ve-kar-geliyor": 1798354853.3174694,
 "https://www.milatgazetesi.com/5-milyon-kisinin-tapu-engeli-kalkti": 1798361435.258694,
@@ -3569,7 +3482,6 @@
 "https://www.milatgazetesi.com/mebin-5-calismasi-oecdde-ornek-gosterildi": 1798457446.3729143,
 "https://www.milatgazetesi.com/meteorolojiden-14-il-icin-sari-kodlu-uyari-kuvvetli-kar-ve-saganak-geliyor": 1798547444.9744356,
 "https://www.milatgazetesi.com/mhp-myk-yedek-uyesi-mesut-gonul-hayatini-kaybetti": 1798314035.1278121,
-"https://www.milatgazetesi.com/milli-hizli-tren-tum-testlerden-gecti": 1798282862.271564,
 "https://www.milatgazetesi.com/milli-ve-ozgun-muhimmat-mizrak-gokyuzunde": 1798627832.8566072,
 "https://www.milatgazetesi.com/mitten-siber-suclarin-finansal-altyapisina-operasyon": 1798322818.247165,
 "https://www.milatgazetesi.com/msb-duyurdu-s-400-sistemleri-turkiyeden-ayrildi": 1798617658.7743168,
@@ -3651,7 +3563,6 @@
 "https://www.milatgazetesi.com/yeni-trafik-cezalari-belli-oldu": 1798542053.737633,
 "https://www.milatgazetesi.com/yeni-yil-oncesi-meteoroloji-uyardi-kar-ve-firtina-bekleniyor": 1798613437.1267874,
 "https://www.milatgazetesi.com/yetev-okullari-bursluluk-ve-kabul-sinavi-bks27-basvurulari-basladi": 1798470634.1891978,
-"https://www.milatgazetesi.com/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi": 1798282236.7411416,
 "https://www.milatgazetesi.com/yunanistanda-grip-vakalarinda-artis": 1798395035.1401975,
 "https://www.milatgazetesi.com/yunanistanda-maske-zorunlulugu-basladi": 1798492505.34154,
 "https://www.milatgazetesi.com/zehir-tacirlerine-goz-actirilmiyor": 1798456833.791377,
@@ -3881,6 +3792,7 @@
 "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-dalgalanma-suruyor-968401.html": 1798614637.8635054,
 "https://www.trthaber.com/haber/ekonomi/kuresel-ticaret-ve-yatirimlarda-yapay-zeka-ve-jeopolitik-riskler-one-cikti-968260.html": 1798535434.804875,
 "https://www.trthaber.com/haber/ekonomi/mitten-siber-suclarin-finansal-altyapisina-operasyon-967986.html": 1798294222.464026,
+"https://www.trthaber.com/haber/ekonomi/nail-olpak-oncelikli-hedefimiz-made-in-eu-duzenlemesi-kapsamina-alinmak-968453.html": 1798628479.0754747,
 "https://www.trthaber.com/haber/ekonomi/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip-968110.html": 1798446646.9905689,
 "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html": 1798579866.6500516,
 "https://www.trthaber.com/haber/ekonomi/sanayi-yatirimlarinin-yeni-belirleyicisi-temiz-ve-ucuz-elektrik-olacak-968257.html": 1798535434.804875,
@@ -3951,7 +3863,6 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yarisi-bizden-kampanyamizi-izmirde-de-baslatiyoruz-967977.html": 1798284645.8838122,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi-968000.html": 1798317042.2777455,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-medaim-yanik-icin-bassagligi-mesaji-968100.html": 1798445439.3647733,
-"https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967977.html": 1798282236.7411416,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-recep-tayyip-erdogan-konusuyor-967988.html": 1798296033.6418002,
 "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak-968081.html": 1798437655.4274547,
 "https://www.trthaber.com/haber/gundem/disisleri-sorunlarin-uluslararasi-hukuk-temelinde-ve-diyalog-yoluyla-cozulmesini-destekliyoruz-968164.html": 1798478434.7680037,
@@ -4127,7 +4038,6 @@
 "https://www.trthaber.com/haber/turkiye/turkiyenin-meyve-veren-en-yasli-zeytin-agaci-1665-yasinda-968296.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/turkiye/uc-ilcede-okullara-kar-molasi-968360.html": 1798601459.9234102,
 "https://www.trthaber.com/haber/turkiye/uc-ilde-okullara-kar-molasi-968360.html": 1798607435.5317833,
-"https://www.trthaber.com/haber/turkiye/uludagda-telesiyej-arizasi-48-kisi-kurtarildi-967974.html": 1798282236.7411416,
 "https://www.trthaber.com/haber/turkiye/van-valisi-balci-1308-bagimsiz-bolum-agir-hasarli-ve-yikik-olarak-tespit-edildi-967997.html": 1798315253.9362206,
 "https://www.trthaber.com/haber/turkiye/vanda-44-buyuklugunde-deprem-968083.html": 1798438235.077596,
 "https://www.trthaber.com/haber/turkiye/vanda-konteynerlerin-kurulumu-suruyor-968036.html": 1798368633.611686,

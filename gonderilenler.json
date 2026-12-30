@@ -1514,6 +1514,36 @@
 "turki"
 ],
 1798666854.8843722
+],
+[
+[
+"abd",
+"baska",
+"bildi",
+"bulun",
+"kongr",
+"konus",
+"kuba",
+"resmi",
+"saldi",
+"trump",
+"yonel"
+],
+1798667434.1409433
+],
+[
+[
+"deste",
+"duzen",
+"filis",
+"ilisk",
+"kabin",
+"ocak",
+"payla",
+"uyele",
+"yuruy"
+],
+1798667434.1409433
 ]
 ],
 "gorulen": {
@@ -2024,6 +2054,7 @@
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kuba-ya-karsi-askeri-saldiri-baslattiklarini-duyurdu/4172917": 1798442446.7524097,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-daha-fazla-saldiri-duzenleyebileceklerini-bildirdi/4173786": 1798471847.7282774,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-saldiri-duzenlediklerini-duyurdu/4172917": 1798444234.3359578,
+"https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongre-ye-resmi-bildirimde-bulundu/4176315": 1798667434.1409433,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-olmamasi-durumunda-kubaya-ilave-saldiri-planlanmadigini-belirtti/4173575": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-yapmasi-halinde-kubaya-daha-agir-sekilde-saldiracaklarini-bildirdi/4173796": 1798472435.2906737,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-putin-ile-gorusmesinin-ardindan-yeni-esir-takasi-yapilacagini-duyurdu/4175979": 1798641636.0980878,
@@ -2527,6 +2558,7 @@
 "https://www.aa.com.tr/tr/gundem/istanbuldaki-orman-yanginlarinin-yuzde-77si-ihmal-ve-dikkatsizlikten-kaynaklandi/4175486": 1798620636.509041,
 "https://www.aa.com.tr/tr/gundem/istanbulun-barajlarina-dusen-yagis-son-10-yilin-en-yuksek-seviyesinde/4173155": 1798449634.3786368,
 "https://www.aa.com.tr/tr/gundem/jak-timinden-2-bin-rakimda-sifirin-altinda-10-derecede-egitim/4173163": 1798452648.3702831,
+"https://www.aa.com.tr/tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-/4176296": 1798667434.1409433,
 "https://www.aa.com.tr/tr/gundem/kahramanmarasta-7-bin-655-konutun-hak-sahipleri-belirlendi/4173706": 1798470634.1891978,
 "https://www.aa.com.tr/tr/gundem/karadenizde-artan-heyelan-riskine-karsi-afet-okuryazari-olma-tavsiyesi/4172112": 1798330235.0035641,
 "https://www.aa.com.tr/tr/gundem/kars-barajinin-yuzeyi-dondurucu-soguklarin-etkisiyle-buz-tuttu/4172235": 1798358464.833046,
@@ -3296,6 +3328,7 @@
 "https://www.middleeasteye.net/news/trump-wants-ban-us-remittances-somalia": 1798489235.3400862,
 "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says": 1798337453.9336247,
 "https://www.middleeasteye.net/news/us-launches-unprovoked-military-attack-cuba-after-months-economic-strangulation": 1798450649.8236642,
+"https://www.middleeasteye.net/news/us-senate-staunch-pro-israel-anti-iran-hawk-john-fetterman-lands-critical-foreign-policy-role": 1798667434.1409433,
 "https://www.middleeasteye.net/news/we-may-go-all-way-trump-says-cuba-strikes-us-national-interest-regime-change-possible": 1798482057.510608,
 "https://www.middleeasteye.net/opinion/democratic-congress-trump-china-russia-iran-israel-foreign-policy": 1798645238.3537521,
 "https://www.middleeasteye.net/opinion/how-pro-israel-hawks-keep-inventing-hezbollah-threat-latin-america": 1798367448.8153243,
@@ -3449,7 +3482,6 @@
 "https://www.milatgazetesi.com/israilden-lubnanda-suikast-iddiasi": 1798408853.954371,
 "https://www.milatgazetesi.com/issizlik-rakamlari-aciklandi-18": 1798616437.0935152,
 "https://www.milatgazetesi.com/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-8-ilceye-arac-kisitlamasi": 1798526437.7262769,
-"https://www.milatgazetesi.com/istanbulda-denize-dusen-bebek-kurtarildi": 1798321833.3738441,
 "https://www.milatgazetesi.com/istanbulda-gazze-yuruyusu-nedeniyle-trafik-duzenlemesi-cok-sayida-yol-kapatilacak": 1798612838.0909936,
 "https://www.milatgazetesi.com/istanbulda-kentsel-donusumde-1-milyon-esigi-asildi": 1798445439.3647733,
 "https://www.milatgazetesi.com/istanbulda-metro-seferlerine-yilbasi-duzenlemesi": 1798657835.074809,
@@ -3522,6 +3554,7 @@
 "https://www.milatgazetesi.com/turkiyeden-gazze-icin-1000-yillik-proje": 1798447833.390986,
 "https://www.milatgazetesi.com/turkiyeden-kameruna-taziye": 1798457042.4357505,
 "https://www.milatgazetesi.com/turkiyeden-kuba-uyarisi-tedbirli-olun": 1798471247.5829947,
+"https://www.milatgazetesi.com/turkiyeden-mozambikteki-teror-saldirilarina-tepki": 1798667434.1409433,
 "https://www.milatgazetesi.com/turkiyeden-paraguaya-bassagligi-mesaji": 1798354853.3174694,
 "https://www.milatgazetesi.com/turkiyenin-dahil-6-ulkeden-sudan-aciklamasi": 1798399230.8617005,
 "https://www.milatgazetesi.com/turkiyenin-osb-sayisi-376ya-ulasti": 1798629635.6426773,
@@ -3946,7 +3979,6 @@
 "https://www.trthaber.com/haber/gundem/turkiyeden-kubaya-yonelik-guvenlik-ve-seyahat-duyurusu-968159.html": 1798468847.0139363,
 "https://www.trthaber.com/haber/gundem/turkiyeden-mozambikte-gerceklestirilen-teror-saldirilarina-tepki-968513.html": 1798666854.8843722,
 "https://www.trthaber.com/haber/gundem/turkiyeden-paraguaya-bassagligi-mesaji-968015.html": 1798354232.9606993,
-"https://www.trthaber.com/haber/gundem/turkiyeden-suudi-arabistana-yonelik-saldiriya-tepki-968002.html": 1798321833.3738441,
 "https://www.trthaber.com/haber/gundem/turkiyenin-de-aralarinda-bulundugu-6-ulkeden-sudan-aciklamasi-968056.html": 1798398961.350167,
 "https://www.trthaber.com/haber/gundem/turkiyenin-iklim-ve-saglik-cercevesi-dso-ve-atachta-basari-hikayesi-olarak-duyuruldu-968437.html": 1798626041.9667387,
 "https://www.trthaber.com/haber/gundem/turksat-6a-dunyanin-cevresinde-732-tur-atti-968099.html": 1798445439.3647733,
@@ -4081,7 +4113,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 10,
+"sayi": 13,
 "tarih": "2026-12-31"
 },
 "hatalar": {

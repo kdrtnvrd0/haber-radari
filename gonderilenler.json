@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"burnh",
-"degis",
-"gecir",
-"hayat",
-"ikinc",
-"koklu",
-"mecli",
-"oneri"
-],
-1798538456.8944128
-],
-[
-[
 "abd",
 "dayan",
 "den",
@@ -1572,6 +1559,21 @@
 "yonun"
 ],
 1798624853.5377731
+],
+[
+[
+"abd",
+"aliko",
+"asill",
+"birak",
+"cagri",
+"demok",
+"filis",
+"israi",
+"serbe",
+"vatan"
+],
+1798625439.1446881
 ]
 ],
 "gorulen": {
@@ -1633,7 +1635,6 @@
 "https://dogruhaber.com.tr/arap-birligi-ve-iitden-arjantin-devlet-baskani-mileiye-sozlerini-geri-alma-cagrisi": 1798296033.6418002,
 "https://dogruhaber.com.tr/aselsan-ile-tusas-arasinda-5493-milyon-dolarlik-sozlesme": 1798444806.3173325,
 "https://dogruhaber.com.tr/avrupa-hastaliklarla-calkalaniyor": 1798481437.1141257,
-"https://dogruhaber.com.tr/avrupa-yetim-elinden-muradiyedeki-depremzedelere-destek": 1798279798.2631605,
 "https://dogruhaber.com.tr/avusturyada-skandal-ustune-skandal-111-aile-hakkinda-islem-baslatildi": 1798398635.7414625,
 "https://dogruhaber.com.tr/bakan-ciftci-acikladi-gazzeye-114-bin-tonu-askin-insani-yardim-ulastirildi": 1798578056.517407,
 "https://dogruhaber.com.tr/bakan-ciftci-imzaladi-81-il-valiligine-genelge-gonderildi": 1798435846.344991,
@@ -1775,7 +1776,6 @@
 "https://dogruhaber.com.tr/hurmuz-bogazinda-muhimmat-isabet-eden-tankerde-yangin-cikti": 1798554669.4794393,
 "https://dogruhaber.com.tr/hurmuzde-hareketlilik-2-tanker-mayina-carpti": 1798368034.607384,
 "https://dogruhaber.com.tr/hurmuzde-sicak-saatler-2-petrol-tankerinde-patlama": 1798470062.489997,
-"https://dogruhaber.com.tr/iceceklere-cay-kahve-ve-limonata-yeni-standartlar-geliyor-etiketlere-ve-icerige-gelen-yeni-kurallar-neler": 1798279798.2631605,
 "https://dogruhaber.com.tr/icisleri-ve-turizm-bakanlari-vize-uygulamalarini-gorustu": 1798482647.2039118,
 "https://dogruhaber.com.tr/ideal-egitim-vakfindan-gazze-icin-anlamli-farkindalik-calismasi": 1798378836.606258,
 "https://dogruhaber.com.tr/iha-ve-bombardimanlarda-4-kisi-katledildi": 1798381253.441501,
@@ -1952,6 +1952,7 @@
 "https://dogruhaber.com.tr/tum-is-yerlerinde-yeni-donem-2027-2031-genelgesi-resmi-gazetede": 1798437033.1684775,
 "https://dogruhaber.com.tr/turizmin-gayrisafi-katma-deger-icindeki-payi-yuzde-5-oldu": 1798533206.3522613,
 "https://dogruhaber.com.tr/turkiye-bangladese-alti-atak-helikopteri-satacak": 1798568252.9922464,
+"https://dogruhaber.com.tr/turkiye-ekonomisinin-2027-yol-haritasi-belli-oldu": 1798625439.1446881,
 "https://dogruhaber.com.tr/turkiye-ile-ab-arasinda-ticarette-yeni-donem-gumruk-islemleri-hizlanacak-maliyet-azalacak": 1798611036.0169663,
 "https://dogruhaber.com.tr/turkiyede-2026da-her-15-dakikada-bir-deprem-oldu": 1798620035.5853808,
 "https://dogruhaber.com.tr/turkiyeden-17-yardim-kurulusuna-hamas-suclamasi-umut-kervani-ile-ihh-dort-basligin-tamaminda": 1798313448.1886628,
@@ -2077,6 +2078,7 @@
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-olmamasi-durumunda-kubaya-ilave-saldiri-planlanmadigini-belirtti/4173575": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-yapmasi-halinde-kubaya-daha-agir-sekilde-saldiracaklarini-bildirdi/4173796": 1798472435.2906737,
 "https://www.aa.com.tr/tr/dunya/abd-ekonomisi-2027ye-girerken-buyumesini-surdurse-de-enflasyon-baskisi-devam-ediyor/4175440": 1798621835.1354837,
+"https://www.aa.com.tr/tr/dunya/abd-li-demokratlardan-israil-in-alikoydugu-filistin-asilli-abd-vatandasinin-serbest-birakilmasi-cagrisi/4175605": 1798625439.1446881,
 "https://www.aa.com.tr/tr/dunya/abdde-2026da-muslumanlar-dahil-bazi-gruplara-yonelik-nefret-suclari-en-yuksek-seviyeye-cikti/4174352": 1798534852.3663793,
 "https://www.aa.com.tr/tr/dunya/abdde-beyaz-sarayin-onunde-toplanan-kalabalik-kuba-saldirisini-protesto-etti/4174164": 1798549254.513261,
 "https://www.aa.com.tr/tr/dunya/abdde-bomba-ihbari-yapilan-yolcu-ucagi-new-yorktaki-havalimanina-indi/4175151": 1798587049.0513813,
@@ -2470,7 +2472,6 @@
 "https://www.aa.com.tr/tr/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi/4173929": 1798480245.3472383,
 "https://www.aa.com.tr/tr/gundem/baskentteki-uyusturucu-operasyonlarinda-21-supheli-hakkinda-islem-yapildi/4174207": 1798530034.8873608,
 "https://www.aa.com.tr/tr/gundem/bazi-rayli-sistemlerle-ulasim-yeni-yilin-ilk-gunu-ucretsiz-olacak/4175226": 1798611901.498955,
-"https://www.aa.com.tr/tr/gundem/bilirkisilere-2027de-odenecek-ucretler-belli-oldu/4171632": 1798279798.2631605,
 "https://www.aa.com.tr/tr/gundem/boluda-atv-kazasinda-mhp-myk-yedek-uyesi-mesut-gonul-hayatini-kaybetti/4172019": 1798309846.9663115,
 "https://www.aa.com.tr/tr/gundem/cahit-arfin-istanbul-erkek-lisesi-arsivinden-cikan-ilkokul-dosyasi-cocukluk-yillarina-isik-tutuyor/4174258": 1798533637.3342574,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-izmiri-ikinci-sehir-hastanemizle-bulusturmaya-hazirlaniyoruz/4171644": 1798285233.9786766,
@@ -2489,6 +2490,7 @@
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172571": 1798385445.354416,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiyenin-potansiyelini-kucumseyen-kibir-abidelerine-en-guzel-cevabi-kaanimizla-verdik/4174440": 1798545655.443258,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-bulgaristan-turklerinin-direnisinin-sembolu-turkan-bebek-paylasimi/4172075": 1798316433.052118,
+"https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-alevi-inanci-terorsuz-turkiye-surecinin-en-buyuk-dayanaklarindan/4175623": 1798625439.1446881,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-bahreynin-ankara-buyukelcisi-marzuku-kabul-etti/4174457": 1798539033.7950466,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101": 1798578056.517407,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak/4172858": 1798439337.234485,
@@ -2596,7 +2598,6 @@
 "https://www.aa.com.tr/tr/gundem/turkiyenin-yerli-ultrasonlari-yeni-yilda-hastanelerde/4174185": 1798531254.2177587,
 "https://www.aa.com.tr/tr/gundem/uc-tup-kan-kok-hucre-nakli-bekleyen-hastalarin-yasam-umudunu-artiriyor/4172109": 1798329644.4387596,
 "https://www.aa.com.tr/tr/gundem/uludagda-arizalanan-telesiyejde-mahsur-kalan-64-kisi-kurtarildi/4171625": 1798286787.49947,
-"https://www.aa.com.tr/tr/gundem/uludagda-arizalanan-telesiyejde-mahsur-kalanlar-icin-kurtarma-calismasi-baslatildi/4171625": 1798279798.2631605,
 "https://www.aa.com.tr/tr/gundem/uludagda-telesiyejde-mahsur-kalanlar-kurtarildi/4171625": 1798285835.838998,
 "https://www.aa.com.tr/tr/gundem/ulusal-is-sagligi-ve-guvenligi-politika-belgesi-yayimlandi/4173933": 1798481437.1141257,
 "https://www.aa.com.tr/tr/gundem/uskudarda-gazze-yararina-uskudardan-gazzeye-kardeslik-eli-kermesi-duzenlendi/4171122": 1798545035.4502373,
@@ -3092,7 +3093,6 @@
 "https://www.haksozhaber.net/husilerin-baskent-riyad-a-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi-1252614h.htm": 1798299635.302576,
 "https://www.haksozhaber.net/insan-haklarinin-ici-bosaltilmasi-lana-nusseibeh-in-bm-genel-sekreterligi-adayligi-1252606h.htm": 1798281045.899267,
 "https://www.haksozhaber.net/irak-ta-yonetim-ile-iran-destekli-ketaib-hizbullah-gerilimi-buyuyor-1252653h.htm": 1798404032.5175314,
-"https://www.haksozhaber.net/irak-taki-iran-destekli-ketaib-hizbullah-tan-kuveyt-teki-abd-ussune-saldiri-2-1252603h.htm": 1798279798.2631605,
 "https://www.haksozhaber.net/iran-umman-denizi-nde-2-yabanci-tekneye-el-koydu-1252730h.htm": 1798545655.443258,
 "https://www.haksozhaber.net/isa-bir-multeciydi-bu-olay-bugun-yasansaydi-biz-kim-olurduk-1252649h.htm": 1798399846.7930605,
 "https://www.haksozhaber.net/isgal-gucleri-bati-seria-da-bircok-bolgeye-baskin-duzenledi-1252729h.htm": 1798545035.4502373,
@@ -3316,6 +3316,7 @@
 "https://www.milatgazetesi.com/abdnin-kubaya-yonelik-saldirisina-tepkiler-buyuyor": 1798557644.4249153,
 "https://www.milatgazetesi.com/acil-saglik-filosuna-600-yeni-arac-takviyesi": 1798387265.9963243,
 "https://www.milatgazetesi.com/afyonkarahisarda-iki-kamyon-carpisti-1-olu": 1798304455.3953068,
+"https://www.milatgazetesi.com/ahmet-turkun-kizi-vefat-etti": 1798625439.1446881,
 "https://www.milatgazetesi.com/akaryakitta-otv-zammi-yapilmayacak": 1798539633.4140217,
 "https://www.milatgazetesi.com/akifin-cizgisi-sanatseverlerle-bulustu": 1798484457.7508407,
 "https://www.milatgazetesi.com/akkuyuda-ilk-elektrik-icin-tarih-verildi": 1798455657.7123098,
@@ -3924,6 +3925,7 @@
 "https://www.trthaber.com/haber/savunma/atakla-basladi-gokbey-ve-milli-motorla-taclandi-turkiyenin-helikopter-vizyonu-968333.html": 1798565449.5455222,
 "https://www.trthaber.com/haber/savunma/bangladesin-amiral-gemisi-aselsanin-savas-sistemleriyle-modernize-edilecek-968335.html": 1798566634.8334014,
 "https://www.trthaber.com/haber/savunma/kaan-ve-hurjette-gelisen-yetenekler-turkiyeden-uluslararasi-oyuncular-cikariyor-968104.html": 1798446037.4837089,
+"https://www.trthaber.com/haber/savunma/milli-ve-ozgun-muhimmat-mizrak-gokyuzunde-968443.html": 1798625439.1446881,
 "https://www.trthaber.com/haber/savunma/savunma-ve-havaciligin-govdesinde-turk-imzasi-2027de-yatirimlar-buyuyecek-968240.html": 1798533046.020896,
 "https://www.trthaber.com/haber/savunma/savunmanin-temelindeki-cipler-aselsan-tarafindan-gelistiriliyor-968275.html": 1798541506.704391,
 "https://www.trthaber.com/haber/savunma/ssb-baskani-gorgun-tayfun-blok-3u-turk-silahli-kuvvetlerimizin-envanterine-kazandirdik-968279.html": 1798541506.704391,
@@ -4013,7 +4015,6 @@
 "https://www.trthaber.com/haber/turkiye/uc-ilcede-okullara-kar-molasi-968360.html": 1798601459.9234102,
 "https://www.trthaber.com/haber/turkiye/uc-ilde-okullara-kar-molasi-968360.html": 1798607435.5317833,
 "https://www.trthaber.com/haber/turkiye/uludagda-telesiyej-arizasi-48-kisi-kurtarildi-967974.html": 1798282236.7411416,
-"https://www.trthaber.com/haber/turkiye/uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-967974.html": 1798279798.2631605,
 "https://www.trthaber.com/haber/turkiye/van-valisi-balci-1308-bagimsiz-bolum-agir-hasarli-ve-yikik-olarak-tespit-edildi-967997.html": 1798315253.9362206,
 "https://www.trthaber.com/haber/turkiye/vanda-44-buyuklugunde-deprem-968083.html": 1798438235.077596,
 "https://www.trthaber.com/haber/turkiye/vanda-konteynerlerin-kurulumu-suruyor-968036.html": 1798368633.611686,
@@ -4026,7 +4027,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 73,
+"sayi": 74,
 "tarih": "2026-12-30"
 },
 "hatalar": {

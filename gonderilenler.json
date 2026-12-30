@@ -2,65 +2,6 @@
 "basliklar": [
 [
 [
-"artis",
-"asgar",
-"cevir",
-"denet",
-"firsa",
-"istey",
-"taviz",
-"ucret"
-],
-1798524639.3889737
-],
-[
-[
-"actig",
-"asker",
-"atest",
-"bati",
-"cocuk",
-"filis",
-"hayat",
-"israi",
-"katil",
-"kaybe",
-"seria",
-"yaral"
-],
-1798525235.1221018
-],
-[
-[
-"abd",
-"brezi",
-"derin",
-"duyuy",
-"endis",
-"kanad",
-"kuba",
-"meksi",
-"nin",
-"saldi"
-],
-1798525235.1221018
-],
-[
-[
-"abd",
-"duzen",
-"kuba",
-"saldi",
-"seviy",
-"seyah",
-"uncu",
-"uyari",
-"yukse"
-],
-1798525235.1221018
-],
-[
-[
 "abd",
 "azled",
 "baska",
@@ -1619,7 +1560,6 @@
 "https://dogruhaber.com.tr/bazi-ilcelerde-okula-ara-verildi": 1798581035.7972643,
 "https://dogruhaber.com.tr/bazi-kuba-ucuslari-askiya-aldi": 1798518036.1158051,
 "https://dogruhaber.com.tr/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak": 1798579251.4299695,
-"https://dogruhaber.com.tr/benzine-ve-motorine-zam-var-mi-akaryakit-fiyatlarinda-son-durum": 1798265436.8839056,
 "https://dogruhaber.com.tr/beynindeki-tumorden-kurtuldu-sag-gozu-yeniden-gordu": 1798543236.7439222,
 "https://dogruhaber.com.tr/bilirkisilik-ucretleri-belli-oldu": 1798267245.3738663,
 "https://dogruhaber.com.tr/bir-arac-buz-tutan-golde-batti-7-olu": 1798543552.8505492,
@@ -1740,7 +1680,6 @@
 "https://dogruhaber.com.tr/ibb-davasinda-milyarlarca-liralik-para-trafigi": 1798269050.095996,
 "https://dogruhaber.com.tr/iceceklere-cay-kahve-ve-limonata-yeni-standartlar-geliyor-etiketlere-ve-icerige-gelen-yeni-kurallar-neler": 1798279798.2631605,
 "https://dogruhaber.com.tr/icisleri-ve-turizm-bakanlari-vize-uygulamalarini-gorustu": 1798482647.2039118,
-"https://dogruhaber.com.tr/icme-suyu-aritma-personeli-icin-sertifika-donemi": 1798265581.049389,
 "https://dogruhaber.com.tr/ideal-egitim-vakfindan-gazze-icin-anlamli-farkindalik-calismasi": 1798378836.606258,
 "https://dogruhaber.com.tr/iha-ve-bombardimanlarda-4-kisi-katledildi": 1798381253.441501,
 "https://dogruhaber.com.tr/ilacsiz-ve-ameliyatsiz-58-kilo-verdi": 1798470634.1891978,
@@ -1787,7 +1726,6 @@
 "https://dogruhaber.com.tr/kar-yagisi-nedeniyle-bazi-ilcelerde-okullar-tatil-edildi": 1798431032.4339917,
 "https://dogruhaber.com.tr/karayiplerde-tansiyon-yukseldi-kubaya-giden-dizel-yakita-el-konuldu": 1798394636.7761936,
 "https://dogruhaber.com.tr/kartal-dr-lutfi-kirdar-sehir-hastanesi-1": 1798491654.4675748,
-"https://dogruhaber.com.tr/ketaib-hizbullah-kuveytteki-abd-ussunu-hedef-aldigini-acikladi": 1798266031.6358776,
 "https://dogruhaber.com.tr/kiev-belediye-baskani-klicko-rusyanin-baskente-fuzeli-saldiri-duzenledigini-belirtti": 1798283437.0345533,
 "https://dogruhaber.com.tr/kilicdaroglundan-imamogluna-sert-yanit-siyaseti-birakmasi-lazim": 1798297850.4041822,
 "https://dogruhaber.com.tr/kilicdaroglundan-yeni-partiye-gonderme-kul-hakki-yiyenler-yanimizda-degil": 1798546845.224538,
@@ -1832,7 +1770,6 @@
 "https://dogruhaber.com.tr/mandalinanin-kabugu-neden-rahatca-soyulurken-portakalin-kabugu-zorlukla-ayrilir": 1798404032.5175314,
 "https://dogruhaber.com.tr/mardinde-uzucu-haber-sobadan-gaz-sizdi-nine-ve-torunu-hayatini-kaybetti": 1798400438.3079145,
 "https://dogruhaber.com.tr/mardinde-yasa-bogan-olum-4-yasindaki-cocuk-kalp-krizi-gecirdi": 1798537235.1944869,
-"https://dogruhaber.com.tr/marketler-cildirdi-zamli-maas-subatta-etiket-artisi-aralikta": 1798266031.6358776,
 "https://dogruhaber.com.tr/mazlumderden-tepki-gecikmedi-abdnin-kubaya-yonelik-saldirganligi-durdurulmalidir": 1798549836.378592,
 "https://dogruhaber.com.tr/mehmet-akif-ersoy-vefatinin-90inci-yilinda-kabri-basinda-anildi": 1798360852.001577,
 "https://dogruhaber.com.tr/mersinde-903-ton-arek-cevizi-ele-gecirildi-5-tutuklama": 1798466472.6368518,
@@ -2824,7 +2761,6 @@
 "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill": 1798539986.7269573,
 "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia": 1798555237.4143689,
 "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract": 1798542636.2320108,
-"https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead": 1798265436.8839056,
 "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba": 1798270548.0865014,
 "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again": 1798329033.131062,
 "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction": 1798269050.095996,
@@ -3034,6 +2970,7 @@
 "https://www.haksozhaber.net/muhammed-bin-zayed-in-sudanlilari-oldurdugunu-soylemeye-geldim-1252698h.htm": 1798494035.8763387,
 "https://www.haksozhaber.net/mulk-sandigimiz-imkanlarin-emanet-bilinciyle-sinanmasi-1252723h.htm": 1798539033.7950466,
 "https://www.haksozhaber.net/mutluluk-sahip-oldugun-nimetleri-gorebildigin-gun-gelir-1252671h.htm": 1798444806.3173325,
+"https://www.haksozhaber.net/netanyahu-devrildi-ve-dahiya-doktrini-nin-arkasindaki-general-iktidara-geldi-1252748h.htm": 1798611650.4567049,
 "https://www.haksozhaber.net/new-york-times-kuba-nin-iha-lari-abd-icin-tehdit-olusturmuyor-1252736h.htm": 1798555834.4341145,
 "https://www.haksozhaber.net/nijerya-da-difteri-nedeniyle-118-kisi-hayatini-kaybetti-1252604h.htm": 1798280433.3361592,
 "https://www.haksozhaber.net/on-binlerce-filistinli-cocugu-katleden-israil-unicef-yonetimine-giriyor-1252732h.htm": 1798549254.513261,
@@ -3063,6 +3000,7 @@
 "https://www.haksozhaber.net/suphesiz-ki-sen-onlari-dosdogru-bir-yola-davet-ediyorsun-1252747h.htm": 1798610455.7447102,
 "https://www.haksozhaber.net/suriye-de-deas-a-yonelik-operasyonlarda-10-ayda-38-hucre-dagitildi-874-kisi-gozaltina-alindi-1252638h.htm": 1798367448.8153243,
 "https://www.haksozhaber.net/suudi-arabistan-in-cazan-kentinde-erken-uyari-sistemi-devreye-girdi-1252746h.htm": 1798580436.7098475,
+"https://www.haksozhaber.net/tek-kutuplu-donemin-sonu-nasil-geldi-1252749h.htm": 1798611650.4567049,
 "https://www.haksozhaber.net/teksas-ta-camiler-hedefte-muslumanlar-islamofobiye-karsi-mucadele-ediyor-1252639h.htm": 1798373340.9196563,
 "https://www.haksozhaber.net/ticaret-bakanligi-ndan-cuma-namazi-engeli-cikaran-avm-lere-ibadet-genelgesi-1252673h.htm": 1798447240.1269686,
 "https://www.haksozhaber.net/tihek-ten-cuma-namazi-vaktine-ders-ve-sinav-koyan-dort-kuruma-ayrimcilik-cezasi-1252735h.htm": 1798549836.378592,
@@ -3100,7 +3038,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/british-doctor-suspended-over-not-enough-palestinian-baby-killing": 1798269644.6430414,
 "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll": 1798575577.749414,
 "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israels-genocide-gaza-exceeds-75000": 1798539633.4140217,
-"https://www.middleeasteye.net/live-blog/live-blog-update/drone-strikes-kill-three-sudan-army-says-rsf-attacked-ethiopia": 1798265436.8839056,
 "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports": 1798387841.4081812,
 "https://www.middleeasteye.net/live-blog/live-blog-update/ex-army-spokesman-named-head-communications-israeli-government": 1798404632.6252975,
 "https://www.middleeasteye.net/live-blog/live-blog-update/explosive-laden-drone-hits-iranian-kurdish-opposition-group-camp-iraq": 1798395648.6512687,
@@ -3361,6 +3298,7 @@
 "https://www.milatgazetesi.com/istanbulda-denize-dusen-bebek-kurtarildi": 1798321833.3738441,
 "https://www.milatgazetesi.com/istanbulda-is-haninin-cati-katinda-yangin": 1798267245.3738663,
 "https://www.milatgazetesi.com/istanbulda-kentsel-donusumde-1-milyon-esigi-asildi": 1798445439.3647733,
+"https://www.milatgazetesi.com/istanbulda-otel-yangini": 1798611650.4567049,
 "https://www.milatgazetesi.com/izmirde-11-ton-kacak-akaryakit-ele-gecirildi": 1798357839.219722,
 "https://www.milatgazetesi.com/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu": 1798290636.4260578,
 "https://www.milatgazetesi.com/izmirde-feci-kaza-1-cocuk-oldu": 1798576833.4594362,
@@ -3814,6 +3752,7 @@
 "https://www.trthaber.com/haber/saglik/sislik-saniyordu-karnindan-65-kiloluk-kitle-cikti-968245.html": 1798533637.3342574,
 "https://www.trthaber.com/haber/saglik/turkiyenin-yerli-ultrasonlari-2027de-hastanelerde-olacak-968236.html": 1798531835.461387,
 "https://www.trthaber.com/haber/savunma/akincidan-sahin-som-b1-seyir-fuzesi-ile-tam-isabet-967979.html": 1798286469.9273033,
+"https://www.trthaber.com/haber/savunma/aselsan-ile-savunma-sanayii-baskanligi-arasinda-2743-milyon-dolarlik-sozlesme-968386.html": 1798611650.4567049,
 "https://www.trthaber.com/haber/savunma/aselsan-ile-tusas-arasinda-549-milyon-dolarlik-imza-968084.html": 1798439337.234485,
 "https://www.trthaber.com/haber/savunma/aselsan-ve-tusas-arasinda-5493-milyon-dolarlik-sozlesme-968085.html": 1798440048.721037,
 "https://www.trthaber.com/haber/savunma/atakla-basladi-gokbey-ve-milli-motorla-taclandi-turkiyenin-helikopter-vizyonu-968333.html": 1798565449.5455222,

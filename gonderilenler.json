@@ -1489,6 +1489,24 @@
 "sehit"
 ],
 1798647047.1944625
+],
+[
+[
+"arabi",
+"bolge",
+"cazan",
+"devre",
+"erken",
+"girdi",
+"karsi",
+"necra",
+"saldi",
+"siste",
+"suudi",
+"tehdi",
+"uyari"
+],
+1798647637.0491436
 ]
 ],
 "gorulen": {
@@ -1959,7 +1977,6 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/metanin-yapay-zeka-egitimi-icin-yaklasik-1-milyar-dolar-harcamayi-planladigi-ortaya-cikti/4175515": 1798621257.3894613,
 "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-ai-ceosu-suleyman-2027ye-iliskin-yapay-zeka-ongorulerini-paylasti/4175044": 1798571452.275867,
 "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-ust-yoneticisi-nadella-yapay-zekanin-gelisiminde-insan-refahi-ve-guvenligin-oncelenmesini-istedi/4174512": 1798542636.2320108,
-"https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-geoffrey-hinton-yapay-zekayi-anlamanin-giderek-zorlastigini-soyledi/4171972": 1798302033.327068,
 "https://www.aa.com.tr/tr/bilim-teknoloji/roketsanin-tayfun-blok-3-balistik-fuzesi-envantere-girdi/4173204": 1798455657.7123098,
 "https://www.aa.com.tr/tr/bilim-teknoloji/rtukun-odullu-yapay-zeka-platformu-ayni-anda-800den-fazla-kanali-izleyebiliyor/4173236": 1798452067.3297882,
 "https://www.aa.com.tr/tr/bilim-teknoloji/savunmanin-temelindeki-cipler-aselsandan/4174469": 1798543552.8505492,
@@ -2225,6 +2242,7 @@
 "https://www.aa.com.tr/tr/dunya/suriyede-10-ayda-deasa-yonelik-operasyonlarda-38-hucre-dagitildi-874-kisi-gozaltina-alindi/4172369": 1798366233.874984,
 "https://www.aa.com.tr/tr/dunya/suriyenin-kuzeybatisindaki-kamplarda-kis-evlerine-donemeyen-ailelerin-yasam-mucadelesini-agirlastiriyor/4174313": 1798536603.7852757,
 "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-cazan-kentinde-erken-uyari-sistemi-devreye-girdi/4175075": 1798575577.749414,
+"https://www.aa.com.tr/tr/dunya/suudi-arabistanin-necran-ile-cazan-bolgelerinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4176095": 1798647637.0491436,
 "https://www.aa.com.tr/tr/dunya/trump-abdden-somaliye-para-transferlerini-yasaklamaya-hazirlaniyor/4172867": 1798439337.234485,
 "https://www.aa.com.tr/tr/dunya/trump-kubadaki-silah-teknolojisinin-iran-kaynakli-olabilecegini-one-surdu/4175289": 1798612838.0909936,
 "https://www.aa.com.tr/tr/dunya/trump-kubanin-iha-ve-fuze-uretimiyle-ilgili-memnuniyetsizligini-belirtti/4172803": 1798411237.9408443,
@@ -2463,6 +2481,7 @@
 "https://www.aa.com.tr/tr/gundem/hataydaki-nilufer-apartmani-davasinin-firari-suphelisi-iraktan-turkiyeye-getirildi/4174178": 1798527657.2269902,
 "https://www.aa.com.tr/tr/gundem/hataydaki-nilufer-apartmani-davasinin-iraktan-getirilen-firari-sanigi-tutuklandi/4175382": 1798616742.777086,
 "https://www.aa.com.tr/tr/gundem/havacilik-bilgi-yonetimi-ekipleri-ucus-emniyetinin-saglanmasinda-kritik-rol-oynuyor/4172248": 1798360852.001577,
+"https://www.aa.com.tr/tr/gundem/havalimaninda-yolcularin-ucaklara-guvenli-gecisini-binis-koprusu-operatorleri-sagliyor/4175433": 1798647637.0491436,
 "https://www.aa.com.tr/tr/gundem/havalimanlarinda-gorev-yapan-ramp-ekipleri-ucaklari-karsilayarak-bir-sonraki-sefere-hazirliyor/4174292": 1798535434.804875,
 "https://www.aa.com.tr/tr/gundem/hollandali-bianca-manavgatta-musluman-olup-zeynep-ismini-aldi/4175029": 1798569632.5978184,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-vandaki-depremlerden-etkilenen-koylerde-evlerin-temellerini-atacagiz/4175757": 1798635036.1168518,
@@ -2655,7 +2674,6 @@
 "https://www.aa.com.tr/tr/spor/olympiakos-anadolu-efesten-ayrilan-jordan-loydu-renklerine-bagladi/4172317": 1798363233.8910794,
 "https://www.aa.com.tr/tr/spor/osimhen-ve-salahin-orgu-oyuncaklari-kadinlarin-gelir-kapisi-oldu/4175468": 1798623045.9193735,
 "https://www.aa.com.tr/tr/spor/premier-ligde-manchester-united-son-siradan-kurtuldu/4172682": 1798401034.2059848,
-"https://www.aa.com.tr/tr/spor/serbest-gureste-turkiye-sampiyonlari-belli-oldu/4171975": 1798302033.327068,
 "https://www.aa.com.tr/tr/spor/spor-dunyasinin-2026daki-unutulmaz-kayiplari/4174270": 1798533046.020896,
 "https://www.aa.com.tr/tr/spor/super-ligin-ilk-bolumunde-18-takimda-450-futbolcu-forma-giydi/4173051": 1798446646.9905689,
 "https://www.aa.com.tr/tr/spor/trabzonspor-baskani-dogan-sampiyonluk-bu-kulubun-tarihsel-kimliginin-ve-varolus-felsefesinin-ayrilmaz-bir-parcasidir/4175519": 1798622433.888184,
@@ -3349,7 +3367,6 @@
 "https://www.milatgazetesi.com/erdogan-milli-sair-mehmet-akif-ersoyu-andi": 1798386637.1063144,
 "https://www.milatgazetesi.com/erdogan-saglikta-dunyadan-fersah-fersah-ilerideyiz": 1798456236.3760753,
 "https://www.milatgazetesi.com/erdogan-uluslararasi-zirvelere-ev-sahipligi-yapti": 1798621257.3894613,
-"https://www.milatgazetesi.com/erdogandan-cemil-tugayin-makaminda-ziyaret": 1798302033.327068,
 "https://www.milatgazetesi.com/erdogandan-turkan-bebek-paylasimi": 1798319230.3385704,
 "https://www.milatgazetesi.com/erdogandan-yapay-zeka-uyarisi-sinirlari-ele-alinmali": 1798545655.443258,
 "https://www.milatgazetesi.com/eskader-2026-kultur-sanat-odulleri-aciklandi": 1798476051.4425588,
@@ -4028,7 +4045,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 127,
+"sayi": 128,
 "tarih": "2026-12-30"
 },
 "hatalar": {

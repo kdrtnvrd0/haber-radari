@@ -2,31 +2,6 @@
 "basliklar": [
 [
 [
-"barin",
-"basti",
-"cadir",
-"engel",
-"gazze",
-"israi",
-"malze",
-"surer",
-"yine"
-],
-1798555237.4143689
-],
-[
-[
-"hayat",
-"kaybe",
-"nin",
-"rusya",
-"saldi",
-"ukray"
-],
-1798555834.4341145
-],
-[
-[
 "427",
 "bati",
 "birim",
@@ -1855,7 +1830,6 @@
 "https://dogruhaber.com.tr/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi": 1798639254.910634,
 "https://dogruhaber.com.tr/rusya-ukraynada-kalici-ateskesi-reddetti": 1798446037.4837089,
 "https://dogruhaber.com.tr/rusya-zaporojyede-askeri-sanayiye-uretim-yapan-fabrika-vuruldu": 1798360852.001577,
-"https://dogruhaber.com.tr/rusyadan-almanyaya-sert-uyari-karsilik-verilecek": 1798296633.8699858,
 "https://dogruhaber.com.tr/saglik-bakanligi-alimlarinda-kontenjan-ve-brans-dagilimi-belli-oldu": 1798546845.224538,
 "https://dogruhaber.com.tr/saglik-bakanligi-genel-muduru-burstan-carpici-aciklama-ey-dunya": 1798495833.994365,
 "https://dogruhaber.com.tr/saglik-operasyonunda-8-beyin-cerrahi-tutuklandi": 1798604433.6874247,
@@ -2124,7 +2098,6 @@
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-gucleri-yemenin-sana-ve-taiz-kentlerine-saldiri-duzenledi/4172224": 1798357839.219722,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-cesitli-bolgelerinde-4-farkli-noktayi-hedef-aldik/4175114": 1798578634.321603,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-1-cocuk-hayatini-kaybetti-4-kisi-yaralandi/4172821": 1798415433.928262,
-"https://www.aa.com.tr/tr/dunya/husilerin-baskent-riyada-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaralandi/4171886": 1798296633.8699858,
 "https://www.aa.com.tr/tr/dunya/idama-mahkum-edilen-eski-banglades-basbakani-hasinadan-ulkesine-donme-karari/4173028": 1798447833.390986,
 "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticaret-operasyonlari-umman-aciklarinda-bir-tanker-vuruldu/4173930": 1798480245.3472383,
 "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticareti-operasyonlari-hurmuz-bogazinda-bir-tanker-belirsiz-muhimmatla-vuruldu/4172750": 1798408248.1649804,
@@ -2235,6 +2208,7 @@
 "https://www.aa.com.tr/tr/dunya/rusya-rus-yapimi-s-400ler-turkiyeye-ait/4175792": 1798632957.0967991,
 "https://www.aa.com.tr/tr/dunya/rusya-ukraynada-liman-altyapisini-ve-bir-deniz-aracini-vurduk/4174417": 1798537834.1679847,
 "https://www.aa.com.tr/tr/dunya/rusya-ukraynanin-duzenledigi-saldirida-lgov-kentinde-10-kisi-oldu/4175723": 1798630837.1613665,
+"https://www.aa.com.tr/tr/dunya/rutte-nato-icin-rusyanin-her-zaman-bir-adim-onunde-olmanin-hayati-onem-tasidigini-belirtti/4175986": 1798642237.6008756,
 "https://www.aa.com.tr/tr/dunya/singapurda-bankalar-siber-saldiri-tehdidine-karsi-cevrim-ici-hizmetlerini-kisitlayabilir/4175645": 1798626041.9667387,
 "https://www.aa.com.tr/tr/dunya/singapurda-nvidia-ciplerinin-aktarilmasinda-rol-oynadigi-iddiasiyla-megaspeede-suclama-yoneltildi/4172909": 1798441833.3710732,
 "https://www.aa.com.tr/tr/dunya/sirbistan-cumhurbaskani-saicic-kosova-meselesinin-uzun-yillar-cozumsuz-kalacagini-savundu/4175822": 1798634434.3771465,
@@ -2243,7 +2217,6 @@
 "https://www.aa.com.tr/tr/dunya/sirbistanda-ogrenci-listesinin-adayi-saicic-cumhurbaskani-seciminde-zaferini-ilan-etti/4172771": 1798404632.6252975,
 "https://www.aa.com.tr/tr/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi/4173080": 1798453235.210214,
 "https://www.aa.com.tr/tr/dunya/sirbistandaki-erken-cumhurbaskani-seciminde-oy-verme-islemi-basladi/4172185": 1798358464.833046,
-"https://www.aa.com.tr/tr/dunya/stockholmde-israile-destek-veren-isvec-basbakani-rahibe-esi-ve-disisleri-bakani-protesto-edildi/4171901": 1798296633.8699858,
 "https://www.aa.com.tr/tr/dunya/sudan-ile-etiyopya-arasindaki-gerilimin-arka-plani-sinir-anlasmazliklari-nil-sulari-ve-bolgesel-dengeler/4173432": 1798458048.4153106,
 "https://www.aa.com.tr/tr/dunya/suriye-nin-kuneytra-kirsalinda-israil-gucleriyle-yasanan-catismada-1-kisi-oldu/4172349": 1798365033.016633,
 "https://www.aa.com.tr/tr/dunya/suriyede-10-ayda-deasa-yonelik-operasyonlarda-38-hucre-dagitildi-874-kisi-gozaltina-alindi/4172369": 1798366233.874984,
@@ -2470,6 +2443,7 @@
 "https://www.aa.com.tr/tr/gundem/ege-denizinde-4-8-buyuklugunde-deprem/4173509": 1798461048.3227167,
 "https://www.aa.com.tr/tr/gundem/ege-denizinde-5-buyuklugunde-deprem/4172804": 1798411237.9408443,
 "https://www.aa.com.tr/tr/gundem/egitimde-bu-yilin-gundemini-pisa-basarisi-ve-milli-egitim-akademisi-olusturdu/4174343": 1798534852.3663793,
+"https://www.aa.com.tr/tr/gundem/eminonunde-sirti-donuk-cocuk-hanzala-karakterinin-balonu-filistin-yuruyusu-oncesi-yerini-aldi/4175982": 1798642237.6008756,
 "https://www.aa.com.tr/tr/gundem/erzurum-kars-agri-ve-ardahanda-soguk-hava-etkili-oluyor/4174219": 1798532433.4996693,
 "https://www.aa.com.tr/tr/gundem/erzurum-kars-ardahan-ve-tuncelide-kar-etkili-oluyor/4175347": 1798615853.9974616,
 "https://www.aa.com.tr/tr/gundem/esenyurtta-kentsel-donusume-giren-bina-d-100-kara-yoluna-dogru-yikildi/4173567": 1798462866.2932277,
@@ -3074,6 +3048,7 @@
 "https://www.haksozhaber.net/isgal-gucleri-bati-seria-da-bircok-bolgeye-baskin-duzenledi-1252729h.htm": 1798545035.4502373,
 "https://www.haksozhaber.net/isgal-rejimi-bati-seria-da-427-yeni-yasa-disi-yerlesim-birimi-insa-etmeyi-planliyor-1252737h.htm": 1798556454.5687916,
 "https://www.haksozhaber.net/isgalci-cin-dogu-turkistan-da-uygur-turkcesini-yasakliyor-1252627h.htm": 1798318855.2357821,
+"https://www.haksozhaber.net/isgalci-israil-2026-da-bati-seria-da-7-bin-700-filistinliyi-gozaltina-aldi-1252770h.htm": 1798642237.6008756,
 "https://www.haksozhaber.net/isgalci-israil-lubnan-in-guneyindeki-muhaybib-beldesinin-cevresine-hava-saldirilari-duzenledi-1252742h.htm": 1798567836.799054,
 "https://www.haksozhaber.net/islahatci-bir-kur-an-sairi-olarak-mehmet-akif-ersoy-1252636h.htm": 1798364434.4585936,
 "https://www.haksozhaber.net/islam-hukukunda-kadinlar-yaygin-olan-bes-konu-basliginin-incelenmesi-1-1252672h.htm": 1798445439.3647733,
@@ -3796,6 +3771,7 @@
 "https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html": 1798611036.0169663,
 "https://www.trthaber.com/haber/ekonomi/turkiye-altin-uretiminde-yeni-yilda-40-tona-yaklasabilir-968028.html": 1798362631.1933908,
 "https://www.trthaber.com/haber/ekonomi/turkiye-ile-ukrayna-ticaretinde-yeni-donem-968444.html": 1798626041.9667387,
+"https://www.trthaber.com/haber/ekonomi/turkiye-italya-ticaretinde-2027-icin-307-milyar-dolar-beklentisi-968447.html": 1798642237.6008756,
 "https://www.trthaber.com/haber/ekonomi/turkiye-tarimi-2026da-uretim-ve-rekor-ihracatla-one-cikti-968025.html": 1798360852.001577,
 "https://www.trthaber.com/haber/ekonomi/turkiyede-dogrudan-turizm-amacli-istihdam-5-yilda-yuzde-515-artti-968431.html": 1798621835.1354837,
 "https://www.trthaber.com/haber/ekonomi/turkiyenin-osb-sayisi-376ya-ulasti-968458.html": 1798629462.4564178,
@@ -4046,6 +4022,7 @@
 "tarih": "2026-12-30"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

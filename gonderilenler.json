@@ -2,35 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"eski",
-"kolom",
-"kuba",
-"lider",
-"neden",
-"nin",
-"saldi",
-"tarti"
-],
-1798516234.2358646
-],
-[
-[
-"abd",
-"ameri",
-"bazi",
-"edild",
-"kuba",
-"latin",
-"nin",
-"prote",
-"saldi",
-"ulkel"
-],
-1798516234.2358646
-],
-[
-[
 "gazze",
 "istan",
 "kez",
@@ -3435,6 +3406,7 @@
 "https://www.trthaber.com/haber/dunya/abdli-senator-sanders-openai-ceosu-altmanin-kiyamet-senaryolarina-karsi-hazirliklarini-sorguladi-968082.html": 1798438235.077596,
 "https://www.trthaber.com/haber/dunya/abdnin-kubaya-yonelik-hava-saldirilarina-irandan-ilk-tepki-968101.html": 1798445439.3647733,
 "https://www.trthaber.com/haber/dunya/alman-e-posta-platformu-cleverreache-siber-saldiri-duzenlendi-968337.html": 1798567836.799054,
+"https://www.trthaber.com/haber/dunya/anthropic-claude-guncellemesinin-bilgisayarlara-dair-bilgi-toplamasina-izin-verdigini-kabul-etti-968366.html": 1798602635.1763916,
 "https://www.trthaber.com/haber/dunya/anthropic-claudeda-kullanicilarin-tepkisine-yol-acan-veri-toplama-testini-kaldirdi-968231.html": 1798530649.3736303,
 "https://www.trthaber.com/haber/dunya/asya-pasifik-ulkelerinden-abdnin-kubaya-yonelik-saldirisina-tepki-968319.html": 1798556454.5687916,
 "https://www.trthaber.com/haber/dunya/avrupada-siber-saldirilar-son-ceyrekte-yuzde-207-artti-968103.html": 1798446037.4837089,
@@ -3459,6 +3431,7 @@
 "https://www.trthaber.com/haber/dunya/dunyanin-mevsim-takvimi-sanilandan-cok-daha-karmasik-cikti-967956.html": 1798268456.0770624,
 "https://www.trthaber.com/haber/dunya/ekvadorda-heyelan-17-kisi-hayatini-kaybetti-967947.html": 1798263044.0819876,
 "https://www.trthaber.com/haber/dunya/filistinden-abd-saldirisi-sonrasi-kubaya-dayanisma-mesaji-968274.html": 1798540258.320987,
+"https://www.trthaber.com/haber/dunya/fransa-gocmen-botlarini-durdurmak-icin-yeni-polis-birimi-kuruyor-968364.html": 1798602635.1763916,
 "https://www.trthaber.com/haber/dunya/fransiz-siyasetcilerden-macrona-abdnin-kuba-saldirisini-kinamasi-cagrisi-968124.html": 1798450649.8236642,
 "https://www.trthaber.com/haber/dunya/gadi-eisenkot-hukumet-karsiti-protestolar-nedeniyle-davos-zirvesine-katilmayacak-968290.html": 1798547444.9744356,
 "https://www.trthaber.com/haber/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik-968180.html": 1798494638.4414115,
@@ -3533,6 +3506,7 @@
 "https://www.trthaber.com/haber/dunya/nijeryada-trafik-kazasinda-41-kisi-oldu-71-kisi-yaralandi-968294.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/dunya/nijeryada-ucak-dustu-4-kisi-hayatini-kaybetti-968203.html": 1798523434.055372,
 "https://www.trthaber.com/haber/dunya/nissan-abdde-196-bini-askin-araci-geri-cagiriyor-968331.html": 1798563037.5647023,
+"https://www.trthaber.com/haber/dunya/openai-kurucusu-sam-altman-kiyamete-hazirlanmak-icin-milyonlarca-dolar-harciyor-968365.html": 1798602635.1763916,
 "https://www.trthaber.com/haber/dunya/otegezegenden-ilk-kez-dogrudan-radyo-sinyali-saptandi-967954.html": 1798267844.2750013,
 "https://www.trthaber.com/haber/dunya/peruda-toprak-kaymasi-sonucu-can-kaybi-73e-yukseldi-967945.html": 1798260634.5084722,
 "https://www.trthaber.com/haber/dunya/polonya-basbakani-tusk-polonyaya-dusen-ihanin-rusyaya-ait-oldugunu-dogruladik-968292.html": 1798546235.9408693,
@@ -3788,6 +3762,7 @@
 "https://www.trthaber.com/haber/turkiye/evlilik-kredisinde-25-milyar-lirayi-asan-destek-968112.html": 1798447833.390986,
 "https://www.trthaber.com/haber/turkiye/fatihte-klima-unitesinin-patlamasi-sonucu-evde-yangin-cikti-968055.html": 1798398052.955196,
 "https://www.trthaber.com/haber/turkiye/hakkaride-egitime-kar-engeli-968175.html": 1798489863.867167,
+"https://www.trthaber.com/haber/turkiye/hali-saha-macinda-kalp-krizi-geciren-kisi-kurtarilamadi-o-anlar-kamerada-968363.html": 1798602635.1763916,
 "https://www.trthaber.com/haber/turkiye/hatayda-kusma-sorunu-olan-bebegin-agzinin-bantlandigi-iddiasi-968197.html": 1798521634.227144,
 "https://www.trthaber.com/haber/turkiye/helikopter-destekli-operasyonda-320-kilogram-uyusturucu-ele-gecirildi-968113.html": 1798447833.390986,
 "https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-motokuryeler-icin-guvenli-surus-uyarisi-968278.html": 1798541506.704391,

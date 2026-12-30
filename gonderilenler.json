@@ -1533,6 +1533,17 @@
 "uyele"
 ],
 1798669856.0643425
+],
+[
+[
+"kars",
+"olu",
+"otomo",
+"ucuru",
+"yaral",
+"yuvar"
+],
+1798674034.5437634
 ]
 ],
 "gorulen": {
@@ -2439,6 +2450,7 @@
 "https://www.aa.com.tr/tr/gundem/7-ildeki-organize-suclarla-mucadele-operasyonlarinda-81-supheli-tutuklandi/4175823": 1798634434.3771465,
 "https://www.aa.com.tr/tr/gundem/98-bin-89-kisi-kimlik-kartini-567-bin-613-kisi-ehliyetini-henuz-yenilemedi/4174731": 1798550437.6235468,
 "https://www.aa.com.tr/tr/gundem/aa-cevre-forumunun-ikincisi-8-ocakta-yapilacak/4175517": 1798621835.1354837,
+"https://www.aa.com.tr/tr/gundem/adalet-bakani-akin-gurlek-1000-hakim-ve-savci-yardimcisini-yargi-teskilatimiza-kazandiracagiz/4176346": 1798674034.5437634,
 "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-yatirimcinin-hukuki-guvenirligi-acisindan-bir-kanun-paketi-hazirlamayi-dusunuyoruz/4175661": 1798626645.7364726,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-kaan-gururumuz-olarak-semalarda-yerini-aldi/4175046": 1798572555.7162168,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-milli-muharip-ucagimiz-kaan-gururumuz-olarak-semalarda-yerini-aldi/4175046": 1798572035.8292003,
@@ -2879,6 +2891,7 @@
 "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen": 1798644053.6167881,
 "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group": 1798630247.1761065,
 "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank": 1798618235.6647587,
+"https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens": 1798674034.5437634,
 "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june": 1798664455.9754128,
 "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy": 1798593036.223267,
 "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb": 1798666246.263542,
@@ -4077,6 +4090,7 @@
 "https://www.trthaber.com/haber/turkiye/kahramanmarasta-7-bin-655-konutun-kurasi-cekildi-968162.html": 1798477835.0092578,
 "https://www.trthaber.com/haber/turkiye/karsta-egitime-kar-engeli-968507.html": 1798656635.1072383,
 "https://www.trthaber.com/haber/turkiye/karsta-ogretmenevinde-yangin-cikti-968049.html": 1798400438.3079145,
+"https://www.trthaber.com/haber/turkiye/karsta-otomobil-ucuruma-yuvarlandi-3-olu-3-yarali-968521.html": 1798674034.5437634,
 "https://www.trthaber.com/haber/turkiye/kaza-yapan-alkollu-surucunun-ehliyetine-6-ay-el-konuldu-968005.html": 1798330235.0035641,
 "https://www.trthaber.com/haber/turkiye/kirsehirde-otomobil-ile-tirin-carpismasi-sonucu-4-kisi-oldu-968165.html": 1798478631.2514796,
 "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-96-isci-alacak-968077.html": 1798437033.1684775,
@@ -4111,7 +4125,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 19,
+"sayi": 21,
 "tarih": "2026-12-31"
 },
 "hatalar": {

@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"anado",
-"bakan",
-"donum",
-"hatip",
-"imam",
-"konus",
-"lises",
-"mamak",
-"progr",
-"tekin",
-"yil"
-],
-1798572035.8292003
-],
-[
-[
 "beyru",
 "bulun",
 "hizbu",
@@ -1452,6 +1436,31 @@
 "unive"
 ],
 1798657835.074809
+],
+[
+[
+"ifade",
+"israi",
+"katil",
+"netan",
+"uyari",
+"verme"
+],
+1798658957.2634532
+],
+[
+[
+"almay",
+"artan",
+"belci",
+"calis",
+"hukum",
+"karsi",
+"onlem",
+"saldi",
+"siber"
+],
+1798658957.2634532
 ]
 ],
 "gorulen": {
@@ -2081,7 +2090,6 @@
 "https://www.aa.com.tr/tr/dunya/iran-basini-abd-muzakerelere-iliskin-tahrana-mesaj-gonderdi-ancak-iran-ilgi-gostermedi/4172800": 1798410642.9796875,
 "https://www.aa.com.tr/tr/dunya/iran-basini-tahranda-bilim-insanina-duzenlenen-suikastin-arkasinda-israil-var/4175912": 1798638649.0391393,
 "https://www.aa.com.tr/tr/dunya/iran-cumhurbaskani-fuze-ve-iha-uretiminin-kesintisiz-surmesini-saglayacak-sekilde-planlama-yaptik/4172256": 1798359634.0604565,
-"https://www.aa.com.tr/tr/dunya/iran-dan-irak-taki-gelismelere-iliskin-itidal-cagrisi/4172054": 1798312833.451269,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-deniz-mayinlarina-carpan-3-petrol-tankerinde-patlama-meydana-geldi/4174179": 1798527657.2269902,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi/4172894": 1798440634.1241813,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinin-dogusunda-bugune-kadar-112den-fazla-gemi-hasar-gordu/4172713": 1798401034.2059848,
@@ -2582,6 +2590,7 @@
 "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-20-hafta-heyecani-yarin-baslayacak/4173128": 1798448456.472518,
 "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-yarin-anadolu-efes-barcelonayi-agirlayacak/4174260": 1798532433.4996693,
 "https://www.aa.com.tr/tr/spor/basketbol-halkbank-kadinlar-turkiye-kupasi-finalinde-galatasaray-cagdas-faktoring-sampiyon-oldu/4173813": 1798473049.556411,
+"https://www.aa.com.tr/tr/spor/basketbol-sampiyonlar-liginde-normal-sezonun-en-iyi-5i-belli-oldu/4176210": 1798658957.2634532,
 "https://www.aa.com.tr/tr/spor/besiktas-fuzul-basketbol-avrupa-liginde-yarin-bayern-munihe-konuk-olacak/4174274": 1798533206.3522613,
 "https://www.aa.com.tr/tr/spor/boksta-2027-yilinda-hedef-en-az-8-olimpiyat-kotasi/4175453": 1798623045.9193735,
 "https://www.aa.com.tr/tr/spor/cristiano-ronaldodan-arda-gulere-ovgu/4174000": 1798488057.9229984,
@@ -2658,6 +2667,7 @@
 "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine": 1798560637.984828,
 "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country": 1798570857.3848867,
 "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models": 1798612246.9187474,
+"https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits": 1798658957.2634532,
 "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts": 1798641636.0980878,
 "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty": 1798378003.3222065,
 "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer": 1798454439.4087834,
@@ -2797,6 +2807,7 @@
 "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy": 1798593036.223267,
 "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border": 1798589437.0467803,
 "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution": 1798593036.223267,
+"https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba": 1798658957.2634532,
 "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies": 1798597848.0521393,
 "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says": 1798608048.1516097,
 "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves": 1798612246.9187474,
@@ -2950,6 +2961,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads": 1798634434.3771465,
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa": 1798641057.3284912,
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york": 1798637819.083896,
+"https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia": 1798658957.2634532,
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway": 1798621835.1354837,
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping": 1798617033.3204372,
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland": 1798617033.3204372,
@@ -3535,6 +3547,7 @@
 "https://www.trthaber.com/haber/dunya/belcika-ve-hollandadaki-bankalardan-cevrim-ici-hizmetlerde-kisitlama-968473.html": 1798633849.484217,
 "https://www.trthaber.com/haber/dunya/belcikada-dijital-guvenlik-ihlali-nedeniyle-universiteler-gecici-sistemler-olusturdu-968105.html": 1798446037.4837089,
 "https://www.trthaber.com/haber/dunya/belcikada-grip-covid-19-ve-rsvnin-ayni-donemde-yayilmasi-saglik-sistemini-zorluyor-968151.html": 1798464036.2465537,
+"https://www.trthaber.com/haber/dunya/belcikada-hukumet-artan-siber-saldirilara-karsi-onlem-almaya-calisiyor-968509.html": 1798658957.2634532,
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-kedilerin-nasil-mirladigina-dair-matematiksel-bir-model-gelistirdi-968378.html": 1798608595.846493,
 "https://www.trthaber.com/haber/dunya/bisiklet-surmeyi-asla-unutmayacaginizi-mi-dusunuyorsunuz-5-dakikalik-deney-ezber-bozdu-968377.html": 1798608048.1516097,
 "https://www.trthaber.com/haber/dunya/bmye-sunulan-rapor-isvecte-islam-dusmanliginin-devlet-politikalariyla-kurumsallastigini-ortaya-koydu-968419.html": 1798619468.9956021,
@@ -3603,6 +3616,7 @@
 "https://www.trthaber.com/haber/dunya/israil-ateskese-ragmen-lubnana-hava-saldirilari-duzenledi-968310.html": 1798552878.1371863,
 "https://www.trthaber.com/haber/dunya/israil-basbakani-eisenkot-suriyeden-kismi-cekilme-iddiasini-yalanladi-968470.html": 1798633849.484217,
 "https://www.trthaber.com/haber/dunya/israilde-iran-adina-casusluk-yaptigi-one-surulen-kisiye-55-yil-hapis-cezasi-verildi-968303.html": 1798551625.2574162,
+"https://www.trthaber.com/haber/dunya/israilde-katil-netanyahuya-ifade-vermesi-icin-son-uyari-968510.html": 1798658957.2634532,
 "https://www.trthaber.com/haber/dunya/israilli-hak-orgutu-btselem-israil-2026da-ortalama-her-34-saatte-bir-filistinli-cocuk-oldurdu-968307.html": 1798552239.4068322,
 "https://www.trthaber.com/haber/dunya/isvicre-talep-halinde-abd-ile-kuba-arasinda-diplomatik-girisimlerde-bulunmaya-hazir-968480.html": 1798637449.0907986,
 "https://www.trthaber.com/haber/dunya/italya-basbakani-meloninin-ukraynaya-yeni-silah-tedariki-saglamama-talebini-kabul-ettigi-belirtildi-968417.html": 1798617658.7743168,
@@ -3635,6 +3649,7 @@
 "https://www.trthaber.com/haber/dunya/lubnanin-baskenti-beyrutta-patlama-sesleri-968067.html": 1798420833.6047525,
 "https://www.trthaber.com/haber/dunya/malezyadaki-seller-nedeniyle-6-binden-fazla-kisi-tahliye-edildi-968293.html": 1798547444.9744356,
 "https://www.trthaber.com/haber/dunya/meksika-abdnin-kubaya-saldirisinin-ardindan-askeri-faaliyetlerin-derhal-durdurulmasini-istedi-968145.html": 1798460436.740059,
+"https://www.trthaber.com/haber/dunya/meksika-devlet-baskani-sheinbaum-kubanin-abd-icin-bir-tehdit-olusturmadigini-savundu-968511.html": 1798658957.2634532,
 "https://www.trthaber.com/haber/dunya/meta-yoneticisi-wang-yapay-zekanin-is-kurma-konusunda-insanlardan-daha-basarili-olacagini-savundu-968410.html": 1798615853.9974616,
 "https://www.trthaber.com/haber/dunya/metanin-yapay-zeka-egitimi-icin-yaklasik-1-milyar-dolar-harcamayi-planladigi-ortaya-cikti-968429.html": 1798621257.3894613,
 "https://www.trthaber.com/haber/dunya/microsoft-aiin-ust-yoneticisi-yapay-zeka-2027-sonuna-kadar-herhangi-bir-insandan-daha-yetenekli-olacak-968342.html": 1798572555.7162168,
@@ -3661,6 +3676,7 @@
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-unicef-icra-kurulunda-yer-alacak-968298.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilin-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti-968152.html": 1798464647.1648226,
 "https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-yandaslari-israili-karistirdi-968007.html": 1798343436.731326,
+"https://www.trthaber.com/haber/dunya/spacex-muhendislerinin-groku-egitmek-icin-anthropic-modellerini-gizlice-kullandigi-iddia-edildi-968508.html": 1798658957.2634532,
 "https://www.trthaber.com/haber/dunya/suudi-arabistanin-cidde-kentindeki-elektrik-santrali-husilerce-hedef-alindi-968046.html": 1798381845.666657,
 "https://www.trthaber.com/haber/dunya/suudi-arabistanin-yemene-yonelik-saldirilarinda-1-cocuk-hayatini-kaybetti-968064.html": 1798414835.423131,
 "https://www.trthaber.com/haber/dunya/terorist-israilin-gazzeye-bakim-malzemesi-ve-yakit-girisini-engellemesi-hastanelerde-elektrik-krizini-derinlestiriyor-968070.html": 1798432248.5019763,
@@ -3922,6 +3938,7 @@
 "https://www.trthaber.com/haber/turkiye/10-milyondan-fazla-vatandas-toki-ile-guvenli-yuvalarina-kavustu-968044.html": 1798380051.3332615,
 "https://www.trthaber.com/haber/turkiye/14-il-icin-sari-uyari-kar-yagisina-dikkat-968396.html": 1798614057.9177425,
 "https://www.trthaber.com/haber/turkiye/16-ilde-siber-suc-operasyonu-80-tutuklama-968142.html": 1798457042.4357505,
+"https://www.trthaber.com/haber/turkiye/2-ilde-egitime-kar-engeli-968507.html": 1798658957.2634532,
 "https://www.trthaber.com/haber/turkiye/2027-buz-tirmanisi-turkiye-sampiyonasi-erzurumda-yapilacak-968250.html": 1798535434.804875,
 "https://www.trthaber.com/haber/turkiye/395-internet-sitesine-erisim-engellendi-968222.html": 1798528235.1763136,
 "https://www.trthaber.com/haber/turkiye/5-milyon-kisinin-tapu-engeli-kalkti-968026.html": 1798360852.001577,
@@ -4008,7 +4025,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 138,
+"sayi": 141,
 "tarih": "2026-12-30"
 },
 "hatalar": {

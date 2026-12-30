@@ -1460,6 +1460,35 @@
 "vance"
 ],
 1798616437.0935152
+],
+[
+[
+"apart",
+"daki",
+"davas",
+"firar",
+"getir",
+"hatay",
+"irak",
+"niluf",
+"sanig",
+"tan",
+"tutuk"
+],
+1798616742.777086
+],
+[
+[
+"banka",
+"duzen",
+"hirva",
+"marke",
+"saldi",
+"siber",
+"yonel",
+"zinci"
+],
+1798616742.777086
 ]
 ],
 "gorulen": {
@@ -2393,6 +2422,7 @@
 "https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135": 1798582236.9346223,
 "https://www.aa.com.tr/tr/gundem/hatayda-bebegin-emzigini-agzina-bantladigi-iddia-edilen-hemsire-gorevden-uzaklastirildi/4175056": 1798573834.171938,
 "https://www.aa.com.tr/tr/gundem/hataydaki-nilufer-apartmani-davasinin-firari-suphelisi-iraktan-turkiyeye-getirildi/4174178": 1798527657.2269902,
+"https://www.aa.com.tr/tr/gundem/hataydaki-nilufer-apartmani-davasinin-iraktan-getirilen-firari-sanigi-tutuklandi/4175382": 1798616742.777086,
 "https://www.aa.com.tr/tr/gundem/hava-kuvvetleri-komutanligina-ait-ucaklar-romanya-hava-sahasinda-egitim-ucusuna-katildi/4171617": 1798278032.608942,
 "https://www.aa.com.tr/tr/gundem/hava-kuvvetlerine-ait-ambulans-ucakla-istanbuldan-ankaraya-karaciger-grefti-ulastirildi/4171882": 1798295448.61783,
 "https://www.aa.com.tr/tr/gundem/havacilik-bilgi-yonetimi-ekipleri-ucus-emniyetinin-saglanmasinda-kritik-rol-oynuyor/4172248": 1798360852.001577,
@@ -3486,6 +3516,7 @@
 "https://www.trthaber.com/haber/dunya/hasinanin-ulkesine-donme-girisimi-hindistan-ile-banglades-arasindaki-gerilimi-artirdi-968195.html": 1798521035.0410683,
 "https://www.trthaber.com/haber/dunya/hindistanda-50-milyon-davaya-yapay-zeka-cozumu-968193.html": 1798520457.015145,
 "https://www.trthaber.com/haber/dunya/hindistanda-yogun-kar-yagisi-nedeniyle-28-kisi-hayatini-kaybetti-968403.html": 1798615853.9974616,
+"https://www.trthaber.com/haber/dunya/hirvatistanda-bankalara-ve-market-zincirine-yonelik-siber-saldiri-duzenlendi-968413.html": 1798616742.777086,
 "https://www.trthaber.com/haber/dunya/husiler-suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-968004.html": 1798330849.27692,
 "https://www.trthaber.com/haber/dunya/ingilterede-2027de-65-yas-uzeri-nufusun-18-yas-alti-nufusu-gecmesi-bekleniyor-968348.html": 1798579866.6500516,
 "https://www.trthaber.com/haber/dunya/ingilterede-farelerin-zehirli-maddelere-karsi-direnc-gelistirmesi-nedeniyle-kemirgen-nufusu-artiyor-968330.html": 1798563037.5647023,
@@ -3828,6 +3859,7 @@
 "https://www.trthaber.com/haber/turkiye/istanbulda-binadaki-patlamaya-iliskin-sorusturma-baslatildi-968020.html": 1798359035.3225806,
 "https://www.trthaber.com/haber/turkiye/istanbulda-bir-binada-patlama-968003.html": 1798323037.7653282,
 "https://www.trthaber.com/haber/turkiye/istanbulda-denize-dusen-bebegi-suya-atlayan-genc-kurtardi-967999.html": 1798316433.052118,
+"https://www.trthaber.com/haber/turkiye/istanbulda-iki-gun-boyunca-bazi-yollar-trafige-kapali-olacak-968412.html": 1798616742.777086,
 "https://www.trthaber.com/haber/turkiye/istanbulda-otel-yangini-968383.html": 1798609833.1270826,
 "https://www.trthaber.com/haber/turkiye/istanbulda-uc-otomobilin-karistigi-kazada-9-kisi-yaralandi-968006.html": 1798341035.1381977,
 "https://www.trthaber.com/haber/turkiye/istanbulun-2026-afet-karnesi-her-3-ihbardan-2si-su-baskini-968248.html": 1798534249.1562524,
@@ -3875,10 +3907,11 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 42,
+"sayi": 44,
 "tarih": "2026-12-30"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

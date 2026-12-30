@@ -2836,6 +2836,7 @@
 "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate": 1798635655.632521,
 "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims": 1798639254.910634,
 "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report": 1798635655.632521,
+"https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah": 1798647870.750592,
 "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen": 1798644053.6167881,
 "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group": 1798630247.1761065,
 "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank": 1798618235.6647587,
@@ -3388,6 +3389,7 @@
 "https://www.milatgazetesi.com/foto-galeri/turkiyede-ramazanin-gelisi-coskuyla-kutlaniyor": 1798542053.737633,
 "https://www.milatgazetesi.com/fransada-salginlar-nedeniyle-hastanelerin-acil-servislerinde-yogunluk-yasaniyor": 1798464036.2465537,
 "https://www.milatgazetesi.com/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi": 1798627239.6088629,
+"https://www.milatgazetesi.com/fransadan-siber-saldiri-aciklamasi": 1798647870.750592,
 "https://www.milatgazetesi.com/g": 1798377633.840953,
 "https://www.milatgazetesi.com/galatasaray-fenerbahce-macinda-olay": 1798397434.6862364,
 "https://www.milatgazetesi.com/gaziosmanpasa-10-aile-mahkemesi-hakimligi-1": 1798318855.2357821,
@@ -3807,6 +3809,7 @@
 "https://www.trthaber.com/haber/ekonomi/yeni-yilda-bircok-duzenleme-devreye-girecek-968115.html": 1798448456.472518,
 "https://www.trthaber.com/haber/ekonomi/yurt-disindan-getirilecek-cihazlarin-bandrol-bedelleri-degismedi-968393.html": 1798613437.1267874,
 "https://www.trthaber.com/haber/gundem/10-ilde-silah-kacakciligi-operasyonu-165-silah-ele-gecirildi-968436.html": 1798623636.0452335,
+"https://www.trthaber.com/haber/gundem/14-sehirde-2-milyon-metrekareden-fazla-alan-fidanla-bulusturuldu-968498.html": 1798647870.750592,
 "https://www.trthaber.com/haber/gundem/7-ilde-organize-suclarla-mucadele-operasyonu-81-tutuklama-968471.html": 1798633849.484217,
 "https://www.trthaber.com/haber/gundem/abdullah-guler-engellilerimizin-yasam-konforlarini-artirmaya-devam-edecegiz-968459.html": 1798630247.1761065,
 "https://www.trthaber.com/haber/gundem/adalet-ve-kultur-bakanliklari-arasinda-hukumluler-icin-is-birligi-968265.html": 1798537235.1944869,
@@ -4045,7 +4048,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 128,
+"sayi": 129,
 "tarih": "2026-12-30"
 },
 "hatalar": {

@@ -1486,6 +1486,21 @@
 "patla"
 ],
 1798665635.4759834
+],
+[
+[
+"arasi",
+"atesk",
+"basla",
+"dolay",
+"edile",
+"gecic",
+"ilan",
+"rusya",
+"ukray",
+"yilba"
+],
+1798666246.263542
 ]
 ],
 "gorulen": {
@@ -2209,6 +2224,7 @@
 "https://www.aa.com.tr/tr/dunya/rusya-avrupaya-sattigi-lngyi-baska-ulkelere-yonlendirecek/4173271": 1798452648.3702831,
 "https://www.aa.com.tr/tr/dunya/rusya-devlet-baskani-putin-cumhurbaskani-erdoganin-yeni-yilini-kutladi/4175878": 1798636837.9423862,
 "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-/4175918": 1798638649.0391393,
+"https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307": 1798666246.263542,
 "https://www.aa.com.tr/tr/dunya/rusya-rus-yapimi-s-400ler-turkiyeye-ait/4175792": 1798632957.0967991,
 "https://www.aa.com.tr/tr/dunya/rusya-ukraynada-liman-altyapisini-ve-bir-deniz-aracini-vurduk/4174417": 1798537834.1679847,
 "https://www.aa.com.tr/tr/dunya/rusya-ukraynanin-duzenledigi-saldirida-lgov-kentinde-10-kisi-oldu/4175723": 1798630837.1613665,
@@ -2816,6 +2832,7 @@
 "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter": 1798565080.3788242,
 "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now": 1798564236.5029979,
 "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike": 1798587634.8761003,
+"https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel": 1798666246.263542,
 "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return": 1798629462.4564178,
 "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism": 1798641057.3284912,
 "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous": 1798650651.6473606,
@@ -2831,6 +2848,7 @@
 "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank": 1798618235.6647587,
 "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june": 1798664455.9754128,
 "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy": 1798593036.223267,
+"https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb": 1798666246.263542,
 "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border": 1798589437.0467803,
 "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution": 1798593036.223267,
 "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba": 1798658957.2634532,
@@ -2902,6 +2920,7 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control": 1798401915.7116494,
 "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india": 1798492241.2977855,
 "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now": 1798578056.517407,
+"https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan": 1798666246.263542,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226": 1798321239.4534204,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks": 1798323037.7653282,
 "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon": 1798323037.7653282,
@@ -4052,7 +4071,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 5,
+"sayi": 8,
 "tarih": "2026-12-31"
 },
 "hatalar": {

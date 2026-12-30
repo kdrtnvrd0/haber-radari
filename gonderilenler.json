@@ -1504,6 +1504,30 @@
 "yinel"
 ],
 1798609237.9435847
+],
+[
+[
+"baris",
+"cozul",
+"cumhu",
+"den",
+"gerek",
+"iran",
+"krizi",
+"misir",
+"sisi",
+"vurgu",
+"yolla"
+],
+1798609833.1270826
+],
+[
+[
+"istan",
+"otel",
+"yangi"
+],
+1798609833.1270826
 ]
 ],
 "gorulen": {
@@ -1536,6 +1560,7 @@
 "https://dogruhaber.com.tr/abd-neden-kubayi-hedef-aldi": 1798449034.4543874,
 "https://dogruhaber.com.tr/abdde-sistematik-nefretin-yeni-yuzu-camilere-yonelik-saldirilar": 1798465237.2250626,
 "https://dogruhaber.com.tr/abdden-tartismali-karar-kanser-tumorlerine-klor-dioksit-enjekte-edilecek": 1798489863.867167,
+"https://dogruhaber.com.tr/abdnin-kuba-saldirisina-bmgkde-tepki": 1798609833.1270826,
 "https://dogruhaber.com.tr/abdnin-kuba-saldirisina-putin-ve-si-cinping-neden-sessiz": 1798556454.5687916,
 "https://dogruhaber.com.tr/abdnin-kubaya-saldirisi-protesto-ediliyor": 1798519836.0853603,
 "https://dogruhaber.com.tr/abdnin-kubaya-saldirisinin-ardindan-gozler-guantanamoya-cevrildi": 1798481437.1141257,
@@ -2788,6 +2813,7 @@
 "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz": 1798524639.3889737,
 "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail": 1798503714.879496,
 "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages": 1798589437.0467803,
+"https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders": 1798609833.1270826,
 "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism": 1798270245.3805184,
 "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027": 1798270832.3981218,
 "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide": 1798356646.2648263,
@@ -3569,6 +3595,7 @@
 "https://www.trthaber.com/haber/dunya/microsoft-aiin-ust-yoneticisi-yapay-zeka-2027-sonuna-kadar-herhangi-bir-insandan-daha-yetenekli-olacak-968342.html": 1798572555.7162168,
 "https://www.trthaber.com/haber/dunya/microsoft-ust-yoneticisi-nadella-yapay-zekanin-gelisiminde-insan-refahi-ve-guvenligin-oncelenmesini-istedi-968283.html": 1798542636.2320108,
 "https://www.trthaber.com/haber/dunya/milyonlarca-televizyon-2038de-bozulabilir-968243.html": 1798533046.020896,
+"https://www.trthaber.com/haber/dunya/misir-cumhurbaskani-sisiden-iran-krizinin-bariscil-yollarla-cozulmesi-gerektigi-vurgusu-968384.html": 1798609833.1270826,
 "https://www.trthaber.com/haber/dunya/nasa-dunyanin-manyetik-alanindaki-dev-ve-buyuyen-anomaliyi-izliyor-968379.html": 1798608595.846493,
 "https://www.trthaber.com/haber/dunya/nijeryada-trafik-kazasinda-41-kisi-oldu-71-kisi-yaralandi-968294.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/dunya/nijeryada-ucak-dustu-4-kisi-hayatini-kaybetti-968203.html": 1798523434.055372,
@@ -3841,6 +3868,7 @@
 "https://www.trthaber.com/haber/turkiye/istanbulda-binadaki-patlamaya-iliskin-sorusturma-baslatildi-968020.html": 1798359035.3225806,
 "https://www.trthaber.com/haber/turkiye/istanbulda-bir-binada-patlama-968003.html": 1798323037.7653282,
 "https://www.trthaber.com/haber/turkiye/istanbulda-denize-dusen-bebegi-suya-atlayan-genc-kurtardi-967999.html": 1798316433.052118,
+"https://www.trthaber.com/haber/turkiye/istanbulda-otel-yangini-968383.html": 1798609833.1270826,
 "https://www.trthaber.com/haber/turkiye/istanbulda-uc-otomobilin-karistigi-kazada-9-kisi-yaralandi-968006.html": 1798341035.1381977,
 "https://www.trthaber.com/haber/turkiye/istanbulun-2026-afet-karnesi-her-3-ihbardan-2si-su-baskini-968248.html": 1798534249.1562524,
 "https://www.trthaber.com/haber/turkiye/izmirde-11-ton-kacak-akaryakit-ele-gecirildi-968019.html": 1798358464.833046,
@@ -3888,7 +3916,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 27,
+"sayi": 29,
 "tarih": "2026-12-30"
 },
 "hatalar": {

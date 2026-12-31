@@ -2,61 +2,6 @@
 "basliklar": [
 [
 [
-"bakan",
-"disis",
-"gerce",
-"kinad",
-"mozam",
-"saldi",
-"sidde",
-"teror"
-],
-1798666854.8843722
-],
-[
-[
-"den",
-"gerce",
-"mozam",
-"saldi",
-"tepki",
-"teror",
-"turki"
-],
-1798666854.8843722
-],
-[
-[
-"abd",
-"baska",
-"bildi",
-"bulun",
-"kongr",
-"konus",
-"kuba",
-"resmi",
-"saldi",
-"trump",
-"yonel"
-],
-1798667434.1409433
-],
-[
-[
-"deste",
-"duzen",
-"filis",
-"ilisk",
-"kabin",
-"ocak",
-"payla",
-"uyele",
-"yuruy"
-],
-1798667434.1409433
-],
-[
-[
 "1012",
 "2029",
 "ait",
@@ -1833,6 +1778,23 @@
 "soyki"
 ],
 1798752644.5261433
+],
+[
+[
+"birli",
+"den",
+"fetih",
+"hamas",
+"hayye",
+"lider",
+"mesaj",
+"milli",
+"sagla",
+"sorum",
+"tarih",
+"yenid"
+],
+1798753835.039847
 ]
 ],
 "gorulen": {
@@ -2036,6 +1998,7 @@
 "https://dogruhaber.com.tr/hakkaride-egitime-kar-engeli-1": 1798485040.6752074,
 "https://dogruhaber.com.tr/hamas-gazetecilere-yonelik-suclar-cezasiz-kalmamali": 1798708838.0604045,
 "https://dogruhaber.com.tr/hamas-israilin-unicef-icra-kuruluna-secilmesi-ahlaki-bir-celiski": 1798569632.5978184,
+"https://dogruhaber.com.tr/hamas-lideri-el-hayyeden-el-fetihe-mesaj-milli-birligi-yeniden-saglamak-tarihi-bir-sorumluluktur": 1798753835.039847,
 "https://dogruhaber.com.tr/hamas-lideri-el-hayyeden-hizbullah-ile-dayanisma-mesaji": 1798530649.3736303,
 "https://dogruhaber.com.tr/hangi-odeme-ne-kadar-artacak-emekli-memur-ve-kiracilar-bu-haberi-okumadan-gecmesin": 1798436432.3545735,
 "https://dogruhaber.com.tr/hasinanin-ulkeye-donus-girisimi-sonrasi-cok-sayida-kisi-oldu": 1798490436.8060045,
@@ -2430,7 +2393,6 @@
 "https://www.aa.com.tr/tr/dunya/belcikada-grip-kovid-19-ve-rsvnin-ayni-donemde-yayilmasi-saglik-sistemini-zorluyor/4173598": 1798464036.2465537,
 "https://www.aa.com.tr/tr/dunya/belcikada-hukumet-artan-siber-saldirilara-karsi-onlem-almaya-calisiyor/4176221": 1798659638.0357318,
 "https://www.aa.com.tr/tr/dunya/belcikadan-ukraynanin-f-16lari-icin-avrupali-nato-ulkelerine-ortak-motor-alimi-cagrisi/4173074": 1798452067.3297882,
-"https://www.aa.com.tr/tr/dunya/beyrutta-hizbullah-destekcisi-gostericilerin-attigi-bomba-sonucu-8-guvenlik-gorevlisi-yaralandi/4172786": 1798407635.4383693,
 "https://www.aa.com.tr/tr/dunya/beyrutta-hizbullahin-kalesi-dahiye-bolgesinde-patlama-sesleri-duyuldu/4172817": 1798414835.423131,
 "https://www.aa.com.tr/tr/dunya/beyrutta-hukumet-sarayi-cevresindeki-olaylar-nedeniyle-mahalleli-gazdan-esnaf-musteri-kaybindan-sikayetci/4176612": 1798710647.1242168,
 "https://www.aa.com.tr/tr/dunya/bm-2026da-deniz-guzergahlarinda-4-bin-400-multeci-ve-gocmen-oldu-veya-kayboldu/4176853": 1798712683.3125746,
@@ -4721,7 +4683,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 5,
+"sayi": 6,
 "tarih": "2027-01-01"
 },
 "hatalar": {

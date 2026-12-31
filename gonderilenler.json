@@ -1687,6 +1687,18 @@
 "sorum"
 ],
 1798727469.1482408
+],
+[
+[
+"esir",
+"filis",
+"isgal",
+"kac",
+"sehit",
+"yil",
+"zinda"
+],
+1798728629.8422287
 ]
 ],
 "gorulen": {
@@ -1928,6 +1940,7 @@
 "https://dogruhaber.com.tr/irandan-nukleer-faaliyet-hamlesi": 1798385445.354416,
 "https://dogruhaber.com.tr/irandan-petrol-ihracatini-artirmaya-yonelik-hamle": 1798541506.704391,
 "https://dogruhaber.com.tr/isgal-ordusu-bir-genc-kizi-canli-kalkan-olarak-kullandi": 1798488636.6209772,
+"https://dogruhaber.com.tr/isgal-zindanlarinda-bu-yil-kac-filistinli-esir-sehit-oldu": 1798728629.8422287,
 "https://dogruhaber.com.tr/isgalcilerden-bati-seriada-79-donum-filistin-arazisine-daha-el-koyma-karari": 1798476636.052584,
 "https://dogruhaber.com.tr/isgalcilere-ait-savas-ucaklari-lubnanda-yerlesim-alanlarini-hedef-aldi": 1798399846.7930605,
 "https://dogruhaber.com.tr/ispanya-krali-feijooyu-basbakan-adayi-olarak-gosterdi": 1798555834.4341145,
@@ -2580,6 +2593,7 @@
 "https://www.aa.com.tr/tr/ekonomi/johnson-johnsonin-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-/4175139": 1798584034.9995728,
 "https://www.aa.com.tr/tr/ekonomi/kalyon-insaat-ve-kalyon-pv-turk-muhendisliginin-gucunu-uluslararasi-projelere-tasiyor/4174638": 1798546845.224538,
 "https://www.aa.com.tr/tr/ekonomi/kamu-konutlarinin-2027-aylik-kira-bedelleri-belirlendi/4174158": 1798526437.7262769,
+"https://www.aa.com.tr/tr/ekonomi/kars-harakani-havalimaninin-yeni-pisti-hizmete-acildi/4177188": 1798728629.8422287,
 "https://www.aa.com.tr/tr/ekonomi/kia-gosterge-paneli-arizasi-nedeniyle-abdde-yaklasik-93-bin-aracini-geri-cagiriyor/4176085": 1798647047.1944625,
 "https://www.aa.com.tr/tr/ekonomi/kirsal-kalkinma-desteklerine-iliskin-usul-ve-esaslar-belirlendi/4176605": 1798708838.0604045,
 "https://www.aa.com.tr/tr/ekonomi/kripto-para-piyasasi-2026yi-2-36-trilyon-dolarlik-erime-ve-artan-siber-saldirilarla-kapatmaya-hazirlaniyor/4176924": 1798714871.1157546,
@@ -2845,7 +2859,6 @@
 "https://www.aa.com.tr/tr/gundem/turkiye-dahil-6-ulke-sudanin-dogu-sinirinda-yasanan-son-gelismelerden-endise-duydugunu-bildirdi/4172708": 1798401034.2059848,
 "https://www.aa.com.tr/tr/gundem/turkiyede-atik-su-aritma-tesisi-sayisi-24-yilda-yaklasik-9-katina-cikti/4175484": 1798619468.9956021,
 "https://www.aa.com.tr/tr/gundem/turkiyeden-kubadaki-gelismelere-iliskin-diyalog-ve-hukuk-vurgusu/4173868": 1798476636.052584,
-"https://www.aa.com.tr/tr/gundem/turkiyenin-acil-saglik-filosuna-600-yeni-arac-katilacak/4172554": 1798382454.1243455,
 "https://www.aa.com.tr/tr/gundem/turkiyenin-iklim-ve-saglik-politikalari-dso-platformunda-yayimlandi/4175549": 1798622433.888184,
 "https://www.aa.com.tr/tr/gundem/turkiyenin-tatli-su-tuketiminin-2050de-mevcut-potansiyeli-asabilecegi-ongoruluyor/4175736": 1798630837.1613665,
 "https://www.aa.com.tr/tr/gundem/turkiyenin-yerli-ultrasonlari-yeni-yilda-hastanelerde/4174185": 1798531254.2177587,
@@ -3529,6 +3542,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-kill-16-year-old-palestinian-withhold-body-west-bank": 1798494638.4414115,
 "https://www.middleeasteye.net/live-blog/live-blog-update/least-22-vessels-hit-strait-hormuz-attacks-december-began": 1798726835.6910753,
 "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-braces-turbulent-new-year-hezbollah-stand-collides-israeli": 1798644053.6167881,
+"https://www.middleeasteye.net/live-blog/live-blog-update/msf-condemns-israels-appointment-unicef-executive-board": 1798728629.8422287,
 "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-refuses-vacate-state-owned-prime-ministerial-apartment": 1798560637.984828,
 "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-dozens-wounded-houthi-missile-attack-taiz-local": 1798668058.5568898,
 "https://www.middleeasteye.net/live-blog/live-blog-update/over-100-international-law-experts-condemn-us-attack-cuba-act-aggression": 1798552239.4068322,
@@ -3945,6 +3959,7 @@
 "https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html": 1798668647.2690732,
 "https://www.trthaber.com/haber/dunya/endonezyada-6-buyuklugunde-deprem-968576.html": 1798704054.5169435,
 "https://www.trthaber.com/haber/dunya/eriyen-buzullar-gizemli-cesetlerden-binlerce-yillik-mizraklara-kadar-uzun-suredir-kayip-sirlari-ortaya-cikariyor-968538.html": 1798690838.2425666,
+"https://www.trthaber.com/haber/dunya/evlerimizi-2-binden-fazla-canli-turuyle-paylasiyoruz-968648.html": 1798728629.8422287,
 "https://www.trthaber.com/haber/dunya/filistin-devlet-baskani-abbas-onceligimiz-gazzedeki-acilarin-sona-erdirilmesi-968647.html": 1798727469.1482408,
 "https://www.trthaber.com/haber/dunya/filistin-kadin-isleri-bakanligi-israil-ekim-2023ten-bu-yana-gazzede-12-bin-500den-fazla-kadini-oldurdu-968497.html": 1798646460.6653795,
 "https://www.trthaber.com/haber/dunya/filistinden-abd-saldirisi-sonrasi-kubaya-dayanisma-mesaji-968274.html": 1798540258.320987,
@@ -4190,6 +4205,7 @@
 "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligina-245-personel-alinacak-968391.html": 1798613437.1267874,
 "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-cuma-namazi-genelgesi-968079.html": 1798437655.4274547,
 "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html": 1798439337.234485,
+"https://www.trthaber.com/haber/ekonomi/timden-made-in-eu-duzenlemesine-iliskin-aciklama-968628.html": 1798728629.8422287,
 "https://www.trthaber.com/haber/ekonomi/tmo-ocakta-hububat-satislarinin-kapsamini-genisletecek-968645.html": 1798727469.1482408,
 "https://www.trthaber.com/haber/ekonomi/turizmde-tuketim-degeri-2025te-5-trilyon-165-milyar-lirayi-asti-968229.html": 1798530649.3736303,
 "https://www.trthaber.com/haber/ekonomi/turk-muhendisler-akkuyu-ngsnin-ana-kontrol-odasinda-968451.html": 1798627832.8566072,
@@ -4482,7 +4498,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 145,
+"sayi": 147,
 "tarih": "2026-12-31"
 },
 "hatalar": {

@@ -1634,6 +1634,17 @@
 "saldi"
 ],
 1798720833.32125
+],
+[
+[
+"balik",
+"donem",
+"duzen",
+"sahit",
+"semin",
+"suriy"
+],
+1798721430.0906968
 ]
 ],
 "gorulen": {
@@ -2636,7 +2647,6 @@
 "https://www.aa.com.tr/tr/gundem/ankarada-yolcu-otobuslerine-denetim-yapildi/4176868": 1798713044.6192653,
 "https://www.aa.com.tr/tr/gundem/antalyada-hali-saha-macinda-kalp-krizi-geciren-kisi-hayatini-kaybetti/4175609": 1798624853.5377731,
 "https://www.aa.com.tr/tr/gundem/antalyada-saganagin-ardindan-hasar-tespiti-yapiliyor/4173421": 1798458048.4153106,
-"https://www.aa.com.tr/tr/gundem/antalyada-yagis-yasami-olumsuz-etkiledi/4172406": 1798375238.5562184,
 "https://www.aa.com.tr/tr/gundem/arabuluculukta-2027-ucret-tarifesi-belirlendi/4174384": 1798536035.1252217,
 "https://www.aa.com.tr/tr/gundem/ardahan-ile-karsta-kar-ve-soguk-hava-etkili-oldu/4176530": 1798704054.5169435,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vanin-muradiye-ilcesinde-kalici-konutlarin-yapimina-ilkbaharda-baslanacak/4174954": 1798564236.5029979,
@@ -2782,6 +2792,7 @@
 "https://www.aa.com.tr/tr/gundem/tayfun-fuzesinin-turk-silahli-kuvvetlerine-teslimine-iliskin-toren-duzenlendi/4174507": 1798542636.2320108,
 "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmustan-abdnin-kubaya-yonelik-saldirisina-iliskin-aciklama/4173881": 1798477263.727481,
 "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmustan-yeni-yil-mesaji/4176800": 1798711256.4975395,
+"https://www.aa.com.tr/tr/gundem/tika-baskani-eren-2026da-1800u-askin-projeyle-yerel-kalkinmaya-katki-sunduklarini-belirtti/4177056": 1798721430.0906968,
 "https://www.aa.com.tr/tr/gundem/tugva-ankaradan-gazzeye-destek-yuruyusu-oncesi-atakuleye-filistin-kefiyesi/4176760": 1798708838.0604045,
 "https://www.aa.com.tr/tr/gundem/tugva-baskani-besinciden-galata-koprusunde-duzenlenecek-filistin-yuruyusune-katilim-cagrisi/4177000": 1798719035.277926,
 "https://www.aa.com.tr/tr/gundem/tunceli-ve-vanda-kar-yagisi-nedeniyle-bazi-ilcelerde-egitime-ara-verildi/4175225": 1798611901.498955,
@@ -3282,6 +3293,7 @@
 "https://www.haksozhaber.net/arap-koalisyonu-husilerin-firlattigi-muhimmat-suudi-arabistan-in-cazan-bolgesine-dustu-1252778h.htm": 1798655450.3659186,
 "https://www.haksozhaber.net/avrupa-ucuncu-dunya-savasi-nin-esiginde-mi-1252669h.htm": 1798442446.7524097,
 "https://www.haksozhaber.net/azginliklari-icinde-bocalar-dururlar-1252784h.htm": 1798699849.6625123,
+"https://www.haksozhaber.net/balikesir-de-yeni-donemde-suriye-ve-sahitligimiz-semineri-duzenlendi-1252803h.htm": 1798721430.0906968,
 "https://www.haksozhaber.net/banglades-devrik-diktator-hasina-nin-ulkeye-ancak-iade-sureciyle-donebilecegini-hindistan-a-bildirdi-1252694h.htm": 1798488057.9229984,
 "https://www.haksozhaber.net/banglades-halkinin-tepkisiyle-karsilasan-devrik-despot-seyh-hasina-hindistan-a-geri-kacti-1252695h.htm": 1798488636.6209772,
 "https://www.haksozhaber.net/banglades-in-amiral-gemisi-aselsan-in-savas-sistemleriyle-modernize-edilecek-1252744h.htm": 1798573233.8177073,
@@ -3330,6 +3342,7 @@
 "https://www.haksozhaber.net/isgal-rejimi-bati-seria-da-427-yeni-yasa-disi-yerlesim-birimi-insa-etmeyi-planliyor-1252737h.htm": 1798556454.5687916,
 "https://www.haksozhaber.net/isgalci-israil-2026-da-bati-seria-da-7-bin-700-filistinliyi-gozaltina-aldi-1252770h.htm": 1798642237.6008756,
 "https://www.haksozhaber.net/isgalci-israil-dogu-kudus-teki-iki-koye-ait-1012-donum-araziye-el-koyma-kararini-2029-a-kadar-uzatti-1252783h.htm": 1798672838.6181536,
+"https://www.haksozhaber.net/isgalci-israil-lubnan-da-seyir-halindeki-otobuse-iha-saldirisi-duzenledi-1252804h.htm": 1798721430.0906968,
 "https://www.haksozhaber.net/isgalci-israil-lubnan-in-guneyindeki-muhaybib-beldesinin-cevresine-hava-saldirilari-duzenledi-1252742h.htm": 1798567836.799054,
 "https://www.haksozhaber.net/isgalci-israil-lubnan-in-kuzeyindeki-trablus-kentinde-seyir-halindeki-otobuse-iha-saldirisi-duzenledi-1252777h.htm": 1798654236.9362836,
 "https://www.haksozhaber.net/isgalci-israil-ordusu-suriye-nin-guneyinde-toprak-ihlallerini-surduruyor-1252776h.htm": 1798653035.1781497,
@@ -3606,7 +3619,6 @@
 "https://www.milatgazetesi.com/brent-petrolun-varili-9089-dolar": 1798528235.1763136,
 "https://www.milatgazetesi.com/celal-sengore-ogrencilerden-tepki": 1798444806.3173325,
 "https://www.milatgazetesi.com/celik-kubbede-yeni-teslimat-hava-savunma-sistemleri-tskya-verildi": 1798718455.8963878,
-"https://www.milatgazetesi.com/cemil-tugay-ozele-ates-puskurdu-gazi-babama-haci-anneme-hakaret-etti": 1798375238.5562184,
 "https://www.milatgazetesi.com/cezadan-filistin-icin-mahcup-sarkisi": 1798572555.7162168,
 "https://www.milatgazetesi.com/cinden-abdye-kuba-cagrisi": 1798563654.21692,
 "https://www.milatgazetesi.com/columbia-universitesi-tel-avivde-merkez-acti": 1798573233.8177073,
@@ -3699,6 +3711,7 @@
 "https://www.milatgazetesi.com/kamu-kurumlarina-yerlestirilen-adaylar-belli-oldu": 1798464036.2465537,
 "https://www.milatgazetesi.com/karsta-egitime-kar-engeli": 1798657835.074809,
 "https://www.milatgazetesi.com/karsta-kar-nedeniyle-113-koy-yolu-ulasima-kapandi": 1798704054.5169435,
+"https://www.milatgazetesi.com/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-5-filistinli-katledildi": 1798721430.0906968,
 "https://www.milatgazetesi.com/kirsehirde-korkunc-kaza-4-kisi-oldu": 1798480860.551753,
 "https://www.milatgazetesi.com/kiyi-emniyeti-96-isci-alacak": 1798439445.1592588,
 "https://www.milatgazetesi.com/komsuyu-sel-vurdu-giritte-kirmizi-alarm": 1798387265.9963243,
@@ -4073,6 +4086,7 @@
 "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968321.html": 1798558250.316761,
 "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968493.html": 1798644646.1937115,
 "https://www.trthaber.com/haber/ekonomi/borsa-istanbulda-yilbasi-tatili-nedeniyle-takas-takvimi-degisti-968411.html": 1798616437.0935152,
+"https://www.trthaber.com/haber/ekonomi/cumhurbaskanligi-yatirim-ve-finans-ofisi-baskani-daglioglu-turkiyeye-yilin-10-ayinda-93-milyar-dolar-civari-dogrudan-yatirim-geldi-968630.html": 1798721430.0906968,
 "https://www.trthaber.com/haber/ekonomi/devlet-tahvili-ve-hazine-bonosu-gelirlerindeki-tevkifat-uygulamasi-uzatildi-968558.html": 1798698572.2419894,
 "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-toplandi-968091.html": 1798442446.7524097,
 "https://www.trthaber.com/haber/ekonomi/elektrikli-araclara-50-bin-694-sarj-noktasi-hizmet-veriyor-968237.html": 1798531835.461387,
@@ -4393,7 +4407,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 123,
+"sayi": 124,
 "tarih": "2026-12-31"
 },
 "hatalar": {

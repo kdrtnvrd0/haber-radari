@@ -2,38 +2,6 @@
 "basliklar": [
 [
 [
-"alan",
-"dan",
-"derha",
-"durdu",
-"hedef",
-"iran",
-"isted",
-"katar",
-"komsu",
-"saldi",
-"ulkel"
-],
-1798630247.1761065
-],
-[
-[
-"2026",
-"700",
-"aldi",
-"altin",
-"bati",
-"bin",
-"filis",
-"gozal",
-"isgal",
-"israi",
-"seria"
-],
-1798630247.1761065
-],
-[
-[
 "arap",
 "birli",
 "etiyo",
@@ -1575,6 +1543,15 @@
 "yil"
 ],
 1798716645.8117135
+],
+[
+[
+"den",
+"gazze",
+"tesek",
+"turki"
+],
+1798717235.290537
 ]
 ],
 "gorulen": {
@@ -1617,7 +1594,6 @@
 "https://dogruhaber.com.tr/abdnin-kubaya-saldirisinin-ardindan-gozler-guantanamoya-cevrildi": 1798481437.1141257,
 "https://dogruhaber.com.tr/adalet-bakani-akin-gurlekten-1000-hakim-ve-savci-yardimcisi-alimina-iliskin-aciklama": 1798693835.9633222,
 "https://dogruhaber.com.tr/afganistan-imparatorluklar-mezarliginin-180-yillik-kronolojisi": 1798464036.2465537,
-"https://dogruhaber.com.tr/afganistan-irana-kursun-ve-cinko-cevheri-sevkiyati-yapti": 1798371050.6322486,
 "https://dogruhaber.com.tr/afganistan-uyusturucu-bagimlisi-bireyleri-tespit-etmek-icin-ulke-capinda-bir-anket-baslatacak": 1798543236.7439222,
 "https://dogruhaber.com.tr/aidatta-2026-hesabi-masada-fazla-odenen-tutarlar-icin-cagri": 1798383674.7211194,
 "https://dogruhaber.com.tr/ak-partiden-abdnin-kubaya-saldirisina-dair-aciklama-kabul-edilemez": 1798467034.7959578,
@@ -1757,6 +1733,7 @@
 "https://dogruhaber.com.tr/gazze-ile-dayanisma-icin-avrupadan-kuduse-yuruyen-baris-aktivistleri-istanbula-ulasti": 1798617658.7743168,
 "https://dogruhaber.com.tr/gazzede-12-bin-500den-fazla-kadin-sehit-oldu": 1798703341.5638807,
 "https://dogruhaber.com.tr/gazzede-sehit-sayisi-75-bini-asti": 1798557644.4249153,
+"https://dogruhaber.com.tr/gazzeden-turkiyeye-tesekkur": 1798717235.290537,
 "https://dogruhaber.com.tr/genc-haksiad-yeni-donem-hedeflerini-acikladi": 1798372853.0587819,
 "https://dogruhaber.com.tr/gencler-siddeti-bir-basari-hikayesi-olarak-goruyor": 1798535434.804875,
 "https://dogruhaber.com.tr/genel-secim-hangi-yil-gerceklesecek-peki-2028-ve-2029-secim-takvimi-nasil-isleyecek": 1798464036.2465537,
@@ -2553,6 +2530,7 @@
 "https://www.aa.com.tr/tr/gundem/ak-parti-myk-toplantisi-yapildi/4173570": 1798468847.0139363,
 "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celik-kubanin-egemenligine-ve-toprak-butunlugune-donuk-saldirilar-kabul-edilemez/4173806": 1798473049.556411,
 "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-mizgin-turk-icin-taziye-mesaji-/4175748": 1798630837.1613665,
+"https://www.aa.com.tr/tr/gundem/alacabel-tuneli-ve-baglanti-yollari-trafige-acildi/4176970": 1798717235.290537,
 "https://www.aa.com.tr/tr/gundem/ankara-valiligi-yilbasi-tedbirleri-kapsaminda-32-bin-361-personel-gorev-yapacak/4175272": 1798611901.498955,
 "https://www.aa.com.tr/tr/gundem/ankarada-duzenlenen-cocuklarin-dijital-guvenligi-toplantisi-bm-raporunda-kuresel-donum-noktasi-olarak-gosterildi/4172813": 1798414247.8416934,
 "https://www.aa.com.tr/tr/gundem/ankarada-uyusturucu-operasyonlarinda-31-supheli-tutuklandi/4172590": 1798387265.9963243,
@@ -2870,6 +2848,7 @@
 "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school": 1798531448.8892486,
 "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost": 1798550437.6235468,
 "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life": 1798617033.3204372,
+"https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba": 1798717235.290537,
 "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027": 1798384051.0026789,
 "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders": 1798538456.8944128,
 "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future": 1798617033.3204372,
@@ -2887,7 +2866,6 @@
 "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo": 1798395035.1401975,
 "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board": 1798395035.1401975,
 "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff": 1798378003.3222065,
-"https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander": 1798371050.6322486,
 "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria": 1798378248.0548737,
 "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine": 1798390234.7854567,
 "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election": 1798405261.3643653,
@@ -3025,10 +3003,12 @@
 "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule": 1798685438.3550925,
 "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid": 1798695026.9966402,
 "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says": 1798700453.9526527,
+"https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats": 1798717235.290537,
 "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico": 1798685438.3550925,
 "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027": 1798702249.0398488,
 "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives": 1798692635.1504402,
 "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us": 1798701038.8660722,
+"https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s": 1798717235.290537,
 "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention": 1798681170.8066683,
 "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war": 1798676436.9980857,
 "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone": 1798417234.9482038,
@@ -3089,7 +3069,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention": 1798412784.6315897,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027": 1798390234.7854567,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike": 1798389043.0877452,
-"https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley": 1798371050.6322486,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in": 1798385445.354416,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar": 1798372241.470545,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans": 1798399230.8617005,
@@ -3307,6 +3286,7 @@
 "https://www.haksozhaber.net/sudan-da-al-jazeera-kameramani-iha-saldirisinda-hayatini-kaybetti-1252789h.htm": 1798707655.4208965,
 "https://www.haksozhaber.net/suphesiz-ki-sen-onlari-dosdogru-bir-yola-davet-ediyorsun-1252747h.htm": 1798610455.7447102,
 "https://www.haksozhaber.net/suudi-arabistan-in-cazan-kentinde-erken-uyari-sistemi-devreye-girdi-1252746h.htm": 1798580436.7098475,
+"https://www.haksozhaber.net/taklitciligin-pencesinde-entelektuel-bagimsizlik-arayisi-1252794h.htm": 1798717235.290537,
 "https://www.haksozhaber.net/tek-kutuplu-donemin-sonu-nasil-geldi-1252749h.htm": 1798611650.4567049,
 "https://www.haksozhaber.net/teksas-ta-camiler-hedefte-muslumanlar-islamofobiye-karsi-mucadele-ediyor-1252639h.htm": 1798373340.9196563,
 "https://www.haksozhaber.net/ticaret-bakanligi-ndan-cuma-namazi-engeli-cikaran-avm-lere-ibadet-genelgesi-1252673h.htm": 1798447240.1269686,
@@ -3989,7 +3969,6 @@
 "https://www.trthaber.com/haber/ekonomi/borsa-istanbulda-yilbasi-tatili-nedeniyle-takas-takvimi-degisti-968411.html": 1798616437.0935152,
 "https://www.trthaber.com/haber/ekonomi/devlet-tahvili-ve-hazine-bonosu-gelirlerindeki-tevkifat-uygulamasi-uzatildi-968558.html": 1798698572.2419894,
 "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-toplandi-968091.html": 1798442446.7524097,
-"https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplanacak-968037.html": 1798371050.6322486,
 "https://www.trthaber.com/haber/ekonomi/elektrikli-araclara-50-bin-694-sarj-noktasi-hizmet-veriyor-968237.html": 1798531835.461387,
 "https://www.trthaber.com/haber/ekonomi/enerji-verimliligine-iliskin-idari-para-cezalari-artirildi-968405.html": 1798615233.7357323,
 "https://www.trthaber.com/haber/ekonomi/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor-968469.html": 1798632957.0967991,
@@ -4307,7 +4286,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 102,
+"sayi": 103,
 "tarih": "2026-12-31"
 },
 "hatalar": {

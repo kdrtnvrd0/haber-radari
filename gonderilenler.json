@@ -1540,6 +1540,20 @@
 "sudan"
 ],
 1798681836.5195854
+],
+[
+[
+"devri",
+"erzur",
+"kara",
+"olu",
+"otobu",
+"saram",
+"var",
+"yaral",
+"yolun"
+],
+1798685438.3550925
 ]
 ],
 "gorulen": {
@@ -2906,6 +2920,9 @@
 "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children": 1798634434.3771465,
 "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports": 1798599655.3863451,
 "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan": 1798678234.9045806,
+"https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request": 1798685438.3550925,
+"https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule": 1798685438.3550925,
+"https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico": 1798685438.3550925,
 "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention": 1798681170.8066683,
 "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war": 1798676436.9980857,
 "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone": 1798417234.9482038,
@@ -3045,6 +3062,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226": 1798678855.023512,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions": 1798678234.9045806,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show": 1798676436.9980857,
+"https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap": 1798685438.3550925,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its": 1798478434.7680037,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable": 1798650651.6473606,
 "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a": 1798392647.1631722,
@@ -3275,7 +3293,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-liked-and-signed-killing-hezbollah-commander-report-says": 1798414835.423131,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-iran-desperate-war-end-blames-democrats-obstructing-deal": 1798563654.21692,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-we-are-not-fighting-now-iran": 1798473049.556411,
-"https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report": 1798339835.962732,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-explode-near-oman-strait-hormuz-irgc": 1798462866.2932277,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central": 1798663233.2547982,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-catch-fire-after-hitting-naval-mines-iran-says": 1798356646.2648263,
@@ -4048,6 +4065,7 @@
 "https://www.trthaber.com/haber/turkiye/corumda-park-halindeki-traktorde-yangin-cikti-4-arac-zarar-gordu-968182.html": 1798503635.403019,
 "https://www.trthaber.com/haber/turkiye/dogu-akdeniz-icin-kuvvetli-yagis-uyarisi-968234.html": 1798531254.2177587,
 "https://www.trthaber.com/haber/turkiye/ege-denizinde-5-buyuklugunde-deprem-968062.html": 1798413035.097033,
+"https://www.trthaber.com/haber/turkiye/erzurum-artvin-kara-yolunda-otobus-sarampole-devrildi-olu-ve-yaralilar-var-968525.html": 1798685438.3550925,
 "https://www.trthaber.com/haber/turkiye/esenyurtta-binanin-d-100-kara-yoluna-dogru-yikilmasina-sorusturma-968161.html": 1798473049.556411,
 "https://www.trthaber.com/haber/turkiye/esenyurtta-yikimi-yapilan-bina-coktu-o-anlar-kamerada-968149.html": 1798465835.932763,
 "https://www.trthaber.com/haber/turkiye/evlilik-kredisinde-25-milyar-lirayi-asan-destek-968112.html": 1798447833.390986,
@@ -4112,7 +4130,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 26,
+"sayi": 28,
 "tarih": "2026-12-31"
 },
 "hatalar": {

@@ -1818,6 +1818,20 @@
 "otobu"
 ],
 1798746632.9517906
+],
+[
+[
+"2026",
+"cumhu",
+"erdog",
+"gorus",
+"ikili",
+"mesai",
+"ulkey",
+"yili",
+"ziyar"
+],
+1798749065.5010667
 ]
 ],
 "gorulen": {
@@ -2491,7 +2505,6 @@
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-deniz-mayinlarina-carpan-3-petrol-tankerinde-patlama-meydana-geldi/4174179": 1798527657.2269902,
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi/4172894": 1798440634.1241813,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-genel-komutanindan-abd-ve-israilin-olasi-saldirilarina-sert-karsilik-veririz-mesaji/4176973": 1798718455.8963878,
-"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abdye-ait-mqm-170-tipi-iha-dusuruldu/4172750": 1798403447.371889,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dun-geceden-bu-yana-7-tanker-mayinlara-carparak-alev-aldi/4176411": 1798699236.5149398,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-7-tanker-deniz-mayinlarina-carparak-alev-aldi/4176411": 1798698572.2419894,
 "https://www.aa.com.tr/tr/dunya/iran-savaslarda-hasar-goren-tum-havalimanlarinin-yeniden-hizmete-acildigini-duyurdu/4176020": 1798644053.6167881,
@@ -2976,7 +2989,6 @@
 "https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545": 1798543845.4295354,
 "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-ankara-merkezli-kuresel-baris-komisyonu-aciklamasi/4175681": 1798627832.8566072,
 "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-yeni-yil-mesajinda-terorsuz-turkiye-vurgusu/4177028": 1798720833.32125,
-"https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-ara-tatilleri-kaldirmak-gundemimizde-yok-/4172747": 1798403447.371889,
 "https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-imam-hatip-okullarini-devam-ettiren-nesil-olacagiz/4175116": 1798578634.321603,
 "https://www.aa.com.tr/tr/gundem/milli-egitim-bakanligi-e-bulten-ocak-aralik-2026-yayimlandi/4176791": 1798713633.7173998,
 "https://www.aa.com.tr/tr/gundem/msb-f-35-tedariki-ve-yaptirimlarin-kaldirilmasi-sureclerinin-es-zamanli-yurutulmesi-mumkun-hale-geldi/4176738": 1798709073.9117224,
@@ -3474,6 +3486,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general": 1798695026.9966402,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme": 1798699236.5149398,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions": 1798678234.9045806,
+"https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027": 1798749065.5010667,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir": 1798726234.1081574,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye": 1798707052.4464622,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026": 1798710037.0226505,
@@ -3674,7 +3687,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/how-spains-right-wing-shift-exposes-contradictions-moroccos-foreign": 1798624853.5377731,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-accuses-israel-assassinating-scientist-near-tehran": 1798638649.0391393,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-claims-us-defeat-iran-behind-attack-cuba": 1798455657.7123098,
-"https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-israels-terrorist-killing-hezbollah-commander": 1798403447.371889,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-us-military-aggression-against-cuba": 1798455036.0349953,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-loaded-locked-trump-reportedly-mulls-new-strikes": 1798719035.277926,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rules-out-us-talks-until-seven-conditions-strait-hormuz-met": 1798627832.8566072,
@@ -3923,6 +3935,7 @@
 "https://www.milatgazetesi.com/iran-havalimanlari-yeniden-hizmete-acildi": 1798645836.062465,
 "https://www.milatgazetesi.com/iskur-programlarindaki-gunluk-odeme-yuzde-30-artti": 1798459279.200664,
 "https://www.milatgazetesi.com/israil-basini-irana-karsi-yuksek-alarmdayiz": 1798668058.5568898,
+"https://www.milatgazetesi.com/israil-gazzeye-saldirdi-1-kisi-vefat-etti": 1798749065.5010667,
 "https://www.milatgazetesi.com/israilden-lubnanda-suikast-iddiasi": 1798408853.954371,
 "https://www.milatgazetesi.com/issizlik-rakamlari-aciklandi-18": 1798616437.0935152,
 "https://www.milatgazetesi.com/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-8-ilceye-arac-kisitlamasi": 1798526437.7262769,
@@ -4470,6 +4483,7 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-erzurumdaki-kazada-vefat-edenler-icin-bassagligi-mesaji-968580.html": 1798704634.3639262,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-kizi-vefat-eden-ahmet-turke-bassagligi-dilegi-968501.html": 1798651848.190047,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-medaim-yanik-icin-bassagligi-mesaji-968100.html": 1798445439.3647733,
+"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdoganin-2026-yili-mesaisi-9-ulkeye-11-ziyaret-90-ikili-gorusme-968693.html": 1798749065.5010667,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-yardimcisi-yilmazdan-birlik-ve-kardeslik-vurgusu-968457.html": 1798629462.4564178,
 "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak-968081.html": 1798437655.4274547,
 "https://www.trthaber.com/haber/gundem/devlet-bahceliden-yeni-yil-mesaji-968627.html": 1798719502.447842,
@@ -4691,7 +4705,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 188,
+"sayi": 189,
 "tarih": "2026-12-31"
 },
 "hatalar": {

@@ -1577,6 +1577,20 @@
 "yitir"
 ],
 1798712683.3125746
+],
+[
+[
+"daki",
+"detay",
+"erzur",
+"grafi",
+"hazir",
+"ilisk",
+"kazas",
+"otobu",
+"video"
+],
+1798713044.6192653
 ]
 ],
 "gorulen": {
@@ -1730,6 +1744,7 @@
 "https://dogruhaber.com.tr/ensarullahtan-anlamli-turkiye-mesaji-israil-ile-savasirsa-turkiyenin-yaninda-olacagiz": 1798665416.575101,
 "https://dogruhaber.com.tr/erzurumda-23-kisiye-mezar-olan-kazada-gorgu-tanigi-o-anlari-anlatti": 1798707052.4464622,
 "https://dogruhaber.com.tr/erzurumda-katliam-gibi-kaza-onlarca-olu-ve-yarali-var": 1798690235.904593,
+"https://dogruhaber.com.tr/erzurumdaki-otobus-kazasina-iliskin-yeni-detaylar-3d-video-grafik-hazirlandi": 1798713044.6192653,
 "https://dogruhaber.com.tr/erzurumdaki-otobus-kazasinda-surucunun-degil-tur-firmasinin-sahibinin-ehliyeti-takili-cikti": 1798705845.50449,
 "https://dogruhaber.com.tr/erzurumdaki-trafik-kazasi-icin-5-mufettis-gorevlendirildi": 1798708239.0801964,
 "https://dogruhaber.com.tr/evde-cekmecede-telefon-bulunduranlara-uyari-cuma-gunu-milyonlarca-telefon-kapanacak-mi": 1798656036.5976825,
@@ -1767,6 +1782,7 @@
 "https://dogruhaber.com.tr/gidadan-otomotive-elektronikten-tekstile-2027-gumruk-tarifeleri-belli-oldu": 1798699236.5149398,
 "https://dogruhaber.com.tr/gocmen-olumleri-yuzde-86-artti": 1798564236.5029979,
 "https://dogruhaber.com.tr/googlein-gemini-test-ortamina-siber-saldiri-iki-modelin-kod-kopyalari-ele-gecirildi": 1798570857.3848867,
+"https://dogruhaber.com.tr/googlein-yapay-zeka-sirlari-hackerlarin-eline-gecti": 1798713044.6192653,
 "https://dogruhaber.com.tr/guney-korede-kimyasal-fabrikasinda-yangin": 1798558250.316761,
 "https://dogruhaber.com.tr/guterresten-abdye-kinama-kuba-saldirisi-uluslararasi-hukukun-ihlali": 1798475134.3963244,
 "https://dogruhaber.com.tr/guterresten-abdye-kinama-kuba-saldirisi-uluslararasi-hukukun-ihlali-1": 1798476636.052584,
@@ -2554,6 +2570,7 @@
 "https://www.aa.com.tr/tr/gundem/ankarada-duzenlenen-cocuklarin-dijital-guvenligi-toplantisi-bm-raporunda-kuresel-donum-noktasi-olarak-gosterildi/4172813": 1798414247.8416934,
 "https://www.aa.com.tr/tr/gundem/ankarada-uyusturucu-operasyonlarinda-31-supheli-tutuklandi/4172590": 1798387265.9963243,
 "https://www.aa.com.tr/tr/gundem/ankarada-vasaklar-sitenin-guvenlik-kamerasinca-goruntulendi/4173576": 1798463436.671729,
+"https://www.aa.com.tr/tr/gundem/ankarada-yolcu-otobuslerine-denetim-yapildi/4176868": 1798713044.6192653,
 "https://www.aa.com.tr/tr/gundem/antalyada-hali-saha-macinda-kalp-krizi-geciren-kisi-hayatini-kaybetti/4175609": 1798624853.5377731,
 "https://www.aa.com.tr/tr/gundem/antalyada-saganagin-ardindan-hasar-tespiti-yapiliyor/4173421": 1798458048.4153106,
 "https://www.aa.com.tr/tr/gundem/antalyada-saganak-ve-kar-yagisi-yasami-olumsuz-etkiledi/4172406": 1798369645.5974958,
@@ -4298,7 +4315,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 93,
+"sayi": 94,
 "tarih": "2026-12-31"
 },
 "hatalar": {

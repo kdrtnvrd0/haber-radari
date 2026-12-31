@@ -2,35 +2,6 @@
 "basliklar": [
 [
 [
-"belir",
-"besle",
-"hisle",
-"iyi",
-"kim",
-"kinad",
-"kore",
-"kuba",
-"kuzey",
-"lider",
-"saldi",
-"trump"
-],
-1798612246.9187474
-],
-[
-[
-"abluk",
-"amans",
-"cocuk",
-"dogma",
-"gazze",
-"gozun",
-"israi"
-],
-1798612246.9187474
-],
-[
-[
 "duzen",
 "gazze",
 "istan",
@@ -1615,7 +1586,6 @@
 "https://dogruhaber.com.tr/2027-yili-arabuluculuk-ucret-tarifesi-belli-oldu": 1798519233.9351366,
 "https://dogruhaber.com.tr/2027-yili-kamu-konutlari-kira-tarifesi-aciklandi": 1798521035.0410683,
 "https://dogruhaber.com.tr/2027-yili-muayene-ve-recete-katilim-paylari-belli-oldu": 1798698572.2419894,
-"https://dogruhaber.com.tr/2027-yilinda-uygulanacak-dogal-gaz-lisans-ve-sertifika-bedelleri-belli-oldu": 1798353047.5696783,
 "https://dogruhaber.com.tr/25-kisi-hayatini-kaybetmisti-erzurum-valisi-barustan-aciklama": 1798690838.2425666,
 "https://dogruhaber.com.tr/3-il-icin-icin-kuvvetli-kar-yagisi-uyarisi": 1798431032.4339917,
 "https://dogruhaber.com.tr/3-il-icin-sari-kodlu-uyari-1": 1798536035.1252217,
@@ -2424,7 +2394,6 @@
 "https://www.aa.com.tr/tr/ekonomi/e-ruhsat-uygulamasinin-konut-uretiminde-hizi-artirmasi-burokratik-yuku-azaltmasi-bekleniyor/4174291": 1798533206.3522613,
 "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914": 1798456833.791377,
 "https://www.aa.com.tr/tr/ekonomi/elektrik-dagitim-sirketlerinin-satin-alma-ve-satis-islemlerine-iliskin-yonetmelikte-degisiklik/4176415": 1798698572.2419894,
-"https://www.aa.com.tr/tr/ekonomi/elektrikte-serbest-tuketici-limiti-2027de-300-kilovatsaat-olacak/4172155": 1798353047.5696783,
 "https://www.aa.com.tr/tr/ekonomi/emtia-piyasasinda-bu-hafta-faiz-endiseleri-jeopolitik-gelismeler-ve-kuresel-arz-riskleri-belirleyici-oldu/4172264": 1798360246.822453,
 "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligine-iliskin-2027de-uygulanacak-idari-para-cezalari-artirildi/4175283": 1798612838.0909936,
 "https://www.aa.com.tr/tr/ekonomi/enpara-bank-genel-muduru-turkmen-2027de-daha-destekleyici-bir-ekonomik-gorunum-bekliyor/4174341": 1798534249.1562524,
@@ -2601,6 +2570,7 @@
 "https://www.aa.com.tr/tr/gundem/erzurum-kars-agri-ve-ardahanda-soguk-hava-etkili-oluyor/4174219": 1798532433.4996693,
 "https://www.aa.com.tr/tr/gundem/erzurum-kars-ardahan-ve-tuncelide-kar-etkili-oluyor/4175347": 1798615853.9974616,
 "https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-25-kisi-yaralandi/4176367": 1798690838.2425666,
+"https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-hayatini-kaybetti-26-kisi-yaralandi/4176367": 1798698649.304742,
 "https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-oldu-25-kisi-yaralandi/4176367": 1798690235.904593,
 "https://www.aa.com.tr/tr/gundem/esenyurtta-kentsel-donusume-giren-bina-d-100-kara-yoluna-dogru-yikildi/4173567": 1798462866.2932277,
 "https://www.aa.com.tr/tr/gundem/gazze-ile-dayanisma-icin-avrupadan-kuduse-yuruyen-baris-aktivistleri-istanbula-ulasti/4174399": 1798541506.704391,
@@ -3058,7 +3028,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in": 1798385445.354416,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar": 1798372241.470545,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt": 1798356646.2648263,
-"https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter": 1798353047.5696783,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans": 1798399230.8617005,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz": 1798385445.354416,
 "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show": 1798384051.0026789,
@@ -3429,6 +3398,7 @@
 "https://www.milatgazetesi.com/abdnin-kubaya-yonelik-saldirisina-tepkiler-buyuyor": 1798557644.4249153,
 "https://www.milatgazetesi.com/acil-saglik-filosuna-600-yeni-arac-takviyesi": 1798387265.9963243,
 "https://www.milatgazetesi.com/ahmet-turkun-kizi-vefat-etti": 1798625439.1446881,
+"https://www.milatgazetesi.com/akaryakitta-otomatik-otv-artisi-durduruldu": 1798698649.304742,
 "https://www.milatgazetesi.com/akaryakitta-otv-zammi-yapilmayacak": 1798539633.4140217,
 "https://www.milatgazetesi.com/akifin-cizgisi-sanatseverlerle-bulustu": 1798484457.7508407,
 "https://www.milatgazetesi.com/akkuyuda-ilk-elektrik-icin-tarih-verildi": 1798455657.7123098,
@@ -3453,7 +3423,6 @@
 "https://www.milatgazetesi.com/askeri-ustunlukte-koklu-degisim-israil-turkiyenin-askeri-gucunden-rahatsiz": 1798437655.4274547,
 "https://www.milatgazetesi.com/avrupada-hastanelerde-maske-alarmi": 1798635036.1168518,
 "https://www.milatgazetesi.com/avrupada-siber-saldirilar-son-ceyrekte-yuzde-207-artti": 1798447240.1269686,
-"https://www.milatgazetesi.com/bahceliden-2027-icin-baris-cagrisi-ilk-adimi-atmaya-talibiz": 1798353047.5696783,
 "https://www.milatgazetesi.com/bahceliden-ahmet-turke-taziye-mesaji": 1798651236.8760166,
 "https://www.milatgazetesi.com/bakan-ciftciden-kimlik-kartlari-icin-uyari": 1798494638.4414115,
 "https://www.milatgazetesi.com/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama": 1798374033.0429518,

@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"artis",
-"cogun",
-"faiz",
-"fed",
-"goste",
-"ilave",
-"ongor",
-"tutan",
-"yetki"
-],
-1798664455.9754128
-],
-[
-[
 "anlam",
 "ensar",
 "israi",
@@ -1849,6 +1835,33 @@
 "zam"
 ],
 1798750232.0240896
+],
+[
+[
+"alina",
+"ardin",
+"gozal",
+"kazas",
+"kisin",
+"oldug",
+"otobu",
+"suruc",
+"tedav"
+],
+1798751445.4305785
+],
+[
+[
+"arife",
+"cocug",
+"gazze",
+"israi",
+"kadin",
+"katle",
+"soyki",
+"yilin"
+],
+1798751445.4305785
 ]
 ],
 "gorulen": {
@@ -3223,8 +3236,6 @@
 "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana": 1798671663.6634543,
 "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms": 1798414247.8416934,
 "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return": 1798415433.928262,
-"https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election": 1798405261.3643653,
-"https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers": 1798405261.3643653,
 "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza": 1798477835.0092578,
 "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel": 1798419656.8065445,
 "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help": 1798501836.0740821,
@@ -3361,11 +3372,13 @@
 "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid": 1798695026.9966402,
 "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran": 1798720833.32125,
 "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says": 1798700453.9526527,
+"https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet": 1798751445.4305785,
 "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats": 1798717235.290537,
 "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable": 1798732850.3433912,
 "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico": 1798685438.3550925,
 "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un": 1798746035.3152852,
 "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027": 1798702249.0398488,
+"https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces": 1798751445.4305785,
 "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family": 1798732850.3433912,
 "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace": 1798741850.6008053,
 "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners": 1798734232.0110064,
@@ -3657,6 +3670,7 @@
 "https://www.haksozhaber.net/soykirimci-israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti-1252741h.htm": 1798564836.3043585,
 "https://www.haksozhaber.net/soykirimci-israil-in-gazze-ye-saldirilarinda-sehid-olan-filistinlilerin-sayisi-75-bine-ulasti-1252689h.htm": 1798475134.3963244,
 "https://www.haksozhaber.net/soykirimci-israil-ordusu-2026-da-iran-lubnan-ve-gazze-ye-yaklasik-24-bin-saldiri-duzenledi-1252811h.htm": 1798736458.5282977,
+"https://www.haksozhaber.net/soykirimci-israil-yeni-yilin-arifesinde-gazze-de-1-kadinla-1-cocugu-katletti-1252824h.htm": 1798751445.4305785,
 "https://www.haksozhaber.net/sudan-da-al-jazeera-kameramani-iha-saldirisinda-hayatini-kaybetti-1252789h.htm": 1798707655.4208965,
 "https://www.haksozhaber.net/suphesiz-ki-sen-onlari-dosdogru-bir-yola-davet-ediyorsun-1252747h.htm": 1798610455.7447102,
 "https://www.haksozhaber.net/suriye-nin-guneyinde-isid-in-ust-duzey-sorumlularindan-biri-yakalandi-1252818h.htm": 1798746035.3152852,
@@ -3939,7 +3953,6 @@
 "https://www.milatgazetesi.com/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak": 1798530034.8873608,
 "https://www.milatgazetesi.com/hukuk-muhakemeleri-kanunu-hakem-ucretleri-resmi-gazetede-yayimlandi": 1798701635.6626034,
 "https://www.milatgazetesi.com/hukuksuzluk-olagan-hale-geldi-insanlik-adina-ciddi-suclar-isleniyor": 1798696857.4624612,
-"https://www.milatgazetesi.com/hurmuzde-112-gemi-hasar-gordu": 1798405703.0864644,
 "https://www.milatgazetesi.com/hurmuzde-7-tanker-daha-deniz-mayinlarina-carpti": 1798699849.6625123,
 "https://www.milatgazetesi.com/hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-2": 1798456236.3760753,
 "https://www.milatgazetesi.com/hurmuzde-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi": 1798441257.9217134,
@@ -4445,6 +4458,7 @@
 "https://www.trthaber.com/haber/gundem/10-ilde-silah-kacakciligi-operasyonu-165-silah-ele-gecirildi-968436.html": 1798623636.0452335,
 "https://www.trthaber.com/haber/gundem/14-sehirde-2-milyon-metrekareden-fazla-alan-fidanla-bulusturuldu-968498.html": 1798647870.750592,
 "https://www.trthaber.com/haber/gundem/2026da-yaniltici-iddialara-karsi-9-dilde-229-aciklama-yapildi-968505.html": 1798655450.3659186,
+"https://www.trthaber.com/haber/gundem/23-kisinin-oldugu-otobus-kazasinin-surucusu-tedavisinin-ardindan-gozaltina-alinacak-968701.html": 1798751445.4305785,
 "https://www.trthaber.com/haber/gundem/7-ilde-organize-suclarla-mucadele-operasyonu-81-tutuklama-968471.html": 1798633849.484217,
 "https://www.trthaber.com/haber/gundem/75-ildeki-uyusturucu-operasyonlarinda-906-supheli-tutuklandi-968608.html": 1798711256.4975395,
 "https://www.trthaber.com/haber/gundem/abdullah-guler-engellilerimizin-yasam-konforlarini-artirmaya-devam-edecegiz-968459.html": 1798630247.1761065,
@@ -4487,9 +4501,7 @@
 "https://www.trthaber.com/haber/gundem/bakan-kurum-dijital-donusumle-mulkiyet-haklarini-guclendiren-adimlari-bir-yila-sigdirdik-968287.html": 1798544437.4157357,
 "https://www.trthaber.com/haber/gundem/bakan-kurum-milat-gibi-adimlari-bir-yila-sigdirdik-968687.html": 1798743654.7788694,
 "https://www.trthaber.com/haber/gundem/bakan-kurumdan-bu-yil-sehirleri-yesille-bulusturan-projelere-iliskin-paylasim-968605.html": 1798710647.1242168,
-"https://www.trthaber.com/haber/gundem/bakan-memisoglu-uzaktan-hasta-degerlendirme-sistemi-kapsaminda-336-bin-489-muayene-yapildi-968060.html": 1798405703.0864644,
 "https://www.trthaber.com/haber/gundem/bakan-tekin-mamak-anadolu-imam-hatip-lisesinin-50-yil-donumu-programinda-konustu-968341.html": 1798572035.8292003,
-"https://www.trthaber.com/haber/gundem/bakan-tekin-su-an-icin-ara-tatilleri-kaldirmak-gundemimizde-yok-968059.html": 1798405703.0864644,
 "https://www.trthaber.com/haber/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi-968169.html": 1798482647.2039118,
 "https://www.trthaber.com/haber/gundem/besiktas-2026yi-umutla-kapatti-968591.html": 1798707052.4464622,
 "https://www.trthaber.com/haber/gundem/cimere-7-milyon-525-bin-basvuru-yapildi-968494.html": 1798645238.3537521,
@@ -4731,7 +4743,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 0,
+"sayi": 3,
 "tarih": "2027-01-01"
 },
 "hatalar": {

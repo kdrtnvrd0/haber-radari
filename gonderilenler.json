@@ -2,44 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"cumhu",
-"deste",
-"espri",
-"kolom",
-"kuba",
-"nin",
-"saldi",
-"yinel"
-],
-1798609237.9435847
-],
-[
-[
-"baris",
-"cozul",
-"cumhu",
-"den",
-"gerek",
-"iran",
-"krizi",
-"misir",
-"sisi",
-"vurgu",
-"yolla"
-],
-1798609833.1270826
-],
-[
-[
-"istan",
-"otel",
-"yangi"
-],
-1798609833.1270826
-],
-[
-[
 "gazze",
 "mektu",
 "okyan",
@@ -1851,7 +1813,6 @@
 "https://dogruhaber.com.tr/kisin-faturasi-agir-oluyor-oto-tamir-ustasindan-suruculere-uyari": 1798380807.2079475,
 "https://dogruhaber.com.tr/kiyi-emniyeti-96-isci-alacak": 1798437033.1684775,
 "https://dogruhaber.com.tr/kizilaydan-gazzede-ailelere-cadir-destegi": 1798460436.740059,
-"https://dogruhaber.com.tr/kolombiya-cumhurbaskani-acikladi-trump-ile-harika-bir-gorusme-yapildi": 1798350631.1291869,
 "https://dogruhaber.com.tr/kolombiyanin-yeni-lideri-ile-eski-lideri-abdnin-kuba-saldirisi-nedeniyle-tartisti": 1798518646.2593248,
 "https://dogruhaber.com.tr/kombiyi-sonuna-kadar-acsaniz-da-eviniz-isinmiyorsa-sebebi-bu-olabilir": 1798458048.4153106,
 "https://dogruhaber.com.tr/komsu-ulkede-durum-daha-da-ciddilesiyor-maske-zorunlulugu-basladi": 1798495255.440675,
@@ -1904,7 +1865,6 @@
 "https://dogruhaber.com.tr/nilufer-apartmani-davasinin-firarisi-turkiyeye-getirildi": 1798527657.2269902,
 "https://dogruhaber.com.tr/otomobil-tira-carpti-baba-ile-oglu-yasamini-yitirdi": 1798351253.269459,
 "https://dogruhaber.com.tr/pazar-alisverisine-cikan-diyarbakirli-vatandaslardan-asgari-ucret-tepkisi": 1798455036.0349953,
-"https://dogruhaber.com.tr/pendikte-bir-binada-korkutan-patlama-1i-agir-4-kisi-yaralandi": 1798350631.1291869,
 "https://dogruhaber.com.tr/pendikteki-patlamaya-iliskin-valilikten-aciklama": 1798360246.822453,
 "https://dogruhaber.com.tr/peteklerdeki-camurlasmis-tortular-hem-isinmayi-hem-de-butceyi-etkiliyor": 1798461048.3227167,
 "https://dogruhaber.com.tr/peygamber-sevdalilarindan-halka-siyer-yarismasina-katilim-cagrisi": 1798528836.210337,
@@ -1983,7 +1943,6 @@
 "https://dogruhaber.com.tr/turkiyenin-en-kalabalik-ilceleri-tespit-edilerek-duyuruldu": 1798466472.6368518,
 "https://dogruhaber.com.tr/turkiyenin-saglik-turizmindeki-yukselisi-hindistan-parlamentosunun-gundeminde": 1798650651.6473606,
 "https://dogruhaber.com.tr/turkseker-259-surekli-isci-alimi-yapacak": 1798395035.1401975,
-"https://dogruhaber.com.tr/uc-otomobil-kazaya-karisti-cok-sayida-yarali-var": 1798350631.1291869,
 "https://dogruhaber.com.tr/ukrayna-sanayi-tesisini-vurdu": 1798396267.3576925,
 "https://dogruhaber.com.tr/ukraynanin-saldirilarinda-cok-sayida-kisi-oldu": 1798650651.6473606,
 "https://dogruhaber.com.tr/ulke-genelinde-saganak-ve-kar-yagisi-bekleniyor": 1798518036.1158051,
@@ -3940,6 +3899,7 @@
 "https://www.trthaber.com/haber/gundem/ak-parti-genel-sekreteri-inan-izmirde-yepyeni-bir-donemin-kapilarini-hep-birlikte-aciyoruz-968014.html": 1798354232.9606993,
 "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-kizi-vefat-eden-ahmet-turke-bassagligi-diledi-968461.html": 1798630837.1613665,
 "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-kubanin-egemenligine-ve-toprak-butunlugune-donuk-saldirilar-kabul-edilemez-968163.html": 1798478434.7680037,
+"https://www.trthaber.com/haber/gundem/akaryakitta-otomatik-otv-artisi-durduruldu-968550.html": 1798696235.3678627,
 "https://www.trthaber.com/haber/gundem/ankara-istanbul-ve-izmirdeki-bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968408.html": 1798615853.9974616,
 "https://www.trthaber.com/haber/gundem/asgari-ucret-artisini-firsata-cevirmek-isteyenlere-tavizsiz-denetim-968205.html": 1798524639.3889737,
 "https://www.trthaber.com/haber/gundem/asrin-insa-seferberliginde-bagimsiz-bolum-sayisi-670-bine-ulasti-968125.html": 1798451435.2177722,

@@ -2,31 +2,6 @@
 "basliklar": [
 [
 [
-"ifade",
-"israi",
-"katil",
-"netan",
-"uyari",
-"verme"
-],
-1798658957.2634532
-],
-[
-[
-"almay",
-"artan",
-"belci",
-"calis",
-"hukum",
-"karsi",
-"onlem",
-"saldi",
-"siber"
-],
-1798658957.2634532
-],
-[
-[
 "balis",
 "duzen",
 "fuze",
@@ -2080,7 +2055,6 @@
 "https://dogruhaber.com.tr/isgal-ordusu-bir-genc-kizi-canli-kalkan-olarak-kullandi": 1798488636.6209772,
 "https://dogruhaber.com.tr/isgal-zindanlarinda-bu-yil-kac-filistinli-esir-sehit-oldu": 1798728629.8422287,
 "https://dogruhaber.com.tr/isgalcilerden-bati-seriada-79-donum-filistin-arazisine-daha-el-koyma-karari": 1798476636.052584,
-"https://dogruhaber.com.tr/isgalcilere-ait-savas-ucaklari-lubnanda-yerlesim-alanlarini-hedef-aldi": 1798399846.7930605,
 "https://dogruhaber.com.tr/ispanya-krali-feijooyu-basbakan-adayi-olarak-gosterdi": 1798555834.4341145,
 "https://dogruhaber.com.tr/israil-gazzeye-yonelik-bombardimanini-yogunlastiriyor": 1798556454.5687916,
 "https://dogruhaber.com.tr/issizlik-rakamlari-aciklandi-17": 1798614637.8635054,
@@ -2902,6 +2876,7 @@
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-bahreynin-ankara-buyukelcisi-marzuku-kabul-etti/4174457": 1798539033.7950466,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmazdan-2026-yilina-iliskin-paylasim/4176193": 1798657258.0254679,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101": 1798578056.517407,
+"https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskanligindan-2026da-yurutulen-faaliyetlere-iliskin-paylasim/4177428": 1798745458.2150996,
 "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak/4172858": 1798439337.234485,
 "https://www.aa.com.tr/tr/gundem/depremden-etkilenen-muradiyede-konteyner-kurulumu-suruyor/4175329": 1798614637.8635054,
 "https://www.aa.com.tr/tr/gundem/dilucu-sinir-kapisinda-20-kilometrelik-tir-kuyrugu-olustu/4177021": 1798720833.32125,
@@ -2952,7 +2927,6 @@
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-turkiye-suriyenin-egemenligini-ve-toprak-butunlugunu-kararlilikla-desteklemeye-devam-edecek/4174745": 1798551625.2574162,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim/4173914": 1798479049.3264031,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskanligi-2026da-yaniltici-iddialara-karsi-9-dilde-229-aciklama-yapildigini-bildirdi/4176190": 1798656635.1072383,
-"https://www.aa.com.tr/tr/gundem/isparta-ve-konyanin-bazi-ilcelerinde-egitime-bir-gun-ara-verildi/4172679": 1798399846.7930605,
 "https://www.aa.com.tr/tr/gundem/istanbul-anadolu-cumhuriyet-bassavciligindan-pendik-anadolu-lisesi-mudurunun-olumune-iliskin-aciklama/4173467": 1798459279.200664,
 "https://www.aa.com.tr/tr/gundem/istanbul-jandarmasindan-yeni-yil-oncesi-alinan-tedbirlere-iliskin-paylasim/4175731": 1798634434.3771465,
 "https://www.aa.com.tr/tr/gundem/istanbulda-112ye-gelen-14-7-milyon-cagrinin-yuzde-57-52si-vakaya-donusmedi/4174273": 1798532433.4996693,
@@ -3339,6 +3313,7 @@
 "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends": 1798687607.3227088,
 "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir": 1798704054.5169435,
 "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank": 1798707655.4208965,
+"https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine": 1798745458.2150996,
 "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule": 1798685438.3550925,
 "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid": 1798695026.9966402,
 "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran": 1798720833.32125,
@@ -3569,7 +3544,6 @@
 "https://www.haksozhaber.net/irak-ta-tum-sinir-kapilarinin-merkezi-hukumet-tarafindan-yonetilecegi-aciklandi-1252768h.htm": 1798636837.9423862,
 "https://www.haksozhaber.net/irak-ta-yonetim-ile-iran-destekli-ketaib-hizbullah-gerilimi-buyuyor-1252653h.htm": 1798404032.5175314,
 "https://www.haksozhaber.net/iran-umman-denizi-nde-2-yabanci-tekneye-el-koydu-1252730h.htm": 1798545655.443258,
-"https://www.haksozhaber.net/isa-bir-multeciydi-bu-olay-bugun-yasansaydi-biz-kim-olurduk-1252649h.htm": 1798399846.7930605,
 "https://www.haksozhaber.net/isgal-gucleri-bati-seria-da-bircok-bolgeye-baskin-duzenledi-1252729h.htm": 1798545035.4502373,
 "https://www.haksozhaber.net/isgal-rejimi-bati-seria-da-427-yeni-yasa-disi-yerlesim-birimi-insa-etmeyi-planliyor-1252737h.htm": 1798556454.5687916,
 "https://www.haksozhaber.net/isgalci-israil-2026-da-bati-seria-da-7-bin-700-filistinliyi-gozaltina-aldi-1252770h.htm": 1798642237.6008756,
@@ -4009,7 +3983,6 @@
 "https://www.milatgazetesi.com/turk-kizilaydan-gazzeye-cadir-destegi": 1798456833.791377,
 "https://www.milatgazetesi.com/turkiye-2026da-diplomasinin-merkezlerinden-oldu": 1798619468.9956021,
 "https://www.milatgazetesi.com/turkiye-ab-ticaretinde-yeni-donem": 1798611901.498955,
-"https://www.milatgazetesi.com/turkiye-dahil-6-ulkeden-sudan-aciklamasi": 1798399846.7930605,
 "https://www.milatgazetesi.com/turkiye-ekonomisinin-2027-yol-haritasi-belli-oldu": 1798627832.8566072,
 "https://www.milatgazetesi.com/turkiyede-2026da-37-bin-834-deprem-meydana-geldi": 1798621257.3894613,
 "https://www.milatgazetesi.com/turkiyede-atik-su-aritma-tesisi-sayisi-9-kat-artti": 1798627832.8566072,
@@ -4141,6 +4114,7 @@
 "https://www.trthaber.com/haber/dunya/fransa-cumhurbaskani-secimlerinin-yaklasmasiyla-siber-saldirilar-giderek-artiyor-968603.html": 1798709463.7983403,
 "https://www.trthaber.com/haber/dunya/fransa-gocmen-botlarini-durdurmak-icin-yeni-polis-birimi-kuruyor-968364.html": 1798602635.1763916,
 "https://www.trthaber.com/haber/dunya/fransa-hukumeti-ulke-esi-benzeri-gorulmemis-boyuttaki-siber-saldiri-dalgasiyla-karsi-karsiya-968496.html": 1798645836.062465,
+"https://www.trthaber.com/haber/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi-968689.html": 1798745458.2150996,
 "https://www.trthaber.com/haber/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi-968441.html": 1798624235.5646508,
 "https://www.trthaber.com/haber/dunya/fransiz-siyasetcilerden-macrona-abdnin-kuba-saldirisini-kinamasi-cagrisi-968124.html": 1798450649.8236642,
 "https://www.trthaber.com/haber/dunya/gadi-eisenkot-hukumet-karsiti-protestolar-nedeniyle-davos-zirvesine-katilmayacak-968290.html": 1798547444.9744356,

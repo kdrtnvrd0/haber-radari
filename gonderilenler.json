@@ -1799,6 +1799,19 @@
 "tanke"
 ],
 1798739444.9030228
+],
+[
+[
+"adale",
+"bakan",
+"derne",
+"gurle",
+"kabul",
+"kudus",
+"miras",
+"uyele"
+],
+1798740051.6971946
 ]
 ],
 "gorulen": {
@@ -2084,6 +2097,7 @@
 "https://dogruhaber.com.tr/kuba-abd-ile-diplomatik-iliskilerini-kesti": 1798472435.2906737,
 "https://dogruhaber.com.tr/kuba-devlet-baskani-diaz-canelden-olasi-abd-saldirisina-iliskin-aciklama": 1798434632.8274205,
 "https://dogruhaber.com.tr/kuba-devlet-baskanindan-abdnin-diyalog-iddialarina-iliskin-aciklama": 1798519233.9351366,
+"https://dogruhaber.com.tr/kuba-lideri-diaz-canel-tehditler-ve-tehlikelerin-sona-ermedigi-uyarisinda-bulundu": 1798740051.6971946,
 "https://dogruhaber.com.tr/kuba-vuruldu-paris-gerildi-trumptan-macrona-fransiz-devrimi-gondermesi": 1798488636.6209772,
 "https://dogruhaber.com.tr/kubadan-abdye-tepki-artik-diplomatik-iliski-yok": 1798471247.5829947,
 "https://dogruhaber.com.tr/kubadan-ilk-aciklama-ya-vatan-ya-olum-kazanacagiz": 1798452648.3702831,
@@ -2163,7 +2177,6 @@
 "https://dogruhaber.com.tr/soz-ve-kalem-yuru-bahar-seninle-gelsin-basligiyla-cikti": 1798708239.0801964,
 "https://dogruhaber.com.tr/spkdan-yeni-kararlar-29-fon-yeniden-aciliyor-12-fonda-son-asama": 1798604433.6874247,
 "https://dogruhaber.com.tr/stklardan-islami-kuruluslara-yonelik-hukuksuz-operasyonlara-tepki": 1798692048.7765048,
-"https://dogruhaber.com.tr/sudan-etiyopyayi-resmen-saldirgan-devlet-ilan-etti": 1798393853.948068,
 "https://dogruhaber.com.tr/sudan-ordusu-etiyopya-yonunden-gelen-ihalari-dusurdu": 1798624853.5377731,
 "https://dogruhaber.com.tr/tasinmaz-satislarinda-guvenli-odeme-sistemi-yarindan-itibaren-zorunlu-oluyor": 1798700453.9526527,
 "https://dogruhaber.com.tr/tasinmaz-satislarinda-yeni-donem-veriler-aylik-olarak-aktarilacak": 1798626041.9667387,
@@ -2531,6 +2544,7 @@
 "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz/4174094": 1798501243.3163943,
 "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canelden-abd-saldirisina-iliskin-aciklama/4173474": 1798459279.200664,
 "https://www.aa.com.tr/tr/dunya/kuba-disisleri-bakani-rodriguez-abdyi-kirli-siyaset-yurutmekle-sucladi/4172839": 1798431632.4843862,
+"https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canel-tehditler-ve-tehlikelerin-sona-ermedigi-uyarisinda-bulundu/4177370": 1798740051.6971946,
 "https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji/4176284": 1798664455.9754128,
 "https://www.aa.com.tr/tr/dunya/kuba-rusya-ve-cinin-destegiyle-toplanan-bmgkde-abd-saldirisi-kinandi/4175201": 1798608595.846493,
 "https://www.aa.com.tr/tr/dunya/kuzey-kore-lideri-kim-trumpa-iyi-hisler-besledigini-belirtirken-kuba-saldirisini-kinadi/4175279": 1798612246.9187474,
@@ -2688,6 +2702,7 @@
 "https://www.aa.com.tr/tr/ekonomi/erdemir-2027de-ihracatta-yeni-pazarlara-odaklanacak/4175709": 1798629054.9181325,
 "https://www.aa.com.tr/tr/ekonomi/faizsiz-evlilik-kredisinden-260-bine-yakin-genc-yararlandi/4173049": 1798446037.4837089,
 "https://www.aa.com.tr/tr/ekonomi/fed-tutanaklari-yetkililerin-cogunun-ilave-faiz-artislari-ongordugunu-gosterdi/4176281": 1798664455.9754128,
+"https://www.aa.com.tr/tr/ekonomi/gabarda-gunluk-petrol-uretimi-86-bin-600-varile-ulasti/4177315": 1798740051.6971946,
 "https://www.aa.com.tr/tr/ekonomi/gelecek-yil-ithal-edilecek-bazi-urunlere-iliskin-denetim-tebligleri-yayimlandi/4177269": 1798731629.9629695,
 "https://www.aa.com.tr/tr/ekonomi/gelir-ve-kurum-gecici-vergi-beyannameleri-1-ocaktan-itibaren-e-beyan-uygulamasindan-alinacak/4175727": 1798629635.6426773,
 "https://www.aa.com.tr/tr/ekonomi/genel-kdv-uygulamalarinda-duzenleme-yapildi/4177308": 1798735230.583649,
@@ -2805,6 +2820,7 @@
 "https://www.aa.com.tr/tr/gundem/98-bin-89-kisi-kimlik-kartini-567-bin-613-kisi-ehliyetini-henuz-yenilemedi/4174731": 1798550437.6235468,
 "https://www.aa.com.tr/tr/gundem/aa-cevre-forumunun-ikincisi-8-ocakta-yapilacak/4175517": 1798621835.1354837,
 "https://www.aa.com.tr/tr/gundem/adalet-bakani-akin-gurlek-1000-hakim-ve-savci-yardimcisini-yargi-teskilatimiza-kazandiracagiz/4176346": 1798674034.5437634,
+"https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-mirasimiz-kudus-dernegi-uyelerini-kabul-etti/4177342": 1798740051.6971946,
 "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-yatirimcinin-hukuki-guvenirligi-acisindan-bir-kanun-paketi-hazirlamayi-dusunuyoruz/4175661": 1798626645.7364726,
 "https://www.aa.com.tr/tr/gundem/afyonkarahisarda-11-yasindaki-cocuk-uc-ayda-hafiz-oldu/4177273": 1798732237.399093,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-kaan-gururumuz-olarak-semalarda-yerini-aldi/4175046": 1798572555.7162168,
@@ -3013,6 +3029,7 @@
 "https://www.aa.com.tr/tr/gundem/ytb-baskani-turus-2026da-1200u-askin-proje-ve-faaliyet-gerceklestirdiklerini-soyledi/4176638": 1798716036.7878785,
 "https://www.aa.com.tr/tr/kultur/bakan-ersoy-2026-yilinin-kelimesinin-gerceklik-oldugunu-duyurdu/4175625": 1798626041.9667387,
 "https://www.aa.com.tr/tr/kultur/bakan-ersoy-alevilik-ve-bektasilik-ansiklopedisinin-2-bin-800-maddesinin-yazarlara-dagitimi-yapildi/4175513": 1798623636.0452335,
+"https://www.aa.com.tr/tr/kultur/dijital-sanatin-oncu-isimleri-essentia-sergisinde-bir-araya-geldi/4177368": 1798740051.6971946,
 "https://www.aa.com.tr/tr/kultur/dunya-etnospor-birligi-baskani-erdogan-gecmisini-bilmeyenin-kendine-ait-bir-gelecegi-olamaz/4173364": 1798455036.0349953,
 "https://www.aa.com.tr/tr/kultur/dunya-sahnelerinin-unlu-isimleri-2027de-muzikseverlerle-bulusacak/4174263": 1798533046.020896,
 "https://www.aa.com.tr/tr/kultur/dunyanin-farkli-sehirlerinde-bu-hafta-bircok-etkinlik-sanatseverlerle-bulusacak/4173251": 1798453235.210214,
@@ -3612,7 +3629,6 @@
 "https://www.haksozhaber.net/turkiye-den-kuba-daki-gelismelere-iliskin-diyalog-ve-hukuk-vurgusu-1252691h.htm": 1798477263.727481,
 "https://www.haksozhaber.net/ukmto-hurmuz-bogazi-nda-aralik-basindan-bu-yana-22-gemi-saldiriya-ugradi-1252801h.htm": 1798719502.447842,
 "https://www.haksozhaber.net/ukmto-hurmuz-bogazi-nda-bir-tanker-kimligi-belirsiz-bir-muhimmatla-vuruldu-1252719h.htm": 1798536035.1252217,
-"https://www.haksozhaber.net/uluslararasi-af-orgutu-nden-dr-ebu-safiyye-nin-serbest-birakilmasi-cagrisi-1252648h.htm": 1798393853.948068,
 "https://www.haksozhaber.net/ummetin-ortak-mirasi-etnik-sinirlara-hapsedilemez-1252725h.htm": 1798543552.8505492,
 "https://www.haksozhaber.net/umran-dergisinin-ocak-2027-tarihli-389-sayisi-cikti-1252812h.htm": 1798737030.9219208,
 "https://www.haksozhaber.net/van-in-muradiye-ilcesinde-618-konteyner-ve-1497-cadir-kuruldu-1252738h.htm": 1798564236.5029979,
@@ -4611,7 +4627,6 @@
 "https://www.trthaber.com/haber/turkiye/istanbulda-otel-yangini-968383.html": 1798609833.1270826,
 "https://www.trthaber.com/haber/turkiye/istanbulun-2026-afet-karnesi-her-3-ihbardan-2si-su-baskini-968248.html": 1798534249.1562524,
 "https://www.trthaber.com/haber/turkiye/izmirde-otomobilin-carptigi-cocuk-hayatini-kaybetti-968343.html": 1798578634.321603,
-"https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html": 1798393853.948068,
 "https://www.trthaber.com/haber/turkiye/kafede-kahve-makinasi-patladi-968232.html": 1798531254.2177587,
 "https://www.trthaber.com/haber/turkiye/kahramankazanda-geleneksel-koy-odasi-eglenceleri-ve-ferfene-geceleri-duzenlenecek-968320.html": 1798558250.316761,
 "https://www.trthaber.com/haber/turkiye/kahramanmarasta-7-bin-655-konutun-kurasi-cekildi-968162.html": 1798477835.0092578,
@@ -4656,7 +4671,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 174,
+"sayi": 175,
 "tarih": "2026-12-31"
 },
 "hatalar": {

@@ -2,60 +2,6 @@
 "basliklar": [
 [
 [
-"ataca",
-"bakan",
-"ciftc",
-"daki",
-"depre",
-"etkil",
-"evler",
-"icisl",
-"koyle",
-"temel",
-"van"
-],
-1798635036.1168518
-],
-[
-[
-"coktu",
-"dordu",
-"kaldi",
-"kez",
-"kocae",
-"mahsu"
-],
-1798635036.1168518
-],
-[
-[
-"bolge",
-"gorun",
-"iha",
-"mosko",
-"nde",
-"nin",
-"rusya",
-"saldi",
-"yasak",
-"yayim"
-],
-1798635655.632521
-],
-[
-[
-"bogaz",
-"gemi",
-"hurmu",
-"nda",
-"rekor",
-"saldi",
-"ugrad"
-],
-1798635655.632521
-],
-[
-[
 "arkas",
 "basin",
 "bilim",
@@ -1645,6 +1591,33 @@
 "suriy"
 ],
 1798721430.0906968
+],
+[
+[
+"bulus",
+"calma",
+"filis",
+"hikay",
+"islik",
+"istiy",
+"oyunu",
+"seyir"
+],
+1798722061.8591564
+],
+[
+[
+"bakan",
+"bazi",
+"ciftc",
+"ihmal",
+"kazad",
+"lazim",
+"oldug",
+"soyle",
+"zinci"
+],
+1798722061.8591564
 ]
 ],
 "gorulen": {
@@ -1715,6 +1688,7 @@
 "https://dogruhaber.com.tr/bakan-bayraktar-bangladesli-mevkidasiyla-enerji-is-birligini-gorustu": 1798653656.1800866,
 "https://dogruhaber.com.tr/bakan-ciftci-acikladi-gazzeye-114-bin-tonu-askin-insani-yardim-ulastirildi": 1798578056.517407,
 "https://dogruhaber.com.tr/bakan-ciftci-imzaladi-81-il-valiligine-genelge-gonderildi": 1798435846.344991,
+"https://dogruhaber.com.tr/bakan-ciftci-kazada-bazi-ihmaller-zinciri-oldugunu-soylemek-lazim": 1798722061.8591564,
 "https://dogruhaber.com.tr/bakan-ciftci-vanda-kalici-konutlarin-yapimina-ilkbaharda-baslayacagiz": 1798574456.6525214,
 "https://dogruhaber.com.tr/bakan-ciftci-vanda-tarih-verdi-koy-konutlarinin-temeli-1-nisan-2027de-atilacak": 1798645836.062465,
 "https://dogruhaber.com.tr/bakan-ciftciden-erzurumdaki-kaza-faciasina-iliskin-aciklama": 1798692635.1504402,
@@ -1887,7 +1861,6 @@
 "https://dogruhaber.com.tr/irandan-guney-koreye-uyari-sonuclarindan-sorumlu-olursunuz": 1798607435.5317833,
 "https://dogruhaber.com.tr/irandan-nukleer-faaliyet-hamlesi": 1798385445.354416,
 "https://dogruhaber.com.tr/irandan-petrol-ihracatini-artirmaya-yonelik-hamle": 1798541506.704391,
-"https://dogruhaber.com.tr/irandan-siyonist-rejimin-beyruta-yonelik-saldirisina-kinama": 1798375838.6646886,
 "https://dogruhaber.com.tr/isgal-ordusu-bir-genc-kizi-canli-kalkan-olarak-kullandi": 1798488636.6209772,
 "https://dogruhaber.com.tr/isgalcilerden-bati-seriada-79-donum-filistin-arazisine-daha-el-koyma-karari": 1798476636.052584,
 "https://dogruhaber.com.tr/isgalcilere-ait-savas-ucaklari-lubnanda-yerlesim-alanlarini-hedef-aldi": 1798399846.7930605,
@@ -2731,7 +2704,6 @@
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazana-iliskin-yazi-gonderildi/4175807": 1798633849.484217,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-yaklasik-107-bin-motokuryeye-guvenli-surus-uyarisi/4174471": 1798541506.704391,
 "https://www.aa.com.tr/tr/gundem/igdirda-uyduyla-izlenen-bozkir-delicesinin-53-bin-916-kilometrelik-yolculugu/4174380": 1798547444.9744356,
-"https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172480": 1798376452.7716928,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-turkiye-suriyenin-egemenligini-ve-toprak-butunlugunu-kararlilikla-desteklemeye-devam-edecek/4174745": 1798551625.2574162,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim/4173914": 1798479049.3264031,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskanligi-2026da-yaniltici-iddialara-karsi-9-dilde-229-aciklama-yapildigini-bildirdi/4176190": 1798656635.1072383,
@@ -2773,7 +2745,6 @@
 "https://www.aa.com.tr/tr/gundem/msb-mehmetcigin-yeni-yil-mesajini-paylasti/4176960": 1798720833.32125,
 "https://www.aa.com.tr/tr/gundem/msb-s-400-uzun-menzilli-hava-ve-fuze-savunma-sistemleri-ulkemizden-ayrildi/4175401": 1798617033.3204372,
 "https://www.aa.com.tr/tr/gundem/muglada-saganak-ve-kar-etkili-oldu/4172479": 1798384236.8608034,
-"https://www.aa.com.tr/tr/gundem/muglanin-seydikemer-ilcesinin-yuksek-kesimlerinde-kar-yagisi-etkili-oldu/4172479": 1798376452.7716928,
 "https://www.aa.com.tr/tr/gundem/osym-bu-yil-14-milyondan-fazla-adaya-sinav-hizmeti-verdi/4176899": 1798713633.7173998,
 "https://www.aa.com.tr/tr/gundem/osym-sozlesmeli-saglik-personeli-alimi-icin-tercih-surecini-yarin-baslatacak/4174555": 1798544437.4157357,
 "https://www.aa.com.tr/tr/gundem/prof-dr-medaim-yanik-vefat-etti/4173040": 1798446037.4837089,
@@ -2833,6 +2804,7 @@
 "https://www.aa.com.tr/tr/kultur/dunya-sahnelerinin-unlu-isimleri-2027de-muzikseverlerle-bulusacak/4174263": 1798533046.020896,
 "https://www.aa.com.tr/tr/kultur/dunyanin-farkli-sehirlerinde-bu-hafta-bircok-etkinlik-sanatseverlerle-bulusacak/4173251": 1798453235.210214,
 "https://www.aa.com.tr/tr/kultur/gokhan-kelesin-fantazmagorya-sergisi-dijital-cagin-gozetim-ve-yalnizligini-sorguluyor/4174449": 1798557037.9375072,
+"https://www.aa.com.tr/tr/kultur/islik-calmak-istiyorum-bir-filistin-hikayesi-oyunu-seyirciyle-bulustu/4176450": 1798722061.8591564,
 "https://www.aa.com.tr/tr/kultur/kadim-uygarliklarin-cini-gelenegini-ozgun-desenlerle-gelecege-tasiyor/4176936": 1798715432.5466757,
 "https://www.aa.com.tr/tr/kultur/kazakistanin-baskenti-astana-yeni-yili-isil-isil-karsiliyor/4174271": 1798533637.3342574,
 "https://www.aa.com.tr/tr/kultur/kazim-yarim-kalan-filmi-1-ocakta-sinemaseverlerle-bulusacak/4174279": 1798534249.1562524,
@@ -2853,7 +2825,6 @@
 "https://www.aa.com.tr/tr/kultur/turkmen-sinemasinin-usta-yonetmeni-hocakulu-narliyev-vefat-etti/4173320": 1798453850.1692302,
 "https://www.aa.com.tr/tr/kultur/yilin-ilk-haftasinda-6-film-vizyona-girecek/4176985": 1798718455.8963878,
 "https://www.aa.com.tr/tr/kultur/zorlu-psm-2026da-1300-etkinlikte-600-bine-yakin-sanatseveri-agirladi/4174966": 1798565080.3788242,
-"https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-/4172454": 1798376452.7716928,
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-tamamlandi/4172724": 1798404032.5175314,
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-basladi/4173556": 1798463436.671729,
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-tamamlandi/4173953": 1798491055.1014762,
@@ -2973,7 +2944,6 @@
 "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world": 1798714233.7320483,
 "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter": 1798561517.204809,
 "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana": 1798671663.6634543,
-"https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable": 1798376452.7716928,
 "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms": 1798414247.8416934,
 "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions": 1798401034.2059848,
 "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz": 1798404632.6252975,
@@ -3169,6 +3139,7 @@
 "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list": 1798698033.1732662,
 "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence": 1798702249.0398488,
 "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig": 1798718455.8963878,
+"https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul": 1798722061.8591564,
 "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league": 1798378003.3222065,
 "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league": 1798653035.1781497,
 "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba": 1798471847.7282774,
@@ -4223,7 +4194,6 @@
 "https://www.trthaber.com/haber/gundem/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazan-ayi-yazisi-968468.html": 1798632651.696303,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-burhanettin-duran-trt-haberde-968338.html": 1798567836.799054,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-binlerce-yurek-1-ocakta-galata-koprusunde-vicdanin-sesi-olacak-968168.html": 1798479636.7301526,
-"https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-mehmet-akif-ersoy-tarihimize-silinmez-bir-muhur-vurmustur-968043.html": 1798375838.6646886,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-terorsuz-bolge-hedefi-yine-terorsuz-turkiye-vizyonumuzun-ayrilmaz-bir-parcasidir-968295.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-turkiye-baris-icin-inisiyatiflerin-olusmasina-katki-veriyor-968338.html": 1798572035.8292003,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-yeni-yilda-da-turkiye-yuzyili-hedeflerimiz-icin-calismayi-surdurecegiz-968482.html": 1798638649.0391393,
@@ -4407,7 +4377,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 124,
+"sayi": 127,
 "tarih": "2026-12-31"
 },
 "hatalar": {

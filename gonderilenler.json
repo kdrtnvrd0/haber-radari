@@ -1804,6 +1804,34 @@
 "yapil"
 ],
 1798744971.3179593
+],
+[
+[
+"122",
+"basla",
+"edile",
+"irak",
+"kenti",
+"kerku",
+"konut",
+"proje",
+"yerin"
+],
+1798746632.9517906
+],
+[
+[
+"cenaz",
+"daki",
+"diyar",
+"erzur",
+"getir",
+"hayat",
+"kaybe",
+"kazas",
+"otobu"
+],
+1798746632.9517906
 ]
 ],
 "gorulen": {
@@ -1960,6 +1988,7 @@
 "https://dogruhaber.com.tr/erzurumda-23-kisiye-mezar-olan-kazada-gorgu-tanigi-o-anlari-anlatti": 1798707052.4464622,
 "https://dogruhaber.com.tr/erzurumda-katliam-gibi-kaza-onlarca-olu-ve-yarali-var": 1798690235.904593,
 "https://dogruhaber.com.tr/erzurumdaki-otobus-kazasina-iliskin-yeni-detaylar-3d-video-grafik-hazirlandi": 1798713044.6192653,
+"https://dogruhaber.com.tr/erzurumdaki-otobus-kazasinda-hayatini-kaybedenlerin-cenazeleri-diyarbakira-getirildi": 1798746632.9517906,
 "https://dogruhaber.com.tr/erzurumdaki-otobus-kazasinda-surucunun-degil-tur-firmasinin-sahibinin-ehliyeti-takili-cikti": 1798705845.50449,
 "https://dogruhaber.com.tr/erzurumdaki-otobus-kazasinda-vefat-eden-kayir-cifti-son-yolculuguna-ugurlandi": 1798743654.7788694,
 "https://dogruhaber.com.tr/erzurumdaki-trafik-kazasi-icin-5-mufettis-gorevlendirildi": 1798708239.0801964,
@@ -2104,7 +2133,6 @@
 "https://dogruhaber.com.tr/malatyada-dogal-gaz-zehirlenmesi-hastanelik-etti": 1798456236.3760753,
 "https://dogruhaber.com.tr/maltanin-en-buyuk-bankasina-siber-saldiri-sistem-kapatildi": 1798578634.321603,
 "https://dogruhaber.com.tr/mandalinanin-kabugu-neden-rahatca-soyulurken-portakalin-kabugu-zorlukla-ayrilir": 1798404032.5175314,
-"https://dogruhaber.com.tr/mardinde-uzucu-haber-sobadan-gaz-sizdi-nine-ve-torunu-hayatini-kaybetti": 1798400438.3079145,
 "https://dogruhaber.com.tr/mardinde-yasa-bogan-olum-4-yasindaki-cocuk-kalp-krizi-gecirdi": 1798537235.1944869,
 "https://dogruhaber.com.tr/mazlumderden-tepki-gecikmedi-abdnin-kubaya-yonelik-saldirganligi-durdurulmalidir": 1798549836.378592,
 "https://dogruhaber.com.tr/medinede-alisilmadik-bir-jest-geleneksel-ikramlarin-yaninda-teknoloji-surprizi": 1798629054.9181325,
@@ -2339,6 +2367,7 @@
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-yeni-yila-girmeden-bir-dizi-yasayi-onayladi/4177195": 1798728040.2849154,
 "https://www.aa.com.tr/tr/dunya/abd-ekonomisi-2027ye-girerken-buyumesini-surdurse-de-enflasyon-baskisi-devam-ediyor/4175440": 1798621835.1354837,
 "https://www.aa.com.tr/tr/dunya/abd-li-demokratlardan-israil-in-alikoydugu-filistin-asilli-abd-vatandasinin-serbest-birakilmasi-cagrisi/4175605": 1798625439.1446881,
+"https://www.aa.com.tr/tr/dunya/abd-ulkedeki-ukraynalilar-icin-gecici-koruma-statusunu-nisana-kadar-uzatti/4177443": 1798746632.9517906,
 "https://www.aa.com.tr/tr/dunya/abd-yeni-uzay-stratejisinde-rakip-guclerin-yorungesel-tehditlerine-misilleme-hakkini-vurguladi/4175596": 1798626645.7364726,
 "https://www.aa.com.tr/tr/dunya/abd-yonetimi-turkiye-nin-s-400lere-iliskin-adimini-memnuniyetle-karsiladiklarini-acikladi/4176252": 1798661952.06479,
 "https://www.aa.com.tr/tr/dunya/abdde-2026da-muslumanlar-dahil-bazi-gruplara-yonelik-nefret-suclari-en-yuksek-seviyeye-cikti/4174352": 1798534852.3663793,
@@ -2466,6 +2495,7 @@
 "https://www.aa.com.tr/tr/dunya/ingilterede-2027de-65-yas-uzeri-nufusun-18-yas-alti-nufusu-gecmesi-bekleniyor/4175118": 1798579866.6500516,
 "https://www.aa.com.tr/tr/dunya/ingilterede-gecen-yil-cocuklarin-ebeveynlerine-karsi-isledigi-suclar-18-bini-asti/4175140": 1798584634.8697715,
 "https://www.aa.com.tr/tr/dunya/ingilterede-yapay-zekayla-hizlanan-ekonomik-buyume-2027de-enflasyona-takilabilir/4175436": 1798620636.509041,
+"https://www.aa.com.tr/tr/dunya/irakin-kerkuk-kentinde-yerinden-edilenler-icin-122-konutluk-proje-baslatildi/4177449": 1798746632.9517906,
 "https://www.aa.com.tr/tr/dunya/irakli-analistlere-gore-irak-turkiye-anlasmalari-kalkinma-yolu-projesini-ekonomik-ortakligin-merkezine-tasiyor/4173036": 1798447833.390986,
 "https://www.aa.com.tr/tr/dunya/irakta-2-askeri-birligin-nuceba-hareketiyle-baglantisinin-kesilmesi-ve-hasdi-sabiye-dahil-edilmesi-talimati/4174707": 1798549254.513261,
 "https://www.aa.com.tr/tr/dunya/irakta-iran-destekli-ketaib-hizbullah-hasdi-sabiye-entegre-edildi/4175595": 1798624853.5377731,
@@ -2515,6 +2545,7 @@
 "https://www.aa.com.tr/tr/dunya/israilin-2027-butcesinin-4te-birini-orduya-ayirmayi-planlamasi-vergi-artisina-isaret-ediyor/4173535": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-2si-agir-4-filistinli-yaralandi/4176526": 1798705248.3843737,
 "https://www.aa.com.tr/tr/dunya/israilin-ekim-2023ten-bu-yana-gazze-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti/4173591": 1798464036.2465537,
+"https://www.aa.com.tr/tr/dunya/israilin-gazzede-duzenledigi-hava-saldirisinda-1-kadin-hayatini-kaybetti-9-kisi-yaralandi/4177446": 1798746632.9517906,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-2-kisi-yaralandi/4173211": 1798450835.3663974,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti/4173591": 1798465237.2250626,
 "https://www.aa.com.tr/tr/dunya/israilin-tedavi-icin-binlerce-kisiyi-beklettigi-gazzede-bugun-sadece-10-hasta-bolge-disina-cikabildi/4177280": 1798732237.399093,
@@ -3659,7 +3690,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/guterres-urges-houthis-free-arbitrarily-detained-un-staff": 1798651848.190047,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish": 1798560637.984828,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-denies-arms-bus-hit-israel": 1798657835.074809,
-"https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-commanders-killing-will-have-dangerous-consequences": 1798400438.3079145,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-roads-fresh-disarmament-protest": 1798740964.660977,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame": 1798401034.2059848,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia": 1798650651.6473606,
@@ -3741,6 +3771,7 @@
 "https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report": 1798539633.4140217,
 "https://www.middleeasteye.net/news/health-authorities-warn-comprehensive-collapse-gazas-hospitals-third-generator-fails": 1798462866.2932277,
 "https://www.middleeasteye.net/news/how-spain-right-wing-shift-exposes-contradictions-morocco-foreign-policy": 1798621835.1354837,
+"https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks": 1798746632.9517906,
 "https://www.middleeasteye.net/news/israel-aqsa-violations-continue-new-eisenkot-government": 1798629054.9181325,
 "https://www.middleeasteye.net/news/israel-draws-lessons-gaza-genocide-build-army-branch-autonomous-robots": 1798550437.6235468,
 "https://www.middleeasteye.net/news/israel-names-daniel-hagari-armys-voice-during-gaza-genocide-national-spokesperson": 1798464036.2465537,
@@ -3933,7 +3964,6 @@
 "https://www.milatgazetesi.com/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-5-filistinli-katledildi": 1798721430.0906968,
 "https://www.milatgazetesi.com/kirsehirde-korkunc-kaza-4-kisi-oldu": 1798480860.551753,
 "https://www.milatgazetesi.com/kiyi-emniyeti-96-isci-alacak": 1798439445.1592588,
-"https://www.milatgazetesi.com/konyada-egitime-kar-engeli": 1798400438.3079145,
 "https://www.milatgazetesi.com/korfez-ulkelerinden-abye-enerji-tedarik-guvenligi-uyarisi": 1798544437.4157357,
 "https://www.milatgazetesi.com/kubadan-abd-saldirisina-ilk-yanit-ya-vatan-ya-olum-kazanacagiz": 1798450649.8236642,
 "https://www.milatgazetesi.com/kubadan-abdye-mesaj-net-boyun-egmeyecegiz": 1798664455.9754128,
@@ -4487,6 +4517,7 @@
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-binlerce-yurek-1-ocakta-galata-koprusunde-vicdanin-sesi-olacak-968168.html": 1798479636.7301526,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-terorsuz-bolge-hedefi-yine-terorsuz-turkiye-vizyonumuzun-ayrilmaz-bir-parcasidir-968295.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-turkiye-baris-icin-inisiyatiflerin-olusmasina-katki-veriyor-968338.html": 1798572035.8292003,
+"https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-turkiye-markasini-daha-ileriye-tasimayi-surdurecegiz-968690.html": 1798746632.9517906,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-yeni-yilda-da-turkiye-yuzyili-hedeflerimiz-icin-calismayi-surdurecegiz-968482.html": 1798638649.0391393,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-erzurumdaki-kazada-hayatini-kaybedenler-icin-bassagligi-mesaji-968561.html": 1798699236.5149398,
 "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-israilin-suriyedeki-saldirilarina-tepki-968664.html": 1798735230.583649,
@@ -4626,7 +4657,6 @@
 "https://www.trthaber.com/haber/turkiye/helikopter-destekli-operasyonda-320-kilogram-uyusturucu-ele-gecirildi-968113.html": 1798447833.390986,
 "https://www.trthaber.com/haber/turkiye/icisleri-bakanligindan-motokuryeler-icin-guvenli-surus-uyarisi-968278.html": 1798541506.704391,
 "https://www.trthaber.com/haber/turkiye/iett-otobusunde-yangin-968373.html": 1798606238.172903,
-"https://www.trthaber.com/haber/turkiye/isparta-ve-konyanin-bazi-ilcelerinde-egitime-kar-engeli-968057.html": 1798400438.3079145,
 "https://www.trthaber.com/haber/turkiye/istanbul-2-nolu-barosu-5-bin-uyeye-ulasti-968325.html": 1798559436.6940064,
 "https://www.trthaber.com/haber/turkiye/istanbulda-1-milyon-65-bin-bagimsiz-bolumun-donusumu-tamamlandi-968111.html": 1798446646.9905689,
 "https://www.trthaber.com/haber/turkiye/istanbulda-112-cagrilarinin-yarisindan-fazlasi-asilsiz-968270.html": 1798538456.8944128,
@@ -4642,7 +4672,6 @@
 "https://www.trthaber.com/haber/turkiye/kahramanmarasta-7-bin-655-konutun-kurasi-cekildi-968162.html": 1798477835.0092578,
 "https://www.trthaber.com/haber/turkiye/kahramanmarasta-toptancilar-halinde-depo-yangini-968660.html": 1798734232.0110064,
 "https://www.trthaber.com/haber/turkiye/karsta-egitime-kar-engeli-968507.html": 1798656635.1072383,
-"https://www.trthaber.com/haber/turkiye/karsta-ogretmenevinde-yangin-cikti-968049.html": 1798400438.3079145,
 "https://www.trthaber.com/haber/turkiye/karsta-otomobil-sarampole-yuvarlandi-3-olu-3-yarali-968521.html": 1798681836.5195854,
 "https://www.trthaber.com/haber/turkiye/karsta-otomobil-ucuruma-yuvarlandi-3-olu-3-yarali-968521.html": 1798674034.5437634,
 "https://www.trthaber.com/haber/turkiye/karsta-sarampole-yuvarlanan-aractaki-3-kisi-oldu-968534.html": 1798689032.454273,
@@ -4681,7 +4710,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 183,
+"sayi": 186,
 "tarih": "2026-12-31"
 },
 "hatalar": {

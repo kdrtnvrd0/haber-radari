@@ -1834,6 +1834,20 @@
 "yilin"
 ],
 1798751445.4305785
+],
+[
+[
+"1563",
+"2026",
+"bati",
+"filis",
+"gazze",
+"israi",
+"oldur",
+"seria",
+"soyki"
+],
+1798752644.5261433
 ]
 ],
 "gorulen": {
@@ -1853,6 +1867,7 @@
 "https://dogruhaber.com.tr/2027-yili-arabuluculuk-ucret-tarifesi-belli-oldu": 1798519233.9351366,
 "https://dogruhaber.com.tr/2027-yili-kamu-konutlari-kira-tarifesi-aciklandi": 1798521035.0410683,
 "https://dogruhaber.com.tr/2027-yili-muayene-ve-recete-katilim-paylari-belli-oldu": 1798698572.2419894,
+"https://dogruhaber.com.tr/23-kisi-hayatini-kaybetmisti-sofor-hakkinda-karar": 1798752644.5261433,
 "https://dogruhaber.com.tr/23-kisinin-oldugu-otobusun-kaza-oncesi-goruntuleri-ortaya-cikti": 1798711830.489676,
 "https://dogruhaber.com.tr/25-kisi-hayatini-kaybetmisti-erzurum-valisi-barustan-aciklama": 1798690838.2425666,
 "https://dogruhaber.com.tr/3-gumruk-kapisinda-235-kilogram-uyusturucu-ele-gecirildi": 1798718455.8963878,
@@ -2153,6 +2168,7 @@
 "https://dogruhaber.com.tr/muglada-korkutan-deprem-2": 1798455657.7123098,
 "https://dogruhaber.com.tr/muradiyeye-618-konteyner-ve-1497-cadir-kuruldu": 1798562435.984017,
 "https://dogruhaber.com.tr/musk-ukraynadaki-uydu-hizmetine-kisitlama-getirdi": 1798627832.8566072,
+"https://dogruhaber.com.tr/musta-mekkenin-fethi-programi-duzenlendi": 1798752644.5261433,
 "https://dogruhaber.com.tr/natodan-sonra-ingiltereden-de-uyari-uzayda-su-isinirsa-kimsenin-hayrina-olmaz": 1798651848.190047,
 "https://dogruhaber.com.tr/netanyahu-ogrenci-evine-eisenkot-otele-hapsoldu": 1798733433.5820806,
 "https://dogruhaber.com.tr/nijeryada-kan-dokuluyor-gida-urunlerini-de-gasbettiler": 1798519836.0853603,
@@ -3953,6 +3969,7 @@
 "https://www.milatgazetesi.com/istanbulun-simgeleri-kefiye-kusandi-galata-koprusu-ve-kiz-kulesinden-filistine-destek": 1798708838.0604045,
 "https://www.milatgazetesi.com/isvicre-talep-halinde-abd-ile-kuba-arasinda-diplomatik-girisimlerde-bulunmaya-hazir": 1798638649.0391393,
 "https://www.milatgazetesi.com/izmirde-feci-kaza-1-cocuk-oldu": 1798576833.4594362,
+"https://www.milatgazetesi.com/kaan-ilk-kez-inis-takimlari-kapali-uctu": 1798752644.5261433,
 "https://www.milatgazetesi.com/kahramanmarasta-konut-kurasi-cekildi": 1798480245.3472383,
 "https://www.milatgazetesi.com/kahramanmarasta-toptancilar-halinde-depo-yangini": 1798735230.583649,
 "https://www.milatgazetesi.com/kamu-binalarinda-sifir-atik-icin-kapsamli-donusum-baslatilacak": 1798536603.7852757,
@@ -4281,6 +4298,7 @@
 "https://www.trthaber.com/haber/dunya/snapchat-abddeki-cocuk-guvenligi-uzlasmasi-icin-500-milyon-dolara-kadar-odeme-yapmayi-kabul-etti-968531.html": 1798689032.454273,
 "https://www.trthaber.com/haber/dunya/son-dakika-aldiklari-biletle-30-milyon-dolar-kazandilar-968434.html": 1798623045.9193735,
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-2026da-da-filistinlileri-ekonomik-ve-insani-krize-surukledi-968665.html": 1798735230.583649,
+"https://www.trthaber.com/haber/dunya/soykirimci-israil-2026da-gazze-ve-bati-seriada-1563-filistinliyi-oldurdu-968704.html": 1798752644.5261433,
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-dogu-kudusteki-iki-koye-ait-1012-donum-araziye-el-koyma-kararini-2029a-kadar-uzatti-968528.html": 1798687846.7180662,
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-unicef-icra-kurulunda-yer-alacak-968298.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilin-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti-968152.html": 1798464647.1648226,
@@ -4718,7 +4736,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 3,
+"sayi": 4,
 "tarih": "2027-01-01"
 },
 "hatalar": {

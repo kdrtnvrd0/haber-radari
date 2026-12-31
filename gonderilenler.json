@@ -2,16 +2,6 @@
 "basliklar": [
 [
 [
-"beyin",
-"cerra",
-"opera",
-"sagli",
-"tutuk"
-],
-1798603835.7574148
-],
-[
-[
 "daki",
 "iran",
 "kayna",
@@ -1566,6 +1556,18 @@
 "yonel"
 ],
 1798689652.3758616
+],
+[
+[
+"erzur",
+"katli",
+"kaza",
+"olu",
+"onlar",
+"var",
+"yaral"
+],
+1798690235.904593
 ]
 ],
 "gorulen": {
@@ -1709,6 +1711,7 @@
 "https://dogruhaber.com.tr/ekmek-fiyatlarinda-zam-beklentisi": 1798522245.8887506,
 "https://dogruhaber.com.tr/el-ezherden-gazze-icin-acil-cagri": 1798617658.7743168,
 "https://dogruhaber.com.tr/ensarullahtan-anlamli-turkiye-mesaji-israil-ile-savasirsa-turkiyenin-yaninda-olacagiz": 1798665416.575101,
+"https://dogruhaber.com.tr/erzurumda-katliam-gibi-kaza-onlarca-olu-ve-yarali-var": 1798690235.904593,
 "https://dogruhaber.com.tr/evde-cekmecede-telefon-bulunduranlara-uyari-cuma-gunu-milyonlarca-telefon-kapanacak-mi": 1798656036.5976825,
 "https://dogruhaber.com.tr/evlilik-kredisinden-260-bine-yakin-genc-yararlandi": 1798453235.210214,
 "https://dogruhaber.com.tr/faizsiz-evlilik-kredisi-ne-kadar-oldu-basvuru-sartlari-nedir": 1798368034.607384,
@@ -2544,6 +2547,7 @@
 "https://www.aa.com.tr/tr/gundem/eminonunde-sirti-donuk-cocuk-hanzala-karakterinin-balonu-filistin-yuruyusu-oncesi-yerini-aldi/4175982": 1798642237.6008756,
 "https://www.aa.com.tr/tr/gundem/erzurum-kars-agri-ve-ardahanda-soguk-hava-etkili-oluyor/4174219": 1798532433.4996693,
 "https://www.aa.com.tr/tr/gundem/erzurum-kars-ardahan-ve-tuncelide-kar-etkili-oluyor/4175347": 1798615853.9974616,
+"https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-oldu-25-kisi-yaralandi/4176367": 1798690235.904593,
 "https://www.aa.com.tr/tr/gundem/esenyurtta-kentsel-donusume-giren-bina-d-100-kara-yoluna-dogru-yikildi/4173567": 1798462866.2932277,
 "https://www.aa.com.tr/tr/gundem/gazze-ile-dayanisma-icin-avrupadan-kuduse-yuruyen-baris-aktivistleri-istanbula-ulasti/4174399": 1798541506.704391,
 "https://www.aa.com.tr/tr/gundem/genelkurmay-baskani-bayraktaroglu-sehit-aileleri-ve-gazi-derneklerinin-baskanlarini-kabul-etti/4173927": 1798480245.3472383,
@@ -3275,7 +3279,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-genocide-devastates-healthcare-gaza-records-more-6500": 1798389637.7448397,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-helicopter-fire-wounds-civilian-syrias-daraa": 1798665416.575101,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended": 1798650059.61513,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-arrests-three-threats-against-eisenkot-golan-knesset": 1798344632.068155,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-kill-16-year-old-palestinian-withhold-body-west-bank": 1798494638.4414115,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-child-wounds-several-others": 1798347654.882318,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-injures-two-rescue-workers-lebanon": 1798367448.8153243,
@@ -3780,6 +3783,7 @@
 "https://www.trthaber.com/haber/dunya/polonya-basbakani-tusk-polonyaya-dusen-ihanin-rusyaya-ait-oldugunu-dogruladik-968292.html": 1798546235.9408693,
 "https://www.trthaber.com/haber/dunya/putin-rus-fuzesinin-finlandiyaya-teknik-arizayla-dustugunu-acikladi-968202.html": 1798523434.055372,
 "https://www.trthaber.com/haber/dunya/rapor-abdnin-silah-stoklarini-cinle-olasi-savasa-yetecek-seviyeye-cikarmasi-5-10-yili-bulabilir-968089.html": 1798441257.9217134,
+"https://www.trthaber.com/haber/dunya/rekor-kiran-el-nino-yikima-yol-acarken-kuresel-sicakliklar-yeniden-yukseliyor-968537.html": 1798690235.904593,
 "https://www.trthaber.com/haber/dunya/rusya-abdnin-kubaya-yonelik-saldirisini-kinadi-968130.html": 1798452067.3297882,
 "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-968484.html": 1798638649.0391393,
 "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi-968516.html": 1798668647.2690732,
@@ -4150,7 +4154,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 33,
+"sayi": 34,
 "tarih": "2026-12-31"
 },
 "hatalar": {

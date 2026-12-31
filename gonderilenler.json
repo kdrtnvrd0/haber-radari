@@ -2,43 +2,6 @@
 "basliklar": [
 [
 [
-"atan",
-"berli",
-"brien",
-"cezas",
-"deste",
-"ertel",
-"gazze",
-"irlan",
-"kitty",
-"polis",
-"yumru"
-],
-1798606238.172903
-],
-[
-[
-"iett",
-"otobu",
-"yangi"
-],
-1798606238.172903
-],
-[
-[
-"alina",
-"bakan",
-"bin",
-"gazet",
-"perso",
-"resmi",
-"sagli",
-"yayim"
-],
-1798606238.172903
-],
-[
-[
 "dan",
 "guney",
 "iran",
@@ -1905,7 +1868,6 @@
 "https://dogruhaber.com.tr/medinede-alisilmadik-bir-jest-geleneksel-ikramlarin-yaninda-teknoloji-surprizi": 1798629054.9181325,
 "https://dogruhaber.com.tr/mehmet-akif-ersoy-vefatinin-90inci-yilinda-kabri-basinda-anildi": 1798360852.001577,
 "https://dogruhaber.com.tr/mersinde-903-ton-arek-cevizi-ele-gecirildi-5-tutuklama": 1798466472.6368518,
-"https://dogruhaber.com.tr/meteoroloji-uyardi-saganak-kar-buzlanma-ve-kuvvetli-ruzgar-geliyor": 1798347654.882318,
 "https://dogruhaber.com.tr/meteorolojiden-8-il-icin-sari-kodlu-uyari-kuvvetli-yagis-ve-cig-tehlikesine-dikkat": 1798651236.8760166,
 "https://dogruhaber.com.tr/meteorolojiden-saganak-yagmur-ve-kar-yagisi-uyarisi": 1798608595.846493,
 "https://dogruhaber.com.tr/microsoft-ai-ceosundan-2027-uyarisi-yapay-zeka-insan-zekasini-asabilir": 1798573834.171938,
@@ -3319,7 +3281,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-helicopter-fire-wounds-civilian-syrias-daraa": 1798665416.575101,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended": 1798650059.61513,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-kill-16-year-old-palestinian-withhold-body-west-bank": 1798494638.4414115,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-gaza-kills-child-wounds-several-others": 1798347654.882318,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-injures-two-rescue-workers-lebanon": 1798367448.8153243,
 "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-braces-turbulent-new-year-hezbollah-stand-collides-israeli": 1798644053.6167881,
 "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-184": 1798359035.3225806,
@@ -3730,7 +3691,6 @@
 "https://www.trthaber.com/haber/dunya/gazzede-aileler-2027ye-soykirimci-israil-guclerince-alikonulan-yakinlarindan-haber-alma-umuduyla-giriyor-968127.html": 1798451435.2177722,
 "https://www.trthaber.com/haber/dunya/gazzedeki-aksa-sehitleri-hastanesinin-ana-jeneratoru-devre-disi-kaldi-968040.html": 1798372241.470545,
 "https://www.trthaber.com/haber/dunya/gazzeye-duzenlenen-saldirilarda-son-24-saatte-6-filistinli-hayatini-kaybetti-968133.html": 1798453850.1692302,
-"https://www.trthaber.com/haber/dunya/geespace-nesnelerin-interneti-uydularinin-yeni-grubunu-firlatti-968009.html": 1798347036.6837246,
 "https://www.trthaber.com/haber/dunya/google-gemini-modellerine-ait-kodlarin-siber-saldirida-ele-gecirildigini-bildirdi-968322.html": 1798558836.1307511,
 "https://www.trthaber.com/haber/dunya/google-sakacilari-turistleri-manchesterdaki-su-birikintisiyle-kandirdi-968371.html": 1798603835.7574148,
 "https://www.trthaber.com/haber/dunya/googlea-siber-saldirida-gelismis-yapay-zeka-kodlari-calindi-968361.html": 1798601459.9234102,
@@ -3798,7 +3758,6 @@
 "https://www.trthaber.com/haber/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz-968190.html": 1798517441.1520467,
 "https://www.trthaber.com/haber/dunya/kuba-devlet-baskani-diaz-canel-kuba-ordusu-tam-muharebe-hazirligi-durumunda-968141.html": 1798457042.4357505,
 "https://www.trthaber.com/haber/dunya/kuba-disisleri-bakan-yardimcisi-cossio-ya-vatan-ya-olum-kazanacagiz-968121.html": 1798449634.3786368,
-"https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-abdnin-olasi-mudahale-tehditlerinin-farkindayiz-968010.html": 1798347036.6837246,
 "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-kuba-abdye-ya-da-baska-herhangi-bir-ulusa-asla-saldirmayacaktir-968196.html": 1798521035.0410683,
 "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji-968518.html": 1798668647.2690732,
 "https://www.trthaber.com/haber/dunya/kuba-rusya-ve-cinin-destegiyle-toplanan-bmgkde-abd-saldirisi-kinandi-968354.html": 1798600834.2738283,
@@ -4204,6 +4163,7 @@
 "tarih": "2026-12-31"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

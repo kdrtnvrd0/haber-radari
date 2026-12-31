@@ -2,48 +2,6 @@
 "basliklar": [
 [
 [
-"baska",
-"cumhu",
-"devle",
-"erdog",
-"kutla",
-"putin",
-"rusya",
-"yilin"
-],
-1798636837.9423862
-],
-[
-[
-"azerb",
-"gurci",
-"ilisk",
-"kontr",
-"mecli",
-"nokta",
-"onayl",
-"ortak",
-"proto",
-"sinir"
-],
-1798636837.9423862
-],
-[
-[
-"balon",
-"emino",
-"filis",
-"hanza",
-"kurul",
-"metre",
-"nde",
-"onces",
-"yuruy"
-],
-1798637449.0907986
-],
-[
-[
 "guney",
 "ihlal",
 "israi",
@@ -1626,6 +1584,25 @@
 "rize"
 ],
 1798723237.4642599
+],
+[
+[
+"bulus",
+"galat",
+"gazze",
+"ilk",
+"sabah",
+"yilin"
+],
+1798723861.550801
+],
+[
+[
+"baska",
+"erdog",
+"rize"
+],
+1798723861.550801
 ]
 ],
 "gorulen": {
@@ -1701,7 +1678,6 @@
 "https://dogruhaber.com.tr/bakan-ciftci-vanda-tarih-verdi-koy-konutlarinin-temeli-1-nisan-2027de-atilacak": 1798645836.062465,
 "https://dogruhaber.com.tr/bakan-ciftciden-erzurumdaki-kaza-faciasina-iliskin-aciklama": 1798692635.1504402,
 "https://dogruhaber.com.tr/bakan-ciftciden-suresi-dolacak-kimlik-kartlarina-iliskin-uyari": 1798486836.2659607,
-"https://dogruhaber.com.tr/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama": 1798378003.3222065,
 "https://dogruhaber.com.tr/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-3": 1798486247.4104674,
 "https://dogruhaber.com.tr/bakan-goktastan-dijital-dunya-aciklamasi": 1798394636.7761936,
 "https://dogruhaber.com.tr/bakan-gurlek-suresiz-nafaka-hukuka-aykiridir": 1798626645.7364726,
@@ -2233,6 +2209,7 @@
 "https://www.aa.com.tr/tr/dunya/cin-siyasetinde-2026da-ust-duzey-yolsuzluk-sorusturmalari-yine-odaktaydi/4176611": 1798710647.1242168,
 "https://www.aa.com.tr/tr/dunya/cnn-ciae-gore-kubanin-ihalari-abd-ana-karasina-ulasabilecek-menzile-sahip-degil/4176440": 1798700453.9526527,
 "https://www.aa.com.tr/tr/dunya/cocuk-katliamlari-nedeniyle-israilin-unicef-icra-kurulu-uyeligine-filistinden-tepki/4175125": 1798586434.5012524,
+"https://www.aa.com.tr/tr/dunya/cumhurbaskani-erdogan-memleketi-rizenin-guneysu-ilcesine-geldi/4177055": 1798723861.550801,
 "https://www.aa.com.tr/tr/dunya/demokrat-senatorlerden-trumpa-kubaya-yonelik-yeni-askeri-mudahalelerden-kacinma-cagrisi/4175311": 1798613437.1267874,
 "https://www.aa.com.tr/tr/dunya/dosya-avrupanin-tarihi-sembolleri-ve-sehirleri/4174489": 1798543552.8505492,
 "https://www.aa.com.tr/tr/dunya/dosya-hollywoodun-otekileri/4174171": 1798528836.210337,
@@ -2937,7 +2914,6 @@
 "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts": 1798641636.0980878,
 "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran": 1798707655.4208965,
 "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works": 1798705248.3843737,
-"https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty": 1798378003.3222065,
 "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer": 1798454439.4087834,
 "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs": 1798478434.7680037,
 "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school": 1798531448.8892486,
@@ -2959,8 +2935,6 @@
 "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return": 1798415433.928262,
 "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo": 1798395035.1401975,
 "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board": 1798395035.1401975,
-"https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff": 1798378003.3222065,
-"https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria": 1798378248.0548737,
 "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine": 1798390234.7854567,
 "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election": 1798405261.3643653,
 "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba": 1798381845.666657,
@@ -3105,6 +3079,7 @@
 "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s": 1798717235.290537,
 "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention": 1798681170.8066683,
 "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war": 1798676436.9980857,
+"https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz": 1798723861.550801,
 "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone": 1798417234.9482038,
 "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina": 1798424446.2706814,
 "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba": 1798443636.473316,
@@ -3148,7 +3123,6 @@
 "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence": 1798702249.0398488,
 "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig": 1798718455.8963878,
 "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul": 1798722061.8591564,
-"https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league": 1798378003.3222065,
 "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league": 1798653035.1781497,
 "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba": 1798471847.7282774,
 "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking": 1798716645.8117135,
@@ -3300,6 +3274,7 @@
 "https://www.haksozhaber.net/fransa-da-43-yil-sonra-irkcilik-ve-islamofobiye-karsi-tarihi-yuruyus-yeniden-duzenlendi-1252753h.htm": 1798621257.3894613,
 "https://www.haksozhaber.net/fransa-daki-siber-saldirilara-karsi-tedbir-amaciyla-vergi-kurumunun-sitesi-bakima-alindi-1252799h.htm": 1798719502.447842,
 "https://www.haksozhaber.net/gazze-de-dogmak-gazzeli-cocuklarin-gozunden-israil-in-amansiz-ablukasi-1252751h.htm": 1798612246.9187474,
+"https://www.haksozhaber.net/gazze-icin-yeni-yilin-ilk-sabahinda-galata-da-bulusulacak-1252795h.htm": 1798723861.550801,
 "https://www.haksozhaber.net/gazze-nin-en-uzun-sureli-esiri-belbisi-aclik-yuzunden-eriyor-1252733h.htm": 1798554669.4794393,
 "https://www.haksozhaber.net/gazze-ye-bir-mektup-okyanuslar-ve-sinirlarin-otesinde-1252750h.htm": 1798611901.498955,
 "https://www.haksozhaber.net/girit-aciklarinda-gocmen-teknesi-batti-3-olu-1252652h.htm": 1798404032.5175314,
@@ -3577,6 +3552,7 @@
 "https://www.milatgazetesi.com/bakan-kacir-2027de-bilim-ve-teknoloji-yolculugumuzda-yeni-adimlar-atacagiz": 1798549836.378592,
 "https://www.milatgazetesi.com/bakirkoy-12-asliye-ceza-mahkemesi": 1798664455.9754128,
 "https://www.milatgazetesi.com/bangladesin-amiral-gemisi-aselsana-emanet": 1798567254.4098396,
+"https://www.milatgazetesi.com/baskan-erdogan-rizede": 1798723861.550801,
 "https://www.milatgazetesi.com/baskan-erdogandan-erzurumdaki-facia-sonrasi-aciklama-kaza-tum-yonleriyle-aydinlatilacak": 1798705248.3843737,
 "https://www.milatgazetesi.com/baskentte-atakuleye-filistin-kefiyesi-asildi": 1798702249.0398488,
 "https://www.milatgazetesi.com/baskentte-yilbasi-gecesi-32-bin-361-personel-gorev-yapacak": 1798612246.9187474,
@@ -3638,6 +3614,7 @@
 "https://www.milatgazetesi.com/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi": 1798627239.6088629,
 "https://www.milatgazetesi.com/fransadan-siber-saldiri-aciklamasi": 1798647870.750592,
 "https://www.milatgazetesi.com/galatasaray-fenerbahce-macinda-olay": 1798397434.6862364,
+"https://www.milatgazetesi.com/gazzede-cocuklardan-yikintilarin-ortasinda-turkiyeye-tesekkur-mesaji": 1798723861.550801,
 "https://www.milatgazetesi.com/gazzede-katledilenlerin-sayisi-75-bine-ulasti": 1798464647.1648226,
 "https://www.milatgazetesi.com/gazzeden-turkiyeye-mesaj-var": 1798488636.6209772,
 "https://www.milatgazetesi.com/gazzeye-duzenlenen-saldirilarda-son-24-saatte-6-filistinli-katledildi": 1798454439.4087834,
@@ -3770,6 +3747,7 @@
 "https://www.milatgazetesi.com/video/kaan-1-gok-vatanda": 1798526437.7262769,
 "https://www.milatgazetesi.com/video/okan-buruktan-gazze-mesaji-insan-olarak-utanmaliyiz": 1798542053.737633,
 "https://www.milatgazetesi.com/video/rusen-galatadaki-mitingin-tarihinden-rahatsiz-oldu": 1798450245.6731682,
+"https://www.milatgazetesi.com/video/somalili-cocuklardan-turkiyeye-tesekkur-videosu": 1798723861.550801,
 "https://www.milatgazetesi.com/video/soykirim-zihniyeti-boyle-yetisiyor-4-yasindaki-cocuga-ates-etmelisiniz": 1798614637.8635054,
 "https://www.milatgazetesi.com/video/soykirimci-israilin-ablukasi-bir-bebegi-daha-oldurdu": 1798438235.077596,
 "https://www.milatgazetesi.com/video/tusastan-kaan-elestirilerine-tokat-gibi-tanitim": 1798480860.551753,
@@ -4058,6 +4036,7 @@
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-kadin-girisimcilere-235-milyar-lira-destek-sunduk-968156.html": 1798467034.7959578,
 "https://www.trthaber.com/haber/ekonomi/bakan-kurum-ilbank-ile-282-milyar-lira-yatirim-gerceklestirdik-968481.html": 1798637819.083896,
 "https://www.trthaber.com/haber/ekonomi/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968345.html": 1798578634.321603,
+"https://www.trthaber.com/haber/ekonomi/bazi-sanayi-urunlerinin-gumruk-vergisiz-ithalati-icin-tarife-kontenjani-belirlendi-968636.html": 1798723861.550801,
 "https://www.trthaber.com/haber/ekonomi/bddkdan-bankacilik-islemlerinde-parasal-sinir-artisi-968504.html": 1798654465.0256686,
 "https://www.trthaber.com/haber/ekonomi/borsa-gune-1107016-puandan-basladi-968221.html": 1798528235.1763136,
 "https://www.trthaber.com/haber/ekonomi/borsa-gune-1150399-puandan-basladi-968398.html": 1798614637.8635054,
@@ -4387,7 +4366,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 129,
+"sayi": 132,
 "tarih": "2026-12-31"
 },
 "hatalar": {

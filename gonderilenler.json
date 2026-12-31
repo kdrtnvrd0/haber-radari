@@ -2,16 +2,6 @@
 "basliklar": [
 [
 [
-"gazze",
-"mektu",
-"okyan",
-"otesi",
-"sinir"
-],
-1798611901.498955
-],
-[
-[
 "belir",
 "besle",
 "hisle",
@@ -1592,6 +1582,23 @@
 "yolla"
 ],
 1798698033.1732662
+],
+[
+[
+"aldi",
+"alev",
+"bogaz",
+"carpa",
+"deniz",
+"dogus",
+"hurmu",
+"iran",
+"mayin",
+"nin",
+"ordus",
+"tanke"
+],
+1798698572.2419894
 ]
 ],
 "gorulen": {
@@ -1607,6 +1614,7 @@
 "https://dogruhaber.com.tr/2027-asgari-ucretiyle-telefon-araba-ve-ev-almak-kac-seneyi-buluyor-iste-dikkat-cekici-hesaplama": 1798372853.0587819,
 "https://dogruhaber.com.tr/2027-yili-arabuluculuk-ucret-tarifesi-belli-oldu": 1798519233.9351366,
 "https://dogruhaber.com.tr/2027-yili-kamu-konutlari-kira-tarifesi-aciklandi": 1798521035.0410683,
+"https://dogruhaber.com.tr/2027-yili-muayene-ve-recete-katilim-paylari-belli-oldu": 1798698572.2419894,
 "https://dogruhaber.com.tr/2027-yilinda-uygulanacak-dogal-gaz-lisans-ve-sertifika-bedelleri-belli-oldu": 1798353047.5696783,
 "https://dogruhaber.com.tr/25-kisi-hayatini-kaybetmisti-erzurum-valisi-barustan-aciklama": 1798690838.2425666,
 "https://dogruhaber.com.tr/3-il-icin-icin-kuvvetli-kar-yagisi-uyarisi": 1798431032.4339917,
@@ -2016,6 +2024,7 @@
 "https://dogruhaber.com.tr/video/bir-kisi-londra-buyukelciliginin-catisina-cikarak-filistin-bayragi-acti": 1798542053.737633,
 "https://dogruhaber.com.tr/video/butun-gece-sogukta-ve-sokaklarda-kaldik": 1798542053.737633,
 "https://dogruhaber.com.tr/video/corumda-deprem-anindan-yeni-goruntuler": 1798542053.737633,
+"https://dogruhaber.com.tr/video/eminonunde-sirti-donuk-cocuk-hanzala-karakterinin-balonu-filistin-yuruyusu-oncesi-yerini-aldi": 1798698572.2419894,
 "https://dogruhaber.com.tr/video/gazzede-cocuk-olmak-1": 1798542053.737633,
 "https://dogruhaber.com.tr/video/huda-par-14-yasinda-yapicioglundan-kurulus-yil-donumu-mesaji": 1798542053.737633,
 "https://dogruhaber.com.tr/video/huda-par-sozcusu-ramanli-ucretsiz-okul-yemegi-uygulamasi-daha-fazla-ertelenmemeli": 1798542053.737633,
@@ -2053,6 +2062,7 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/alman-e-posta-platformu-cleverreache-siber-saldiri-duzenlendi/4174996": 1798567254.4098396,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anket-bati-avrupalilar-ve-abdliler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor/4172710": 1798401034.2059848,
 "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeda-kullanicilarin-tepkisine-yol-acan-veri-toplama-testini-kaldirdi/4174220": 1798530034.8873608,
+"https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yapay-zeka-guvenligine-yonelik-yatirimlarini-artiracak/4176405": 1798698572.2419894,
 "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-ile-ssb-arasinda-274-4-milyon-dolarlik-sozlesme-imzalandi/4175286": 1798612838.0909936,
 "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-ve-tusas-arasinda-549-3-milyon-dolarlik-sozlesmeler-imzalandi/4172872": 1798439337.234485,
 "https://www.aa.com.tr/tr/bilim-teknoloji/atak-helikopterinin-ihracat-basarilarina-banglades-eklendi/4174296": 1798532433.4996693,
@@ -2238,6 +2248,7 @@
 "https://www.aa.com.tr/tr/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-/4172377": 1798366832.6881175,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abdye-ait-mqm-170-tipi-iha-dusuruldu/4172750": 1798403447.371889,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4172200": 1798356034.7524397,
+"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-7-tanker-deniz-mayinlarina-carparak-alev-aldi/4176411": 1798698572.2419894,
 "https://www.aa.com.tr/tr/dunya/iran-savaslarda-hasar-goren-tum-havalimanlarinin-yeniden-hizmete-acildigini-duyurdu/4176020": 1798644053.6167881,
 "https://www.aa.com.tr/tr/dunya/iran-taleplerimiz-karsilanmadigi-surece-abd-ile-dogrudan-gorusme-olmayacak/4173531": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/irandan-abdnin-tehditlerine-karsi-kubaya-destek-mesaji/4172318": 1798363233.8910794,
@@ -2412,11 +2423,11 @@
 "https://www.aa.com.tr/tr/ekonomi/deik-baskani-olpaktan-made-in-eu-duzenlemesine-iliskin-mutekabiliyet-mesaji/4175416": 1798618235.6647587,
 "https://www.aa.com.tr/tr/ekonomi/e-ruhsat-uygulamasinin-konut-uretiminde-hizi-artirmasi-burokratik-yuku-azaltmasi-bekleniyor/4174291": 1798533206.3522613,
 "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914": 1798456833.791377,
+"https://www.aa.com.tr/tr/ekonomi/elektrik-dagitim-sirketlerinin-satin-alma-ve-satis-islemlerine-iliskin-yonetmelikte-degisiklik/4176415": 1798698572.2419894,
 "https://www.aa.com.tr/tr/ekonomi/elektrikte-serbest-tuketici-limiti-2027de-300-kilovatsaat-olacak/4172155": 1798353047.5696783,
 "https://www.aa.com.tr/tr/ekonomi/emtia-piyasasinda-bu-hafta-faiz-endiseleri-jeopolitik-gelismeler-ve-kuresel-arz-riskleri-belirleyici-oldu/4172264": 1798360246.822453,
 "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligine-iliskin-2027de-uygulanacak-idari-para-cezalari-artirildi/4175283": 1798612838.0909936,
 "https://www.aa.com.tr/tr/ekonomi/enpara-bank-genel-muduru-turkmen-2027de-daha-destekleyici-bir-ekonomik-gorunum-bekliyor/4174341": 1798534249.1562524,
-"https://www.aa.com.tr/tr/ekonomi/epdk-elektrik-piyasasinda-2027-icin-lisans-bedellerini-belirledi/4172153": 1798352434.3022313,
 "https://www.aa.com.tr/tr/ekonomi/erdemir-2027de-ihracatta-yeni-pazarlara-odaklanacak/4175709": 1798629054.9181325,
 "https://www.aa.com.tr/tr/ekonomi/faizsiz-evlilik-kredisinden-260-bine-yakin-genc-yararlandi/4173049": 1798446037.4837089,
 "https://www.aa.com.tr/tr/ekonomi/fed-tutanaklari-yetkililerin-cogunun-ilave-faiz-artislari-ongordugunu-gosterdi/4176281": 1798664455.9754128,
@@ -3690,6 +3701,7 @@
 "https://www.trthaber.com/haber/dunya/alzheimerin-erken-bir-belirtisi-konusma-biciminde-gizli-olabilir-968545.html": 1798693835.9633222,
 "https://www.trthaber.com/haber/dunya/anthropic-claude-guncellemesinin-bilgisayarlara-dair-bilgi-toplamasina-izin-verdigini-kabul-etti-968366.html": 1798602635.1763916,
 "https://www.trthaber.com/haber/dunya/anthropic-claudeda-kullanicilarin-tepkisine-yol-acan-veri-toplama-testini-kaldirdi-968231.html": 1798530649.3736303,
+"https://www.trthaber.com/haber/dunya/anthropic-yapay-zeka-guvenligine-yonelik-yatirimlarini-artiracak-968557.html": 1798698572.2419894,
 "https://www.trthaber.com/haber/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi-968407.html": 1798615853.9974616,
 "https://www.trthaber.com/haber/dunya/arap-koalisyonu-husilerin-suudi-arabistana-gonderdigi-2-seyir-fuzesi-ve-2-iha-imha-edildi-968433.html": 1798622571.4085195,
 "https://www.trthaber.com/haber/dunya/astronotlar-ucuncu-uzay-yuruyusunde-uluslararasi-uzay-istasyonunun-sogutma-sistemini-onardi-968370.html": 1798603835.7574148,
@@ -3758,6 +3770,7 @@
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-968134.html": 1798455036.0349953,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi-968088.html": 1798440634.1241813,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-bugune-kadar-112den-fazla-gemi-hasar-gordu-968058.html": 1798402235.2291203,
+"https://www.trthaber.com/haber/dunya/iran-hurmuzde-7-tanker-daha-deniz-mayinlarina-carpti-968559.html": 1798698572.2419894,
 "https://www.trthaber.com/haber/dunya/iran-hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-968018.html": 1798357839.219722,
 "https://www.trthaber.com/haber/dunya/iran-lideri-mucteba-hamaneyden-abdnin-kuba-saldirisina-tepki-968339.html": 1798567836.799054,
 "https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html": 1798371635.933414,
@@ -3907,6 +3920,7 @@
 "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968321.html": 1798558250.316761,
 "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968493.html": 1798644646.1937115,
 "https://www.trthaber.com/haber/ekonomi/borsa-istanbulda-yilbasi-tatili-nedeniyle-takas-takvimi-degisti-968411.html": 1798616437.0935152,
+"https://www.trthaber.com/haber/ekonomi/devlet-tahvili-ve-hazine-bonosu-gelirlerindeki-tevkifat-uygulamasi-uzatildi-968558.html": 1798698572.2419894,
 "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-toplandi-968091.html": 1798442446.7524097,
 "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplanacak-968037.html": 1798371050.6322486,
 "https://www.trthaber.com/haber/ekonomi/elektrikli-araclara-50-bin-694-sarj-noktasi-hizmet-veriyor-968237.html": 1798531835.461387,
@@ -4211,7 +4225,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 45,
+"sayi": 46,
 "tarih": "2026-12-31"
 },
 "hatalar": {

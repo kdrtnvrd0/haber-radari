@@ -1549,6 +1549,19 @@
 "ulked"
 ],
 1798714871.1157546
+],
+[
+[
+"bazi",
+"duzen",
+"gazze",
+"istan",
+"neden",
+"sefer",
+"ulasi",
+"yuruy"
+],
+1798716073.5751514
 ]
 ],
 "gorulen": {
@@ -3811,6 +3824,7 @@
 "https://www.trthaber.com/haber/dunya/isgalci-israilin-barinma-malzemesi-engeli-surerken-gazzede-cadirlari-yine-su-basti-968315.html": 1798555237.4143689,
 "https://www.trthaber.com/haber/dunya/israil-ateskese-ragmen-lubnana-hava-saldirilari-duzenledi-968310.html": 1798552878.1371863,
 "https://www.trthaber.com/haber/dunya/israil-basbakani-eisenkot-suriyeden-kismi-cekilme-iddiasini-yalanladi-968470.html": 1798633849.484217,
+"https://www.trthaber.com/haber/dunya/israil-savunma-bakani-netanyahu-ulkede-ic-savas-cikarmak-istiyor-968616.html": 1798716073.5751514,
 "https://www.trthaber.com/haber/dunya/israilde-iran-adina-casusluk-yaptigi-one-surulen-kisiye-55-yil-hapis-cezasi-verildi-968303.html": 1798551625.2574162,
 "https://www.trthaber.com/haber/dunya/israilde-katil-netanyahuya-ifade-vermesi-icin-son-uyari-968510.html": 1798658957.2634532,
 "https://www.trthaber.com/haber/dunya/israilli-hak-orgutu-btselem-israil-2026da-ortalama-her-34-saatte-bir-filistinli-cocuk-oldurdu-968307.html": 1798552239.4068322,
@@ -4156,6 +4170,7 @@
 "https://www.trthaber.com/haber/saglik/saglikta-yeni-donem-tesisler-100-puan-uzerinden-denetlenecek-968218.html": 1798527657.2269902,
 "https://www.trthaber.com/haber/saglik/sislik-saniyordu-karnindan-65-kiloluk-kitle-cikti-968245.html": 1798533637.3342574,
 "https://www.trthaber.com/haber/saglik/turkiyenin-yerli-ultrasonlari-2027de-hastanelerde-olacak-968236.html": 1798531835.461387,
+"https://www.trthaber.com/haber/savunma/aselsan-celik-kubbe-kapsaminda-yeni-teslimatlar-gerceklestirdi-968621.html": 1798716073.5751514,
 "https://www.trthaber.com/haber/savunma/aselsan-ile-savunma-sanayii-baskanligi-arasinda-2743-milyon-dolarlik-sozlesme-968386.html": 1798611650.4567049,
 "https://www.trthaber.com/haber/savunma/aselsan-ile-tusas-arasinda-549-milyon-dolarlik-imza-968084.html": 1798439337.234485,
 "https://www.trthaber.com/haber/savunma/aselsan-ve-tusas-arasinda-5493-milyon-dolarlik-sozlesme-968085.html": 1798440048.721037,
@@ -4221,6 +4236,7 @@
 "https://www.trthaber.com/haber/turkiye/istanbul-2-nolu-barosu-5-bin-uyeye-ulasti-968325.html": 1798559436.6940064,
 "https://www.trthaber.com/haber/turkiye/istanbulda-1-milyon-65-bin-bagimsiz-bolumun-donusumu-tamamlandi-968111.html": 1798446646.9905689,
 "https://www.trthaber.com/haber/turkiye/istanbulda-112-cagrilarinin-yarisindan-fazlasi-asilsiz-968270.html": 1798538456.8944128,
+"https://www.trthaber.com/haber/turkiye/istanbulda-gazze-yuruyusu-nedeniyle-bazi-ulasim-seferlerine-duzenleme-968622.html": 1798716073.5751514,
 "https://www.trthaber.com/haber/turkiye/istanbulda-iki-gun-boyunca-bazi-yollar-trafige-kapali-olacak-968412.html": 1798616742.777086,
 "https://www.trthaber.com/haber/turkiye/istanbulda-metro-seferlerine-yilbasi-duzenlemesi-968506.html": 1798656635.1072383,
 "https://www.trthaber.com/haber/turkiye/istanbulda-otel-yangini-968383.html": 1798609833.1270826,
@@ -4269,7 +4285,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 99,
+"sayi": 100,
 "tarih": "2026-12-31"
 },
 "hatalar": {

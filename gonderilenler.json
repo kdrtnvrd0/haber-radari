@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"arasi",
-"atesk",
-"basla",
-"dolay",
-"edile",
-"gecic",
-"ilan",
-"rusya",
-"ukray",
-"yilba"
-],
-1798666246.263542
-],
-[
-[
 "bakan",
 "disis",
 "gerce",
@@ -2670,7 +2655,6 @@
 "https://www.aa.com.tr/tr/dunya/yemen-baskanlik-konseyi-husilerin-taiz-kusatmasini-kirma-operasyonunu-yoneten-komutanin-oldugunu-duyurdu/4173880": 1798476636.052584,
 "https://www.aa.com.tr/tr/dunya/yemen-disisleri-bakanindan-uluslararasi-topluma-taiz-kusatmasinin-kaldirilmasi-icin-acil-adim-atma-cagrisi/4176165": 1798654843.0853467,
 "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizde-duzenledigi-balistik-fuze-saldirisinda-1-kisi-oldu-52-kisi-yaralandi/4176229": 1798660253.5511794,
-"https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizdeki-keskin-nisanci-ve-topcu-saldirilarinda-5-sivil-oldu/4172782": 1798407045.870627,
 "https://www.aa.com.tr/tr/dunya/yemen-ordusu-husilere-yonelik-1237-operasyonda-863-kisi-etkisiz-hale-getirildi/4174945": 1798563654.21692,
 "https://www.aa.com.tr/tr/dunya/yemenin-kusatma-altindaki-taiz-kentinde-derinlesen-insani-kriz-icin-bmye-acil-mudahale-cagrisi-yapildi/4173529": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/yeni-zelanda-ve-bazi-pasifik-ada-ulkeleri-kutlamalarla-2027ye-girdi/4176992": 1798719502.447842,
@@ -3518,6 +3502,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap": 1798685438.3550925,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027": 1798702249.0398488,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027": 1798747836.4329188,
+"https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan": 1798753234.403696,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals": 1798696857.4624612,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its": 1798478434.7680037,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable": 1798650651.6473606,
@@ -3952,6 +3937,7 @@
 "https://www.milatgazetesi.com/imam-hatipli-kiz-ogrencilerden-robotik-turnuvasinda-cifte-basari": 1798456833.791377,
 "https://www.milatgazetesi.com/ingiltere-2027de-yaslaniyor": 1798580436.7098475,
 "https://www.milatgazetesi.com/ingilterenin-basi-farelerle-dertte": 1798565080.3788242,
+"https://www.milatgazetesi.com/irakta-yerinden-edilenler-icin-konut-projesi": 1798753234.403696,
 "https://www.milatgazetesi.com/iran-havalimanlari-yeniden-hizmete-acildi": 1798645836.062465,
 "https://www.milatgazetesi.com/iskur-programlarindaki-gunluk-odeme-yuzde-30-artti": 1798459279.200664,
 "https://www.milatgazetesi.com/israil-basini-irana-karsi-yuksek-alarmdayiz": 1798668058.5568898,
@@ -4011,7 +3997,6 @@
 "https://www.milatgazetesi.com/rusyadan-kubaya-tam-destek": 1798571452.275867,
 "https://www.milatgazetesi.com/s-400ler-hangi-ulkeye-gonderildi": 1798708838.0604045,
 "https://www.milatgazetesi.com/sehit-ayla-ogretmenin-adi-29-yil-once-ilk-dersine-girdigi-okulda-yasayacak": 1798711830.489676,
-"https://www.milatgazetesi.com/sirbistanda-cumhurbaskani-saicic-oldu": 1798407045.870627,
 "https://www.milatgazetesi.com/sivasin-zara-ilcesinde-egitime-kar-engeli": 1798578634.321603,
 "https://www.milatgazetesi.com/soykirimci-netanyahu-basbakanlik-konutunu-da-isgal-etti": 1798713633.7173998,
 "https://www.milatgazetesi.com/spkdan-fon-yatirimcilarina-yeni-aciklama-31-aralika-kadar-odeme-yapilacak": 1798445439.3647733,
@@ -4736,7 +4721,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 4,
+"sayi": 5,
 "tarih": "2027-01-01"
 },
 "hatalar": {

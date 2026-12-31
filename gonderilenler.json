@@ -2,52 +2,6 @@
 "basliklar": [
 [
 [
-"aldi",
-"baska",
-"ele",
-"guven",
-"iran",
-"israi",
-"karsi",
-"konse",
-"olasi",
-"saldi",
-"ulusa",
-"vance"
-],
-1798616437.0935152
-],
-[
-[
-"apart",
-"daki",
-"davas",
-"firar",
-"getir",
-"hatay",
-"irak",
-"niluf",
-"sanig",
-"tan",
-"tutuk"
-],
-1798616742.777086
-],
-[
-[
-"banka",
-"duzen",
-"hirva",
-"marke",
-"saldi",
-"siber",
-"yonel",
-"zinci"
-],
-1798616742.777086
-],
-[
-[
 "edild",
 "fon",
 "isim",
@@ -1736,6 +1690,7 @@
 "https://dogruhaber.com.tr/futbol-takimlarindan-galataya-davet": 1798533637.3342574,
 "https://dogruhaber.com.tr/gazeye-alcak-saldirilar-sehit-sayisi-artti": 1798647047.1944625,
 "https://dogruhaber.com.tr/gazze-ile-dayanisma-icin-avrupadan-kuduse-yuruyen-baris-aktivistleri-istanbula-ulasti": 1798617658.7743168,
+"https://dogruhaber.com.tr/gazzede-12-bin-500den-fazla-kadin-sehit-oldu": 1798703341.5638807,
 "https://dogruhaber.com.tr/gazzede-sehit-sayisi-75-bini-asti": 1798557644.4249153,
 "https://dogruhaber.com.tr/gazzede-son-24-saatte-agir-kayip": 1798369645.5974958,
 "https://dogruhaber.com.tr/genc-haksiad-yeni-donem-hedeflerini-acikladi": 1798372853.0587819,
@@ -1989,6 +1944,7 @@
 "https://dogruhaber.com.tr/video/eminonunde-sirti-donuk-cocuk-hanzala-karakterinin-balonu-filistin-yuruyusu-oncesi-yerini-aldi": 1798698572.2419894,
 "https://dogruhaber.com.tr/video/gazzede-cocuk-olmak-1": 1798542053.737633,
 "https://dogruhaber.com.tr/video/huda-par-14-yasinda-yapicioglundan-kurulus-yil-donumu-mesaji": 1798542053.737633,
+"https://dogruhaber.com.tr/video/huda-par-milletvekili-demir-kumarin-yasa-disi-olaniyla-yasal-olani-diye-bir-sey-soz-konusu-olamaz": 1798703341.5638807,
 "https://dogruhaber.com.tr/video/huda-par-sozcusu-ramanli-ucretsiz-okul-yemegi-uygulamasi-daha-fazla-ertelenmemeli": 1798542053.737633,
 "https://dogruhaber.com.tr/video/huda-pardan-kuba-aciklamasi-en-sert-bicimde-kiniyoruz": 1798614637.8635054,
 "https://dogruhaber.com.tr/video/iett-otobusu-yanarak-kullanilamaz-hale-geldi-iste-o-anlar": 1798546865.6335456,
@@ -2031,7 +1987,6 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/atak-helikopterinin-ihracat-basarilarina-banglades-eklendi/4174296": 1798532433.4996693,
 "https://www.aa.com.tr/tr/bilim-teknoloji/bakan-kacir-lojistik-sektorune-yonelik-dijital-donusum-programini-baslattiklarini-duyurdu/4172432": 1798372241.470545,
 "https://www.aa.com.tr/tr/bilim-teknoloji/cin-2026da-uzaya-99-firlatis-yaparak-ulusal-rekorunu-kirdi/4175943": 1798639836.4771872,
-"https://www.aa.com.tr/tr/bilim-teknoloji/cinde-yapay-zeka-talebi-elektronik-ve-yuksek-teknoloji-imalatinda-karliligi-artirdi/4172196": 1798357235.378843,
 "https://www.aa.com.tr/tr/bilim-teknoloji/deneyap-ogrencilerinin-gelistirdigi-yenilikci-projeler-havacilik-ve-uzay-bilimleri-senliginde-sergilendi/4172498": 1798378836.606258,
 "https://www.aa.com.tr/tr/bilim-teknoloji/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi/4176254": 1798662654.5295253,
 "https://www.aa.com.tr/tr/bilim-teknoloji/fnssnin-yapay-zeka-destekli-is-guvenligi-uygulamasi-gozcuye-odul/4174437": 1798538456.8944128,
@@ -2180,6 +2135,7 @@
 "https://www.aa.com.tr/tr/dunya/gazzede-ateskese-ragmen-devam-eden-israil-saldirilarinda-bir-filistinli-hayatini-kaybetti/4175765": 1798632055.5205593,
 "https://www.aa.com.tr/tr/dunya/gazzede-cadir-bezlerine-asilan-2027-hayalleri-filistinli-cocuklar-oyuncak-degil-yasam-hakki-diledi/4172464": 1798380051.3332615,
 "https://www.aa.com.tr/tr/dunya/gkryde-hastaneler-grip-kovid-19-ve-rsv-vakalarindan-dolayi-doldu/4172322": 1798363844.3150773,
+"https://www.aa.com.tr/tr/dunya/google-meta-ve-tiktokun-californiada-cocuklara-yonelik-sosyal-medya-yasasini-engelleme-talebine-ret/4176503": 1798703341.5638807,
 "https://www.aa.com.tr/tr/dunya/guney-kore-adalet-bakanligina-siber-saldirida-yaklasik-398-bin-yabancinin-kisisel-verileri-sizdirildi/4174560": 1798544437.4157357,
 "https://www.aa.com.tr/tr/dunya/guney-korenin-kuresel-ortalamanin-1-4-kati-hizla-isindigi-belirlendi/4175592": 1798624853.5377731,
 "https://www.aa.com.tr/tr/dunya/guterres-abdnin-kubaya-saldirisini-kinayarak-uluslararasi-hukuka-saygi-cagrisi-yapti/4174992": 1798567254.4098396,
@@ -2390,6 +2346,7 @@
 "https://www.aa.com.tr/tr/ekonomi/ekonomi-koordinasyon-kurulu-cumhurbaskani-yardimcisi-yilmaz-baskanliginda-toplandi/4172914": 1798456833.791377,
 "https://www.aa.com.tr/tr/ekonomi/elektrik-dagitim-sirketlerinin-satin-alma-ve-satis-islemlerine-iliskin-yonetmelikte-degisiklik/4176415": 1798698572.2419894,
 "https://www.aa.com.tr/tr/ekonomi/emtia-piyasasinda-bu-hafta-faiz-endiseleri-jeopolitik-gelismeler-ve-kuresel-arz-riskleri-belirleyici-oldu/4172264": 1798360246.822453,
+"https://www.aa.com.tr/tr/ekonomi/enerji-ithalati-faturasi-kasimda-yuzde-83-artti/4176528": 1798703341.5638807,
 "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligine-iliskin-2027de-uygulanacak-idari-para-cezalari-artirildi/4175283": 1798612838.0909936,
 "https://www.aa.com.tr/tr/ekonomi/enpara-bank-genel-muduru-turkmen-2027de-daha-destekleyici-bir-ekonomik-gorunum-bekliyor/4174341": 1798534249.1562524,
 "https://www.aa.com.tr/tr/ekonomi/erdemir-2027de-ihracatta-yeni-pazarlara-odaklanacak/4175709": 1798629054.9181325,
@@ -2743,6 +2700,7 @@
 "https://www.aa.com.tr/tr/spor/feyzullah-akturk-guresin-her-dalinda-iddiali/4173142": 1798449034.4543874,
 "https://www.aa.com.tr/tr/spor/fia-baskani-ben-sulayem-cumhurbaskani-erdogana-verdigi-formula-1-sozunu-tuttu/4175478": 1798619468.9956021,
 "https://www.aa.com.tr/tr/spor/futbol-dunyasinda-2026-yili-boyle-gecti/4175435": 1798620636.509041,
+"https://www.aa.com.tr/tr/spor/futbolda-ara-transfer-donemi-yarin-baslayacak/4176515": 1798703341.5638807,
 "https://www.aa.com.tr/tr/spor/futbolun-yeni-donemi-genc-yildizlara-emanet/4175437": 1798621257.3894613,
 "https://www.aa.com.tr/tr/spor/galatasaray-kulubu-baskani-ozbek-kadin-basketbolda-bu-sene-cok-iddialiyiz/4174007": 1798488057.9229984,
 "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-ve-sallai/4172291": 1798361435.258694,
@@ -2784,6 +2742,7 @@
 "https://www.aa.com.tr/tr/spor/turkiye-atletizm-federasyonu-baskani-ahmet-karadag-ve-milli-sporcular-2026-yilini-degerlendirdi/4174718": 1798549836.378592,
 "https://www.aa.com.tr/tr/spor/turkiye-cimnastik-federasyonu-pilates-sorulari-icin-cagri-merkezi-kurmayi-planliyor/4173119": 1798447833.390986,
 "https://www.aa.com.tr/tr/spor/turkiye-sampiyonu-kadin-guresciler-belli-oldu/4172561": 1798383674.7211194,
+"https://www.aa.com.tr/tr/spor/turkiye-triatlonda-olimpiyat-madalyasina-odaklandi/4176519": 1798703341.5638807,
 "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-maclarinin-programi-aciklandi/4173640": 1798465418.5023377,
 "https://www.aa.com.tr/tr/yapay-zeka/tcmbden-yapay-zeka-yatirimlari-turkiyenin-kuresel-ihracattaki-payini-nasil-etkiliyor-analizi/4172955": 1798443636.473316,
 "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation": 1798395035.1401975,
@@ -3642,6 +3601,7 @@
 "https://www.trthaber.com/haber/azerbaycan/azerbaycanda-2027-yili-islam-medeniyeti-yili-ilan-edildi-968239.html": 1798533046.020896,
 "https://www.trthaber.com/haber/bilim-teknoloji/claudeun-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi-968173.html": 1798489863.867167,
 "https://www.trthaber.com/haber/bilim-teknoloji/ogrencilerinin-gelistirdigi-roket-ilk-denemede-300-metreye-ulasti-968438.html": 1798626041.9667387,
+"https://www.trthaber.com/haber/bilim-teknoloji/prof-dr-gazi-yasargilin-bilimsel-mirasina-tubitaktan-anlamli-odul-968574.html": 1798703341.5638807,
 "https://www.trthaber.com/haber/bilim-teknoloji/tubitak-bigg-yatirim-programinda-103-girisimci-mukemmeliyet-muhru-aldi-968523.html": 1798679434.4482722,
 "https://www.trthaber.com/haber/bilim-teknoloji/tubitaktan-gorunmezlik-pelerini-icin-cagri-golge-projesi-basliyor-968425.html": 1798620035.5853808,
 "https://www.trthaber.com/haber/cevre/kamu-binalarinda-sifir-atik-icin-kapsamli-donusum-baslatilacak-968258.html": 1798535434.804875,
@@ -3701,6 +3661,7 @@
 "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9088-dolardan-islem-goruyor-968086.html": 1798440634.1241813,
 "https://www.trthaber.com/haber/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi-968185.html": 1798515637.679285,
 "https://www.trthaber.com/haber/dunya/brezilya-kanada-ve-meksika-abdnin-kubaya-saldirilarindan-derin-endise-duyuyor-968209.html": 1798525235.1221018,
+"https://www.trthaber.com/haber/dunya/californiada-3-platformun-cocuklara-yonelik-sosyal-medya-yasasini-engelleme-talebine-ret-968572.html": 1798703341.5638807,
 "https://www.trthaber.com/haber/dunya/centcom-hurmuz-bogazinda-irana-ait-insansiz-deniz-araci-imha-edildi-968183.html": 1798503635.403019,
 "https://www.trthaber.com/haber/dunya/cianin-kubanin-iha-kapasitesine-iliskin-son-degerlendirmesi-trumpin-saldiri-gerekcesini-tartismaya-acti-968540.html": 1798690838.2425666,
 "https://www.trthaber.com/haber/dunya/cnn-kubanin-iha-kapasitesi-henuz-baslangic-asamasinda-ve-abd-icin-ciddi-bir-tehdit-olusturmuyor-968206.html": 1798524639.3889737,
@@ -3828,6 +3789,7 @@
 "https://www.trthaber.com/haber/dunya/sarimsak-kaslari-genc-tutabilir-mi-968223.html": 1798528836.210337,
 "https://www.trthaber.com/haber/dunya/singapurda-megaspeede-nvidia-cipleri-nedeniyle-cezai-suclama-yoneltildi-968078.html": 1798437033.1684775,
 "https://www.trthaber.com/haber/dunya/singapurda-piyango-sirketine-yonelik-siber-saldirida-494-bin-musterinin-verileri-ele-gecirildi-968311.html": 1798553433.8898506,
+"https://www.trthaber.com/haber/dunya/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-21e-yukseldi-968571.html": 1798703341.5638807,
 "https://www.trthaber.com/haber/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi-968116.html": 1798448456.472518,
 "https://www.trthaber.com/haber/dunya/snapchat-abddeki-cocuk-guvenligi-uzlasmasi-icin-500-milyon-dolara-kadar-odeme-yapmayi-kabul-etti-968531.html": 1798689032.454273,
 "https://www.trthaber.com/haber/dunya/son-dakika-aldiklari-biletle-30-milyon-dolar-kazandilar-968434.html": 1798623045.9193735,

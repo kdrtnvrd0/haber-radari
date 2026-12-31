@@ -2,50 +2,6 @@
 "basliklar": [
 [
 [
-"acild",
-"duyur",
-"goren",
-"hasar",
-"haval",
-"hizme",
-"iran",
-"savas",
-"tum",
-"yenid"
-],
-1798644053.6167881
-],
-[
-[
-"benze",
-"boyut",
-"dalga",
-"esi",
-"frans",
-"gorul",
-"hukum",
-"karsi",
-"saldi",
-"siber",
-"ulke"
-],
-1798644053.6167881
-],
-[
-[
-"edild",
-"fatih",
-"hukuk",
-"islam",
-"kurul",
-"opera",
-"prote",
-"yonel"
-],
-1798644053.6167881
-],
-[
-[
 "2023",
 "500",
 "bakan",
@@ -1698,6 +1654,19 @@
 "vilay"
 ],
 1798730434.6053417
+],
+[
+[
+"den",
+"guney",
+"israi",
+"nin",
+"saldi",
+"suriy",
+"tepki",
+"turki"
+],
+1798730601.7999847
 ]
 ],
 "gorulen": {
@@ -2555,6 +2524,7 @@
 "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4173800": 1798472435.2906737,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891": 1798558250.316761,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4176029": 1798644053.6167881,
+"https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4177244": 1798730601.7999847,
 "https://www.aa.com.tr/tr/ekonomi/borsada-bugunku-islemlerin-takasi-4-ocak-pazartesi-gunu-gerceklesecek/4175373": 1798616437.0935152,
 "https://www.aa.com.tr/tr/ekonomi/btmdeki-girisimci-sayisi-bir-yilda-yuzde-40a-yakin-artti/4174324": 1798533637.3342574,
 "https://www.aa.com.tr/tr/ekonomi/caykur-genel-muduru-alimden-turk-cayinin-dogal-uretimine-vurgu/4175566": 1798623045.9193735,
@@ -2987,6 +2957,7 @@
 "https://www.aa.com.tr/tr/spor/tff-super-ligde-guncellenen-takim-harcama-limitlerini-acikladi/4177179": 1798727469.1482408,
 "https://www.aa.com.tr/tr/spor/trabzonspor-2026yi-kupayla-kapatiyor/4176582": 1798708838.0604045,
 "https://www.aa.com.tr/tr/spor/trabzonspor-baskani-dogan-sampiyonluk-bu-kulubun-tarihsel-kimliginin-ve-varolus-felsefesinin-ayrilmaz-bir-parcasidir/4175519": 1798622433.888184,
+"https://www.aa.com.tr/tr/spor/trabzonspor-mehmet-umut-nayir-ile-yollarini-ayirdi/4177241": 1798730601.7999847,
 "https://www.aa.com.tr/tr/spor/trabzonsporda-ilk-bolumun-en-golcusu-muhammed-salah-oldu/4173059": 1798446646.9905689,
 "https://www.aa.com.tr/tr/spor/trabzonsporun-yildizi-muhammed-salahin-ismi-yasadigi-sokaga-verildi/4174641": 1798547444.9744356,
 "https://www.aa.com.tr/tr/spor/trendyol-super-ligin-17-hafta-programinda-degisiklik/4173762": 1798471847.7282774,
@@ -3509,7 +3480,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish": 1798560637.984828,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-denies-arms-bus-hit-israel": 1798657835.074809,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-commanders-killing-will-have-dangerous-consequences": 1798400438.3079145,
-"https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia": 1798384837.7870014,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-launch-14-ballistic-missiles-drones-towards-taiz-city-report": 1798398635.7414625,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame": 1798401034.2059848,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia": 1798650651.6473606,
@@ -3530,7 +3500,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000": 1798476051.4425588,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-recalls-ambassador-uae-and-close-netanyahy-ally-after-reports": 1798641057.3284912,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-killed-4397-killed-lebanon-last-march-report-says": 1798408248.1649804,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-young-girl-central-gaza": 1798384837.7870014,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shell-and-open-fire-two-southern-lebanese-towns": 1798551625.2574162,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shoot-dead-10-year-old-palestinian-girl-northern-gaza": 1798543845.4295354,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-genocide-devastates-healthcare-gaza-records-more-6500": 1798389637.7448397,
@@ -3752,7 +3721,6 @@
 "https://www.milatgazetesi.com/hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-2": 1798456236.3760753,
 "https://www.milatgazetesi.com/hurmuzde-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi": 1798441257.9217134,
 "https://www.milatgazetesi.com/hurmuzde-petrol-tankeri-patladi": 1798567254.4098396,
-"https://www.milatgazetesi.com/husiler-elektrik-santralini-vurdu": 1798384837.7870014,
 "https://www.milatgazetesi.com/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazan-ayi-yazisi": 1798632651.696303,
 "https://www.milatgazetesi.com/icisleri-bakanligindan-motokuryeler-icin-guvenli-surus-uyarisi": 1798542053.737633,
 "https://www.milatgazetesi.com/iki-imparatorluk-iki-sefir-bir-nehir": 1798561846.7370105,
@@ -4156,6 +4124,7 @@
 "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-968144.html": 1798458632.4300964,
 "https://www.trthaber.com/haber/ekonomi/bakan-kacir-kadin-girisimcilere-235-milyar-lira-destek-sunduk-968156.html": 1798467034.7959578,
 "https://www.trthaber.com/haber/ekonomi/bakan-kurum-ilbank-ile-282-milyar-lira-yatirim-gerceklestirdik-968481.html": 1798637819.083896,
+"https://www.trthaber.com/haber/ekonomi/bankacilik-sektorunun-mevduati-artti-968653.html": 1798730601.7999847,
 "https://www.trthaber.com/haber/ekonomi/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968345.html": 1798578634.321603,
 "https://www.trthaber.com/haber/ekonomi/bazi-sanayi-urunlerinin-gumruk-vergisiz-ithalati-icin-tarife-kontenjani-belirlendi-968636.html": 1798723861.550801,
 "https://www.trthaber.com/haber/ekonomi/bddkdan-bankacilik-islemlerinde-parasal-sinir-artisi-968504.html": 1798654465.0256686,
@@ -4186,6 +4155,7 @@
 "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-karisik-seyrediyor-968208.html": 1798525235.1221018,
 "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalarda-dalgalanma-suruyor-968401.html": 1798614637.8635054,
 "https://www.trthaber.com/haber/ekonomi/kuresel-ticaret-ve-yatirimlarda-yapay-zeka-ve-jeopolitik-riskler-one-cikti-968260.html": 1798535434.804875,
+"https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1464-milyar-dolar-oldu-968655.html": 1798730601.7999847,
 "https://www.trthaber.com/haber/ekonomi/nail-olpak-oncelikli-hedefimiz-made-in-eu-duzenlemesi-kapsamina-alinmak-968453.html": 1798628479.0754747,
 "https://www.trthaber.com/haber/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi-968638.html": 1798725033.2263527,
 "https://www.trthaber.com/haber/ekonomi/rekabet-kurumundan-yapay-zeka-pazarina-siki-takip-968110.html": 1798446646.9905689,
@@ -4216,6 +4186,7 @@
 "https://www.trthaber.com/haber/ekonomi/turkiye-ile-ukrayna-ticaretinde-yeni-donem-968444.html": 1798626041.9667387,
 "https://www.trthaber.com/haber/ekonomi/turkiye-italya-ticaretinde-2027-icin-307-milyar-dolar-beklentisi-968447.html": 1798642237.6008756,
 "https://www.trthaber.com/haber/ekonomi/turkiyede-dogrudan-turizm-amacli-istihdam-5-yilda-yuzde-515-artti-968431.html": 1798621835.1354837,
+"https://www.trthaber.com/haber/ekonomi/turkiyenin-ham-celik-uretimi-11-ayda-363-milyon-tona-cikti-968654.html": 1798730601.7999847,
 "https://www.trthaber.com/haber/ekonomi/turkiyenin-osb-sayisi-376ya-ulasti-968458.html": 1798629462.4564178,
 "https://www.trthaber.com/haber/ekonomi/turkpatent-uzman-yardimcisi-alacak-968404.html": 1798614637.8635054,
 "https://www.trthaber.com/haber/ekonomi/turkseker-259-surekli-isci-alacak-968051.html": 1798390234.7854567,
@@ -4278,7 +4249,6 @@
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-968282.html": 1798544437.4157357,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-mehmetcigin-yeni-yilini-kutladi-968639.html": 1798725033.2263527,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-gururumuz-gokbey-2027de-milletimizin-hizmetinde-olacak-968132.html": 1798454439.4087834,
-"https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-sair-mehmet-akif-ersoyu-andi-968048.html": 1798384837.7870014,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-rizede-968634.html": 1798723237.4642599,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-surecinde-cok-onemli-mesafeler-katettik-968599.html": 1798708239.0801964,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-vizyon-sahibi-guclu-bir-nesil-kazandirdik-968282.html": 1798546235.9408693,
@@ -4353,6 +4323,7 @@
 "https://www.trthaber.com/haber/gundem/turkiye-ekonomisinin-2027-yol-haritasi-belli-oldu-968442.html": 1798624853.5377731,
 "https://www.trthaber.com/haber/gundem/turkiye-kuresel-diplomasi-trafiginin-onemli-merkezlerinden-oldu-968604.html": 1798710037.0226505,
 "https://www.trthaber.com/haber/gundem/turkiyede-atik-su-aritma-tesisi-sayisi-9-kat-artti-968446.html": 1798626102.799937,
+"https://www.trthaber.com/haber/gundem/turkiyeden-israilin-suriyenin-guneyindeki-saldirilarina-tepki-968651.html": 1798730601.7999847,
 "https://www.trthaber.com/haber/gundem/turkiyeden-kameruna-taziye-968139.html": 1798456833.791377,
 "https://www.trthaber.com/haber/gundem/turkiyeden-kubaya-yonelik-guvenlik-ve-seyahat-duyurusu-968159.html": 1798468847.0139363,
 "https://www.trthaber.com/haber/gundem/turkiyeden-mozambikte-gerceklestirilen-teror-saldirilarina-tepki-968513.html": 1798666854.8843722,
@@ -4437,6 +4408,7 @@
 "https://www.trthaber.com/haber/turkiye/esenyurtta-binanin-d-100-kara-yoluna-dogru-yikilmasina-sorusturma-968161.html": 1798473049.556411,
 "https://www.trthaber.com/haber/turkiye/esenyurtta-yikimi-yapilan-bina-coktu-o-anlar-kamerada-968149.html": 1798465835.932763,
 "https://www.trthaber.com/haber/turkiye/evlilik-kredisinde-25-milyar-lirayi-asan-destek-968112.html": 1798447833.390986,
+"https://www.trthaber.com/haber/turkiye/eyupsultanda-220-litre-etil-alkol-ele-gecirildi-968652.html": 1798730601.7999847,
 "https://www.trthaber.com/haber/turkiye/fatihte-klima-unitesinin-patlamasi-sonucu-evde-yangin-cikti-968055.html": 1798398052.955196,
 "https://www.trthaber.com/haber/turkiye/hakkaride-egitime-kar-engeli-968175.html": 1798489863.867167,
 "https://www.trthaber.com/haber/turkiye/hali-saha-macinda-kalp-krizi-geciren-kisi-kurtarilamadi-o-anlar-kamerada-968363.html": 1798602635.1763916,
@@ -4499,7 +4471,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 151,
+"sayi": 152,
 "tarih": "2026-12-31"
 },
 "hatalar": {

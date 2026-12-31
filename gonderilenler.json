@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"arap",
-"birli",
-"etiyo",
-"kendi",
-"konse",
-"redde",
-"saldi",
-"sucla",
-"sudan",
-"yonel"
-],
-1798630837.1613665
-],
-[
-[
 "aldi",
 "bagla",
 "dinle",
@@ -1552,6 +1537,53 @@
 "turki"
 ],
 1798717235.290537
+],
+[
+[
+"agir",
+"cocuk",
+"filis",
+"gunde",
+"icra",
+"ihlal",
+"israi",
+"kurul",
+"tasid",
+"unice",
+"uyeli",
+"yenid",
+"yonel"
+],
+1798717834.0265458
+],
+[
+[
+"bekle",
+"damad",
+"etmes",
+"gazze",
+"gorus",
+"israi",
+"kushn",
+"ozel",
+"temsi",
+"trump",
+"ziyar"
+],
+1798717834.0265458
+],
+[
+[
+"263",
+"esir",
+"fazla",
+"gazet",
+"gazze",
+"hamas",
+"sehit",
+"ten"
+],
+1798717834.0265458
 ]
 ],
 "gorulen": {
@@ -2112,6 +2144,7 @@
 "https://www.aa.com.tr/tr/dunya/afrikada-2026ya-secimler-catismalar-ve-bolgesel-ittifaklar-damga-vurdu/4175442": 1798622433.888184,
 "https://www.aa.com.tr/tr/dunya/al-jazeera-sudanda-kameramaninin-hayatini-kaybettigi-iha-saldirisinin-sorusturulmasini-istedi/4176662": 1798711256.4975395,
 "https://www.aa.com.tr/tr/dunya/alman-ordusu-aachen-sehrindeki-kisla-genisletme-planini-gosteriler-sonrasi-kuculttu/4172768": 1798404632.6252975,
+"https://www.aa.com.tr/tr/dunya/almanya-basbakani-merz-ozgurlugumuzu-ve-guvenligimizi-savunuyoruz/4176963": 1798717834.0265458,
 "https://www.aa.com.tr/tr/dunya/almanya-da-coken-4-katli-binanin-enkazindan-cikarilan-ceset-sayisi-8-e-yukseldi/4175619": 1798626041.9667387,
 "https://www.aa.com.tr/tr/dunya/almanya-silah-ihracatinda-20-71-milyar-avroyla-rekor-yeniledi/4173106": 1798454439.4087834,
 "https://www.aa.com.tr/tr/dunya/almanyada-2027nin-is-gucu-piyasasi-icin-zor-bir-yil-olmasi-bekleniyor/4173527": 1798463436.671729,
@@ -2250,8 +2283,10 @@
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-bakim-malzemesi-ve-yakit-girisini-engellemesi-hastanelerde-elektrik-krizini-derinlestiriyor/4172536": 1798380807.2079475,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-2-kisi-yaralandi/4173211": 1798450835.3663974,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti/4173591": 1798465237.2250626,
+"https://www.aa.com.tr/tr/dunya/israilin-unicef-icra-kurulu-uyeligi-filistinli-cocuklara-yonelik-agir-ihlalleri-yeniden-gundeme-tasidi/4176971": 1798717834.0265458,
 "https://www.aa.com.tr/tr/dunya/israilin-yikima-ugrattigi-gazzede-yeni-yagisli-hava-dalgasi-nedeniyle-alarm-seviyesi-en-ust-duzeye-cikarildi/4172531": 1798380635.9121382,
 "https://www.aa.com.tr/tr/dunya/israilli-komutandan-filistinlilerin-canli-kalkan-yapildigini-genelkurmay-baskani-dahil-herkes-biliyordu-itirafi/4176812": 1798710037.0226505,
+"https://www.aa.com.tr/tr/dunya/isvec-basbakani-kristersson-finlandiya-dusurmeseydi-rus-seyir-fuzesi-bize-dogru-ilerlerdi/4176962": 1798717834.0265458,
 "https://www.aa.com.tr/tr/dunya/isvicre-talep-halinde-abd-ile-kuba-arasinda-diplomatik-girisimlerde-bulunmaya-hazir/4175910": 1798639254.910634,
 "https://www.aa.com.tr/tr/dunya/italya-basbakani-meloninin-ukraynaya-yeni-silah-tedariki-saglamama-talebini-kabul-ettigi-belirtildi/4175406": 1798617658.7743168,
 "https://www.aa.com.tr/tr/dunya/italya-siber-saldirilara-iliskin-veriler-durumun-kotulestigini-gosteriyor/4176711": 1798711830.489676,
@@ -2336,6 +2371,7 @@
 "https://www.aa.com.tr/tr/dunya/trump-kubanin-iha-ve-fuze-uretimiyle-ilgili-memnuniyetsizligini-belirtti/4172803": 1798411237.9408443,
 "https://www.aa.com.tr/tr/dunya/trump-rusya-ile-ukrayna-arasinda-1400-esirin-takas-edilecegini-duyurdu/4174893": 1798558836.1307511,
 "https://www.aa.com.tr/tr/dunya/trump-yonetimi-rafine-bakir-ithalatina-1-ocak-2027den-itibaren-yuzde-15-gumruk-vergisi-uygulayacak/4176396": 1798697434.1944954,
+"https://www.aa.com.tr/tr/dunya/trumpin-damadi-ve-ozel-temsilcisi-kushnerin-gazzeyi-gorusmek-icin-israili-ziyaret-etmesi-bekleniyor/4176961": 1798717834.0265458,
 "https://www.aa.com.tr/tr/dunya/trumpin-hamas-silah-birakmazsa-gazzeye-saldirmasi-icin-israile-onay-verdigi-one-suruldu/4175594": 1798624853.5377731,
 "https://www.aa.com.tr/tr/dunya/trumpin-irana-yeniden-genis-capli-saldirilar-duzenlemeyi-degerlendirdigi-iddia-edildi/4176385": 1798696857.4624612,
 "https://www.aa.com.tr/tr/dunya/trumpin-nvidia-ceosuna-iliskin-iddialari-ulusal-guvenlik-meselesi-olarak-gormedigi-iddiasi/4176426": 1798699849.6625123,
@@ -2635,6 +2671,7 @@
 "https://www.aa.com.tr/tr/gundem/istanbulda-afada-2026da-en-cok-sel-ve-su-baskini-ihbari-ulasti/4174331": 1798534249.1562524,
 "https://www.aa.com.tr/tr/gundem/istanbulda-bu-yil-253-bin-500-fidan-toprakla-bulusturuldu/4173010": 1798447240.1269686,
 "https://www.aa.com.tr/tr/gundem/istanbulda-donusumu-tamamlanan-bagimsiz-bolum-sayisi-1-milyonu-asti/4173024": 1798447240.1269686,
+"https://www.aa.com.tr/tr/gundem/istanbulda-gazze-yuruyusu-nedeniyle-bazi-toplu-ulasim-seferlerine-gecici-duzenleme/4176972": 1798717834.0265458,
 "https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-dolayisiyla-26-bin-616-saglik-calisani-gorev-yapacak/4176005": 1798643435.8525176,
 "https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-tedbirleri-kapsaminda-52-bin-239-kolluk-kuvveti-gorev-yapacak/4174133": 1798524059.5973763,
 "https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-tedbirleri-ve-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak/4175375": 1798616437.0935152,
@@ -3215,6 +3252,7 @@
 "https://www.haksozhaber.net/guney-kore-adalet-bakanligina-siber-saldirida-398-bin-yabancinin-verileri-sizdirildi-1252728h.htm": 1798545035.4502373,
 "https://www.haksozhaber.net/guterres-abd-nin-kuba-ya-saldirisini-kinayarak-uluslararasi-hukuka-saygi-cagrisi-yapti-1252743h.htm": 1798572035.8292003,
 "https://www.haksozhaber.net/hamas-baris-kurulu-nun-sessizligini-elestirdi-1252726h.htm": 1798541506.704391,
+"https://www.haksozhaber.net/hamas-gazze-de-263-ten-fazla-gazeteci-sehit-oldu-40-gazeteci-esir-1252796h.htm": 1798717834.0265458,
 "https://www.haksozhaber.net/her-seferinde-kucuk-ve-belirsiz-bir-planla-ilerlemek-1252705h.htm": 1798527033.325199,
 "https://www.haksozhaber.net/hirvatistan-da-bankalara-ve-market-zincirine-yonelik-siber-saldiri-duzenlendi-1252761h.htm": 1798626645.7364726,
 "https://www.haksozhaber.net/hurmuz-bogazi-nda-mayinlara-carpan-3-petrol-tankerinde-yangin-cikti-1252678h.htm": 1798449034.4543874,
@@ -3512,7 +3550,6 @@
 "https://www.milatgazetesi.com/ege-denizinde-korkutan-deprem-17": 1798461048.3227167,
 "https://www.milatgazetesi.com/egitimde-2026ya-pisa-ve-akademi-damgasi": 1798536603.7852757,
 "https://www.milatgazetesi.com/ekonomi-koordinasyon-kurulu-toplandi-6": 1798444234.3359578,
-"https://www.milatgazetesi.com/ekonomi-koordinasyon-kurulu-yarin-toplanacak": 1798371635.933414,
 "https://www.milatgazetesi.com/endonezyada-6-buyuklugunde-deprem": 1798704054.5169435,
 "https://www.milatgazetesi.com/erdogan-milli-sair-mehmet-akif-ersoyu-andi": 1798386637.1063144,
 "https://www.milatgazetesi.com/erdogan-saglikta-dunyadan-fersah-fersah-ilerideyiz": 1798456236.3760753,
@@ -3806,7 +3843,6 @@
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-bugune-kadar-112den-fazla-gemi-hasar-gordu-968058.html": 1798402235.2291203,
 "https://www.trthaber.com/haber/dunya/iran-hurmuzde-7-tanker-daha-deniz-mayinlarina-carpti-968559.html": 1798698572.2419894,
 "https://www.trthaber.com/haber/dunya/iran-lideri-mucteba-hamaneyden-abdnin-kuba-saldirisina-tepki-968339.html": 1798567836.799054,
-"https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html": 1798371635.933414,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-abdye-ait-mqm-170-tipi-iha-dusuruldu-968068.html": 1798425046.8315623,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-deniz-mayinina-carparak-alev-aldi-968336.html": 1798567836.799054,
 "https://www.trthaber.com/haber/dunya/iran-petrol-ihracatini-artirmak-icin-buyukelciliklerini-devreye-sokacak-968268.html": 1798537834.1679847,
@@ -3819,7 +3855,6 @@
 "https://www.trthaber.com/haber/dunya/irlandali-gazze-destekcisi-kitty-obriena-yumruk-atan-berlinli-polisin-cezasi-ertelendi-968374.html": 1798606238.172903,
 "https://www.trthaber.com/haber/dunya/isgalci-israil-2026da-bati-seriada-7-bin-700-filistinliyi-gozaltina-aldi-968460.html": 1798630247.1761065,
 "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-saldirilarini-surdurdu-968527.html": 1798687846.7180662,
-"https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-bati-seriada-14-filistinliyi-gozaltina-aldi-968038.html": 1798371635.933414,
 "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ceninde-filistinlilere-ait-bir-isletmeyi-yikti-968281.html": 1798542053.737633,
 "https://www.trthaber.com/haber/dunya/isgalci-israilin-barinma-malzemesi-engeli-surerken-gazzede-cadirlari-yine-su-basti-968315.html": 1798555237.4143689,
 "https://www.trthaber.com/haber/dunya/israil-ateskese-ragmen-lubnana-hava-saldirilari-duzenledi-968310.html": 1798552878.1371863,
@@ -4029,6 +4064,7 @@
 "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-kubanin-egemenligine-ve-toprak-butunlugune-donuk-saldirilar-kabul-edilemez-968163.html": 1798478434.7680037,
 "https://www.trthaber.com/haber/gundem/akaryakitta-otomatik-otv-artisi-durduruldu-968550.html": 1798696235.3678627,
 "https://www.trthaber.com/haber/gundem/alacabel-tuneli-bugun-aciliyor-konya-antalya-arasi-kisalacak-968579.html": 1798704634.3639262,
+"https://www.trthaber.com/haber/gundem/alacabel-tuneli-ulasima-acildi-konya-antalya-arasi-kisalacak-968579.html": 1798717834.0265458,
 "https://www.trthaber.com/haber/gundem/ankara-istanbul-ve-izmirdeki-bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968408.html": 1798615853.9974616,
 "https://www.trthaber.com/haber/gundem/asgari-ucret-artisini-firsata-cevirmek-isteyenlere-tavizsiz-denetim-968205.html": 1798524639.3889737,
 "https://www.trthaber.com/haber/gundem/asrin-insa-seferberliginde-bagimsiz-bolum-sayisi-670-bine-ulasti-968125.html": 1798451435.2177722,
@@ -4286,7 +4322,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 103,
+"sayi": 106,
 "tarih": "2026-12-31"
 },
 "hatalar": {

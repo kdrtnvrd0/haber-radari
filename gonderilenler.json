@@ -2,25 +2,6 @@
 "basliklar": [
 [
 [
-"1012",
-"2029",
-"ait",
-"arazi",
-"dogu",
-"donum",
-"iki",
-"israi",
-"karar",
-"koye",
-"koyma",
-"kudus",
-"teki",
-"uzatt"
-],
-1798668058.5568898
-],
-[
-[
 "abd",
 "basin",
 "gorus",
@@ -2055,6 +2036,7 @@
 "https://dogruhaber.com.tr/irandan-petrol-ihracatini-artirmaya-yonelik-hamle": 1798541506.704391,
 "https://dogruhaber.com.tr/isbak-istanbul-bilisim-ve-akilli-kent-teknolojileri-as-1": 1798750851.236848,
 "https://dogruhaber.com.tr/isgal-ordusu-bir-genc-kizi-canli-kalkan-olarak-kullandi": 1798488636.6209772,
+"https://dogruhaber.com.tr/isgal-rejimi-yeni-yila-bir-cocuk-ve-bir-kadini-katlederek-girdi": 1798755030.9339533,
 "https://dogruhaber.com.tr/isgal-zindanlarinda-bu-yil-kac-filistinli-esir-sehit-oldu": 1798728629.8422287,
 "https://dogruhaber.com.tr/isgalcilerden-bati-seriada-79-donum-filistin-arazisine-daha-el-koyma-karari": 1798476636.052584,
 "https://dogruhaber.com.tr/ispanya-krali-feijooyu-basbakan-adayi-olarak-gosterdi": 1798555834.4341145,
@@ -2983,6 +2965,7 @@
 "https://www.aa.com.tr/tr/gundem/sifir-atik-vakfi-2026da-ulusal-ve-uluslararasi-calismalariyla-milyonlarca-kisiye-ulasti/4177082": 1798722635.0487006,
 "https://www.aa.com.tr/tr/gundem/sivasin-zara-ilcesinde-egitime-1-gun-ara-verildi/4175097": 1798578056.517407,
 "https://www.aa.com.tr/tr/gundem/siyasette-2026da-one-cikan-gelismeler/4177112": 1798728040.2849154,
+"https://www.aa.com.tr/tr/gundem/siyasilerden-yeni-yil-mesajlari/4177528": 1798755030.9339533,
 "https://www.aa.com.tr/tr/gundem/super-lig-maclari-diyarbakirin-turizmine-ivme-katti/4175704": 1798629635.6426773,
 "https://www.aa.com.tr/tr/gundem/taksim-meydani-ve-istiklal-caddesinde-yilbasi-yogunlugu/4177299": 1798734035.0016062,
 "https://www.aa.com.tr/tr/gundem/tarim-ve-orman-bakanligindan-yilbasi-oncesinde-81-ilde-es-zamanli-gida-denetimi/4172912": 1798443046.0475638,
@@ -3113,7 +3096,6 @@
 "https://www.aa.com.tr/tr/spor/kocaelisporda-defans-oyuncusu-ugur-kaan-yildizin-sozlesmesi-uzatildi/4173293": 1798453235.210214,
 "https://www.aa.com.tr/tr/spor/konyaspor-genc-futbolcularini-profesyonel-kosullarda-yetistiriyor/4176576": 1798708838.0604045,
 "https://www.aa.com.tr/tr/spor/milli-basketbolcu-omer-faruk-yurtseven-2029a-kadar-paokta/4177074": 1798723237.4642599,
-"https://www.aa.com.tr/tr/spor/milli-basketbolcu-omer-kutluay-el-clasico-tarihinin-en-genc-3-oyuncusu-oldu/4172798": 1798408853.954371,
 "https://www.aa.com.tr/tr/spor/milli-sporcu-eray-kilic-turk-satranccilarin-gelisimi-icin-sampiyonayi-cok-onemli-buluyor/4172814": 1798413634.4025412,
 "https://www.aa.com.tr/tr/spor/milli-sporcu-tuananin-hedefi-judoda-ilk-turk-kadin-olimpiyat-sampiyonu-olmak/4175122": 1798585256.2465599,
 "https://www.aa.com.tr/tr/spor/modern-pentatlonda-hedef-4-olimpiyat-kotasi/4175752": 1798632055.5205593,
@@ -3507,7 +3489,6 @@
 "https://www.haksozhaber.net/bedelini-odemedigimiz-savaslarin-hesabini-soruyoruz-1252762h.htm": 1798638649.0391393,
 "https://www.haksozhaber.net/belcika-da-dijital-guvenlik-ihlali-nedeniyle-universiteler-gecici-sistemler-olusturdu-1252683h.htm": 1798462233.8992887,
 "https://www.haksozhaber.net/ben-ameliyatta-iken-topraga-verilen-kardesim-1252667h.htm": 1798440634.1241813,
-"https://www.haksozhaber.net/beyrut-ta-hizbullah-destekcisi-gostericilerin-attigi-bomba-sonucu-8-guvenlik-gorevlisi-yaralandi-1252656h.htm": 1798409261.883481,
 "https://www.haksozhaber.net/bir-ogudu-guvenilir-kilan-nedir-1252787yy.htm": 1798704634.3639262,
 "https://www.haksozhaber.net/bireysel-sorunlarla-toplumsal-meseleleri-birbirine-karistirmak-1252802h.htm": 1798727469.1482408,
 "https://www.haksozhaber.net/bm-ye-sunulan-rapor-isvec-te-islamofobi-nin-devlet-politikalariyla-kurumsallastigini-ortaya-koydu-1252758h.htm": 1798626041.9667387,
@@ -3909,7 +3890,6 @@
 "https://www.milatgazetesi.com/iskur-programlarindaki-gunluk-odeme-yuzde-30-artti": 1798459279.200664,
 "https://www.milatgazetesi.com/israil-basini-irana-karsi-yuksek-alarmdayiz": 1798668058.5568898,
 "https://www.milatgazetesi.com/israil-gazzeye-saldirdi-1-kisi-vefat-etti": 1798749065.5010667,
-"https://www.milatgazetesi.com/israilden-lubnanda-suikast-iddiasi": 1798408853.954371,
 "https://www.milatgazetesi.com/issizlik-rakamlari-aciklandi-18": 1798616437.0935152,
 "https://www.milatgazetesi.com/istanbul-24-asliye-hukuk-mahkemesi-1": 1798750851.236848,
 "https://www.milatgazetesi.com/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-8-ilceye-arac-kisitlamasi": 1798526437.7262769,

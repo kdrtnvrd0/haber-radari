@@ -2,28 +2,6 @@
 "basliklar": [
 [
 [
-"hayat",
-"hindi",
-"kar",
-"kaybe",
-"neden",
-"yagis",
-"yogun"
-],
-1798615233.7357323
-],
-[
-[
-"buyuk",
-"deniz",
-"depre",
-"ege",
-"nde"
-],
-1798615233.7357323
-],
-[
-[
 "aldi",
 "baska",
 "ele",
@@ -1534,6 +1512,19 @@
 "topcu"
 ],
 1798701038.8660722
+],
+[
+[
+"dunya",
+"hafta",
+"kudus",
+"mesaj",
+"ndan",
+"peyga",
+"sevda",
+"vakfi"
+],
+1798701635.6626034
 ]
 ],
 "gorulen": {
@@ -1863,6 +1854,7 @@
 "https://dogruhaber.com.tr/pazar-alisverisine-cikan-diyarbakirli-vatandaslardan-asgari-ucret-tepkisi": 1798455036.0349953,
 "https://dogruhaber.com.tr/pendikteki-patlamaya-iliskin-valilikten-aciklama": 1798360246.822453,
 "https://dogruhaber.com.tr/peteklerdeki-camurlasmis-tortular-hem-isinmayi-hem-de-butceyi-etkiliyor": 1798461048.3227167,
+"https://dogruhaber.com.tr/peygamber-sevdalilari-vakfindan-dunya-kudus-haftasi-mesaji": 1798701635.6626034,
 "https://dogruhaber.com.tr/peygamber-sevdalilarindan-halka-siyer-yarismasina-katilim-cagrisi": 1798528836.210337,
 "https://dogruhaber.com.tr/pezeskiyan-kuresel-ekonominin-nabzi-hurmuz-bogazindan-gecer": 1798618835.1649065,
 "https://dogruhaber.com.tr/pezeskiyandan-fuze-ve-iha-aciklamasi-uretim-kesintisiz-surduruluyor": 1798360246.822453,
@@ -1909,7 +1901,6 @@
 "https://dogruhaber.com.tr/tarimda-2026nin-bilancosu-rekor-yagis-rekor-uretim-271-milyar-dolarlik-ihracat": 1798359634.0604565,
 "https://dogruhaber.com.tr/tasinmaz-satislarinda-guvenli-odeme-sistemi-yarindan-itibaren-zorunlu-oluyor": 1798700453.9526527,
 "https://dogruhaber.com.tr/tasinmaz-satislarinda-yeni-donem-veriler-aylik-olarak-aktarilacak": 1798626041.9667387,
-"https://dogruhaber.com.tr/tbmm-baskani-kurtulmustan-mehmet-akif-ersoyu-anma-mesaji": 1798356034.7524397,
 "https://dogruhaber.com.tr/tc-bakirkoy-12-asliye-ceza-mahkemesi": 1798664455.9754128,
 "https://dogruhaber.com.tr/tc-buyukcekmece-cumhuriyet-bassavciligi": 1798491654.4675748,
 "https://dogruhaber.com.tr/tc-buyukcekmece-cumhuriyet-bassavciligi-1": 1798491654.4675748,
@@ -2130,7 +2121,6 @@
 "https://www.aa.com.tr/tr/dunya/cin-dis-politikasinda-2026-da-abd-ile-stratejik-istikrar-arayisi-one-cikti/4173076": 1798453850.1692302,
 "https://www.aa.com.tr/tr/dunya/cin-ekonomisini-2026-da-dis-belirsizliklere-ve-zayif-ic-talebe-karsi-ihracattaki-ivme-ayakta-tuttu/4175431": 1798619468.9956021,
 "https://www.aa.com.tr/tr/dunya/cin-ilk-yapay-zeka-yasa-taslagini-yasama-gundemine-aldi/4174892": 1798558250.316761,
-"https://www.aa.com.tr/tr/dunya/cinde-yapay-zeka-talebi-elektronik-ve-yuksek-teknoloji-imalatinda-karliligi-artirdi/4172196": 1798356034.7524397,
 "https://www.aa.com.tr/tr/dunya/cnn-ciae-gore-kubanin-ihalari-abd-ana-karasina-ulasabilecek-menzile-sahip-degil/4176440": 1798700453.9526527,
 "https://www.aa.com.tr/tr/dunya/cocuk-katliamlari-nedeniyle-israilin-unicef-icra-kurulu-uyeligine-filistinden-tepki/4175125": 1798586434.5012524,
 "https://www.aa.com.tr/tr/dunya/demokrat-senatorlerden-trumpa-kubaya-yonelik-yeni-askeri-mudahalelerden-kacinma-cagrisi/4175311": 1798613437.1267874,
@@ -2184,7 +2174,6 @@
 "https://www.aa.com.tr/tr/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-/4172377": 1798366832.6881175,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-abdye-ait-mqm-170-tipi-iha-dusuruldu/4172750": 1798403447.371889,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-dun-geceden-bu-yana-7-tanker-mayinlara-carparak-alev-aldi/4176411": 1798699236.5149398,
-"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4172200": 1798356034.7524397,
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-7-tanker-deniz-mayinlarina-carparak-alev-aldi/4176411": 1798698572.2419894,
 "https://www.aa.com.tr/tr/dunya/iran-savaslarda-hasar-goren-tum-havalimanlarinin-yeniden-hizmete-acildigini-duyurdu/4176020": 1798644053.6167881,
 "https://www.aa.com.tr/tr/dunya/iran-taleplerimiz-karsilanmadigi-surece-abd-ile-dogrudan-gorusme-olmayacak/4173531": 1798463436.671729,
@@ -3482,6 +3471,7 @@
 "https://www.milatgazetesi.com/havelsan-imzali-najt-yazilimi-nato-kullaniminda": 1798627832.8566072,
 "https://www.milatgazetesi.com/haydarpasa-numune-egitim-ve-arastirma-hastanesi-1": 1798578056.517407,
 "https://www.milatgazetesi.com/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak": 1798530034.8873608,
+"https://www.milatgazetesi.com/hukuk-muhakemeleri-kanunu-hakem-ucretleri-resmi-gazetede-yayimlandi": 1798701635.6626034,
 "https://www.milatgazetesi.com/hukuksuzluk-olagan-hale-geldi-insanlik-adina-ciddi-suclar-isleniyor": 1798696857.4624612,
 "https://www.milatgazetesi.com/hurmuzde-112-gemi-hasar-gordu": 1798405703.0864644,
 "https://www.milatgazetesi.com/hurmuzde-7-tanker-daha-deniz-mayinlarina-carpti": 1798699849.6625123,
@@ -4176,7 +4166,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 51,
+"sayi": 52,
 "tarih": "2026-12-31"
 },
 "hatalar": {

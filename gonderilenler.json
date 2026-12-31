@@ -2,29 +2,6 @@
 "basliklar": [
 [
 [
-"fifa",
-"filis",
-"irkci",
-"israi",
-"liste",
-"ortak",
-"sikay",
-"sloga",
-"taraf",
-"yonel"
-],
-1798650651.6473606
-],
-[
-[
-"nin",
-"saldi",
-"ukray"
-],
-1798650651.6473606
-],
-[
-[
 "ahmet",
 "bassa",
 "cumhu",
@@ -2048,6 +2025,7 @@
 "https://dogruhaber.com.tr/kamu-konutlarinda-2027-kira-tarifesi-belli-oldu": 1798551050.2294054,
 "https://dogruhaber.com.tr/kar-yagisi-nedeniyle-bazi-ilcelerde-okullar-tatil-edildi": 1798431032.4339917,
 "https://dogruhaber.com.tr/karayiplerde-tansiyon-yukseldi-kubaya-giden-dizel-yakita-el-konuldu": 1798394636.7761936,
+"https://dogruhaber.com.tr/kars-harakani-havalimaninin-yeni-pisti-ilk-ucusla-hizmete-alindi": 1798737631.2290425,
 "https://dogruhaber.com.tr/karsta-egitime-1-gun-ara-verildi": 1798653656.1800866,
 "https://dogruhaber.com.tr/kartal-dr-lutfi-kirdar-sehir-hastanesi-1": 1798491654.4675748,
 "https://dogruhaber.com.tr/kassam-tugaylari-duyurmustu-ittihadul-ulemadan-yilin-son-gununu-ibadetle-gecirin-cagrisi": 1798648834.6804032,
@@ -2822,6 +2800,7 @@
 "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-uzaktan-hasta-degerlendirme-sistemi-kapsaminda-11-ayda-336-bin-489-muayene-yapildi/4172757": 1798404032.5175314,
 "https://www.aa.com.tr/tr/gundem/bakan-memisoglundan-bu-yil-saglik-alaninda-yurutulen-calismalara-iliskin-paylasim/4175827": 1798634434.3771465,
 "https://www.aa.com.tr/tr/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi/4173929": 1798480245.3472383,
+"https://www.aa.com.tr/tr/gundem/baskentte-yilbasi-tedbirleri-kgys-merkezinden-takip-ediliyor/4177332": 1798737631.2290425,
 "https://www.aa.com.tr/tr/gundem/baskentteki-uyusturucu-operasyonlarinda-21-supheli-hakkinda-islem-yapildi/4174207": 1798530034.8873608,
 "https://www.aa.com.tr/tr/gundem/bazi-illerde-kar-nedeniyle-egitime-bir-gun-ara-verildi/4176135": 1798664455.9754128,
 "https://www.aa.com.tr/tr/gundem/bazi-rayli-sistemlerle-ulasim-yeni-yilin-ilk-gunu-ucretsiz-olacak/4175226": 1798611901.498955,
@@ -2913,6 +2892,7 @@
 "https://www.aa.com.tr/tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-/4176296": 1798667434.1409433,
 "https://www.aa.com.tr/tr/gundem/kahramanmarasta-7-bin-655-konutun-hak-sahipleri-belirlendi/4173706": 1798470634.1891978,
 "https://www.aa.com.tr/tr/gundem/kahramanmarasta-toptancilar-halinde-depoda-yangin-cikti/4177267": 1798731629.9629695,
+"https://www.aa.com.tr/tr/gundem/kapadokyada-ortahisar-kalesine-filistine-destek-icin-kefiye-asildi/4177340": 1798737631.2290425,
 "https://www.aa.com.tr/tr/gundem/karsta-kar-nedeniyle-egitime-bir-gun-ara-verildi/4176135": 1798651848.190047,
 "https://www.aa.com.tr/tr/gundem/kastamonunun-ormanlarinda-kar-ve-sisin-olusturdugu-manzara-goruntulendi/4177194": 1798728040.2849154,
 "https://www.aa.com.tr/tr/gundem/kayak-merkezlerinde-en-fazla-kar-kalinligi-167-santimetreyle-palandokende-olculdu/4175543": 1798621835.1354837,
@@ -3277,6 +3257,7 @@
 "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says": 1798712434.722758,
 "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request": 1798685438.3550925,
 "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25": 1798702249.0398488,
+"https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering": 1798737631.2290425,
 "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends": 1798687607.3227088,
 "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir": 1798704054.5169435,
 "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank": 1798707655.4208965,
@@ -3514,6 +3495,7 @@
 "https://www.haksozhaber.net/isgal-rejimi-bati-seria-da-427-yeni-yasa-disi-yerlesim-birimi-insa-etmeyi-planliyor-1252737h.htm": 1798556454.5687916,
 "https://www.haksozhaber.net/isgalci-israil-2026-da-bati-seria-da-7-bin-700-filistinliyi-gozaltina-aldi-1252770h.htm": 1798642237.6008756,
 "https://www.haksozhaber.net/isgalci-israil-dogu-kudus-teki-iki-koye-ait-1012-donum-araziye-el-koyma-kararini-2029-a-kadar-uzatti-1252783h.htm": 1798672838.6181536,
+"https://www.haksozhaber.net/isgalci-israil-guclerinin-kuneytra-kirsalinda-cobanlara-ates-acmasi-sonucu-10-koyun-telef-oldu-1252813h.htm": 1798737631.2290425,
 "https://www.haksozhaber.net/isgalci-israil-lubnan-da-seyir-halindeki-otobuse-iha-saldirisi-duzenledi-1252804h.htm": 1798721430.0906968,
 "https://www.haksozhaber.net/isgalci-israil-lubnan-in-guneyindeki-muhaybib-beldesinin-cevresine-hava-saldirilari-duzenledi-1252742h.htm": 1798567836.799054,
 "https://www.haksozhaber.net/isgalci-israil-lubnan-in-kuzeyindeki-trablus-kentinde-seyir-halindeki-otobuse-iha-saldirisi-duzenledi-1252777h.htm": 1798654236.9362836,
@@ -3751,7 +3733,6 @@
 "https://www.milatgazetesi.com/alani-disinda-bos-derse-giren-nobetci-ogretmene-ek-ders-ucreti-odenir-mi": 1798711830.489676,
 "https://www.milatgazetesi.com/alman-e-posta-platformuna-siber-saldiri": 1798570857.3848867,
 "https://www.milatgazetesi.com/almanyada-ibadet-alanina-yasak-karari": 1798574456.6525214,
-"https://www.milatgazetesi.com/almanyanin-hacker-grubuna-siber-saldiri": 1798391449.115728,
 "https://www.milatgazetesi.com/altin-fiyatlarinda-dalgalanma-suruyor-gune-yukselisle-basladi": 1798525845.5225134,
 "https://www.milatgazetesi.com/altin-fiyatlarinda-son-durum-22": 1798473049.556411,
 "https://www.milatgazetesi.com/altin-gunu-dususle-kapatti-2": 1798643435.8525176,
@@ -4445,6 +4426,7 @@
 "https://www.trthaber.com/haber/gundem/iletisim-baskanligida-turkiye-markasini-dunyaya-tanitti-968659.html": 1798732237.399093,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-36-sanigin-tutukluluguna-devam-karari-968456.html": 1798629054.9181325,
 "https://www.trthaber.com/haber/gundem/istanbul-bir-kez-daha-gazzenin-sesi-olacak-968191.html": 1798517441.1520467,
+"https://www.trthaber.com/haber/gundem/istanbulda-yilbasi-icin-havadan-ve-karadan-siki-guvenlik-takibi-968657.html": 1798737631.2290425,
 "https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html": 1798522245.8887506,
 "https://www.trthaber.com/haber/gundem/kaan-gokyuzunde-kazasiz-ilk-ucus-basarili-baslangic-968119.html": 1798458048.4153106,
 "https://www.trthaber.com/haber/gundem/kaan-p1in-ucusuna-vatandaslardan-destek-yorumlari-968485.html": 1798639836.4771872,

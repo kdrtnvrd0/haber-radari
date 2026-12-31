@@ -1540,6 +1540,21 @@
 "yolun"
 ],
 1798685438.3550925
+],
+[
+[
+"atesk",
+"guney",
+"isgal",
+"israi",
+"lubna",
+"ordus",
+"ragme",
+"saldi",
+"surdu",
+"yonel"
+],
+1798687846.7180662
 ]
 ],
 "gorulen": {
@@ -3671,6 +3686,7 @@
 "https://www.trthaber.com/haber/dunya/hindistanda-50-milyon-davaya-yapay-zeka-cozumu-968193.html": 1798520457.015145,
 "https://www.trthaber.com/haber/dunya/hindistanda-yogun-kar-yagisi-nedeniyle-28-kisi-hayatini-kaybetti-968403.html": 1798615853.9974616,
 "https://www.trthaber.com/haber/dunya/hirvatistanda-bankalara-ve-market-zincirine-yonelik-siber-saldiri-duzenlendi-968413.html": 1798616742.777086,
+"https://www.trthaber.com/haber/dunya/ingiltere-normandiya-kiyilarinda-duzensiz-gocle-mucadele-eden-fransiz-polisini-finanse-edecek-968529.html": 1798687846.7180662,
 "https://www.trthaber.com/haber/dunya/ingilterede-2027de-65-yas-uzeri-nufusun-18-yas-alti-nufusu-gecmesi-bekleniyor-968348.html": 1798579866.6500516,
 "https://www.trthaber.com/haber/dunya/ingilterede-farelerin-zehirli-maddelere-karsi-direnc-gelistirmesi-nedeniyle-kemirgen-nufusu-artiyor-968330.html": 1798563037.5647023,
 "https://www.trthaber.com/haber/dunya/ingilterede-gecen-yil-cocuklarin-ebeveynlerine-karsi-isledigi-suclar-18-bini-asti-968357.html": 1798601196.3915076,
@@ -3694,6 +3710,7 @@
 "https://www.trthaber.com/haber/dunya/iranli-yetkili-abdnin-kubaya-saldirisi-trumpin-irandaki-yenilgi-cikmazindan-kacma-cabasidir-968126.html": 1798451435.2177722,
 "https://www.trthaber.com/haber/dunya/irlandali-gazze-destekcisi-kitty-obriena-yumruk-atan-berlinli-polisin-cezasi-ertelendi-968374.html": 1798606238.172903,
 "https://www.trthaber.com/haber/dunya/isgalci-israil-2026da-bati-seriada-7-bin-700-filistinliyi-gozaltina-aldi-968460.html": 1798630247.1761065,
+"https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ateskese-ragmen-lubnanin-guneyine-yonelik-saldirilarini-surdurdu-968527.html": 1798687846.7180662,
 "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-bati-seriada-14-filistinliyi-gozaltina-aldi-968038.html": 1798371635.933414,
 "https://www.trthaber.com/haber/dunya/isgalci-israil-ordusu-ceninde-filistinlilere-ait-bir-isletmeyi-yikti-968281.html": 1798542053.737633,
 "https://www.trthaber.com/haber/dunya/isgalci-israilin-barinma-malzemesi-engeli-surerken-gazzede-cadirlari-yine-su-basti-968315.html": 1798555237.4143689,
@@ -3760,6 +3777,7 @@
 "https://www.trthaber.com/haber/dunya/singapurda-piyango-sirketine-yonelik-siber-saldirida-494-bin-musterinin-verileri-ele-gecirildi-968311.html": 1798553433.8898506,
 "https://www.trthaber.com/haber/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi-968116.html": 1798448456.472518,
 "https://www.trthaber.com/haber/dunya/son-dakika-aldiklari-biletle-30-milyon-dolar-kazandilar-968434.html": 1798623045.9193735,
+"https://www.trthaber.com/haber/dunya/soykirimci-israil-dogu-kudusteki-iki-koye-ait-1012-donum-araziye-el-koyma-kararini-2029a-kadar-uzatti-968528.html": 1798687846.7180662,
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-unicef-icra-kurulunda-yer-alacak-968298.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilin-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti-968152.html": 1798464647.1648226,
 "https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-yandaslari-israili-karistirdi-968007.html": 1798343436.731326,
@@ -4117,7 +4135,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 30,
+"sayi": 31,
 "tarih": "2026-12-31"
 },
 "hatalar": {

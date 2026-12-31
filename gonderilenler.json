@@ -1772,6 +1772,25 @@
 "olu"
 ],
 1798754449.854059
+],
+[
+[
+"2026",
+"baska",
+"boyun",
+"bulun",
+"cumhu",
+"diplo",
+"duran",
+"erdog",
+"ileti",
+"recep",
+"sayin",
+"tayyi",
+"temas",
+"yogun"
+],
+1798758630.0652876
 ]
 ],
 "gorulen": {
@@ -2213,7 +2232,6 @@
 "https://dogruhaber.com.tr/yilbasi-bahanesiyle-bir-cok-islami-dernek-ve-vakfa-operasyon": 1798547444.9744356,
 "https://dogruhaber.com.tr/yilbasi-gecesinde-muslumanlar-gecen-yilin-muhasebesini-yapmali": 1798738852.3537788,
 "https://dogruhaber.com.tr/yilbasini-kutlamak-ve-milli-piyango-bileti-almak-haramdir": 1798527033.325199,
-"https://dogruhaber.com.tr/yilbasini-kutlamak-ve-milli-piyango-bileti-almak-haramdir-kulturel-isgal-ile-kimliksizlestirme": 1798412471.0030138,
 "https://dogruhaber.com.tr/yunanistanda-15-yas-altina-sosyal-medya-yasagi-1-ocakta-basliyor": 1798645238.3537521,
 "https://dogruhaber.com.tr/yunanistandan-salgin-alarmi-hastanelerde-maske-zorunlu-oldu": 1798558250.316761,
 "https://dogruhaber.com.tr/zonguldakta-bir-maden-faciasi-daha-olu-var": 1798619468.9956021,
@@ -2891,6 +2909,7 @@
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazana-iliskin-yazi-gonderildi/4175807": 1798633849.484217,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-yaklasik-107-bin-motokuryeye-guvenli-surus-uyarisi/4174471": 1798541506.704391,
 "https://www.aa.com.tr/tr/gundem/igdirda-uyduyla-izlenen-bozkir-delicesinin-53-bin-916-kilometrelik-yolculugu/4174380": 1798547444.9744356,
+"https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-cumhurbaskanimiz-sayin-recep-tayyip-erdogan-2026-boyunca-yogun-diplomatik-temaslarda-bulundu/4177570": 1798758630.0652876,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-turkiye-suriyenin-egemenligini-ve-toprak-butunlugunu-kararlilikla-desteklemeye-devam-edecek/4174745": 1798551625.2574162,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim/4173914": 1798479049.3264031,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-2026da-yurutulen-faaliyetlere-iliskin-paylasim/4177428": 1798746035.3152852,
@@ -3322,7 +3341,6 @@
 "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela": 1798699849.6625123,
 "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027": 1798699849.6625123,
 "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike": 1798702834.8791978,
-"https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late": 1798412784.6315897,
 "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns": 1798465418.5023377,
 "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests": 1798443636.473316,
 "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers": 1798456236.3760753,
@@ -3351,7 +3369,6 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now": 1798578056.517407,
 "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan": 1798666246.263542,
 "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders": 1798746035.3152852,
-"https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention": 1798412784.6315897,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza": 1798496128.5432017,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz": 1798477835.0092578,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final": 1798452067.3297882,
@@ -4656,7 +4673,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 8,
+"sayi": 9,
 "tarih": "2027-01-01"
 },
 "hatalar": {

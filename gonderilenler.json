@@ -1528,6 +1528,18 @@
 "yuvar"
 ],
 1798674034.5437634
+],
+[
+[
+"hayat",
+"iha",
+"jazee",
+"kamer",
+"kaybe",
+"saldi",
+"sudan"
+],
+1798681836.5195854
 ]
 ],
 "gorulen": {
@@ -2266,6 +2278,7 @@
 "https://www.aa.com.tr/tr/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi/4173080": 1798453235.210214,
 "https://www.aa.com.tr/tr/dunya/sirbistandaki-erken-cumhurbaskani-seciminde-oy-verme-islemi-basladi/4172185": 1798358464.833046,
 "https://www.aa.com.tr/tr/dunya/sudan-ile-etiyopya-arasindaki-gerilimin-arka-plani-sinir-anlasmazliklari-nil-sulari-ve-bolgesel-dengeler/4173432": 1798458048.4153106,
+"https://www.aa.com.tr/tr/dunya/sudanda-al-jazeera-kameramani-iha-saldirisinda-hayatini-kaybetti/4176355": 1798681836.5195854,
 "https://www.aa.com.tr/tr/dunya/suriye-nin-kuneytra-kirsalinda-israil-gucleriyle-yasanan-catismada-1-kisi-oldu/4172349": 1798365033.016633,
 "https://www.aa.com.tr/tr/dunya/suriyede-10-ayda-deasa-yonelik-operasyonlarda-38-hucre-dagitildi-874-kisi-gozaltina-alindi/4172369": 1798366233.874984,
 "https://www.aa.com.tr/tr/dunya/suriyenin-kuzeybatisindaki-kamplarda-kis-evlerine-donemeyen-ailelerin-yasam-mucadelesini-agirlastiriyor/4174313": 1798536603.7852757,
@@ -4069,6 +4082,7 @@
 "https://www.trthaber.com/haber/turkiye/kahramanmarasta-7-bin-655-konutun-kurasi-cekildi-968162.html": 1798477835.0092578,
 "https://www.trthaber.com/haber/turkiye/karsta-egitime-kar-engeli-968507.html": 1798656635.1072383,
 "https://www.trthaber.com/haber/turkiye/karsta-ogretmenevinde-yangin-cikti-968049.html": 1798400438.3079145,
+"https://www.trthaber.com/haber/turkiye/karsta-otomobil-sarampole-yuvarlandi-3-olu-3-yarali-968521.html": 1798681836.5195854,
 "https://www.trthaber.com/haber/turkiye/karsta-otomobil-ucuruma-yuvarlandi-3-olu-3-yarali-968521.html": 1798674034.5437634,
 "https://www.trthaber.com/haber/turkiye/kirsehirde-otomobil-ile-tirin-carpismasi-sonucu-4-kisi-oldu-968165.html": 1798478631.2514796,
 "https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-96-isci-alacak-968077.html": 1798437033.1684775,
@@ -4103,7 +4117,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 25,
+"sayi": 26,
 "tarih": "2026-12-31"
 },
 "hatalar": {

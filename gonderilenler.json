@@ -1584,6 +1584,19 @@
 "trump"
 ],
 1798690838.2425666
+],
+[
+[
+"acikl",
+"bakan",
+"ciftc",
+"den",
+"erzur",
+"facia",
+"ilisk",
+"kaza"
+],
+1798692635.1504402
 ]
 ],
 "gorulen": {
@@ -1655,6 +1668,7 @@
 "https://dogruhaber.com.tr/bakan-ciftci-imzaladi-81-il-valiligine-genelge-gonderildi": 1798435846.344991,
 "https://dogruhaber.com.tr/bakan-ciftci-vanda-kalici-konutlarin-yapimina-ilkbaharda-baslayacagiz": 1798574456.6525214,
 "https://dogruhaber.com.tr/bakan-ciftci-vanda-tarih-verdi-koy-konutlarinin-temeli-1-nisan-2027de-atilacak": 1798645836.062465,
+"https://dogruhaber.com.tr/bakan-ciftciden-erzurumdaki-kaza-faciasina-iliskin-aciklama": 1798692635.1504402,
 "https://dogruhaber.com.tr/bakan-ciftciden-suresi-dolacak-kimlik-kartlarina-iliskin-uyari": 1798486836.2659607,
 "https://dogruhaber.com.tr/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama": 1798378003.3222065,
 "https://dogruhaber.com.tr/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-3": 1798486247.4104674,
@@ -1681,6 +1695,7 @@
 "https://dogruhaber.com.tr/bazi-ilcelerde-okula-ara-verildi": 1798581035.7972643,
 "https://dogruhaber.com.tr/bazi-kuba-ucuslari-askiya-aldi": 1798518036.1158051,
 "https://dogruhaber.com.tr/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak": 1798579251.4299695,
+"https://dogruhaber.com.tr/bddkdan-konut-alacaklari-ilgilendiren-karar": 1798692635.1504402,
 "https://dogruhaber.com.tr/belcikada-covid-19-alarmi-hastanelerde-maske-takma-zorunlulugu": 1798656635.1072383,
 "https://dogruhaber.com.tr/beynindeki-tumorden-kurtuldu-sag-gozu-yeniden-gordu": 1798543236.7439222,
 "https://dogruhaber.com.tr/bir-arac-buz-tutan-golde-batti-7-olu": 1798543552.8505492,
@@ -2965,6 +2980,7 @@
 "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends": 1798687607.3227088,
 "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule": 1798685438.3550925,
 "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico": 1798685438.3550925,
+"https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives": 1798692635.1504402,
 "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention": 1798681170.8066683,
 "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war": 1798676436.9980857,
 "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone": 1798417234.9482038,
@@ -4184,7 +4200,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 36,
+"sayi": 38,
 "tarih": "2026-12-31"
 },
 "hatalar": {

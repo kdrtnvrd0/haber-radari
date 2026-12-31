@@ -2,24 +2,6 @@
 "basliklar": [
 [
 [
-"arabi",
-"bolge",
-"cazan",
-"devre",
-"erken",
-"girdi",
-"karsi",
-"necra",
-"saldi",
-"siste",
-"suudi",
-"tehdi",
-"uyari"
-],
-1798647637.0491436
-],
-[
-[
 "fifa",
 "filis",
 "irkci",
@@ -1720,6 +1702,41 @@
 "zam"
 ],
 1798732850.3433912
+],
+[
+[
+"700",
+"aile",
+"bin",
+"cocuk",
+"den",
+"fazla",
+"filis",
+"gazze",
+"israi",
+"kaldi",
+"soyki",
+"tamam",
+"yetim",
+"yok"
+],
+1798734232.0110064
+],
+[
+[
+"acmas",
+"ates",
+"coban",
+"gucle",
+"israi",
+"katil",
+"kirsa",
+"koyun",
+"kuney",
+"sonuc",
+"telef"
+],
+1798734232.0110064
 ]
 ],
 "gorulen": {
@@ -2354,6 +2371,7 @@
 "https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063": 1798500039.1875248,
 "https://www.aa.com.tr/tr/dunya/gazzede-2026-yilinda-580-hasta-tibbi-tahliye-beklerken-hayatini-kaybetti/4177091": 1798723237.4642599,
 "https://www.aa.com.tr/tr/dunya/gazzede-ateskese-ragmen-devam-eden-israil-saldirilarinda-bir-filistinli-hayatini-kaybetti/4175765": 1798632055.5205593,
+"https://www.aa.com.tr/tr/dunya/gazzede-israil-soykiriminda-2-bin-700den-fazla-filistinli-aile-tamamen-yok-oldu-63-bin-cocuk-yetim-kaldi/4177294": 1798734232.0110064,
 "https://www.aa.com.tr/tr/dunya/google-meta-ve-tiktokun-californiada-cocuklara-yonelik-sosyal-medya-yasasini-engelleme-talebine-ret/4176503": 1798703341.5638807,
 "https://www.aa.com.tr/tr/dunya/guney-kore-adalet-bakanligina-siber-saldirida-yaklasik-398-bin-yabancinin-kisisel-verileri-sizdirildi/4174560": 1798544437.4157357,
 "https://www.aa.com.tr/tr/dunya/guney-korenin-kuresel-ortalamanin-1-4-kati-hizla-isindigi-belirlendi/4175592": 1798624853.5377731,
@@ -3206,6 +3224,7 @@
 "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico": 1798685438.3550925,
 "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027": 1798702249.0398488,
 "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family": 1798732850.3433912,
+"https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners": 1798734232.0110064,
 "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives": 1798692635.1504402,
 "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us": 1798701038.8660722,
 "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s": 1798717235.290537,
@@ -3336,6 +3355,8 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway": 1798621835.1354837,
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping": 1798617033.3204372,
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland": 1798617033.3204372,
+"https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike": 1798734232.0110064,
+"https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026": 1798734232.0110064,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226": 1798696857.4624612,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226": 1798678855.023512,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike": 1798706436.7582557,
@@ -3849,6 +3870,7 @@
 "https://www.milatgazetesi.com/tarim-ve-orman-bakanligindan-81-ilde-es-zamanli-gida-denetimi": 1798443046.0475638,
 "https://www.milatgazetesi.com/tasinmaz-satisinda-guvenli-odeme-donemi-basliyor": 1798699849.6625123,
 "https://www.milatgazetesi.com/tayfun-blok-3-tsk-envanterine-alindi": 1798451435.2177722,
+"https://www.milatgazetesi.com/tff-harcama-limitlerini-acikladi": 1798734232.0110064,
 "https://www.milatgazetesi.com/thyden-avantajli-bilet-kampanyasi-1": 1798463436.671729,
 "https://www.milatgazetesi.com/ticaret-bakanligina-245-personel-alinacak": 1798613437.1267874,
 "https://www.milatgazetesi.com/ticaret-bakanligindan-avmlere-ibadet-genelgesi": 1798440048.721037,
@@ -4058,6 +4080,7 @@
 "https://www.trthaber.com/haber/dunya/japonyada-2026da-640-milyona-yakin-kisisel-veri-kaydinin-sizdirilmis-olabilecegi-belirtildi-968094.html": 1798443046.0475638,
 "https://www.trthaber.com/haber/dunya/japonyada-yeni-secilen-vali-yabancilarin-gunluk-yasamlarini-izleyecek-gorevliler-atamayi-planliyor-968464.html": 1798631438.1960363,
 "https://www.trthaber.com/haber/dunya/johnson-johnsonin-talk-davalarinda-55-milyar-dolarlik-uzlasma-sureci-ilerliyor-968356.html": 1798601196.3915076,
+"https://www.trthaber.com/haber/dunya/katil-israil-guclerinin-kuneytra-kirsalinda-cobanlara-ates-acmasi-sonucu-10-koyun-telef-oldu-968661.html": 1798734232.0110064,
 "https://www.trthaber.com/haber/dunya/katil-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-2-filistinli-hayatini-kaybetti-968488.html": 1798641636.0980878,
 "https://www.trthaber.com/haber/dunya/katil-israilin-eski-savunma-bakani-katz-gazzenin-kalan-yuzde-30unu-da-yok-etme-tehdidinde-bulundu-968108.html": 1798446646.9905689,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-3-filistinli-hayatini-kaybetti-968254.html": 1798534852.3663793,
@@ -4493,6 +4516,7 @@
 "https://www.trthaber.com/haber/turkiye/kafede-kahve-makinasi-patladi-968232.html": 1798531254.2177587,
 "https://www.trthaber.com/haber/turkiye/kahramankazanda-geleneksel-koy-odasi-eglenceleri-ve-ferfene-geceleri-duzenlenecek-968320.html": 1798558250.316761,
 "https://www.trthaber.com/haber/turkiye/kahramanmarasta-7-bin-655-konutun-kurasi-cekildi-968162.html": 1798477835.0092578,
+"https://www.trthaber.com/haber/turkiye/kahramanmarasta-toptancilar-halinde-depo-yangini-968660.html": 1798734232.0110064,
 "https://www.trthaber.com/haber/turkiye/karsta-egitime-kar-engeli-968507.html": 1798656635.1072383,
 "https://www.trthaber.com/haber/turkiye/karsta-ogretmenevinde-yangin-cikti-968049.html": 1798400438.3079145,
 "https://www.trthaber.com/haber/turkiye/karsta-otomobil-sarampole-yuvarlandi-3-olu-3-yarali-968521.html": 1798681836.5195854,
@@ -4532,7 +4556,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 161,
+"sayi": 164,
 "tarih": "2026-12-31"
 },
 "hatalar": {

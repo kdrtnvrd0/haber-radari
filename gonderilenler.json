@@ -2,51 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"anali",
-"cin",
-"gazet",
-"gore",
-"mudah",
-"olasi",
-"redde",
-"saldi",
-"tayva",
-"trump"
-],
-1798626041.9667387
-],
-[
-[
-"banka",
-"cevri",
-"hizme",
-"ici",
-"karsi",
-"kisit",
-"saldi",
-"siber",
-"singa",
-"tehdi"
-],
-1798626041.9667387
-],
-[
-[
-"alman",
-"binan",
-"ceset",
-"cikar",
-"coken",
-"enkaz",
-"katli",
-"sayis",
-"yukse"
-],
-1798626041.9667387
-],
-[
-[
 "deste",
 "eylem",
 "filis",
@@ -1609,6 +1564,19 @@
 "ulusa"
 ],
 1798712434.722758
+],
+[
+[
+"altin",
+"cammu",
+"cig",
+"kalan",
+"kesmi",
+"koyde",
+"yasam",
+"yitir"
+],
+1798712683.3125746
 ]
 ],
 "gorulen": {
@@ -2205,6 +2173,7 @@
 "https://www.aa.com.tr/tr/dunya/beyrutta-hizbullah-destekcisi-gostericilerin-attigi-bomba-sonucu-8-guvenlik-gorevlisi-yaralandi/4172786": 1798407635.4383693,
 "https://www.aa.com.tr/tr/dunya/beyrutta-hizbullahin-kalesi-dahiye-bolgesinde-patlama-sesleri-duyuldu/4172817": 1798414835.423131,
 "https://www.aa.com.tr/tr/dunya/beyrutta-hukumet-sarayi-cevresindeki-olaylar-nedeniyle-mahalleli-gazdan-esnaf-musteri-kaybindan-sikayetci/4176612": 1798710647.1242168,
+"https://www.aa.com.tr/tr/dunya/bm-2026da-deniz-guzergahlarinda-4-bin-400-multeci-ve-gocmen-oldu-veya-kayboldu/4176853": 1798712683.3125746,
 "https://www.aa.com.tr/tr/dunya/bmden-nijeryanin-kuzeyindeki-6-eyalette-8-5-milyon-kisinin-gida-guvensizligi-yasadigi-uyarisi/4173500": 1798460664.8051708,
 "https://www.aa.com.tr/tr/dunya/bmye-sunulan-rapor-isvecte-islamofobinin-devlet-politikalariyla-kurumsallastigini-ortaya-koydu/4175470": 1798622571.4085195,
 "https://www.aa.com.tr/tr/dunya/bolivyada-el-nino-baglantili-sicak-hava-dalgasi-nedeniyle-13-kisi-hayatini-kaybetti/4173206": 1798450835.3663974,
@@ -2392,6 +2361,7 @@
 "https://www.aa.com.tr/tr/dunya/trumpin-hamas-silah-birakmazsa-gazzeye-saldirmasi-icin-israile-onay-verdigi-one-suruldu/4175594": 1798624853.5377731,
 "https://www.aa.com.tr/tr/dunya/trumpin-irana-yeniden-genis-capli-saldirilar-duzenlemeyi-degerlendirdigi-iddia-edildi/4176385": 1798696857.4624612,
 "https://www.aa.com.tr/tr/dunya/trumpin-nvidia-ceosuna-iliskin-iddialari-ulusal-guvenlik-meselesi-olarak-gormedigi-iddiasi/4176426": 1798699849.6625123,
+"https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-aralik-basindan-bu-yana-22-gemi-saldiriya-ugradi/4176862": 1798712683.3125746,
 "https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-bir-tanker-kimligi-belirsiz-bir-muhimmatla-vuruldu/4174077": 1798497050.3147871,
 "https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-bir-tankere-tanimlanamayan-bir-muhimmat-isabet-etti/4175145": 1798584634.8697715,
 "https://www.aa.com.tr/tr/dunya/ukrayna-2027ye-savasin-golgesinde-ve-barisa-dair-umutlarla-giriyor/4176619": 1798710037.0226505,
@@ -3799,6 +3769,7 @@
 "https://www.trthaber.com/haber/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi-968185.html": 1798515637.679285,
 "https://www.trthaber.com/haber/dunya/brezilya-kanada-ve-meksika-abdnin-kubaya-saldirilarindan-derin-endise-duyuyor-968209.html": 1798525235.1221018,
 "https://www.trthaber.com/haber/dunya/californiada-3-platformun-cocuklara-yonelik-sosyal-medya-yasasini-engelleme-talebine-ret-968572.html": 1798703341.5638807,
+"https://www.trthaber.com/haber/dunya/cammu-kesmirde-cig-altinda-kalan-koyde-28-kisi-yasamini-yitirdi-968614.html": 1798712683.3125746,
 "https://www.trthaber.com/haber/dunya/centcom-hurmuz-bogazinda-irana-ait-insansiz-deniz-araci-imha-edildi-968183.html": 1798503635.403019,
 "https://www.trthaber.com/haber/dunya/cianin-kubanin-iha-kapasitesine-iliskin-son-degerlendirmesi-trumpin-saldiri-gerekcesini-tartismaya-acti-968540.html": 1798690838.2425666,
 "https://www.trthaber.com/haber/dunya/cnn-kubanin-iha-kapasitesi-henuz-baslangic-asamasinda-ve-abd-icin-ciddi-bir-tehdit-olusturmuyor-968206.html": 1798524639.3889737,
@@ -3925,7 +3896,9 @@
 "https://www.trthaber.com/haber/dunya/rekor-kiran-el-nino-yikima-yol-acarken-kuresel-sicakliklar-yeniden-yukseliyor-968537.html": 1798690235.904593,
 "https://www.trthaber.com/haber/dunya/rusya-abdnin-kubaya-yonelik-saldirisini-kinadi-968130.html": 1798452067.3297882,
 "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-968484.html": 1798638649.0391393,
+"https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yeniden-esir-takasi-yapildi-968615.html": 1798712683.3125746,
 "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi-968516.html": 1798668647.2690732,
+"https://www.trthaber.com/haber/dunya/rusya-ukrayna-yilbasi-dolayisiyla-ilan-edilen-ateskesi-420-kez-ihlal-etti-968612.html": 1798712683.3125746,
 "https://www.trthaber.com/haber/dunya/rusyanin-moskova-bolgesinde-iha-saldirilarinin-goruntulenmesi-ve-yayimlanmasi-yasaklandi-968476.html": 1798635655.632521,
 "https://www.trthaber.com/haber/dunya/sarimsak-kaslari-genc-tutabilir-mi-968223.html": 1798528836.210337,
 "https://www.trthaber.com/haber/dunya/singapurda-megaspeede-nvidia-cipleri-nedeniyle-cezai-suclama-yoneltildi-968078.html": 1798437033.1684775,
@@ -4325,7 +4298,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 92,
+"sayi": 93,
 "tarih": "2026-12-31"
 },
 "hatalar": {

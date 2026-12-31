@@ -2,17 +2,6 @@
 "basliklar": [
 [
 [
-"kars",
-"olu",
-"otomo",
-"ucuru",
-"yaral",
-"yuvar"
-],
-1798674034.5437634
-],
-[
-[
 "hayat",
 "iha",
 "jazee",
@@ -2405,7 +2394,6 @@
 "https://www.aa.com.tr/tr/dunya/belcikada-grip-kovid-19-ve-rsvnin-ayni-donemde-yayilmasi-saglik-sistemini-zorluyor/4173598": 1798464036.2465537,
 "https://www.aa.com.tr/tr/dunya/belcikada-hukumet-artan-siber-saldirilara-karsi-onlem-almaya-calisiyor/4176221": 1798659638.0357318,
 "https://www.aa.com.tr/tr/dunya/belcikadan-ukraynanin-f-16lari-icin-avrupali-nato-ulkelerine-ortak-motor-alimi-cagrisi/4173074": 1798452067.3297882,
-"https://www.aa.com.tr/tr/dunya/beyrutta-hizbullahin-kalesi-dahiye-bolgesinde-patlama-sesleri-duyuldu/4172817": 1798414835.423131,
 "https://www.aa.com.tr/tr/dunya/beyrutta-hukumet-sarayi-cevresindeki-olaylar-nedeniyle-mahalleli-gazdan-esnaf-musteri-kaybindan-sikayetci/4176612": 1798710647.1242168,
 "https://www.aa.com.tr/tr/dunya/bm-2026da-deniz-guzergahlarinda-4-bin-400-multeci-ve-gocmen-oldu-veya-kayboldu/4176853": 1798712683.3125746,
 "https://www.aa.com.tr/tr/dunya/bm-filistin-topraklarini-gasbeden-israilliler-bati-seriada-2026da-2-bin-650-saldiri-gerceklestirdi/4177341": 1798738241.758834,
@@ -2919,6 +2907,7 @@
 "https://www.aa.com.tr/tr/gundem/havalimanlarinda-bagaj-gorevlileri-ucus-operasyonlarinin-sorunsuz-gerceklesmesine-katki-sagliyor/4176557": 1798709463.7983403,
 "https://www.aa.com.tr/tr/gundem/havalimanlarinda-gorev-yapan-ramp-ekipleri-ucaklari-karsilayarak-bir-sonraki-sefere-hazirliyor/4174292": 1798535434.804875,
 "https://www.aa.com.tr/tr/gundem/hollandali-bianca-manavgatta-musluman-olup-zeynep-ismini-aldi/4175029": 1798569632.5978184,
+"https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-halkimizin-2027-yilina-huzurla-guvenle-girebilmesi-icin-tum-tedbirleri-planladik/4177515": 1798761029.8398023,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-vandaki-depremlerden-etkilenen-koylerde-evlerin-temellerini-atacagiz/4175757": 1798635036.1168518,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-yilbasinda-gorevli-personele-telsizden-seslendi/4177230": 1798730434.6053417,
 "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazana-iliskin-yazi-gonderildi/4175807": 1798633849.484217,
@@ -3703,7 +3692,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says": 1798584634.8697715,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-unknown-projectile-hormuz-ukmto": 1798495255.440675,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-describes-iran-shell-country": 1798473049.556411,
-"https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-liked-and-signed-killing-hezbollah-commander-report-says": 1798414835.423131,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-iran-desperate-war-end-blames-democrats-obstructing-deal": 1798563654.21692,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-we-are-not-fighting-now-iran": 1798473049.556411,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-explode-near-oman-strait-hormuz-irgc": 1798462866.2932277,
@@ -4253,7 +4241,6 @@
 "https://www.trthaber.com/haber/dunya/soykirimci-israilin-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti-968152.html": 1798464647.1648226,
 "https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-basbakanlik-konutunu-da-isgal-etti-968542.html": 1798691449.0113058,
 "https://www.trthaber.com/haber/dunya/spacex-muhendislerinin-groku-egitmek-icin-anthropic-modellerini-gizlice-kullandigi-iddia-edildi-968508.html": 1798658957.2634532,
-"https://www.trthaber.com/haber/dunya/suudi-arabistanin-yemene-yonelik-saldirilarinda-1-cocuk-hayatini-kaybetti-968064.html": 1798414835.423131,
 "https://www.trthaber.com/haber/dunya/terorist-israilin-gazzeye-bakim-malzemesi-ve-yakit-girisini-engellemesi-hastanelerde-elektrik-krizini-derinlestiriyor-968070.html": 1798432248.5019763,
 "https://www.trthaber.com/haber/dunya/the-washington-post-havana-limanina-yonelik-abd-saldirilari-sonrasinda-en-az-8-bina-hasar-gordu-968226.html": 1798528836.210337,
 "https://www.trthaber.com/haber/dunya/trump-abd-kubayi-vurdu-968092.html": 1798443046.0475638,

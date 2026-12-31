@@ -2,33 +2,6 @@
 "basliklar": [
 [
 [
-"ahmet",
-"bassa",
-"cumhu",
-"dan",
-"dileg",
-"eden",
-"erdog",
-"kizi",
-"turk",
-"vefat"
-],
-1798651848.190047
-],
-[
-[
-"cagri",
-"deste",
-"gazze",
-"isiml",
-"katil",
-"unlu",
-"yuruy"
-],
-1798651848.190047
-],
-[
-[
 "190",
 "aktar",
 "bakan",
@@ -1796,6 +1769,18 @@
 "yuzde"
 ],
 1798738241.758834
+],
+[
+[
+"bahre",
+"hamas",
+"mesaj",
+"tan",
+"taziy",
+"turki",
+"urdun"
+],
+1798738852.3537788
 ]
 ],
 "gorulen": {
@@ -1880,6 +1865,7 @@
 "https://dogruhaber.com.tr/bakan-gurlek-suresiz-nafaka-hukuka-aykiridir": 1798626645.7364726,
 "https://dogruhaber.com.tr/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-artti": 1798459279.200664,
 "https://dogruhaber.com.tr/bakan-kurumdan-yarisi-bizden-paylasimi-18-ayda-guvenli-yuvalarina-kavustular": 1798564236.5029979,
+"https://dogruhaber.com.tr/bakan-tekinden-sosyal-medya-devlerine-maddi-manevi-dava": 1798738852.3537788,
 "https://dogruhaber.com.tr/bakanlar-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi": 1798487438.125436,
 "https://dogruhaber.com.tr/bakanligin-sozlesmeli-personel-alimi-sonuclari-aciklandi": 1798531835.461387,
 "https://dogruhaber.com.tr/bakanlik-74-uzman-yardimcisi-alacak": 1798530034.8873608,
@@ -1912,7 +1898,6 @@
 "https://dogruhaber.com.tr/brent-petrol-yukseldi-3": 1798702834.8791978,
 "https://dogruhaber.com.tr/brent-petrolun-varil-fiyati-ne-kadar-oldu-1": 1798441257.9217134,
 "https://dogruhaber.com.tr/brezilyadan-net-tepki-tum-kitanin-egemenligine-saldiri": 1798475449.4399667,
-"https://dogruhaber.com.tr/bu-nobet-zulme-karsi-bir-vicdan-durusudur": 1798393236.4312863,
 "https://dogruhaber.com.tr/bulasik-makinesinde-yer-alan-uc-bolmenin-gorevi-nedir": 1798401915.7116494,
 "https://dogruhaber.com.tr/bursadaki-yilbasi-oncesi-operasyonlara-islami-stklardan-hukuk-cagrisi": 1798558000.1179807,
 "https://dogruhaber.com.tr/cammu-kesmirde-cig-ve-heyelan-4-asker-ile-2-sivil-hayatini-kaybetti": 1798470634.1891978,
@@ -2234,6 +2219,7 @@
 "https://dogruhaber.com.tr/yeni-yila-sayili-gunler-kala-81-ilde-es-zamanli-gida-denetimi": 1798443636.473316,
 "https://dogruhaber.com.tr/yeni-yilin-ilk-gunu-5-rayli-sistem-hattinda-ulasim-ucretsiz": 1798603835.7574148,
 "https://dogruhaber.com.tr/yilbasi-bahanesiyle-bir-cok-islami-dernek-ve-vakfa-operasyon": 1798547444.9744356,
+"https://dogruhaber.com.tr/yilbasi-gecesinde-muslumanlar-gecen-yilin-muhasebesini-yapmali": 1798738852.3537788,
 "https://dogruhaber.com.tr/yilbasini-kutlamak-ve-milli-piyango-bileti-almak-haramdir": 1798527033.325199,
 "https://dogruhaber.com.tr/yilbasini-kutlamak-ve-milli-piyango-bileti-almak-haramdir-kulturel-isgal-ile-kimliksizlestirme": 1798412471.0030138,
 "https://dogruhaber.com.tr/yunanistanda-15-yas-altina-sosyal-medya-yasagi-1-ocakta-basliyor": 1798645238.3537521,
@@ -2821,7 +2807,6 @@
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-terorsuz-turkiye-hedefimize-dogru-ilerlerken-milletimizin-guvenliginden-hicbir-surette-taviz-vermeyecegiz/4177137": 1798727469.1482408,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vanin-muradiye-ilcesinde-kalici-konutlarin-yapimina-ilkbaharda-baslanacak/4174954": 1798564236.5029979,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975": 1798486836.2659607,
-"https://www.aa.com.tr/tr/gundem/bakan-goktas-hedefimiz-cocuklarin-dijital-dunyadan-guvenle-yararlanmalarini-saglamak/4172645": 1798393236.4312863,
 "https://www.aa.com.tr/tr/gundem/bakan-goktas-sifir-atik-kadin-elcileri-programina-1242-basvuru-aldik/4173680": 1798467632.7759755,
 "https://www.aa.com.tr/tr/gundem/bakan-gurlek-kadinlarimizin-korkulariyla-degil-umutlariyla-yasadigi-bir-turkiye-icin-calisiyoruz/4173743": 1798470062.489997,
 "https://www.aa.com.tr/tr/gundem/bakan-kurum-2026da-meteorolojik-gozlem-ve-tahmin-altyapisini-guclendirdik/4176793": 1798711256.4975395,
@@ -3454,7 +3439,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals": 1798696857.4624612,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its": 1798478434.7680037,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable": 1798650651.6473606,
-"https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a": 1798392647.1631722,
 "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2": 1798644053.6167881,
 "https://www.haksozhaber.net/1-kitap-8-gozalti-1-tutuklama-1252808h.htm": 1798732850.3433912,
 "https://www.haksozhaber.net/1-kitap-8-tutuklama-1252808h.htm": 1798728040.2849154,
@@ -3651,7 +3635,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-irgc-chief-says-us-has-no-choice-admit-defeat": 1798637819.083896,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-violating-oil-tanker-struck-naval-mine-while-transiting": 1798569049.6796808,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-al-nujaba-movement-accepts-order-dismantle-brigade": 1798653656.1800866,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israel-air-strike-kills-one-palestinian-gaza": 1798392647.1631722,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000": 1798476051.4425588,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-recalls-ambassador-uae-and-close-netanyahy-ally-after-reports": 1798641057.3284912,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-return-palestinian-detainees-body-after-18-months": 1798738241.758834,
@@ -3980,6 +3963,7 @@
 "https://www.milatgazetesi.com/ukraynada-11-kisi-daha-oldu": 1798560055.0722613,
 "https://www.milatgazetesi.com/umman-aciklarinda-bir-tanker-vuruldu": 1798482057.510608,
 "https://www.milatgazetesi.com/unlu-isimlerden-1-ocak-cagrisi-herkes-sussa-biz-susmayiz": 1798650651.6473606,
+"https://www.milatgazetesi.com/urdun-bahreyn-ve-hamastan-turkiye-icin-taziye-mesaji": 1798738852.3537788,
 "https://www.milatgazetesi.com/van-ve-hakkaride-egitime-kar-engeli": 1798491055.1014762,
 "https://www.milatgazetesi.com/vanda-bir-deprem-daha": 1798439337.234485,
 "https://www.milatgazetesi.com/video/abdnin-kuba-saldirisinin-goruntuleri-ortaya-cikti": 1798448456.472518,
@@ -4400,7 +4384,6 @@
 "https://www.trthaber.com/haber/gundem/bakan-fidan-arap-birligi-genel-sekreteri-fehmi-ile-gorustu-968491.html": 1798644214.2883978,
 "https://www.trthaber.com/haber/gundem/bakan-fidan-arap-ligi-genel-sekreteri-fehmi-ile-gorustu-968491.html": 1798644646.1937115,
 "https://www.trthaber.com/haber/gundem/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-968171.html": 1798485639.131736,
-"https://www.trthaber.com/haber/gundem/bakan-goktas-cocuklarimizi-gercek-dunyada-korudugumuz-gibi-dijital-dunyada-da-korumaliyiz-968054.html": 1798392647.1631722,
 "https://www.trthaber.com/haber/gundem/bakan-guler-ulkemizin-fuze-teknolojilerinde-ulastigi-yetkinligin-guzide-orneklerinden-biridir-968308.html": 1798552878.1371863,
 "https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html": 1798674636.7872646,
 "https://www.trthaber.com/haber/gundem/bakan-gurlek-imamoglunun-belcikada-egitim-almak-icin-cezaevi-idaresine-basvurusu-yok-968435.html": 1798623045.9193735,
@@ -4605,7 +4588,6 @@
 "https://www.trthaber.com/haber/turkiye/istanbulda-otel-yangini-968383.html": 1798609833.1270826,
 "https://www.trthaber.com/haber/turkiye/istanbulun-2026-afet-karnesi-her-3-ihbardan-2si-su-baskini-968248.html": 1798534249.1562524,
 "https://www.trthaber.com/haber/turkiye/izmirde-otomobilin-carptigi-cocuk-hayatini-kaybetti-968343.html": 1798578634.321603,
-"https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-durdu-968053.html": 1798393236.4312863,
 "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html": 1798393853.948068,
 "https://www.trthaber.com/haber/turkiye/kafede-kahve-makinasi-patladi-968232.html": 1798531254.2177587,
 "https://www.trthaber.com/haber/turkiye/kahramankazanda-geleneksel-koy-odasi-eglenceleri-ve-ferfene-geceleri-duzenlenecek-968320.html": 1798558250.316761,
@@ -4651,7 +4633,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 173,
+"sayi": 174,
 "tarih": "2026-12-31"
 },
 "hatalar": {

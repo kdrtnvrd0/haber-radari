@@ -21,6 +21,9 @@ KELIME_DOSYASI = os.path.join(KLASOR, "kelimeler.txt")
 
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 NTFY_URL = "https://ntfy.sh/"
+GEMINI_ANAHTAR = os.environ.get("GEMINI_ANAHTAR", "").strip()  # verilirse tweet metnini Gemini yazar (ücretsiz hak)
+GEMINI_MODELLER = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-2.5-flash"]
+GEMINI_BEKLEME = 5          # iki istek arası saniye (ücretsiz dakikalık sınırı aşmamak için)
 CEVIRI_EPOSTA = os.environ.get("CEVIRI_EPOSTA", "").strip()  # verilirse günlük çeviri hakkı 5.000'den 50.000 karaktere çıkar
 
 TEK_TEK_GONDERIM = 20       # bir çalışmada tek tek gönderilecek en fazla haber
@@ -282,6 +285,80 @@ def tweet_metni(bas, ozet, sinir=275):
     return bas + "\n\n" + ozet
 
 
+GEMINI_TALIMAT = """Sen Tebeyyün Haber adlı İslami haber sayfasının editörüsün. Sana bir haberin başlığı ve kısa özeti verilecek. Bunlardan X (Twitter) için Türkçe kısa bir haber metni yaz.
+
+Kurallar:
+- SADECE verilen bilgiyi kullan. Verilmeyen hiçbir bilgi, rakam, isim, yer, tarih veya yorum ekleme. Emin olmadığın şeyi yazma.
+- Kaynak yabancı dildeyse Türkçeye çevirerek yaz.
+- "baslik": tek satır, çoğu zaman "OLAY: AYRINTI" yapısında, en fazla 90 karakter. Emoji koyma.
+- "metin": 1-3 kısa paragraf, her paragraf 1-2 cümle, paragraflar arasında boş satır. Önce ne oldu/nerede, sonra kim açıkladı, sonra ayrıntı. Toplam en fazla 170 karakter.
+- Sade haber dili. Hashtag, link, dua, teşekkür, kaynak adı yazma.
+- Şapkalı harf (â, î, û) kullanma. "mensup" kelimesini kullanma.
+- Kelime seçimi: İsrail ordusu/askerleri için "işgal güçleri", İsrail için gerektiğinde "işgalci İsrail"; Afganistan yönetimi/Taliban için "Afganistan İslam Emirliği"; Doğu Türkistan/Uygur haberlerinde Çin için "zalim Çin yönetimi".
+- Özet yoksa veya başlıkla aynıysa "metin" alanını boş bırak, bilgi uydurma.
+
+Yalnızca şu JSON'u döndür: {"baslik": "...", "metin": "..."}"""
+
+SAPKA = str.maketrans("âîûÂÎÛ", "aiuAİU")
+gemini_durdu = False
+gemini_model = None
+
+
+def gemini_tweet(h):
+    """Haberi Gemini'ye yazdırır; tweet metnini döner. Olmazsa None (eski yöntem kullanılır)."""
+    global gemini_durdu, gemini_model
+    if not GEMINI_ANAHTAR or gemini_durdu:
+        return None
+    girdi = f'Başlık: {h["baslik"]}\nÖzet: {h.get("ozet") or "(yok)"}\nHaber dili: {h.get("dil", "tr")}'
+    govde = {
+        "systemInstruction": {"parts": [{"text": GEMINI_TALIMAT}]},
+        "contents": [{"role": "user", "parts": [{"text": girdi}]}],
+        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json", "maxOutputTokens": 400},
+    }
+    for model in ([gemini_model] if gemini_model else GEMINI_MODELLER):
+        try:
+            r = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                headers={"x-goog-api-key": GEMINI_ANAHTAR}, json=govde, timeout=30)
+            if r.status_code == 404:      # bu model yok, sıradakini dene
+                continue
+            if r.status_code == 429:      # günlük/dakikalık hak doldu: bu çalışmada bir daha deneme
+                print("Gemini hakkı doldu (429), eski yönteme dönüldü.")
+                gemini_durdu = True
+                return None
+            if r.status_code in (400, 401, 403):
+                print("Gemini isteği kabul edilmedi:", r.status_code, r.text[:200])
+                gemini_durdu = True
+                return None
+            r.raise_for_status()
+            gemini_model = model
+            yazi = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            veri = json.loads(re.sub(r"^```(?:json)?|```$", "", yazi.strip()).strip())
+            baslik = re.sub(r"\s+", " ", str(veri.get("baslik", ""))).strip().translate(SAPKA)
+            metin = str(veri.get("metin", "")).strip().translate(SAPKA)
+            if len(baslik) < 10:
+                return None
+            bas = "🔴 " + buyuk_harf(baslik.lstrip("🔴 ").rstrip("."))
+            paragraflar = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", metin) if p.strip()]
+            tweet = bas
+            for p in paragraflar:          # sığdığı kadar paragraf ekle
+                if x_uzunluk(tweet) + 2 + x_uzunluk(p) > 275:
+                    break
+                tweet += "\n\n" + p
+            if x_uzunluk(tweet) > 275:
+                return None
+            print("Gemini yazdı:", model)
+            return tweet
+        except Exception as hata:
+            print("Gemini hatası:", str(hata)[:200])
+            return None
+        finally:
+            time.sleep(GEMINI_BEKLEME)
+    gemini_durdu = True
+    print("Kullanılabilir Gemini modeli bulunamadı.")
+    return None
+
+
 def gonder(baslik, mesaj, link=None, oncelik=3, tweet=None):
     if not NTFY_TOPIC:
         print("[NTFY_TOPIC yok, gönderilmedi]", baslik, "|", mesaj)
@@ -372,6 +449,7 @@ def main():
         fazlasi = yeniler[len(tek_tek):]
         for h in tek_tek:
             bas, alt, tweet = hazirla(h)
+            tweet = gemini_tweet(h) or tweet
             if gonder(bas, alt, link=h["link"], oncelik=4, tweet=tweet):
                 gunluk["sayi"] += 1
         if fazlasi and gunluk["sayi"] < GUNLUK_SINIR:

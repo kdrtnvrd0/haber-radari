@@ -1572,6 +1572,29 @@
 "tan"
 ],
 1798820623.5330105
+],
+[
+[
+"amasy",
+"dogu",
+"gazze",
+"karsi",
+"netti",
+"sabah",
+"safim",
+"turki",
+"yuruy",
+"zulme"
+],
+1798822229.9894812
+],
+[
+[
+"israi",
+"lubna",
+"vurdu"
+],
+1798822229.9894812
 ]
 ],
 "gorulen": {
@@ -1607,12 +1630,14 @@
 "https://dogruhaber.com.tr/9-kurum-441-kadro-icin-ilana-cikti": 1798524059.5973763,
 "https://dogruhaber.com.tr/9-kurum-441-kadro-icin-ilana-cikti-1": 1798530649.3736303,
 "https://dogruhaber.com.tr/ab-donem-baskanligi-litvanyaya-gecti": 1798784431.8793228,
+"https://dogruhaber.com.tr/abd-ile-kanada-arasinda-gerginlik-artiyor": 1798822229.9894812,
 "https://dogruhaber.com.tr/abd-kuba-hava-sahasinin-buyuk-bolumunu-yeniden-acti": 1798626645.7364726,
 "https://dogruhaber.com.tr/abd-kubaya-neden-saldirdi-iran-acikladi": 1798561517.204809,
 "https://dogruhaber.com.tr/abd-kubaya-saldirdi-brezilya-devlet-baskani-lula-da-silva-bmgkyi-acil-toplantiya-cagirdi": 1798517441.1520467,
 "https://dogruhaber.com.tr/abdde-kizamik-alarmi-vaka-sayisi-10-bine-ulastiq": 1798641057.3284912,
 "https://dogruhaber.com.tr/abdden-tartismali-karar-kanser-tumorlerine-klor-dioksit-enjekte-edilecek": 1798489863.867167,
 "https://dogruhaber.com.tr/abdden-turkiye-aciklamasina-duzeltme": 1798819828.8998759,
+"https://dogruhaber.com.tr/abdnin-basi-belada": 1798822229.9894812,
 "https://dogruhaber.com.tr/abdnin-bir-eyaletinde-olaganustu-hal-ilan-edildi": 1798744230.5849483,
 "https://dogruhaber.com.tr/abdnin-kuba-saldirisina-bmgkde-tepki": 1798609833.1270826,
 "https://dogruhaber.com.tr/abdnin-kuba-saldirisina-putin-ve-si-cinping-neden-sessiz": 1798556454.5687916,
@@ -2245,7 +2270,6 @@
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-guneyinde-toprak-ihlallerini-surduruyor-/4175935": 1798639254.910634,
 "https://www.aa.com.tr/tr/dunya/israil-savunma-bakani-liberman-netanyahunun-ulkede-ic-savas-cikarmak-istedigini-soyledi/4176896": 1798714871.1157546,
 "https://www.aa.com.tr/tr/dunya/israilde-ortak-liste-israilli-taraftarlarin-filistinlilere-yonelik-irkci-sloganlarini-fifaya-sikayet-etti/4176126": 1798650651.6473606,
-"https://www.aa.com.tr/tr/dunya/israilden-isgal-altindaki-bati-seriada-filistinlilere-ait-79-donum-araziye-daha-el-koyma-karari/4173866": 1798476051.4425588,
 "https://www.aa.com.tr/tr/dunya/israilin-2026da-isgal-altindaki-bati-seriada-artan-baskisi-filistinlileri-ekonomik-ve-insani-krize-surukledi/4177419": 1798744832.4692984,
 "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-2si-agir-4-filistinli-yaralandi/4176526": 1798705248.3843737,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzede-duzenledigi-hava-saldirisinda-1-kadin-hayatini-kaybetti-9-kisi-yaralandi/4177446": 1798746632.9517906,
@@ -2348,7 +2372,6 @@
 "https://www.aa.com.tr/tr/dunya/ukrayna-devlet-baskani-zelenskiy-buyuk-esir-takasi-surecinin-4-asamasi-gerceklesti/4176928": 1798716645.8117135,
 "https://www.aa.com.tr/tr/dunya/ukrayna-disisleri-bakani-sybiha-turkiye-baris-cabalarimizda-temel-bir-rol-oynadi-oynuyor-ve-oynamaya-devam-edecek/4176587": 1798707655.4208965,
 "https://www.aa.com.tr/tr/dunya/ukrayna-parlamentosu-baskanvekili-turkiye-ile-ekonomik-isbirliginde-buyuk-adimlar-attiklarini-soyledi/4177739": 1798797029.5885599,
-"https://www.aa.com.tr/tr/dunya/ukrayna-rusyada-havacilik-fabrikasina-saldiri-duzenledik-/4173862": 1798476051.4425588,
 "https://www.aa.com.tr/tr/dunya/ukrayna-rusyanin-yilbasi-ateskesini-ihlal-etmesi-sonucu-6-sivil-hayatini-kaybetti/4178023": 1798807230.9006534,
 "https://www.aa.com.tr/tr/dunya/vance-israil-ulusal-guvenlik-konseyi-baskani-ile-irana-karsi-olasi-yeni-saldirilari-ele-aldi/4175377": 1798616437.0935152,
 "https://www.aa.com.tr/tr/dunya/yemen-baskanlik-konseyi-husilerin-taiz-kusatmasini-kirma-operasyonunu-yoneten-komutanin-oldugunu-duyurdu/4173880": 1798476636.052584,
@@ -3192,6 +3215,7 @@
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss": 1798819828.8998759,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers": 1798810853.7003872,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban": 1798816831.0555913,
+"https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit": 1798822229.9894812,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim": 1798762836.5057564,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment": 1798816831.0555913,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru": 1798816831.0555913,
@@ -3227,6 +3251,7 @@
 "https://www.haksozhaber.net/abdulkadir-altay-neden-gorevden-alindi-1252809h.htm": 1798729838.5951614,
 "https://www.haksozhaber.net/almanya-da-afd-nin-onergesiyle-muslumanlarin-cuma-namazi-kildigi-salonun-kullanimi-yasaklandi-1252745h.htm": 1798574456.6525214,
 "https://www.haksozhaber.net/amasya-da-degisen-dunyada-degismeyen-sorumluluklarimiz-aile-ve-genclik-konusuldu-1252767h.htm": 1798635655.632521,
+"https://www.haksozhaber.net/amasya-da-gazze-ve-dogu-turkistan-icin-sabah-yuruyusu-zulme-karsi-safimiz-nettir-1252860h.htm": 1798822229.9894812,
 "https://www.haksozhaber.net/amerikan-paradoksu-guc-ve-ozgurluk-1252775h.htm": 1798649433.2639265,
 "https://www.haksozhaber.net/andolsun-biz-onlari-azapla-yakaladik-1252841h.htm": 1798786229.8407242,
 "https://www.haksozhaber.net/anket-abd-halkinin-cogunlugu-kuba-ya-saldirilari-onaylamiyor-1252722h.htm": 1798537834.1679847,
@@ -3397,7 +3422,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-violating-oil-tanker-struck-naval-mine-while-transiting": 1798569049.6796808,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-al-nujaba-movement-accepts-order-dismantle-brigade": 1798653656.1800866,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-chief-says-enemy-counting-irans-economic-collapse-after-military": 1798812629.691597,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000": 1798476051.4425588,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-recalls-ambassador-uae-and-close-netanyahy-ally-after-reports": 1798641057.3284912,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-return-palestinian-detainees-body-after-18-months": 1798738241.758834,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-arrests-palestinian-after-settler-attack": 1798821649.68696,
@@ -3579,7 +3603,6 @@
 "https://www.milatgazetesi.com/erzincanda-yeni-yilin-ilk-gununde-vatandaslar-gazze-icin-yurudu": 1798786850.453615,
 "https://www.milatgazetesi.com/erzurumda-23-kisinin-oldugu-kazada-sofor-hakkinda-gozalti-karari": 1798801830.69656,
 "https://www.milatgazetesi.com/erzurumda-tur-otobusu-sarampole-devrildi-23-kisi-hayatini-kaybetti": 1798699236.5149398,
-"https://www.milatgazetesi.com/eskader-2026-kultur-sanat-odulleri-aciklandi": 1798476051.4425588,
 "https://www.milatgazetesi.com/eyupsporda-sportif-direktorluge-zafer-turan-getirildi": 1798578056.517407,
 "https://www.milatgazetesi.com/fenerbahcede-super-kupa-hazirligi": 1798561238.216556,
 "https://www.milatgazetesi.com/filistin-yuruyusu-oncesi-eminonunde-18-metrelik-hanzala-balonu-kuruldu": 1798637819.083896,
@@ -3634,6 +3657,7 @@
 "https://www.milatgazetesi.com/iran-hurmuzde-mayina-carpan-2-petrol-tankeri-alev-aldi": 1798794052.110183,
 "https://www.milatgazetesi.com/israil-basini-irana-karsi-yuksek-alarmdayiz": 1798668058.5568898,
 "https://www.milatgazetesi.com/israil-gazzeye-saldirdi-1-kisi-vefat-etti": 1798749065.5010667,
+"https://www.milatgazetesi.com/israil-lubnani-vurdu-7": 1798822229.9894812,
 "https://www.milatgazetesi.com/israil-yilin-ilk-saatlerinde-gazzeye-saldirdi-9-filistinli-katledildi": 1798785630.2151005,
 "https://www.milatgazetesi.com/issizlik-rakamlari-aciklandi-18": 1798616437.0935152,
 "https://www.milatgazetesi.com/istanbul-24-asliye-hukuk-mahkemesi-1": 1798750851.236848,
@@ -4406,7 +4430,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 132,
+"sayi": 134,
 "tarih": "2027-01-01"
 },
 "hatalar": {

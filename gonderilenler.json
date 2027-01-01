@@ -2,19 +2,6 @@
 "basliklar": [
 [
 [
-"dunya",
-"hafta",
-"kudus",
-"mesaj",
-"ndan",
-"peyga",
-"sevda",
-"vakfi"
-],
-1798701635.6626034
-],
-[
-[
 "fabri",
 "muhim",
 "olu",
@@ -2360,7 +2347,6 @@
 "https://www.aa.com.tr/tr/dunya/ab-ormansizlasmaya-neden-olan-urunlere-pazarini-kapatiyor/4175621": 1798626041.9667387,
 "https://www.aa.com.tr/tr/dunya/abd-basini-trump-kabine-uyeleriyle-iran-konusunu-gorusuyor/4176333": 1798669856.0643425,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-iranin-anlasmaya-muhtac-oldugunu-savundu/4174874": 1798557644.4249153,
-"https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kuba-ya-karsi-askeri-saldiri-baslattiklarini-duyurdu/4172917": 1798442446.7524097,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-daha-fazla-saldiri-duzenleyebileceklerini-bildirdi/4173786": 1798471847.7282774,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-saldiri-duzenlediklerini-duyurdu/4172917": 1798444234.3359578,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongre-ye-resmi-bildirimde-bulundu/4176315": 1798667434.1409433,
@@ -3138,6 +3124,7 @@
 "https://www.aa.com.tr/tr/spor/feyzullah-akturk-guresin-her-dalinda-iddiali/4173142": 1798449034.4543874,
 "https://www.aa.com.tr/tr/spor/fia-baskani-ben-sulayem-cumhurbaskani-erdogana-verdigi-formula-1-sozunu-tuttu/4175478": 1798619468.9956021,
 "https://www.aa.com.tr/tr/spor/futbol-dunyasinda-2026-yili-boyle-gecti/4175435": 1798620636.509041,
+"https://www.aa.com.tr/tr/spor/futbolda-ara-transfer-donemi-basladi/4177695": 1798788640.5194569,
 "https://www.aa.com.tr/tr/spor/futbolda-ara-transfer-donemi-yarin-baslayacak/4176515": 1798703341.5638807,
 "https://www.aa.com.tr/tr/spor/futbolun-yeni-donemi-genc-yildizlara-emanet/4175437": 1798621257.3894613,
 "https://www.aa.com.tr/tr/spor/galatasaray-icin-2026-yili-basarili-gecti/4176572": 1798707052.4464622,
@@ -3160,6 +3147,7 @@
 "https://www.aa.com.tr/tr/spor/nba-all-star-oylamasinda-ilk-sonuclar-aciklandi/4175040": 1798571452.275867,
 "https://www.aa.com.tr/tr/spor/nbade-alperen-sengunun-double-doublei-galibiyete-yetmedi/4176533": 1798704054.5169435,
 "https://www.aa.com.tr/tr/spor/nbade-boston-celtics-ust-uste-12-galibiyetini-aldi/4174218": 1798531254.2177587,
+"https://www.aa.com.tr/tr/spor/nbade-spurstan-ust-uste-7-galibiyet-/4177692": 1798788640.5194569,
 "https://www.aa.com.tr/tr/spor/osimhen-ve-salahin-orgu-oyuncaklari-kadinlarin-gelir-kapisi-oldu/4175468": 1798623045.9193735,
 "https://www.aa.com.tr/tr/spor/real-madridde-thibaut-courtois-sakatligi-nedeniyle-birkac-hafta-sahalardan-uzak-kalacak/4177263": 1798731629.9629695,
 "https://www.aa.com.tr/tr/spor/spor-dunyasinin-2026daki-unutulmaz-kayiplari/4174270": 1798533046.020896,
@@ -3543,7 +3531,6 @@
 "https://www.haksozhaber.net/andolsun-biz-onlari-azapla-yakaladik-1252841h.htm": 1798786229.8407242,
 "https://www.haksozhaber.net/anket-abd-halkinin-cogunlugu-kuba-ya-saldirilari-onaylamiyor-1252722h.htm": 1798537834.1679847,
 "https://www.haksozhaber.net/arap-koalisyonu-husilerin-firlattigi-muhimmat-suudi-arabistan-in-cazan-bolgesine-dustu-1252778h.htm": 1798655450.3659186,
-"https://www.haksozhaber.net/avrupa-ucuncu-dunya-savasi-nin-esiginde-mi-1252669h.htm": 1798442446.7524097,
 "https://www.haksozhaber.net/azginliklari-icinde-bocalar-dururlar-1252784h.htm": 1798699849.6625123,
 "https://www.haksozhaber.net/balikesir-de-yeni-donemde-suriye-ve-sahitligimiz-semineri-duzenlendi-1252803h.htm": 1798721430.0906968,
 "https://www.haksozhaber.net/banglades-devrik-diktator-hasina-nin-ulkeye-ancak-iade-sureciyle-donebilecegini-hindistan-a-bildirdi-1252694h.htm": 1798488057.9229984,
@@ -3683,6 +3670,7 @@
 "https://www.haksozhaber.net/yunanistan-da-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocak-ta-baslayacak-1252764h.htm": 1798630247.1761065,
 "https://www.haksozhaber.net/yunanistan-da-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi-1252700h.htm": 1798494638.4414115,
 "https://www.haksozhaber.net/yunanistan-da-israil-baglantili-dinleme-skandali-gundemdeki-yerini-koruyor-1252702h.htm": 1798497050.3147871,
+"https://www.haksozhaber.net/yuzbinlerce-kisi-filistin-icin-galata-koprusu-nde-bulustu-1252842h.htm": 1798788640.5194569,
 "https://www.middleeasteye.net/discover/american-doctors-furies-seven-best-middle-eastern-films-2026": 1798545655.443258,
 "https://www.middleeasteye.net/live-blog/live-blog-update/after-gaza-exposes-manpower-limits-israel-plans-army-robots-replace": 1798563654.21692,
 "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-target-ras-isa-port-yemens-hodeidah": 1798575035.3869047,
@@ -4373,7 +4361,6 @@
 "https://www.trthaber.com/haber/ekonomi/ciftcilere-286-milyon-liralik-tarimsal-destekleme-odemesi-yapilacak-968662.html": 1798734645.653537,
 "https://www.trthaber.com/haber/ekonomi/cumhurbaskanligi-yatirim-ve-finans-ofisi-baskani-daglioglu-turkiyeye-yilin-10-ayinda-93-milyar-dolar-civari-dogrudan-yatirim-geldi-968630.html": 1798721430.0906968,
 "https://www.trthaber.com/haber/ekonomi/devlet-tahvili-ve-hazine-bonosu-gelirlerindeki-tevkifat-uygulamasi-uzatildi-968558.html": 1798698572.2419894,
-"https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-toplandi-968091.html": 1798442446.7524097,
 "https://www.trthaber.com/haber/ekonomi/elektrikli-araclara-50-bin-694-sarj-noktasi-hizmet-veriyor-968237.html": 1798531835.461387,
 "https://www.trthaber.com/haber/ekonomi/elektrikli-aractan-oyuncaga-2027-yili-ithalat-denetim-kurallari-belirlendi-968658.html": 1798732237.399093,
 "https://www.trthaber.com/haber/ekonomi/elektronik-arsiv-fatura-duzenleme-zorunlulugu-ertelendi-968676.html": 1798736458.5282977,

@@ -1607,6 +1607,23 @@
 "yuklu"
 ],
 1798819251.3514843
+],
+[
+[
+"aciz",
+"deki",
+"dunya",
+"durdu",
+"fko",
+"gazze",
+"guven",
+"kalma",
+"konse",
+"oluml",
+"ulusa",
+"zedel"
+],
+1798820428.9954562
 ]
 ],
 "gorulen": {
@@ -1817,7 +1834,6 @@
 "https://dogruhaber.com.tr/hasinanin-ulkeye-donus-girisimi-sonrasi-cok-sayida-kisi-oldu": 1798490436.8060045,
 "https://dogruhaber.com.tr/hastanelerde-yeni-donem-kurallar-degisti": 1798534249.1562524,
 "https://dogruhaber.com.tr/hatayda-kusma-sorunu-olan-bebegin-agzinin-bantlandigi-iddiasi-bakanlik-harekete-gecti": 1798605634.8570418,
-"https://dogruhaber.com.tr/haydut-abdye-ilk-destek-aciklamalari-geldi": 1798474233.785329,
 "https://dogruhaber.com.tr/haydut-trump-duyurdu-rusya-ile-ukrayna-arasinda-esirler-takas-edilecek": 1798558836.1307511,
 "https://dogruhaber.com.tr/her-bes-haneden-biri-tek-yasiyor-aile-yapisindaki-donusum-ne-anlama-geliyor": 1798656635.1072383,
 "https://dogruhaber.com.tr/hindistanda-yogun-kar-yagisi-28-kisi-hayatini-kaybetti": 1798615853.9974616,
@@ -2204,6 +2220,7 @@
 "https://www.aa.com.tr/tr/dunya/filistin-ulusal-girisimi-hareketi-genel-sekreteri-bergusi-filistinliler-israilin-tehcir-planlarini-bosa-cikardi/4176809": 1798712434.722758,
 "https://www.aa.com.tr/tr/dunya/filistinin-ankara-buyukelcisi-ebu-ceys-tum-dunya-sussa-bile-turkiye-filistinin-yaninda-olmayi-surdurecek/4177840": 1798805889.2351716,
 "https://www.aa.com.tr/tr/dunya/finlandiya-rusyanin-hava-sahasi-ihlalinin-ardindan-anti-dron-radar-sistemi-satin-aliyor/4175333": 1798615233.7357323,
+"https://www.aa.com.tr/tr/dunya/fko-ulusal-konseyi-dunyanin-gazzedeki-olumleri-durdurmakta-aciz-kalmasi-guvenilirligini-zedeliyor/4178194": 1798820428.9954562,
 "https://www.aa.com.tr/tr/dunya/fransa-cumhurbaskani-secimlerinin-yaklasmasiyla-siber-saldirilar-giderek-artiyor/4176780": 1798711830.489676,
 "https://www.aa.com.tr/tr/dunya/fransa-hukumeti-ulke-esi-benzeri-gorulmemis-boyuttaki-siber-saldiri-dalgasiyla-karsi-karsiya/4176016": 1798644053.6167881,
 "https://www.aa.com.tr/tr/dunya/fransada-2026da-talepleri-sokaga-tasan-halk-bu-yil-kritik-cumhurbaskani-secimleri-icin-sandiga-gidecek/4177771": 1798800028.9413047,
@@ -3499,7 +3516,6 @@
 "https://www.middleeasteye.net/news/israel-aqsa-violations-continue-new-eisenkot-government": 1798629054.9181325,
 "https://www.middleeasteye.net/news/israel-draws-lessons-gaza-genocide-build-army-branch-autonomous-robots": 1798550437.6235468,
 "https://www.middleeasteye.net/news/israel-kills-10-gaza-including-children-world-welcomes-new-year": 1798791633.438184,
-"https://www.middleeasteye.net/news/israel-promote-childrens-mental-health-unicef-after-killing-nearly-22000-children-gaza": 1798474233.785329,
 "https://www.middleeasteye.net/news/israeli-minister-who-praised-killing-and-torture-palestinian-children-now-heads-childrens": 1798809629.4415247,
 "https://www.middleeasteye.net/news/istanbul-gaza-march-thousands-rally-palestine-new-years-day": 1798798832.784735,
 "https://www.middleeasteye.net/news/lebanon-braces-turbulent-new-year-hezbollah-standoff-collides-israeli-escalation": 1798630247.1761065,
@@ -4441,7 +4457,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 128,
+"sayi": 129,
 "tarih": "2027-01-01"
 },
 "hatalar": {

@@ -1595,6 +1595,22 @@
 "verme"
 ],
 1798837830.4882812
+],
+[
+[
+"arasi",
+"atesk",
+"dolay",
+"edile",
+"erdi",
+"gecic",
+"ilan",
+"rusya",
+"sona",
+"ukray",
+"yilba"
+],
+1798838448.558983
 ]
 ],
 "gorulen": {
@@ -2318,6 +2334,7 @@
 "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-/4175918": 1798638649.0391393,
 "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yeniden-esir-takasi-yapildi/4176898": 1798713633.7173998,
 "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307": 1798666246.263542,
+"https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi/4178352": 1798838448.558983,
 "https://www.aa.com.tr/tr/dunya/rusya-rus-yapimi-s-400ler-turkiyeye-ait/4175792": 1798632957.0967991,
 "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-savasinda-2026-yili-diplomatik-cabalarin-golgesinde-gecti/4176575": 1798709073.9117224,
 "https://www.aa.com.tr/tr/dunya/rusya-ukrayna-yilbasi-dolayisiyla-ilan-edilen-ateskesi-420-kez-ihlal-etti/4176986": 1798718455.8963878,
@@ -3215,7 +3232,6 @@
 "https://www.haksozhaber.net/abd-emperyalizminin-azginligi-da-son-bulacaktir-nice-gecmis-zorbaliklar-gibi-1252844h.htm": 1798789816.0938995,
 "https://www.haksozhaber.net/abd-emperyalizminin-azginligi-da-son-bulacaktir-nice-gecmis-zorbaliklar-gibi-1252844yy.htm": 1798790450.2551718,
 "https://www.haksozhaber.net/abd-nin-kuba-ya-saldirisi-enerji-arzi-ve-ticaret-risklerini-artiriyor-1252769h.htm": 1798637449.0907986,
-"https://www.haksozhaber.net/abd-nin-kuba-ya-saldirisi-iki-ulke-arasindaki-67-yillik-gerilimi-yeniden-alevlendirdi-1252697h.htm": 1798492505.34154,
 "https://www.haksozhaber.net/abd-nin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-1252815h.htm": 1798743031.1354957,
 "https://www.haksozhaber.net/abdulkadir-altay-neden-gorevden-alindi-1252809h.htm": 1798729838.5951614,
 "https://www.haksozhaber.net/almanya-da-afd-nin-onergesiyle-muslumanlarin-cuma-namazi-kildigi-salonun-kullanimi-yasaklandi-1252745h.htm": 1798574456.6525214,
@@ -3735,7 +3751,6 @@
 "https://www.milatgazetesi.com/yemenden-uluslararasi-topluma-taiz-cagrisi": 1798661952.06479,
 "https://www.milatgazetesi.com/yeni-trafik-cezalari-belli-oldu": 1798542053.737633,
 "https://www.milatgazetesi.com/yeni-yil-oncesi-meteoroloji-uyardi-kar-ve-firtina-bekleniyor": 1798613437.1267874,
-"https://www.milatgazetesi.com/yunanistanda-maske-zorunlulugu-basladi": 1798492505.34154,
 "https://www.milatgazetesi.com/zonguldakta-maden-ocaginda-gocuk-can-kaybi-var": 1798619468.9956021,
 "https://www.trthaber.com/haber/azerbaycan/azerbaycanda-2027-yili-islam-medeniyeti-yili-ilan-edildi-968239.html": 1798533046.020896,
 "https://www.trthaber.com/haber/bilim-teknoloji/ogrencilerinin-gelistirdigi-roket-ilk-denemede-300-metreye-ulasti-968438.html": 1798626041.9667387,
@@ -3885,6 +3900,7 @@
 "https://www.trthaber.com/haber/dunya/israil-yilin-ilk-saatlerinde-gazzeye-saldirdi-9-filistinli-hayatini-kaybetti-968729.html": 1798786229.8407242,
 "https://www.trthaber.com/haber/dunya/israilde-iran-adina-casusluk-yaptigi-one-surulen-kisiye-55-yil-hapis-cezasi-verildi-968303.html": 1798551625.2574162,
 "https://www.trthaber.com/haber/dunya/israilde-katil-netanyahuya-ifade-vermesi-icin-son-uyari-968510.html": 1798658957.2634532,
+"https://www.trthaber.com/haber/dunya/israilin-irana-muhtemel-yeni-saldirilara-iliskin-en-ust-duzey-alarm-durumuna-gectigi-bildirildi-968814.html": 1798838448.558983,
 "https://www.trthaber.com/haber/dunya/israilli-hak-orgutu-btselem-israil-2026da-ortalama-her-34-saatte-bir-filistinli-cocuk-oldurdu-968307.html": 1798552239.4068322,
 "https://www.trthaber.com/haber/dunya/isvicre-talep-halinde-abd-ile-kuba-arasinda-diplomatik-girisimlerde-bulunmaya-hazir-968480.html": 1798637449.0907986,
 "https://www.trthaber.com/haber/dunya/italya-basbakani-meloninin-ukraynaya-yeni-silah-tedariki-saglamama-talebini-kabul-ettigi-belirtildi-968417.html": 1798617658.7743168,
@@ -3928,6 +3944,7 @@
 "https://www.trthaber.com/haber/dunya/misir-cumhurbaskani-sisiden-iran-krizinin-bariscil-yollarla-cozulmesi-gerektigi-vurgusu-968384.html": 1798609833.1270826,
 "https://www.trthaber.com/haber/dunya/nasa-dunyanin-manyetik-alanindaki-dev-ve-buyuyen-anomaliyi-izliyor-968379.html": 1798608595.846493,
 "https://www.trthaber.com/haber/dunya/netanyahu-hukumeti-doha-saldirisinin-basarisizligindan-abd-sorumlu-968646.html": 1798727469.1482408,
+"https://www.trthaber.com/haber/dunya/new-yorkta-bir-kamyonda-meydana-gelen-patlama-sonucu-8-kisi-yaralandi-968813.html": 1798838448.558983,
 "https://www.trthaber.com/haber/dunya/new-yorkta-teror-saldirisi-endisesiyle-times-squarede-siki-guvenlik-onlemleri-968549.html": 1798695026.9966402,
 "https://www.trthaber.com/haber/dunya/nijeryada-trafik-kazasinda-41-kisi-oldu-71-kisi-yaralandi-968294.html": 1798548637.8784277,
 "https://www.trthaber.com/haber/dunya/nijeryada-ucak-dustu-4-kisi-hayatini-kaybetti-968203.html": 1798523434.055372,
@@ -4395,7 +4412,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 1,
+"sayi": 2,
 "tarih": "2027-01-02"
 },
 "hatalar": {

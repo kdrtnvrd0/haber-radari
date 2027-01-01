@@ -2,50 +2,6 @@
 "basliklar": [
 [
 [
-"biri",
-"deas",
-"duzey",
-"guney",
-"nin",
-"orgut",
-"sorum",
-"sozde",
-"suriy",
-"teror",
-"ust",
-"yakal"
-],
-1798727469.1482408
-],
-[
-[
-"abbas",
-"acila",
-"baska",
-"deki",
-"devle",
-"erdir",
-"filis",
-"gazze",
-"oncel",
-"sona"
-],
-1798727469.1482408
-],
-[
-[
-"abd",
-"basar",
-"doha",
-"hukum",
-"netan",
-"saldi",
-"sorum"
-],
-1798727469.1482408
-],
-[
-[
 "esir",
 "filis",
 "isgal",
@@ -2320,7 +2276,6 @@
 "https://www.aa.com.tr/tr/dunya/israil-askerlerinin-gazzede-actigi-ates-sonucu-yaralanan-filistinli-kiz-cocugu-hayatini-kaybetti/4174161": 1798527033.325199,
 "https://www.aa.com.tr/tr/dunya/israil-askerlerinin-isgal-altindaki-bati-serianin-tubas-kentinde-actigi-ates-sonucu-2-filistinli-yaralandi/4174045": 1798490436.8060045,
 "https://www.aa.com.tr/tr/dunya/israil-ateskese-ragmen-lubnanin-guneyindeki-muhaybib-beldesinin-cevresine-hava-saldirilari-duzenledi/4174779": 1798552878.1371863,
-"https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-gazzedeki-hastaneleri-hedef-gosteren-ordu-sozcusunu-yeni-devlet-sozcusu-yapti/4173693": 1798468248.5320776,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-suriyeden-kismi-cekilme-iddiasini-yalanladi/4175793": 1798632651.696303,
 "https://www.aa.com.tr/tr/dunya/israil-basini-abd-tel-aviv-ve-sam-yonetimlerine-iletisim-kanali-kurulmasi-icin-baski-uyguluyor/4175749": 1798632055.5205593,
 "https://www.aa.com.tr/tr/dunya/israil-basini-iran-veya-hizbullahtan-gelebilecek-olasi-saldirilara-karsi-yuksek-alarm-durumu-suruyor/4176272": 1798663833.80772,
@@ -2622,6 +2577,7 @@
 "https://www.aa.com.tr/tr/ekonomi/yeka-ges-2026-ve-res-2026-yarismalarinin-sozlesmeleri-imzalandi/4174775": 1798552239.4068322,
 "https://www.aa.com.tr/tr/ekonomi/yeni-yilda-uygulanacak-gelir-vergisi-tarifesi-ile-vergi-ve-harc-tutarlari-aciklandi-/4177386": 1798741232.4348655,
 "https://www.aa.com.tr/tr/ekonomi/yurt-disindan-2027de-getirilecek-elektronik-esyalarin-bandrol-bedellerinde-degisiklik-yapilmadi/4175306": 1798613437.1267874,
+"https://www.aa.com.tr/tr/gundem/-60-saniyede-bugun-01-ocak-2027/4178051": 1798814428.924625,
 "https://www.aa.com.tr/tr/gundem/-60-saniyede-bugun-31-aralik-2026/4177104": 1798726234.1081574,
 "https://www.aa.com.tr/tr/gundem/10-ildeki-silah-kacakciligi-operasyonlarinda-23-supheli-hakkinda-islem-yapildi/4175533": 1798621835.1354837,
 "https://www.aa.com.tr/tr/gundem/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-getirildi/4176465": 1798701038.8660722,
@@ -2902,6 +2858,7 @@
 "https://www.aa.com.tr/tr/spor/antalyada-kis-doneminde-1650-futbol-takiminin-kamp-yapmasi-bekleniyor/4177762": 1798794052.110183,
 "https://www.aa.com.tr/tr/spor/arda-guler-maradona-odulunun-sahibi-oldu/4173951": 1798482647.2039118,
 "https://www.aa.com.tr/tr/spor/bakan-bak-milli-sporcularin-2026-yilinda-7027-madalya-kazandigini-acikladi/4177327": 1798736458.5282977,
+"https://www.aa.com.tr/tr/spor/barcelonada-basantrenorluge-paolo-galbiati-getirildi/4178121": 1798814428.924625,
 "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-yarin-anadolu-efes-barcelonayi-agirlayacak/4174260": 1798532433.4996693,
 "https://www.aa.com.tr/tr/spor/basketbol-halkbank-kadinlar-turkiye-kupasi-finalinde-galatasaray-cagdas-faktoring-sampiyon-oldu/4173813": 1798473049.556411,
 "https://www.aa.com.tr/tr/spor/basketbol-sampiyonlar-liginde-normal-sezonun-en-iyi-5i-belli-oldu/4176210": 1798658957.2634532,
@@ -3014,7 +2971,6 @@
 "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba": 1798470062.489997,
 "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy": 1798470062.489997,
 "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland": 1798483238.5499356,
-"https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile": 1798468248.5320776,
 "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california": 1798491055.1014762,
 "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case": 1798485040.6752074,
 "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba": 1798477835.0092578,
@@ -3218,8 +3174,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba": 1798470062.489997,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes": 1798483238.5499356,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms": 1798471847.7282774,
-"https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina": 1798468248.5320776,
-"https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured": 1798468248.5320776,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us": 1798485040.6752074,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our": 1798481437.1141257,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf": 1798488850.2458801,
@@ -4009,7 +3963,6 @@
 "https://www.trthaber.com/haber/dunya/kim-jong-un-trumpa-iyi-hisler-besliyorum-968390.html": 1798612246.9187474,
 "https://www.trthaber.com/haber/dunya/kolombiya-cumhurbaskani-de-la-espriella-abdnin-kubaya-saldirisina-destegini-yineledi-968382.html": 1798609237.9435847,
 "https://www.trthaber.com/haber/dunya/kolombiyanin-yeni-lideri-ile-eski-lideri-abdnin-kuba-saldirisi-nedeniyle-tartisti-968189.html": 1798516234.2358646,
-"https://www.trthaber.com/haber/dunya/kuba-abd-ile-diplomatik-iliskilerini-kestigini-duyurdu-968157.html": 1798468248.5320776,
 "https://www.trthaber.com/haber/dunya/kuba-devlet-baskani-diaz-canel-abdde-yasayan-kubalilara-seslendi-968198.html": 1798521634.227144,
 "https://www.trthaber.com/haber/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz-968190.html": 1798517441.1520467,
 "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-kuba-abdye-ya-da-baska-herhangi-bir-ulusa-asla-saldirmayacaktir-968196.html": 1798521035.0410683,

@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"1563",
-"2026",
-"bati",
-"filis",
-"gazze",
-"israi",
-"oldur",
-"seria",
-"soyki"
-],
-1798752644.5261433
-],
-[
-[
 "birli",
 "den",
 "fetih",
@@ -1625,6 +1611,22 @@
 "mahku"
 ],
 1798839043.42657
+],
+[
+[
+"hava",
+"iran",
+"isik",
+"karsi",
+"new",
+"post",
+"saldi",
+"trump",
+"yakab",
+"yesil",
+"york"
+],
+1798839628.8979754
 ]
 ],
 "gorulen": {
@@ -3216,6 +3218,7 @@
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim": 1798762836.5057564,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment": 1798816831.0555913,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru": 1798816831.0555913,
+"https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens": 1798839628.8979754,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year": 1798771840.8251579,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity": 1798837253.0785348,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut": 1798787433.142272,
@@ -3856,6 +3859,7 @@
 "https://www.trthaber.com/haber/dunya/fransa-cumhurbaskani-secimlerinin-yaklasmasiyla-siber-saldirilar-giderek-artiyor-968603.html": 1798709463.7983403,
 "https://www.trthaber.com/haber/dunya/fransa-gocmen-botlarini-durdurmak-icin-yeni-polis-birimi-kuruyor-968364.html": 1798602635.1763916,
 "https://www.trthaber.com/haber/dunya/fransa-hukumeti-ulke-esi-benzeri-gorulmemis-boyuttaki-siber-saldiri-dalgasiyla-karsi-karsiya-968496.html": 1798645836.062465,
+"https://www.trthaber.com/haber/dunya/fransada-eric-firtinasi-nedeniyle-550-bin-hane-elektriksiz-kaldi-968817.html": 1798839628.8979754,
 "https://www.trthaber.com/haber/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi-968689.html": 1798745458.2150996,
 "https://www.trthaber.com/haber/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi-968441.html": 1798624235.5646508,
 "https://www.trthaber.com/haber/dunya/gadi-eisenkot-hukumet-karsiti-protestolar-nedeniyle-davos-zirvesine-katilmayacak-968290.html": 1798547444.9744356,
@@ -3960,6 +3964,7 @@
 "https://www.trthaber.com/haber/dunya/misir-cumhurbaskani-sisiden-iran-krizinin-bariscil-yollarla-cozulmesi-gerektigi-vurgusu-968384.html": 1798609833.1270826,
 "https://www.trthaber.com/haber/dunya/nasa-dunyanin-manyetik-alanindaki-dev-ve-buyuyen-anomaliyi-izliyor-968379.html": 1798608595.846493,
 "https://www.trthaber.com/haber/dunya/netanyahu-hukumeti-doha-saldirisinin-basarisizligindan-abd-sorumlu-968646.html": 1798727469.1482408,
+"https://www.trthaber.com/haber/dunya/new-york-post-trump-irana-karsi-yeni-hava-saldirilarina-yesil-isik-yakabilir-968818.html": 1798839628.8979754,
 "https://www.trthaber.com/haber/dunya/new-yorkta-bir-kamyonda-meydana-gelen-patlama-sonucu-8-kisi-yaralandi-968813.html": 1798838448.558983,
 "https://www.trthaber.com/haber/dunya/new-yorkta-teror-saldirisi-endisesiyle-times-squarede-siki-guvenlik-onlemleri-968549.html": 1798695026.9966402,
 "https://www.trthaber.com/haber/dunya/nijeryada-trafik-kazasinda-41-kisi-oldu-71-kisi-yaralandi-968294.html": 1798548637.8784277,
@@ -4429,10 +4434,11 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 3,
+"sayi": 4,
 "tarih": "2027-01-02"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

@@ -320,6 +320,8 @@ def tweet_metni(bas, ozet, sinir=275):
 GEMINI_TALIMAT = """Sen Tebeyyün Haber adlı İslami haber sayfasının editörüsün. Sana bir haberin başlığı ve kısa özeti verilecek. Bunlardan X (Twitter) için Türkçe kısa bir haber metni yaz.
 
 Kurallar:
+- Başlığı ve metni KENDİ cümlelerinle yeniden yaz. Kaynağın başlığını ve cümlelerini aynen kopyalama; kelime sırasını, cümle yapısını ve mümkün olan kelimeleri değiştir. Ama bilgiyi (kim, ne, nerede, kaç kişi) değiştirme.
+- Yazım ve imla kurallarına tam uy: özel adlar büyük harfle başlar, ekler kesme işaretiyle ayrılır, noktalama doğru olur.
 - SADECE verilen bilgiyi kullan. Verilmeyen hiçbir bilgi, rakam, isim, yer, tarih veya yorum ekleme. Emin olmadığın şeyi yazma.
 - Kaynak yabancı dildeyse Türkçeye çevirerek yaz.
 - "baslik": tek satır, çoğu zaman "OLAY: AYRINTI" yapısında, en fazla 90 karakter. Emoji koyma. Normal yazımla ve Türkçe harflerle (ç ğ ı İ ö ş ü) yaz; tamamını büyük harfle yazma. Başlıkta olmayan bir iddia ekleme.
@@ -471,11 +473,6 @@ def kapak_ciz(resim, baslik, kaynak):
     ad = "TEBEYYÜN HABER"
     d.rectangle([0, 34, d.textlength(ad, font=fk) + 70, 92], fill=(10, 36, 100, 225))
     d.text((34, 44), ad, font=fk, fill=(255, 255, 255, 255))
-    fn = ImageFont.truetype(font_yolu, 22)
-    notu = "Fotoğraf: " + kaynak
-    nw = d.textlength(notu, font=fn)
-    d.rectangle([W - nw - 44, 40, W, 84], fill=(0, 0, 0, 120))
-    d.text((W - nw - 22, 49), notu, font=fn, fill=(235, 235, 235, 255))
     cikti = io.BytesIO()
     im.save(cikti, "JPEG", quality=86)
     return cikti.getvalue()
@@ -606,9 +603,10 @@ def main():
         fazlasi = yeniler[len(tek_tek):]
         for h in tek_tek:
             g = gemini_tweet(h)
-            if g and h.get("dil", "tr") != "tr":   # yabancı haber: çeviriyi de Gemini yapmış olur
+            if g:   # başlığı ve metni Gemini yeniden yazdı (yabancı haberde çeviriyi de o yaptı)
                 bas, tweet = h["g_baslik"], g
-                alt = (h["g_metin"] + "\n" if h.get("g_metin") else "") + f'Kaynak: {h["kaynak"]} (otomatik çeviri)'
+                ceviri = " (otomatik çeviri)" if h.get("dil", "tr") != "tr" else ""
+                alt = (h["g_metin"] + "\n" if h.get("g_metin") else "") + f'Kaynak: {h["kaynak"]}{ceviri}'
             else:
                 bas, alt, tweet = hazirla(h)
                 tweet = g or tweet

@@ -2,23 +2,6 @@
 "basliklar": [
 [
 [
-"birli",
-"den",
-"fetih",
-"hamas",
-"hayye",
-"lider",
-"mesaj",
-"milli",
-"sagla",
-"sorum",
-"tarih",
-"yenid"
-],
-1798753835.039847
-],
-[
-[
 "kazas",
 "motos",
 "mugla",
@@ -1651,6 +1634,18 @@
 "sessi"
 ],
 1798840231.791746
+],
+[
+[
+"basim",
+"gazze",
+"gucle",
+"isgal",
+"naim",
+"soyki",
+"surdu"
+],
+1798840848.7612498
 ]
 ],
 "gorulen": {
@@ -1745,6 +1740,7 @@
 "https://dogruhaber.com.tr/bakanliktan-israile-tepki-kabul-edilemez": 1798833649.3601131,
 "https://dogruhaber.com.tr/banglades-hasinanin-ulkesine-donme-girisimi-nedeniyle-hindistana-protesto-notasi-verdi1": 1798554669.4794393,
 "https://dogruhaber.com.tr/bankada-parasi-olanlar-icin-yeni-donem-limit-degisiyor": 1798616437.0935152,
+"https://dogruhaber.com.tr/basim-naim-isgal-gucleri-gazzede-soykirimi-surduruyor": 1798840848.7612498,
 "https://dogruhaber.com.tr/basortulu-ogrencileri-okula-almayan-yasakci-azerbaycanda-2027-yili-islam-medeniyeti-yili-ilan-edildi": 1798533637.3342574,
 "https://dogruhaber.com.tr/bati-himalayalarda-kis-felaketi": 1798560637.984828,
 "https://dogruhaber.com.tr/bati-seriada-yahudi-cetelerden-saldiri": 1798631438.1960363,
@@ -3392,7 +3388,6 @@
 "https://www.haksozhaber.net/siyonistlerin-isgal-altindaki-bati-seria-nin-tubas-kentinde-actigi-ates-sonucu-2-filistinli-yaralandi-1252701h.htm": 1798495255.440675,
 "https://www.haksozhaber.net/sosyal-medya-paylasimina-gozalti-1252851h.htm": 1798800028.9413047,
 "https://www.haksozhaber.net/soykirimci-israil-2027-nin-ilk-gununde-20-gazzeliyi-katletti-1252879h.htm": 1798830074.7009761,
-"https://www.haksozhaber.net/soykirimci-israil-den-bati-seria-da-filistinlilere-ait-79-donum-araziye-daha-el-koyma-karari-1252699h.htm": 1798494638.4414115,
 "https://www.haksozhaber.net/soykirimci-israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti-1252741h.htm": 1798564836.3043585,
 "https://www.haksozhaber.net/soykirimci-israil-ordusu-2026-da-113-askerinin-telef-oldugunu-acikladi-1252861h.htm": 1798825839.7701695,
 "https://www.haksozhaber.net/soykirimci-israil-ordusu-2026-da-iran-lubnan-ve-gazze-ye-yaklasik-24-bin-saldiri-duzenledi-1252811h.htm": 1798736458.5282977,
@@ -3419,7 +3414,6 @@
 "https://www.haksozhaber.net/yilbasi-operasyonlari-adli-geleneksel-hukuksuzluk-tiyatrosu-yeninden-sahneleniyor-1252708h.htm": 1798530034.8873608,
 "https://www.haksozhaber.net/yoksa-sen-onlardan-bir-ucret-mi-istiyorsun-1252703h.htm": 1798524059.5973763,
 "https://www.haksozhaber.net/yunanistan-da-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocak-ta-baslayacak-1252764h.htm": 1798630247.1761065,
-"https://www.haksozhaber.net/yunanistan-da-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi-1252700h.htm": 1798494638.4414115,
 "https://www.haksozhaber.net/yunanistan-da-israil-baglantili-dinleme-skandali-gundemdeki-yerini-koruyor-1252702h.htm": 1798497050.3147871,
 "https://www.haksozhaber.net/yuzbinler-filistin-icin-galata-koprusu-nde-bulustu-1252842h.htm": 1798791056.4926345,
 "https://www.haksozhaber.net/yuzbinlerce-kisi-filistin-icin-galata-koprusu-nde-bulustu-1252842h.htm": 1798788640.5194569,
@@ -3465,7 +3459,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended": 1798650059.61513,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-municipalities-keep-bomb-shelters-open-over-iran-attack-fears": 1798716645.8117135,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-quadcopter-attack-kills-woman-northern-gaza": 1798747275.3459086,
-"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldiers-kill-16-year-old-palestinian-withhold-body-west-bank": 1798494638.4414115,
 "https://www.middleeasteye.net/live-blog/live-blog-update/istanbul-gaza-march-thousands-rally-palestine-new-years-day": 1798810853.7003872,
 "https://www.middleeasteye.net/live-blog/live-blog-update/least-22-vessels-hit-strait-hormuz-attacks-december-began": 1798726835.6910753,
 "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-braces-turbulent-new-year-hezbollah-stand-collides-israeli": 1798644053.6167881,
@@ -3585,7 +3578,6 @@
 "https://www.milatgazetesi.com/aym-uyeligine-sukran-dogan-secildi": 1798699236.5149398,
 "https://www.milatgazetesi.com/bahceliden-ahmet-turke-taziye-mesaji": 1798651236.8760166,
 "https://www.milatgazetesi.com/bakan-ciftci-tortumdaki-trafik-kazasiyla-ilgili-5-mufettis-gorevlendirildi": 1798708838.0604045,
-"https://www.milatgazetesi.com/bakan-ciftciden-kimlik-kartlari-icin-uyari": 1798494638.4414115,
 "https://www.milatgazetesi.com/bakan-fidan-2026da-84-ulkeden-244-mevkidasiyla-bir-araya-geldi": 1798715432.5466757,
 "https://www.milatgazetesi.com/bakan-fidan-filistin-ozgurlugune-kavusuncaya-kadar-mucadele-surecek": 1798794630.233748,
 "https://www.milatgazetesi.com/bakan-gurlek-acikladi-ibbde-2-milyon-700-kisinin-verisi-satilmis": 1798616437.0935152,
@@ -3745,6 +3737,7 @@
 "https://www.milatgazetesi.com/pasaport-ehliyet-ve-yurt-disi-cikis-harci-ne-kadar-oldu": 1798737030.9219208,
 "https://www.milatgazetesi.com/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi": 1798725033.2263527,
 "https://www.milatgazetesi.com/riyadda-erken-uyari-sistemi-devreye-girdi": 1798575577.749414,
+"https://www.milatgazetesi.com/rusya-ile-ukrayna-arasinda-gecici-ateskes-sona-erdi": 1798840848.7612498,
 "https://www.milatgazetesi.com/rusya-ile-ukrayna-arasinda-yeniden-esir-takasi-yapildi": 1798715432.5466757,
 "https://www.milatgazetesi.com/rusyadan-kubaya-tam-destek": 1798571452.275867,
 "https://www.milatgazetesi.com/s-400ler-hangi-ulkeye-gonderildi": 1798708838.0604045,
@@ -3794,7 +3787,6 @@
 "https://www.milatgazetesi.com/video/soykirim-zihniyeti-boyle-yetisiyor-4-yasindaki-cocuga-ates-etmelisiniz": 1798614637.8635054,
 "https://www.milatgazetesi.com/video/soykirimci-israilin-ablukasi-bir-bebegi-daha-oldurdu": 1798784431.8793228,
 "https://www.milatgazetesi.com/video/tusastan-kaan-elestirilerine-tokat-gibi-tanitim": 1798827029.5776086,
-"https://www.milatgazetesi.com/yemen-lahicteki-tepeleri-husilerden-geri-aldi": 1798494638.4414115,
 "https://www.milatgazetesi.com/yemenden-uluslararasi-topluma-taiz-cagrisi": 1798661952.06479,
 "https://www.milatgazetesi.com/yeni-trafik-cezalari-belli-oldu": 1798542053.737633,
 "https://www.milatgazetesi.com/yeni-yil-oncesi-meteoroloji-uyardi-kar-ve-firtina-bekleniyor": 1798613437.1267874,
@@ -3892,7 +3884,6 @@
 "https://www.trthaber.com/haber/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi-968689.html": 1798745458.2150996,
 "https://www.trthaber.com/haber/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi-968441.html": 1798624235.5646508,
 "https://www.trthaber.com/haber/dunya/gadi-eisenkot-hukumet-karsiti-protestolar-nedeniyle-davos-zirvesine-katilmayacak-968290.html": 1798547444.9744356,
-"https://www.trthaber.com/haber/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik-968180.html": 1798494638.4414115,
 "https://www.trthaber.com/haber/dunya/gazzede-2026-yilinda-580-hasta-tibbi-tahliye-beklerken-hayatini-kaybetti-968643.html": 1798726234.1081574,
 "https://www.trthaber.com/haber/dunya/gazzede-cocuklardan-yikintilarin-ortasinda-turkiyeye-tesekkur-mesaji-968633.html": 1798722635.0487006,
 "https://www.trthaber.com/haber/dunya/gazzede-israil-soykiriminda-2-bin-700den-fazla-filistinli-aile-tamamen-yok-oldu-63-bin-cocuk-yetim-kaldi-968663.html": 1798734645.653537,
@@ -4011,6 +4002,7 @@
 "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-968484.html": 1798638649.0391393,
 "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yeniden-esir-takasi-yapildi-968615.html": 1798712683.3125746,
 "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi-968516.html": 1798668647.2690732,
+"https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-sona-erdi-968820.html": 1798840848.7612498,
 "https://www.trthaber.com/haber/dunya/rusya-ukrayna-yilbasi-dolayisiyla-ilan-edilen-ateskesi-420-kez-ihlal-etti-968612.html": 1798712683.3125746,
 "https://www.trthaber.com/haber/dunya/rusyanin-moskova-bolgesinde-iha-saldirilarinin-goruntulenmesi-ve-yayimlanmasi-yasaklandi-968476.html": 1798635655.632521,
 "https://www.trthaber.com/haber/dunya/sarimsak-kaslari-genc-tutabilir-mi-968223.html": 1798528836.210337,
@@ -4201,7 +4193,6 @@
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-vatandasimizi-eylul-ayi-itibariyla-evlerine-kavusturacagiz-968467.html": 1798632055.5205593,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html": 1798617033.3204372,
 "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasinda-gorevli-personele-telsizden-seslendi-968656.html": 1798731050.6770523,
-"https://www.trthaber.com/haber/gundem/bakan-ciftciden-gecerlilik-suresi-dolacak-kimlik-kartlari-icin-uyari-968179.html": 1798494638.4414115,
 "https://www.trthaber.com/haber/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-968810.html": 1798828242.164467,
 "https://www.trthaber.com/haber/gundem/bakan-fidan-2026da-84-ulkeden-244-mevkidasiyla-bir-araya-geldi-968613.html": 1798712434.722758,
 "https://www.trthaber.com/haber/gundem/bakan-fidan-arap-birligi-genel-sekreteri-fehmi-ile-gorustu-968491.html": 1798644214.2883978,
@@ -4464,7 +4455,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 7,
+"sayi": 8,
 "tarih": "2027-01-02"
 },
 "hatalar": {

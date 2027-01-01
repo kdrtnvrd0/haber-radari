@@ -12,6 +12,7 @@ from email.utils import parsedate_to_datetime
 
 import feedparser
 import requests
+from urllib.parse import quote
 
 KLASOR = os.path.dirname(os.path.abspath(__file__))
 DURUM_DOSYASI = os.path.join(KLASOR, "gonderilenler.json")
@@ -254,16 +255,43 @@ def hazirla(h, ozetsiz=False):
     else:
         bas = "🔴 " + buyuk_harf(baslik)
     govde = (ozet + "\n" if ozet else "") + f'Kaynak: {h["kaynak"]}{not_}'
-    return bas, govde
+    return bas, govde, tweet_metni(bas, ozet)
 
 
-def gonder(baslik, mesaj, link=None, oncelik=3):
+def x_uzunluk(metin):
+    """X'in karakter sayımına yakın hesap: emoji gibi özel karakterler 2 sayılır."""
+    return sum(2 if ord(c) > 0x2FFF else 1 for c in metin)
+
+
+def tweet_metni(bas, ozet, sinir=275):
+    """Bildirimdeki 'X'te paylaş' düğmesi için hazır tweet: başlık + boş satır + kısa özet, linksiz."""
+    if x_uzunluk(bas) > sinir:
+        bas = bas[:sinir - 3].rsplit(" ", 1)[0] + "..."
+    if not ozet:
+        return bas
+    kalan = sinir - x_uzunluk(bas) - 2
+    if kalan < 40:
+        return bas
+    if x_uzunluk(ozet) > kalan:
+        parca = ozet[:kalan]
+        nokta = parca.rfind(". ")
+        if nokta > 40:
+            ozet = parca[:nokta + 1]
+        else:
+            ozet = parca[:kalan - 3].rsplit(" ", 1)[0] + "..."
+    return bas + "\n\n" + ozet
+
+
+def gonder(baslik, mesaj, link=None, oncelik=3, tweet=None):
     if not NTFY_TOPIC:
         print("[NTFY_TOPIC yok, gönderilmedi]", baslik, "|", mesaj)
         return True
     veri = {"topic": NTFY_TOPIC, "title": baslik[:250], "message": mesaj[:3800], "priority": oncelik}
     if link:
         veri["click"] = link
+    if tweet:
+        veri["actions"] = [{"action": "view", "label": "X'te paylaş", "clear": True,
+                            "url": "https://x.com/intent/post?text=" + quote(tweet, safe="")}]
     try:
         r = requests.post(NTFY_URL, json=veri, timeout=20)
         if r.status_code == 429:
@@ -343,8 +371,8 @@ def main():
         tek_tek = yeniler[:min(TEK_TEK_GONDERIM, max(kalan_hak, 0))]
         fazlasi = yeniler[len(tek_tek):]
         for h in tek_tek:
-            bas, alt = hazirla(h)
-            if gonder(bas, alt, link=h["link"], oncelik=4):
+            bas, alt, tweet = hazirla(h)
+            if gonder(bas, alt, link=h["link"], oncelik=4, tweet=tweet):
                 gunluk["sayi"] += 1
         if fazlasi and gunluk["sayi"] < GUNLUK_SINIR:
             satirlar = [f'{hazirla(h, ozetsiz=True)[0]} ({h["kaynak"]})' for h in fazlasi[:25]]

@@ -2,49 +2,6 @@
 "basliklar": [
 [
 [
-"bekle",
-"binle",
-"bolge",
-"bugun",
-"cikab",
-"disin",
-"gazze",
-"hasta",
-"israi",
-"kisiy",
-"sadec",
-"tedav"
-],
-1798732237.399093
-],
-[
-[
-"gozal",
-"kitap",
-"tutuk"
-],
-1798732850.3433912
-],
-[
-[
-"ara",
-"asgar",
-"dinc",
-"emekl",
-"huda",
-"mille",
-"par",
-"payi",
-"refah",
-"sartt",
-"temmu",
-"ucret",
-"zam"
-],
-1798732850.3433912
-],
-[
-[
 "700",
 "aile",
 "bin",
@@ -1635,6 +1592,21 @@
 "ziyar"
 ],
 1798818628.3974261
+],
+[
+[
+"bomba",
+"duzen",
+"ettir",
+"guney",
+"iha",
+"infil",
+"israi",
+"lubna",
+"saldi",
+"yuklu"
+],
+1798819251.3514843
 ]
 ],
 "gorulen": {
@@ -1743,7 +1715,6 @@
 "https://dogruhaber.com.tr/besiktastan-amir-rrahmani-hamlesi": 1798779650.3183482,
 "https://dogruhaber.com.tr/beynindeki-tumorden-kurtuldu-sag-gozu-yeniden-gordu": 1798543236.7439222,
 "https://dogruhaber.com.tr/bir-arac-buz-tutan-golde-batti-7-olu": 1798543552.8505492,
-"https://dogruhaber.com.tr/bir-binanin-d-100-kara-yoluna-dogru-yikilmasina-sorusturma": 1798473049.556411,
 "https://dogruhaber.com.tr/bir-ilcede-egitime-kar-engeli-1": 1798577438.128404,
 "https://dogruhaber.com.tr/bir-ilcede-okullar-bir-hafta-tatil-edildi": 1798816831.0555913,
 "https://dogruhaber.com.tr/bir-imei-ucreti-luks-telefon-fiyatini-gecti-vergi-ve-harc-artislari-resmi-gazetede": 1798784431.8793228,
@@ -2302,6 +2273,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-hapishanesinde-tutukluyken-kanser-olan-eski-filistinli-kadin-esir-hayatini-kaybetti/4175137": 1798582835.1388774,
 "https://www.aa.com.tr/tr/dunya/israil-hindistan-orta-dogu-avrupa-ekonomik-koridoru-icin-bakanlar-komitesi-kurmayi-planliyor-/4176749": 1798712434.722758,
 "https://www.aa.com.tr/tr/dunya/israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti/4174832": 1798555237.4143689,
+"https://www.aa.com.tr/tr/dunya/israil-lubnanin-guneyinde-bomba-yuklu-5-ihayi-infilak-ettirerek-saldirilar-duzenledi/4178184": 1798819251.3514843,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-2026da-113-askerinin-oldugunu-acikladi-/4177849": 1798803628.0705428,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-2026da-iran-lubnan-ve-gazzeye-yaklasik-24-bin-saldiri-duzenledi/4177108": 1798725033.2263527,
 "https://www.aa.com.tr/tr/dunya/israil-ordusu-bati-seriada-filistinlilere-ait-3-evi-yikti/4176989": 1798719035.277926,
@@ -2615,7 +2587,6 @@
 "https://www.aa.com.tr/tr/gundem/aile-ve-sosyal-hizmetler-bakani-goktas-yeni-dogan-bebeklerimizin-yarinlar-icin-umut-oldugu-bir-dunya-diliyoruz/4177445": 1798747275.3459086,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-kaan-gururumuz-olarak-semalarda-yerini-aldi/4175046": 1798572555.7162168,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-milli-muharip-ucagimiz-kaan-gururumuz-olarak-semalarda-yerini-aldi/4175046": 1798572035.8292003,
-"https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celik-kubanin-egemenligine-ve-toprak-butunlugune-donuk-saldirilar-kabul-edilemez/4173806": 1798473049.556411,
 "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-mizgin-turk-icin-taziye-mesaji-/4175748": 1798630837.1613665,
 "https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492": 1798750232.0240896,
 "https://www.aa.com.tr/tr/gundem/ak-partide-ceyrek-asirlik-hikaye-temasiyla-103-bin-teskilat-mensubuna-egitim/4177983": 1798804231.4457383,
@@ -2876,7 +2847,6 @@
 "https://www.aa.com.tr/tr/spor/bakan-bak-milli-sporcularin-2026-yilinda-7027-madalya-kazandigini-acikladi/4177327": 1798736458.5282977,
 "https://www.aa.com.tr/tr/spor/barcelonada-basantrenorluge-paolo-galbiati-getirildi/4178121": 1798814428.924625,
 "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-yarin-anadolu-efes-barcelonayi-agirlayacak/4174260": 1798532433.4996693,
-"https://www.aa.com.tr/tr/spor/basketbol-halkbank-kadinlar-turkiye-kupasi-finalinde-galatasaray-cagdas-faktoring-sampiyon-oldu/4173813": 1798473049.556411,
 "https://www.aa.com.tr/tr/spor/basketbol-sampiyonlar-liginde-normal-sezonun-en-iyi-5i-belli-oldu/4176210": 1798658957.2634532,
 "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-14-haftanin-perdesi-yarin-acilacak/4176678": 1798709073.9117224,
 "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-yilin-ilk-derbisi-yarin-oynanacak/4177989": 1798804870.874431,
@@ -2906,6 +2876,7 @@
 "https://www.aa.com.tr/tr/spor/galatasaray-kulubu-baskani-ozbek-kadin-basketbolda-bu-sene-cok-iddialiyiz/4174007": 1798488057.9229984,
 "https://www.aa.com.tr/tr/spor/gazze-ile-dayanisma-icin-avrupadan-kuduse-yuruyen-baris-aktivistleri-istanbula-ulasti/4174399": 1798537834.1679847,
 "https://www.aa.com.tr/tr/spor/geleneksel-turk-okculugunda-lisansli-sporcu-sayisi-yaklasik-40-bine-ulasti/4175459": 1798621835.1354837,
+"https://www.aa.com.tr/tr/spor/genc-milli-satranccilar-dunya-siralamasinda-1-ve-2-numaraya-yukseldi/4178176": 1798819251.3514843,
 "https://www.aa.com.tr/tr/spor/genclerbirligi-altyapisinda-yetisen-arda-guleri-tebrik-etti/4174434": 1798538456.8944128,
 "https://www.aa.com.tr/tr/spor/genclerbirliginden-orta-sahaya-transfer/4176134": 1798651236.8760166,
 "https://www.aa.com.tr/tr/spor/guendouzi-den-super-kupa-mesaji-trabzonspor-u-yenip-finale-cikmak-istiyoruz/4176070": 1798646460.6653795,
@@ -3464,6 +3435,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-recalls-ambassador-uae-and-close-netanyahy-ally-after-reports": 1798641057.3284912,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-return-palestinian-detainees-body-after-18-months": 1798738241.758834,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-least-18-palestinians-gaza-dawn": 1798811431.0516508,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-open-fire-southern-syrias-quneitra": 1798819251.3514843,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shell-and-open-fire-two-southern-lebanese-towns": 1798551625.2574162,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shoot-dead-10-year-old-palestinian-girl-northern-gaza": 1798543845.4295354,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-helicopter-fire-wounds-civilian-syrias-daraa": 1798665416.575101,
@@ -3495,9 +3467,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-catches-fire-after-projectile-strike-strait-hormuz": 1798551625.2574162,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says": 1798584634.8697715,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-unknown-projectile-hormuz-ukmto": 1798495255.440675,
-"https://www.middleeasteye.net/live-blog/live-blog-update/trump-describes-iran-shell-country": 1798473049.556411,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-iran-desperate-war-end-blames-democrats-obstructing-deal": 1798563654.21692,
-"https://www.middleeasteye.net/live-blog/live-blog-update/trump-we-are-not-fighting-now-iran": 1798473049.556411,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central": 1798663233.2547982,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-says-it-cannot-support-us-strikes-cuba": 1798544437.4157357,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-supreme-court-rule-palestine-action-ban-6-january": 1798743654.7788694,
@@ -3582,7 +3552,6 @@
 "https://www.milatgazetesi.com/alman-e-posta-platformuna-siber-saldiri": 1798570857.3848867,
 "https://www.milatgazetesi.com/almanyada-ibadet-alanina-yasak-karari": 1798574456.6525214,
 "https://www.milatgazetesi.com/altin-fiyatlarinda-dalgalanma-suruyor-gune-yukselisle-basladi": 1798525845.5225134,
-"https://www.milatgazetesi.com/altin-fiyatlarinda-son-durum-22": 1798473049.556411,
 "https://www.milatgazetesi.com/altin-gunu-dususle-kapatti-2": 1798643435.8525176,
 "https://www.milatgazetesi.com/altinin-kilogram-fiyati-5-milyon-930-bin-liraya-dustu": 1798637449.0907986,
 "https://www.milatgazetesi.com/arabuluculugun-yeni-ucret-tarifesi-belli-oldu": 1798541506.704391,
@@ -3780,6 +3749,7 @@
 "https://www.milatgazetesi.com/turkiyenin-yerli-ultrasonlari-2027de-hastanelerde-olacak": 1798533046.020896,
 "https://www.milatgazetesi.com/turkpatent-uzman-yardimcisi-alacak": 1798616437.0935152,
 "https://www.milatgazetesi.com/tusastan-bangladese-6-adet-t129-atak": 1798536035.1252217,
+"https://www.milatgazetesi.com/tuzlada-kacak-silah-imalathanesine-operasyon": 1798819251.3514843,
 "https://www.milatgazetesi.com/ukraynada-11-kisi-daha-oldu": 1798560055.0722613,
 "https://www.milatgazetesi.com/umman-aciklarinda-bir-tanker-vuruldu": 1798482057.510608,
 "https://www.milatgazetesi.com/unlu-isimlerden-1-ocak-cagrisi-herkes-sussa-biz-susmayiz": 1798650651.6473606,
@@ -4405,7 +4375,6 @@
 "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobuste-tur-firmasi-sahibinin-ehliyeti-takiliymis-968589.html": 1798707052.4464622,
 "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html": 1798687235.1182084,
 "https://www.trthaber.com/haber/turkiye/erzurumdaki-otobus-kazasini-gorgu-tanigi-anlatti-968588.html": 1798706436.7582557,
-"https://www.trthaber.com/haber/turkiye/esenyurtta-binanin-d-100-kara-yoluna-dogru-yikilmasina-sorusturma-968161.html": 1798473049.556411,
 "https://www.trthaber.com/haber/turkiye/eyupsultanda-220-litre-etil-alkol-ele-gecirildi-968652.html": 1798730601.7999847,
 "https://www.trthaber.com/haber/turkiye/filistinli-alimlerden-galata-koprusundeki-dayanismaya-ovgu-968798.html": 1798812629.691597,
 "https://www.trthaber.com/haber/turkiye/hakkaride-egitime-kar-engeli-968175.html": 1798489863.867167,
@@ -4472,7 +4441,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 125,
+"sayi": 127,
 "tarih": "2027-01-01"
 },
 "hatalar": {

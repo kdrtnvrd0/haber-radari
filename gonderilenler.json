@@ -1834,6 +1834,19 @@
 "yuruy"
 ],
 1798781440.519386
+],
+[
+[
+"basla",
+"binle",
+"deste",
+"filis",
+"galat",
+"kisin",
+"kopru",
+"yuruy"
+],
+1798782030.5804307
 ]
 ],
 "gorulen": {
@@ -2144,6 +2157,7 @@
 "https://dogruhaber.com.tr/mescid-i-aksada-provokasyon": 1798720833.32125,
 "https://dogruhaber.com.tr/meteorolojiden-8-il-icin-sari-kodlu-uyari-kuvvetli-yagis-ve-cig-tehlikesine-dikkat": 1798651236.8760166,
 "https://dogruhaber.com.tr/meteorolojiden-aciklama-batida-sicakliklar-artiyor-doguda-kar-var": 1798693835.9633222,
+"https://dogruhaber.com.tr/meteorolojiden-kuvvetli-ruzgar-ve-don-uyarisi-bazi-illerde-saganak-bekleniyor": 1798782030.5804307,
 "https://dogruhaber.com.tr/meteorolojiden-saganak-yagmur-ve-kar-yagisi-uyarisi": 1798608595.846493,
 "https://dogruhaber.com.tr/microsoft-ai-ceosundan-2027-uyarisi-yapay-zeka-insan-zekasini-asabilir": 1798573834.171938,
 "https://dogruhaber.com.tr/miladi-yilbasi-kutlamalarina-karsi-uyari-kendimizi-hesaba-cekmeliyiz": 1798732850.3433912,
@@ -3100,6 +3114,7 @@
 "https://www.aa.com.tr/tr/kultur/yilin-ilk-haftasinda-6-film-vizyona-girecek/4176985": 1798718455.8963878,
 "https://www.aa.com.tr/tr/kultur/zorlu-psm-2026da-1300-etkinlikte-600-bine-yakin-sanatseveri-agirladi/4174966": 1798565080.3788242,
 "https://www.aa.com.tr/tr/live-blog/filistine-destek-icin-galata-koprusunde-duzenlenecek-yuruyuse-katilacak-olanlar-toplanmaya-basladi/7590": 1798781440.519386,
+"https://www.aa.com.tr/tr/live-blog/filistine-destek-icin-on-binlerce-kisinin-galata-koprusune-yuruyusu-basladi/7590": 1798782030.5804307,
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-basladi/4173556": 1798463436.671729,
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-tamamlandi/4173953": 1798491055.1014762,
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinin-odul-toreni-yapildi/4176300": 1798668058.5568898,
@@ -4744,7 +4759,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 29,
+"sayi": 30,
 "tarih": "2027-01-01"
 },
 "hatalar": {

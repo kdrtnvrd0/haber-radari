@@ -2,58 +2,6 @@
 "basliklar": [
 [
 [
-"bulun",
-"ceyla",
-"cocuk",
-"feci",
-"hayat",
-"kaybe",
-"kaza",
-"yaral"
-],
-1798749630.794971
-],
-[
-[
-"alara",
-"gazze",
-"hedef",
-"imad",
-"israi",
-"katil",
-"keski",
-"nisan",
-"oldur",
-"yasin"
-],
-1798749630.794971
-],
-[
-[
-"2026",
-"aksa",
-"biri",
-"kudus",
-"sabri",
-"seyh",
-"yilla",
-"zor"
-],
-1798749630.794971
-],
-[
-[
-"belli",
-"emekl",
-"kriti",
-"maasl",
-"takvi",
-"zam"
-],
-1798750232.0240896
-],
-[
-[
 "alina",
 "ardin",
 "gozal",
@@ -1632,6 +1580,35 @@
 "verec"
 ],
 1798835442.0225656
+],
+[
+[
+"bazi",
+"cevre",
+"diyar",
+"edild",
+"hukuk",
+"islam",
+"opera",
+"prote",
+"yonel"
+],
+1798836633.2362142
+],
+[
+[
+"arabi",
+"bulus",
+"iran",
+"katar",
+"misir",
+"pakis",
+"suudi",
+"tahra",
+"topla",
+"turki"
+],
+1798836633.2362142
 ]
 ],
 "gorulen": {
@@ -1834,7 +1811,6 @@
 "https://dogruhaber.com.tr/hamas-lideri-el-hayyeden-el-fetihe-mesaj-milli-birligi-yeniden-saglamak-tarihi-bir-sorumluluktur": 1798753835.039847,
 "https://dogruhaber.com.tr/hamas-lideri-el-hayyeden-hizbullah-ile-dayanisma-mesaji": 1798530649.3736303,
 "https://dogruhaber.com.tr/hanzala-grubu-siyonist-rejimin-gizli-askeri-merkezlerine-ait-goruntuleri-paylasti": 1798807829.6119528,
-"https://dogruhaber.com.tr/hasinanin-ulkeye-donus-girisimi-sonrasi-cok-sayida-kisi-oldu": 1798490436.8060045,
 "https://dogruhaber.com.tr/hastanelerde-yeni-donem-kurallar-degisti": 1798534249.1562524,
 "https://dogruhaber.com.tr/hatayda-kusma-sorunu-olan-bebegin-agzinin-bantlandigi-iddiasi-bakanlik-harekete-gecti": 1798605634.8570418,
 "https://dogruhaber.com.tr/haydut-trump-duyurdu-rusya-ile-ukrayna-arasinda-esirler-takas-edilecek": 1798558836.1307511,
@@ -1977,6 +1953,7 @@
 "https://dogruhaber.com.tr/spkdan-yeni-kararlar-29-fon-yeniden-aciliyor-12-fonda-son-asama": 1798604433.6874247,
 "https://dogruhaber.com.tr/stklardan-islami-kuruluslara-yonelik-hukuksuz-operasyonlara-tepki": 1798692048.7765048,
 "https://dogruhaber.com.tr/sudan-ordusu-etiyopya-yonunden-gelen-ihalari-dusurdu": 1798624853.5377731,
+"https://dogruhaber.com.tr/tahran-toplantisinda-iran-turkiye-pakistan-suudi-arabistan-katar-ve-misir-bulusacak": 1798836633.2362142,
 "https://dogruhaber.com.tr/tapu-satislarinda-guvenli-odeme-donemi-basladi-iste-havuz-sisteminin-ayrintilari": 1798780830.1727128,
 "https://dogruhaber.com.tr/tasinmaz-satislarinda-guvenli-odeme-sistemi-yarindan-itibaren-zorunlu-oluyor": 1798700453.9526527,
 "https://dogruhaber.com.tr/tasinmaz-satislarinda-yeni-donem-veriler-aylik-olarak-aktarilacak": 1798626041.9667387,
@@ -2179,7 +2156,6 @@
 "https://www.aa.com.tr/tr/dunya/belcika-ve-hollandadaki-bankalardan-cevrim-ici-hizmetlerde-kisitlama/4175812": 1798633849.484217,
 "https://www.aa.com.tr/tr/dunya/belcikada-artan-siber-saldirilar-nedeniyle-savciligin-kapasitesinin-artirilmasi-istendi/4176831": 1798712434.722758,
 "https://www.aa.com.tr/tr/dunya/belcikada-basbakan-de-weverin-erken-secimi-onleme-girisimi-sonucsuz-kaldi-/4175844": 1798635036.1168518,
-"https://www.aa.com.tr/tr/dunya/belcikada-fransizca-konusan-toplulugun-hukumeti-siber-saldiriya-ugradi/4174042": 1798490436.8060045,
 "https://www.aa.com.tr/tr/dunya/belcikada-hukumet-artan-siber-saldirilara-karsi-onlem-almaya-calisiyor/4176221": 1798659638.0357318,
 "https://www.aa.com.tr/tr/dunya/beyrutta-hukumet-sarayi-cevresindeki-olaylar-nedeniyle-mahalleli-gazdan-esnaf-musteri-kaybindan-sikayetci/4176612": 1798710647.1242168,
 "https://www.aa.com.tr/tr/dunya/bm-2026da-deniz-guzergahlarinda-4-bin-400-multeci-ve-gocmen-oldu-veya-kayboldu/4176853": 1798712683.3125746,
@@ -2275,7 +2251,6 @@
 "https://www.aa.com.tr/tr/dunya/israil-2026da-gazze-ve-bati-seriada-1563-filistinliyi-oldurdu/4177523": 1798767042.1519637,
 "https://www.aa.com.tr/tr/dunya/israil-2026da-isgal-altindaki-bati-seriada-7-bin-700-filistinliyi-gozaltina-aldi/4175719": 1798630247.1761065,
 "https://www.aa.com.tr/tr/dunya/israil-askerlerinin-gazzede-actigi-ates-sonucu-yaralanan-filistinli-kiz-cocugu-hayatini-kaybetti/4174161": 1798527033.325199,
-"https://www.aa.com.tr/tr/dunya/israil-askerlerinin-isgal-altindaki-bati-serianin-tubas-kentinde-actigi-ates-sonucu-2-filistinli-yaralandi/4174045": 1798490436.8060045,
 "https://www.aa.com.tr/tr/dunya/israil-ateskese-ragmen-lubnanin-guneyindeki-muhaybib-beldesinin-cevresine-hava-saldirilari-duzenledi/4174779": 1798552878.1371863,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-suriyeden-kismi-cekilme-iddiasini-yalanladi/4175793": 1798632651.696303,
 "https://www.aa.com.tr/tr/dunya/israil-basini-abd-tel-aviv-ve-sam-yonetimlerine-iletisim-kanali-kurulmasi-icin-baski-uyguluyor/4175749": 1798632055.5205593,
@@ -2411,7 +2386,6 @@
 "https://www.aa.com.tr/tr/dunya/yeni-zelanda-ve-bazi-pasifik-ada-ulkeleri-kutlamalarla-2027ye-girdi/4176992": 1798719502.447842,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak/4175689": 1798628479.0754747,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-dinleme-davasinda-bakanlarin-tanikliginin-engellenmesine-yargi-ve-muhalefetten-tepki/4177121": 1798725033.2263527,
-"https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi/4174043": 1798490436.8060045,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-vakalarindaki-artis-nedeniyle-hastanelerde-yeni-tedbirler-alindi/4175766": 1798632055.5205593,
 "https://www.aa.com.tr/tr/dunya/zelenskiy-rusyanin-saldirilarinda-420-binden-fazla-aile-elektriksiz-kaldi/4175725": 1798631438.1960363,
 "https://www.aa.com.tr/tr/dunya/zelenskiy-ukraynanin-2026da-1200-kilometrekarelik-alanda-yeniden-kontrolu-sagladigini-belirtti/4177599": 1798767633.9353077,
@@ -3109,6 +3083,7 @@
 "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba": 1798771233.0855825,
 "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank": 1798824657.0549688,
 "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia": 1798801830.69656,
+"https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends": 1798836633.2362142,
 "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent": 1798763445.6977298,
 "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections": 1798832443.266065,
 "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack": 1798800628.5558789,
@@ -3279,6 +3254,7 @@
 "https://www.haksozhaber.net/banglades-te-hasina-nin-donus-girisimi-nedeniyle-cikan-olaylarda-11-kisi-oldu-1252710h.htm": 1798533046.020896,
 "https://www.haksozhaber.net/baskentte-atakule-ye-filistin-kefiyesi-asildi-1252790h.htm": 1798708239.0801964,
 "https://www.haksozhaber.net/bati-seria-da-katil-israil-askerlerinin-actigi-ateste-yaralanan-cocuk-hayatini-kaybetti-1252714h.htm": 1798533637.3342574,
+"https://www.haksozhaber.net/bazi-islami-cevrelere-yonelik-hukuksuz-operasyonlar-diyarbakir-da-protesto-edildi-1252884h.htm": 1798836633.2362142,
 "https://www.haksozhaber.net/bedelini-odemedigimiz-savaslarin-hesabini-soruyoruz-1252762h.htm": 1798638649.0391393,
 "https://www.haksozhaber.net/bir-ogudu-guvenilir-kilan-nedir-1252787yy.htm": 1798704634.3639262,
 "https://www.haksozhaber.net/bireysel-sorunlarla-toplumsal-meseleleri-birbirine-karistirmak-1252802h.htm": 1798727469.1482408,
@@ -3702,6 +3678,7 @@
 "https://www.milatgazetesi.com/korfez-ulkelerinden-abye-enerji-tedarik-guvenligi-uyarisi": 1798544437.4157357,
 "https://www.milatgazetesi.com/kuba-en-agir-tehdit-ve-riskler-altindayiz": 1798826455.0637877,
 "https://www.milatgazetesi.com/kubadan-abdye-mesaj-net-boyun-egmeyecegiz": 1798664455.9754128,
+"https://www.milatgazetesi.com/malatyada-uyusturucu-operasyonu-4-tutuklama": 1798836633.2362142,
 "https://www.milatgazetesi.com/malezya-sarayinda-bir-osmanli-seyyahi-istanbuldan-johora-uzanan-gonul-diplomasisi": 1798806658.151462,
 "https://www.milatgazetesi.com/malezyada-sosyal-medya-duzenlemesi": 1798822849.0826406,
 "https://www.milatgazetesi.com/marmara-denizinde-musilaj-tehlikesi-devam-ediyor": 1798808465.7413018,
@@ -4363,7 +4340,6 @@
 "https://www.trthaber.com/haber/turkiye/ankarada-bazi-yollar-arac-trafigine-kapatilacak-968397.html": 1798614637.8635054,
 "https://www.trthaber.com/haber/turkiye/antalya-kis-doneminde-1650-futbol-takimina-ev-sahipligi-yapacak-968744.html": 1798792241.3556285,
 "https://www.trthaber.com/haber/turkiye/apronun-gorunmez-kahramanlari-marshallerlar-968767.html": 1798799151.6061053,
-"https://www.trthaber.com/haber/turkiye/arda-gulere-buyuk-onur-2-odulun-sahibi-oldu-968176.html": 1798490436.8060045,
 "https://www.trthaber.com/haber/turkiye/ardahanda-saglik-ekiplerinden-zorlu-kis-mesaisi-968768.html": 1798798227.711231,
 "https://www.trthaber.com/haber/turkiye/bakan-kurum-donusume-katilin-guvenli-yuvalarimizi-birlikte-cogaltalim-968329.html": 1798563037.5647023,
 "https://www.trthaber.com/haber/turkiye/baskentte-atakuleye-filistin-kefiyesi-asildi-968569.html": 1798702249.0398488,
@@ -4432,7 +4408,6 @@
 "https://www.trthaber.com/haber/turkiye/uc-ilde-okullara-kar-molasi-968360.html": 1798607435.5317833,
 "https://www.trthaber.com/haber/turkiye/uluslararasi-ogrencilerden-galata-koprusunde-filistine-destek-968796.html": 1798812629.691597,
 "https://www.trthaber.com/haber/turkiye/van-gurpinarda-egitime-bugun-ara-verildi-968554.html": 1798698033.1732662,
-"https://www.trthaber.com/haber/turkiye/vanin-baskale-ve-hakkarinin-semdinli-ilcelerinde-tasimali-egitime-ara-verildi-968177.html": 1798490436.8060045,
 "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-bir-hafta-tatil-edildi-968801.html": 1798816229.6808133,
 "https://www.trthaber.com/haber/turkiye/yeni-yilda-hava-nasil-olacak-968300.html": 1798550437.6235468,
 "https://www.trthaber.com/haber/turkiye/yeni-yilda-hava-nasil-olacak-968381.html": 1798609237.9435847,
@@ -4445,7 +4420,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 164,
+"sayi": 167,
 "tarih": "2027-01-01"
 },
 "hatalar": {

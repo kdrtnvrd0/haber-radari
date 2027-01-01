@@ -2,23 +2,6 @@
 "basliklar": [
 [
 [
-"banka",
-"bazi",
-"cevri",
-"durdu",
-"endis",
-"hizme",
-"ici",
-"italy",
-"saldi",
-"siber",
-"tatil",
-"yilba"
-],
-1798741850.6008053
-],
-[
-[
 "cifti",
 "daki",
 "eden",
@@ -1702,6 +1685,7 @@
 "https://dogruhaber.com.tr/bakan-bayraktar-bangladesli-mevkidasiyla-enerji-is-birligini-gorustu": 1798653656.1800866,
 "https://dogruhaber.com.tr/bakan-ciftci-acikladi-gazzeye-114-bin-tonu-askin-insani-yardim-ulastirildi": 1798578056.517407,
 "https://dogruhaber.com.tr/bakan-ciftci-kazada-bazi-ihmaller-zinciri-oldugunu-soylemek-lazim": 1798722061.8591564,
+"https://dogruhaber.com.tr/bakan-ciftci-talimat-verdi-mucur-belediyesine-memur-alimi-iddialari-incelenecek": 1798828829.8202777,
 "https://dogruhaber.com.tr/bakan-ciftci-vanda-kalici-konutlarin-yapimina-ilkbaharda-baslayacagiz": 1798574456.6525214,
 "https://dogruhaber.com.tr/bakan-ciftci-vanda-tarih-verdi-koy-konutlarinin-temeli-1-nisan-2027de-atilacak": 1798645836.062465,
 "https://dogruhaber.com.tr/bakan-ciftciden-erzurumdaki-kaza-faciasina-iliskin-aciklama": 1798692635.1504402,
@@ -1851,7 +1835,6 @@
 "https://dogruhaber.com.tr/hurmuz-bogazinda-muhimmat-isabet-eden-tankerde-yangin-cikti": 1798554669.4794393,
 "https://dogruhaber.com.tr/hurmuz-bogazinda-rekor-sayida-gemi-saldiriya-ugradi": 1798635655.632521,
 "https://dogruhaber.com.tr/hurmuzde-2-tanker-mayina-carparak-patladi": 1798805889.2351716,
-"https://dogruhaber.com.tr/icisleri-ve-turizm-bakanlari-vize-uygulamalarini-gorustu": 1798482647.2039118,
 "https://dogruhaber.com.tr/iletisim-baskani-durandan-abye-made-in-europe-uyarisi-dislanirsak-karsilik-veririz": 1798579866.6500516,
 "https://dogruhaber.com.tr/imamoglu-cikar-amacli-suc-orgutu-davasinda-aylik-tutukluluk-incelemesi": 1798629462.4564178,
 "https://dogruhaber.com.tr/ingilterede-yeni-sigara-duzenlemesi-omur-boyu-sigara-satilamayacak": 1798789230.9794364,
@@ -2856,7 +2839,6 @@
 "https://www.aa.com.tr/tr/spor/alperen-sengun-nbade-2026-yilinin-en-iyi-avrupali-oyuncusu-oldu/4177295": 1798734035.0016062,
 "https://www.aa.com.tr/tr/spor/alperen-sengunun-28-sayiyla-oynadigi-macta-rockets-lakersa-yenildi/4175337": 1798615853.9974616,
 "https://www.aa.com.tr/tr/spor/antalyada-kis-doneminde-1650-futbol-takiminin-kamp-yapmasi-bekleniyor/4177762": 1798794052.110183,
-"https://www.aa.com.tr/tr/spor/arda-guler-maradona-odulunun-sahibi-oldu/4173951": 1798482647.2039118,
 "https://www.aa.com.tr/tr/spor/bakan-bak-milli-sporcularin-2026-yilinda-7027-madalya-kazandigini-acikladi/4177327": 1798736458.5282977,
 "https://www.aa.com.tr/tr/spor/barcelonada-basantrenorluge-paolo-galbiati-getirildi/4178121": 1798814428.924625,
 "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-yarin-anadolu-efes-barcelonayi-agirlayacak/4174260": 1798532433.4996693,
@@ -3097,6 +3079,7 @@
 "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack": 1798818628.3974261,
 "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance": 1798788029.0155425,
 "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages": 1798768008.1274137,
+"https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz": 1798828829.8202777,
 "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force": 1798798227.711231,
 "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks": 1798792241.3556285,
 "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters": 1798810244.629215,
@@ -4202,7 +4185,6 @@
 "https://www.trthaber.com/haber/gundem/bakan-kurum-milat-gibi-adimlari-bir-yila-sigdirdik-968687.html": 1798743654.7788694,
 "https://www.trthaber.com/haber/gundem/bakan-kurumdan-bu-yil-sehirleri-yesille-bulusturan-projelere-iliskin-paylasim-968605.html": 1798710647.1242168,
 "https://www.trthaber.com/haber/gundem/bakan-tekin-mamak-anadolu-imam-hatip-lisesinin-50-yil-donumu-programinda-konustu-968341.html": 1798572035.8292003,
-"https://www.trthaber.com/haber/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi-968169.html": 1798482647.2039118,
 "https://www.trthaber.com/haber/gundem/besiktas-2026yi-umutla-kapatti-968591.html": 1798707052.4464622,
 "https://www.trthaber.com/haber/gundem/bilal-erdogan-filistini-yok-edemeyeceksiniz-bagimsizlik-atesini-sonduremeyeceksiniz-968733.html": 1798791056.4926345,
 "https://www.trthaber.com/haber/gundem/binlerce-kisi-buyuk-filistin-yuruyusu-oncesi-toplanmaya-basladi-968723.html": 1798780830.1727128,
@@ -4452,7 +4434,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 151,
+"sayi": 152,
 "tarih": "2027-01-01"
 },
 "hatalar": {

@@ -1561,6 +1561,23 @@
 "yaral"
 ],
 1798825243.9049323
+],
+[
+[
+"2027",
+"axios",
+"basba",
+"eisen",
+"gorus",
+"gunun",
+"ilk",
+"iran",
+"israi",
+"konus",
+"nin",
+"trump"
+],
+1798826879.9568179
 ]
 ],
 "gorulen": {
@@ -1845,6 +1862,7 @@
 "https://dogruhaber.com.tr/kuran-kursu-hac-umre-nikah-diyanetten-guncelleme": 1798812629.691597,
 "https://dogruhaber.com.tr/kurtulmus-kubaya-yapilan-askeri-mudahaleyi-endiseyle-takip-ediyoruz": 1798485040.6752074,
 "https://dogruhaber.com.tr/kuryeler-icin-son-tarih-1-temmuz-2027": 1798532433.4996693,
+"https://dogruhaber.com.tr/malezyada-sosyal-medyada-cok-katmanli-yas-dogrulama-tedbiri-basladi": 1798826879.9568179,
 "https://dogruhaber.com.tr/maltanin-en-buyuk-bankasina-siber-saldiri-sistem-kapatildi": 1798578634.321603,
 "https://dogruhaber.com.tr/mardinde-yasa-bogan-olum-4-yasindaki-cocuk-kalp-krizi-gecirdi": 1798537235.1944869,
 "https://dogruhaber.com.tr/mazlumderden-tepki-gecikmedi-abdnin-kubaya-yonelik-saldirganligi-durdurulmalidir": 1798549836.378592,
@@ -2106,6 +2124,7 @@
 "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistan-a-gonderdigi-balistik-fuze-imha-edildi/4176354": 1798680662.7274384,
 "https://www.aa.com.tr/tr/dunya/asiri-sagci-netanyahu-hukumetinin-bati-seriadaki-toprak-gasplari-eisenkot-doneminde-de-suruyor/4175695": 1798629054.9181325,
 "https://www.aa.com.tr/tr/dunya/avustralyali-yazarin-yapay-zeka-kullandigi-iddialarinin-ardindan-hikayeleri-yayimlandigi-dergiden-kaldirildi/4175360": 1798616437.0935152,
+"https://www.aa.com.tr/tr/dunya/axios-trump-2027nin-ilk-gununde-israil-basbakani-eisenkot-ile-iran-konusunu-gorustu/4178250": 1798826879.9568179,
 "https://www.aa.com.tr/tr/dunya/axios-trump-irana-yonelik-yeni-saldiri-konusunda-henuz-bir-karara-varmadi/4177426": 1798744832.4692984,
 "https://www.aa.com.tr/tr/dunya/baede-dubai-tel-aviv-seferini-yapan-ucagi-kacirmaya-tesebbusle-suclanan-pilot-terorden-yargilanacak/4175624": 1798626041.9667387,
 "https://www.aa.com.tr/tr/dunya/bati-seriada-israil-askerlerinin-actigi-ateste-yaralanan-filistinli-cocuk-hayatini-kaybetti/4174147": 1798524639.3889737,
@@ -3633,7 +3652,6 @@
 "https://www.milatgazetesi.com/karsta-egitime-kar-engeli": 1798657835.074809,
 "https://www.milatgazetesi.com/karsta-kar-nedeniyle-113-koy-yolu-ulasima-kapandi": 1798704054.5169435,
 "https://www.milatgazetesi.com/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-5-filistinli-katledildi": 1798721430.0906968,
-"https://www.milatgazetesi.com/kirsehirde-korkunc-kaza-4-kisi-oldu": 1798480860.551753,
 "https://www.milatgazetesi.com/korfez-ulkelerinden-abye-enerji-tedarik-guvenligi-uyarisi": 1798544437.4157357,
 "https://www.milatgazetesi.com/kuba-en-agir-tehdit-ve-riskler-altindayiz": 1798826455.0637877,
 "https://www.milatgazetesi.com/kubadan-abdye-mesaj-net-boyun-egmeyecegiz": 1798664455.9754128,
@@ -3710,7 +3728,6 @@
 "https://www.milatgazetesi.com/video/somalili-cocuklardan-turkiyeye-tesekkur-videosu": 1798723861.550801,
 "https://www.milatgazetesi.com/video/soykirim-zihniyeti-boyle-yetisiyor-4-yasindaki-cocuga-ates-etmelisiniz": 1798614637.8635054,
 "https://www.milatgazetesi.com/video/soykirimci-israilin-ablukasi-bir-bebegi-daha-oldurdu": 1798784431.8793228,
-"https://www.milatgazetesi.com/video/tusastan-kaan-elestirilerine-tokat-gibi-tanitim": 1798480860.551753,
 "https://www.milatgazetesi.com/yemen-lahicteki-tepeleri-husilerden-geri-aldi": 1798494638.4414115,
 "https://www.milatgazetesi.com/yemenden-uluslararasi-topluma-taiz-cagrisi": 1798661952.06479,
 "https://www.milatgazetesi.com/yeni-trafik-cezalari-belli-oldu": 1798542053.737633,
@@ -4380,7 +4397,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 144,
+"sayi": 145,
 "tarih": "2027-01-01"
 },
 "hatalar": {

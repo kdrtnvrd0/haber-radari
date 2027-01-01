@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"cifti",
-"daki",
-"eden",
-"erzur",
-"kayir",
-"kazas",
-"otobu",
-"ugurl",
-"vefat",
-"yolcu"
-],
-1798743654.7788694
-],
-[
-[
 "axios",
 "henuz",
 "iran",
@@ -3366,6 +3351,7 @@
 "https://www.haksozhaber.net/siyonist-rejimin-ic-krizini-bolgeye-ihrac-etme-siyaseti-1252755h.htm": 1798627239.6088629,
 "https://www.haksozhaber.net/siyonistlerin-isgal-altindaki-bati-seria-nin-tubas-kentinde-actigi-ates-sonucu-2-filistinli-yaralandi-1252701h.htm": 1798495255.440675,
 "https://www.haksozhaber.net/sosyal-medya-paylasimina-gozalti-1252851h.htm": 1798800028.9413047,
+"https://www.haksozhaber.net/soykirimci-israil-2027-nin-ilk-gununde-20-gazzeliyi-katletti-1252879h.htm": 1798830074.7009761,
 "https://www.haksozhaber.net/soykirimci-israil-den-bati-seria-da-filistinlilere-ait-79-donum-araziye-daha-el-koyma-karari-1252699h.htm": 1798494638.4414115,
 "https://www.haksozhaber.net/soykirimci-israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti-1252741h.htm": 1798564836.3043585,
 "https://www.haksozhaber.net/soykirimci-israil-ordusu-2026-da-113-askerinin-telef-oldugunu-acikladi-1252861h.htm": 1798825839.7701695,
@@ -3447,6 +3433,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-dozens-wounded-houthi-missile-attack-taiz-local": 1798668058.5568898,
 "https://www.middleeasteye.net/live-blog/live-blog-update/over-100-international-law-experts-condemn-us-attack-cuba-act-aggression": 1798552239.4068322,
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestine-expresses-concern-over-attacks-cuba-reaffirms-solidarity": 1798572035.8292003,
+"https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-american-held-notorious-ofer-prison-begins-hunger-strike": 1798830074.7009761,
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-detainee-hospitalized-after-stabbing-israeli-soldiers-during": 1798499947.3580692,
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-led-joint-list-calls-fifa-investigate-anti-arab-racism": 1798734645.653537,
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-us-citizen-detained-israel-begins-hunger-strike-family-says": 1798758052.77845,
@@ -3472,7 +3459,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-says-475m-iranian-linked-cryptocurrency-seized-2026": 1798735830.114548,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-envoy-un-alleges-cubas-weapons-mirror-iranian-designs": 1798579866.6500516,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-mission-saudi-issues-security-alert-americans-middle-east": 1798587634.8761003,
-"https://www.middleeasteye.net/live-blog/live-blog-update/us-seeks-hold-syria-israel-talks-next-month-israeli-media-reports": 1798484457.7508407,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-senate-pro-israel-hawk-john-fetterman-lands-critical-foreign-policy-0": 1798671663.6634543,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-welcomes-turkeys-removal-russian-weapon-system": 1798720833.32125,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-renew-amnesty-offer-houthi-defectors": 1798761652.5303056,
@@ -3541,7 +3527,6 @@
 "https://www.milatgazetesi.com/akaryakitta-cifte-indirim-1": 1798803041.0276093,
 "https://www.milatgazetesi.com/akaryakitta-otomatik-otv-artisi-durduruldu": 1798698649.304742,
 "https://www.milatgazetesi.com/akaryakitta-otv-zammi-yapilmayacak": 1798539633.4140217,
-"https://www.milatgazetesi.com/akifin-cizgisi-sanatseverlerle-bulustu": 1798484457.7508407,
 "https://www.milatgazetesi.com/alani-disinda-bos-derse-giren-nobetci-ogretmene-ek-ders-ucreti-odenir-mi": 1798711830.489676,
 "https://www.milatgazetesi.com/alman-e-posta-platformuna-siber-saldiri": 1798570857.3848867,
 "https://www.milatgazetesi.com/almanyada-ibadet-alanina-yasak-karari": 1798574456.6525214,
@@ -4432,7 +4417,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 152,
+"sayi": 153,
 "tarih": "2027-01-01"
 },
 "hatalar": {

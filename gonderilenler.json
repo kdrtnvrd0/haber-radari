@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"hayat",
-"iha",
-"jazee",
-"kamer",
-"kaybe",
-"saldi",
-"sudan"
-],
-1798681836.5195854
-],
-[
-[
 "devri",
 "erzur",
 "kara",
@@ -1893,6 +1881,21 @@
 "yalan"
 ],
 1798767633.9353077
+],
+[
+[
+"deste",
+"filis",
+"giden",
+"ispar",
+"istan",
+"katil",
+"tan",
+"ugurl",
+"usak",
+"yuruy"
+],
+1798768851.8606021
 ]
 ],
 "gorulen": {
@@ -3023,6 +3026,7 @@
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-2026da-yurutulen-faaliyetlere-iliskin-paylasim/4177428": 1798746035.3152852,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskanligi-2026da-yaniltici-iddialara-karsi-9-dilde-229-aciklama-yapildigini-bildirdi/4176190": 1798656635.1072383,
 "https://www.aa.com.tr/tr/gundem/iran-sinirindaki-hudut-kartallari-yeni-yili-eksi-25-derecede-gorev-basinda-karsiladi/4177533": 1798761652.5303056,
+"https://www.aa.com.tr/tr/gundem/isparta-ve-usaktan-filistine-destek-yuruyusune-katilmak-icin-istanbula-gidenler-ugurlandi/4177578": 1798768851.8606021,
 "https://www.aa.com.tr/tr/gundem/ispartadan-filistine-destek-yuruyusu-icin-istanbula-iki-otobus-hareket-etti/4177578": 1798762836.5057564,
 "https://www.aa.com.tr/tr/gundem/istanbul-anadolu-cumhuriyet-bassavciligindan-pendik-anadolu-lisesi-mudurunun-olumune-iliskin-aciklama/4173467": 1798459279.200664,
 "https://www.aa.com.tr/tr/gundem/istanbul-jandarmasindan-yeni-yil-oncesi-alinan-tedbirlere-iliskin-paylasim/4175731": 1798634434.3771465,
@@ -3257,6 +3261,7 @@
 "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears": 1798742430.67008,
 "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works": 1798705248.3843737,
 "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches": 1798732850.3433912,
+"https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us": 1798768851.8606021,
 "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer": 1798454439.4087834,
 "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs": 1798478434.7680037,
 "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school": 1798531448.8892486,
@@ -4782,7 +4787,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 21,
+"sayi": 22,
 "tarih": "2027-01-01"
 },
 "hatalar": {

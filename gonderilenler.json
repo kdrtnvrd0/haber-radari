@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"cikma",
-"davas",
-"dunya",
-"hafta",
-"halkl",
-"kudus",
-"muslu",
-"namus",
-"ocak",
-"sahip"
-],
-1798759841.1860688
-],
-[
-[
 "basin",
 "derec",
 "eksi",
@@ -2071,7 +2056,6 @@
 "https://dogruhaber.com.tr/valiliklerden-art-arda-acikalamalar-cok-sayida-ilde-egitime-ara-verildi": 1798690838.2425666,
 "https://dogruhaber.com.tr/van-muradiyede-616-konteyner-kuruldu": 1798570857.3848867,
 "https://dogruhaber.com.tr/vanin-gurpinar-ilcesinde-egitime-ara": 1798698033.1732662,
-"https://dogruhaber.com.tr/vatandas-kalici-cozum-istiyor-calisanlar-cuma-namazi-saatinde-izinli-sayilmali": 1798500645.8948302,
 "https://dogruhaber.com.tr/veriler-aciklandi-turkiyedeki-yoksulluk-orani-belli-oldu": 1798528836.210337,
 "https://dogruhaber.com.tr/video/besiktas-sheva-macinda-filistin-krizi": 1798542053.737633,
 "https://dogruhaber.com.tr/video/binlerce-diyarbakirli-yeni-yilin-ilk-sabahinda-camide-bulustu": 1798813841.0893643,
@@ -3501,6 +3485,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shoot-dead-10-year-old-palestinian-girl-northern-gaza": 1798543845.4295354,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-helicopter-fire-wounds-civilian-syrias-daraa": 1798665416.575101,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended": 1798650059.61513,
+"https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-missiles-launched-iran-towards-israel": 1798846829.9918733,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-municipalities-keep-bomb-shelters-open-over-iran-attack-fears": 1798716645.8117135,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-quadcopter-attack-kills-woman-northern-gaza": 1798747275.3459086,
 "https://www.middleeasteye.net/live-blog/live-blog-update/istanbul-gaza-march-thousands-rally-palestine-new-years-day": 1798810853.7003872,
@@ -4501,7 +4486,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 18,
+"sayi": 19,
 "tarih": "2027-01-02"
 },
 "hatalar": {

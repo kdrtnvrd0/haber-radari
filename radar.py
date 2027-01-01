@@ -12,6 +12,8 @@ from email.utils import parsedate_to_datetime
 
 import feedparser
 import requests
+import base64
+import io
 from urllib.parse import quote
 
 KLASOR = os.path.dirname(os.path.abspath(__file__))
@@ -21,6 +23,9 @@ KELIME_DOSYASI = os.path.join(KLASOR, "kelimeler.txt")
 
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 NTFY_URL = "https://ntfy.sh/"
+KAPAK_ACIK = True           # haberin fotoğrafından şeritli kapak çizip bildirime ekler
+FONT_YOLLARI = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+                "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"]
 GEMINI_ANAHTAR = os.environ.get("GEMINI_ANAHTAR", "").strip()  # verilirse tweet metnini Gemini yazar (ücretsiz hak)
 GEMINI_MODELLER = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-2.5-flash"]
 GEMINI_BEKLEME = 5          # iki istek arası saniye (ücretsiz dakikalık sınırı aşmamak için)
@@ -143,6 +148,30 @@ def ozet_cikar(metin, baslik, sinir=170):
     return ozet
 
 
+def rss_resim(e, ham):
+    """RSS kaydındaki haber fotoğrafının adresini bulur (yoksa None)."""
+    try:
+        for alan in ("media_content", "media_thumbnail"):
+            for m in e.get(alan) or []:
+                if m.get("url") and (alan == "media_thumbnail" or "image" in (m.get("type") or m.get("medium") or "image")):
+                    return m["url"]
+        for l in (e.get("enclosures") or []) + (e.get("links") or []):
+            if "image" in (l.get("type") or "") and l.get("href"):
+                return l["href"]
+        for alan in ("image",):
+            v = e.get(alan)
+            if isinstance(v, dict) and v.get("href"):
+                return v["href"]
+            if isinstance(v, str) and v.startswith("http"):
+                return v
+        m = re.search(r'<img[^>]+src=["\']([^"\']+)', ham or "")
+        if m:
+            return html.unescape(m.group(1))
+    except Exception:
+        pass
+    return None
+
+
 def rss_oku(kaynak):
     veri = feedparser.parse(getir(kaynak["url"]))
     if not veri.entries:
@@ -154,8 +183,9 @@ def rss_oku(kaynak):
         if not baslik or not link:
             continue
         tarih = tarih_coz(e.get("published") or e.get("updated"))
-        ozet = ozet_cikar(e.get("summary") or e.get("description") or "", baslik)
-        haberler.append({"baslik": baslik, "link": link, "tarih": tarih, "ozet": ozet})
+        ham = e.get("summary") or e.get("description") or ""
+        ozet = ozet_cikar(ham, baslik)
+        haberler.append({"baslik": baslik, "link": link, "tarih": tarih, "ozet": ozet, "resim": rss_resim(e, ham)})
     return haberler
 
 
@@ -172,6 +202,8 @@ def sitemap_oku(kaynak):
                 "baslik": html.unescape(baslik.group(1)).strip(),
                 "link": html.unescape(loc.group(1)).strip(),
                 "tarih": tarih_coz(tarih.group(1)) if tarih else None,
+                "resim": (lambda m: html.unescape(m.group(1)).strip() if m else None)(
+                    re.search(r"<image:loc>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</image:loc>", blok, re.S)),
             })
     if not haberler:
         raise ValueError("Site haritasında haber bulunamadı")
@@ -340,6 +372,7 @@ def gemini_tweet(h):
             if len(baslik) < 10:
                 return None
             bas = "🔴 " + buyuk_harf(baslik.lstrip("🔴 ").rstrip("."))
+            h["g_baslik"] = bas
             paragraflar = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", metin) if p.strip()]
             tweet = bas
             for p in paragraflar:          # sığdığı kadar paragraf ekle
@@ -360,7 +393,111 @@ def gemini_tweet(h):
     return None
 
 
-def gonder(baslik, mesaj, link=None, oncelik=3, tweet=None):
+def resim_indir(h):
+    """Haberin fotoğrafını indirir: önce RSS'teki adres, yoksa haber sayfasındaki kapak resmi (og:image)."""
+    adres = h.get("resim")
+    if not adres:
+        try:
+            sayfa = getir(h["link"]).decode("utf-8", "replace")[:200000]
+            m = (re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', sayfa)
+                 or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']', sayfa))
+            adres = html.unescape(m.group(1)) if m else None
+        except Exception as hata:
+            print("Haber sayfası okunamadı (kapak):", str(hata)[:120])
+    if not adres:
+        return None
+    if adres.startswith("//"):
+        adres = "https:" + adres
+    veri = getir(adres)
+    return veri if 5000 < len(veri) < 8_000_000 else None
+
+
+def kapak_ciz(resim, baslik, kaynak):
+    """Fotoğrafın altına mavi şerit ve büyük harfli başlık basar; JPEG baytlarını döner."""
+    from PIL import Image, ImageDraw, ImageFont, ImageOps
+    font_yolu = next((f for f in FONT_YOLLARI if os.path.exists(f)), None)
+    if not font_yolu:
+        raise RuntimeError("yazı tipi yok")
+    W, H = 1600, 900
+    foto = Image.open(io.BytesIO(resim)).convert("RGB")
+    if foto.width < 400 or foto.height < 220:
+        raise ValueError("fotoğraf çok küçük")
+    im = ImageOps.fit(foto, (W, H), Image.LANCZOS, centering=(0.5, 0.3))
+    d = ImageDraw.Draw(im, "RGBA")
+    # başlığı en fazla 3 satıra sığdır
+    kenar, nokta = 80, 34
+    for boy in range(84, 43, -4):
+        f = ImageFont.truetype(font_yolu, boy)
+        satirlar, s = [], ""
+        for k in baslik.split():
+            dene = (s + " " + k).strip()
+            genislik = W - 2 * kenar - (nokta * 2 + 26 if not satirlar else 0)
+            if d.textlength(dene, font=f) <= genislik:
+                s = dene
+            else:
+                satirlar.append(s)
+                s = k
+        satirlar.append(s)
+        if len(satirlar) <= (2 if boy > 60 else 3):
+            break
+    satirlar = satirlar[:3]
+    ara = int(boy * 1.24)
+    serit = len(satirlar) * ara + 70
+    ust = H - serit
+    # fotoğraftan şeride yumuşak geçiş + mavi şerit
+    for i in range(90):
+        d.line([(0, ust - 90 + i), (W, ust - 90 + i)], fill=(8, 24, 70, int(150 * i / 90)))
+    for y in range(ust, H):
+        t = (y - ust) / max(serit, 1)
+        d.line([(0, y), (W, y)], fill=(int(16 - 8 * t), int(58 - 26 * t), int(140 - 50 * t), 242))
+    d.rectangle([0, ust, W, ust + 5], fill=(214, 32, 40, 255))
+    y = ust + 38
+    for i, st in enumerate(satirlar):
+        x = kenar
+        if i == 0:
+            cy = y + int(boy * 0.62)
+            d.ellipse([x, cy - nokta // 2 - 6, x + nokta + 12, cy + nokta // 2 + 6], fill=(226, 34, 42, 255))
+            x += nokta + 38
+        d.text((x + 2, y + 3), st, font=f, fill=(0, 0, 0, 140))
+        d.text((x, y), st, font=f, fill=(255, 255, 255, 255))
+        y += ara
+    # sol üstte sayfa adı, sağ üstte fotoğrafın kaynağı
+    fk = ImageFont.truetype(font_yolu, 30)
+    ad = "TEBEYYÜN HABER"
+    d.rectangle([0, 34, d.textlength(ad, font=fk) + 70, 92], fill=(10, 36, 100, 225))
+    d.text((34, 44), ad, font=fk, fill=(255, 255, 255, 255))
+    fn = ImageFont.truetype(font_yolu, 22)
+    notu = "Fotoğraf: " + kaynak
+    nw = d.textlength(notu, font=fn)
+    d.rectangle([W - nw - 44, 40, W, 84], fill=(0, 0, 0, 120))
+    d.text((W - nw - 22, 49), notu, font=fn, fill=(235, 235, 235, 255))
+    cikti = io.BytesIO()
+    im.save(cikti, "JPEG", quality=86)
+    return cikti.getvalue()
+
+
+def kapak_hazirla(h, bas):
+    """Haber için kapak resmi üretir; olmazsa None (bildirim resimsiz gider)."""
+    if not KAPAK_ACIK:
+        return None
+    try:
+        resim = resim_indir(h)
+        if not resim:
+            print("Kapak yok (fotoğraf bulunamadı):", h["kaynak"])
+            return None
+        baslik = (h.get("g_baslik") or bas).replace("🔴", "").strip()
+        return kapak_ciz(resim, baslik, h["kaynak"])
+    except Exception as hata:
+        print("Kapak çizilemedi:", str(hata)[:160])
+        return None
+
+
+def b64_baslik(metin):
+    """ntfy'a Türkçe karakterli başlık/mesajı HTTP başlığında güvenle taşır (RFC 2047)."""
+    return "=?UTF-8?B?" + base64.b64encode(metin.encode("utf-8")).decode("ascii") + "?="
+
+
+def gonder(baslik, mesaj, link=None, oncelik=3, tweet=None, kapak=None):
     if not NTFY_TOPIC:
         print("[NTFY_TOPIC yok, gönderilmedi]", baslik, "|", mesaj)
         return True
@@ -370,6 +507,20 @@ def gonder(baslik, mesaj, link=None, oncelik=3, tweet=None):
     if tweet:
         veri["actions"] = [{"action": "view", "label": "X'te paylaş", "clear": True,
                             "url": "https://x.com/intent/post?text=" + quote(tweet, safe="")}]
+    if kapak:  # resimli gönderim: olmazsa aşağıda resimsiz yeniden denenir
+        try:
+            basliklar = {"Title": b64_baslik(veri["title"]), "Message": b64_baslik(veri["message"]),
+                         "Priority": str(oncelik), "Filename": "kapak.jpg"}
+            if link:
+                basliklar["Click"] = link
+            if tweet:
+                basliklar["Actions"] = json.dumps(veri["actions"], ensure_ascii=True)
+            r = requests.put(NTFY_URL + NTFY_TOPIC, data=kapak, headers=basliklar, timeout=40)
+            if r.status_code == 200:
+                return True
+            print("Kapaklı gönderim olmadı:", r.status_code, r.text[:150])
+        except Exception as hata:
+            print("Kapaklı gönderim hatası:", str(hata)[:150])
     try:
         r = requests.post(NTFY_URL, json=veri, timeout=20)
         if r.status_code == 429:
@@ -451,7 +602,7 @@ def main():
         for h in tek_tek:
             bas, alt, tweet = hazirla(h)
             tweet = gemini_tweet(h) or tweet
-            if gonder(bas, alt, link=h["link"], oncelik=4, tweet=tweet):
+            if gonder(bas, alt, link=h["link"], oncelik=4, tweet=tweet, kapak=kapak_hazirla(h, bas)):
                 gunluk["sayi"] += 1
         if fazlasi and gunluk["sayi"] < GUNLUK_SINIR:
             satirlar = [f'{hazirla(h, ozetsiz=True)[0]} ({h["kaynak"]})' for h in fazlasi[:25]]

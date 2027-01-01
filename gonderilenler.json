@@ -1651,6 +1651,16 @@
 "umre"
 ],
 1798812629.691597
+],
+[
+[
+"imala",
+"kacak",
+"opera",
+"silah",
+"tuzla"
+],
+1798813841.0893643
 ]
 ],
 "gorulen": {
@@ -2057,6 +2067,7 @@
 "https://dogruhaber.com.tr/vatandas-kalici-cozum-istiyor-calisanlar-cuma-namazi-saatinde-izinli-sayilmali": 1798500645.8948302,
 "https://dogruhaber.com.tr/veriler-aciklandi-turkiyedeki-yoksulluk-orani-belli-oldu": 1798528836.210337,
 "https://dogruhaber.com.tr/video/besiktas-sheva-macinda-filistin-krizi": 1798542053.737633,
+"https://dogruhaber.com.tr/video/binlerce-diyarbakirli-yeni-yilin-ilk-sabahinda-camide-bulustu": 1798813841.0893643,
 "https://dogruhaber.com.tr/video/bir-kisi-londra-buyukelciliginin-catisina-cikarak-filistin-bayragi-acti": 1798542053.737633,
 "https://dogruhaber.com.tr/video/butun-gece-sogukta-ve-sokaklarda-kaldik": 1798542053.737633,
 "https://dogruhaber.com.tr/video/corumda-deprem-anindan-yeni-goruntuler": 1798542053.737633,
@@ -3150,6 +3161,7 @@
 "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language": 1798805431.4888506,
 "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks": 1798768008.1274137,
 "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite": 1798809028.1990256,
+"https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war": 1798813841.0893643,
 "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba": 1798771233.0855825,
 "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia": 1798801830.69656,
 "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent": 1798763445.6977298,
@@ -4268,6 +4280,7 @@
 "https://www.trthaber.com/haber/gundem/demir-yollari-294-milyon-yolcuya-hizmet-verdi-968758.html": 1798795842.7385938,
 "https://www.trthaber.com/haber/gundem/devlet-bahceliden-yeni-yil-mesaji-968627.html": 1798719502.447842,
 "https://www.trthaber.com/haber/gundem/disisleri-sorunlarin-uluslararasi-hukuk-temelinde-ve-diyalog-yoluyla-cozulmesini-destekliyoruz-968164.html": 1798478434.7680037,
+"https://www.trthaber.com/haber/gundem/diyanet-isleri-baskanliginin-stratejik-plani-guncellendi-968799.html": 1798813841.0893643,
 "https://www.trthaber.com/haber/gundem/dmmden-turk-f-16larinin-somaliden-cekildigi-iddialarina-yalanlama-968486.html": 1798639836.4771872,
 "https://www.trthaber.com/haber/gundem/dunyada-cocuklara-sosyal-medya-kisitlamalari-yayginlasiyor-968772.html": 1798798832.784735,
 "https://www.trthaber.com/haber/gundem/e-ruhsat-ile-insaatta-zaman-ve-maliyet-kaybi-azalacak-968267.html": 1798537834.1679847,
@@ -4351,6 +4364,7 @@
 "https://www.trthaber.com/haber/gundem/turkiyeden-mozambikte-gerceklestirilen-teror-saldirilarina-tepki-968513.html": 1798666854.8843722,
 "https://www.trthaber.com/haber/gundem/turkiyenin-dort-bir-yanindan-vatandaslar-filistine-destek-icin-galata-koprusune-geldi-968769.html": 1798798227.711231,
 "https://www.trthaber.com/haber/gundem/turkiyenin-iklim-ve-saglik-cercevesi-dso-ve-atachta-basari-hikayesi-olarak-duyuruldu-968437.html": 1798626041.9667387,
+"https://www.trthaber.com/haber/gundem/tuzlada-kacak-silah-imalathanesine-operasyon-968800.html": 1798813841.0893643,
 "https://www.trthaber.com/haber/gundem/ulastirma-ve-altyapida-2026-yilinda-5843-milyar-liralik-148-proje-tamamlandi-968691.html": 1798747836.4329188,
 "https://www.trthaber.com/haber/gundem/unlu-isimlerden-gazzeye-destek-yuruyusune-katilim-cagrisi-968502.html": 1798651848.190047,
 "https://www.trthaber.com/haber/gundem/vanda-yaralar-sariliyor-616-konteyner-kuruldu-968305.html": 1798551050.2294054,
@@ -4494,7 +4508,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 111,
+"sayi": 112,
 "tarih": "2027-01-01"
 },
 "hatalar": {

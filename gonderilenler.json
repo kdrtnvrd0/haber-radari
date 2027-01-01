@@ -2,17 +2,6 @@
 "basliklar": [
 [
 [
-"cikti",
-"depod",
-"halin",
-"kahra",
-"topta",
-"yangi"
-],
-1798731629.9629695
-],
-[
-[
 "bekle",
 "binle",
 "bolge",
@@ -1634,6 +1623,18 @@
 "uyust"
 ],
 1798818028.4851418
+],
+[
+[
+"emine",
+"erdog",
+"kultu",
+"merke",
+"rize",
+"sanat",
+"ziyar"
+],
+1798818628.3974261
 ]
 ],
 "gorulen": {
@@ -1914,7 +1915,6 @@
 "https://dogruhaber.com.tr/kopru-ve-otoyol-gecis-ucretleri-yukseldi-iste-2027-tarifesi": 1798776631.3768773,
 "https://dogruhaber.com.tr/korkutan-hareketlilik-ege-denizinde-24-saatte-onlarca-deprem": 1798479049.3264031,
 "https://dogruhaber.com.tr/kremlin-s-400-meselesini-turkiyeyle-konustuk-fransa-gerilimi-tirmandiriyor": 1798653656.1800866,
-"https://dogruhaber.com.tr/kuba-abd-ile-diplomatik-iliskilerini-kesti": 1798472435.2906737,
 "https://dogruhaber.com.tr/kuba-abd-ile-herhangi-bir-muzakere-sureci-yok": 1798809629.4415247,
 "https://dogruhaber.com.tr/kuba-devlet-baskanindan-abdnin-diyalog-iddialarina-iliskin-aciklama": 1798519233.9351366,
 "https://dogruhaber.com.tr/kuba-lideri-abd-ile-anlasmazliklari-diyalog-yoluyla-cozebiliriz": 1798747836.4329188,
@@ -2010,7 +2010,6 @@
 "https://dogruhaber.com.tr/ticaret-bakanligina-245-personel-alinacak": 1798613437.1267874,
 "https://dogruhaber.com.tr/trump-putin-ile-telefonda-gorustum": 1798645238.3537521,
 "https://dogruhaber.com.tr/trumpin-isgal-bilancosu-2-yilda-7-ulke-1-agir-darbe": 1798744971.3179593,
-"https://dogruhaber.com.tr/trumptan-kubaya-sert-misilleme-uyarisi-hic-gormedikleri-bir-gucle-karsilasirlar": 1798472435.2906737,
 "https://dogruhaber.com.tr/tuikin-resmi-istatistik-programi-resmi-gazetede": 1798735830.114548,
 "https://dogruhaber.com.tr/tuketiciyi-yaniltan-ifadelere-gecit-yok-gida-etiketlerinde-yeni-donem-basladi": 1798789816.0938995,
 "https://dogruhaber.com.tr/tum-hesaplar-degisiyor-cumhurbaskani-erdogandan-emeklileri-sevindirecek-zam-talimati": 1798695026.9966402,
@@ -2022,7 +2021,6 @@
 "https://dogruhaber.com.tr/turkiyede-2026-yilinda-deprem-bilancosu-aciklandi": 1798798832.784735,
 "https://dogruhaber.com.tr/turkiyede-2026da-her-15-dakikada-bir-deprem-oldu": 1798620035.5853808,
 "https://dogruhaber.com.tr/turkiyeden-abdnin-kuba-saldirisina-tepki": 1798477263.727481,
-"https://dogruhaber.com.tr/turkiyeden-kubaya-yonelik-guvenlik-ve-seyahat-uyarisi": 1798472435.2906737,
 "https://dogruhaber.com.tr/turkiyenin-saglik-turizmindeki-yukselisi-hindistan-parlamentosunun-gundeminde": 1798650651.6473606,
 "https://dogruhaber.com.tr/turkseker-606-bin-ton-sekerin-kayboldugu-iddialarini-yalanladi": 1798723237.4642599,
 "https://dogruhaber.com.tr/ucret-ve-tazminatlari-odenmeden-isten-cikarilmislardi-huda-par-milletvekilinden-tepki-insanliga-saldiridir": 1798815027.8814354,
@@ -2143,7 +2141,6 @@
 "https://www.aa.com.tr/tr/dunya/abd-basini-trump-kabine-uyeleriyle-iran-konusunu-gorusuyor/4176333": 1798669856.0643425,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-iranin-anlasmaya-muhtac-oldugunu-savundu/4174874": 1798557644.4249153,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kubaya-yonelik-saldirilar-konusunda-kongre-ye-resmi-bildirimde-bulundu/4176315": 1798667434.1409433,
-"https://www.aa.com.tr/tr/dunya/abd-baskani-trump-misilleme-yapmasi-halinde-kubaya-daha-agir-sekilde-saldiracaklarini-bildirdi/4173796": 1798472435.2906737,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-putin-ile-gorusmesinin-ardindan-yeni-esir-takasi-yapilacagini-duyurdu/4175979": 1798641636.0980878,
 "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-yeni-yila-girmeden-bir-dizi-yasayi-onayladi/4177195": 1798728040.2849154,
 "https://www.aa.com.tr/tr/dunya/abd-borsalari-dalgali-gecen-2026yi-son-dort-yilin-en-zayif-artislariyla-tamamladi/4177752": 1798797029.5885599,
@@ -2269,6 +2266,7 @@
 "https://www.aa.com.tr/tr/dunya/hurmuz-bogazinda-2026-bilancosu-gemi-trafigi-savas-oncesi-seviyenin-yuzde-81-altinda-kaldi/4176562": 1798705248.3843737,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-cesitli-bolgelerinde-4-farkli-noktayi-hedef-aldik/4175114": 1798578634.321603,
 "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticaret-operasyonlari-umman-aciklarinda-bir-tanker-vuruldu/4173930": 1798480245.3472383,
+"https://www.aa.com.tr/tr/dunya/ingilterede-2009-ve-sonrasinda-doganlara-sigara-satisi-yasagi-yururluge-girdi/4178170": 1798818628.3974261,
 "https://www.aa.com.tr/tr/dunya/ingilterede-2027de-65-yas-uzeri-nufusun-18-yas-alti-nufusu-gecmesi-bekleniyor/4175118": 1798579866.6500516,
 "https://www.aa.com.tr/tr/dunya/ingilterede-gecen-yil-cocuklarin-ebeveynlerine-karsi-isledigi-suclar-18-bini-asti/4175140": 1798584634.8697715,
 "https://www.aa.com.tr/tr/dunya/ingilterede-yapay-zekayla-hizlanan-ekonomik-buyume-2027de-enflasyona-takilabilir/4175436": 1798620636.509041,
@@ -2471,7 +2469,6 @@
 "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4174181": 1798527657.2269902,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4175321": 1798614637.8635054,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4176456": 1798701038.8660722,
-"https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4173800": 1798472435.2906737,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891": 1798558250.316761,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4176029": 1798644053.6167881,
 "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4177244": 1798730601.7999847,
@@ -3118,6 +3115,7 @@
 "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know": 1798765256.499324,
 "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences": 1798780231.335535,
 "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want": 1798801250.1694777,
+"https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack": 1798818628.3974261,
 "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance": 1798788029.0155425,
 "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages": 1798768008.1274137,
 "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force": 1798798227.711231,
@@ -3414,7 +3412,6 @@
 "https://www.haksozhaber.net/trump-guney-afrika-ve-ruanda-yi-gumruksuz-ticaret-programindan-cikardi-1252814h.htm": 1798739444.9030228,
 "https://www.haksozhaber.net/trump-komunist-kontrol-yasasi-nin-uygulanmasi-icin-kararname-imzaladi-1252852h.htm": 1798801250.1694777,
 "https://www.haksozhaber.net/trump-kuba-daki-silah-teknolojisinin-iran-kaynakli-olabilecegini-one-surdu-1252757h.htm": 1798623636.0452335,
-"https://www.haksozhaber.net/trump-kuba-ya-daha-fazla-saldiri-duzenleyebileceklerini-bildirdi-1252690h.htm": 1798472435.2906737,
 "https://www.haksozhaber.net/trump-ve-eisenkot-karsilikli-menfaatlerin-kesistigi-bir-bulusma-1252843h.htm": 1798789816.0938995,
 "https://www.haksozhaber.net/tunus-ta-rasid-gannusi-ye-adil-yargilanma-engeli-suruyor-1252716h.htm": 1798534249.1562524,
 "https://www.haksozhaber.net/turkiye-den-kuba-daki-gelismelere-iliskin-diyalog-ve-hukuk-vurgusu-1252691h.htm": 1798477263.727481,
@@ -4142,6 +4139,7 @@
 "https://www.trthaber.com/haber/ekonomi/sigaranin-otvsinde-yeni-duzenleme-968552.html": 1798697434.1944954,
 "https://www.trthaber.com/haber/ekonomi/spk-tasfiye-surecindeki-131-fondan-97sinin-tasfiyesi-tamamlandi-968346.html": 1798579140.7126358,
 "https://www.trthaber.com/haber/ekonomi/src-kurye-belgesi-icin-sure-1-temmuz-2027ye-kadar-uzatildi-968235.html": 1798531835.461387,
+"https://www.trthaber.com/haber/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama-968803.html": 1798818628.3974261,
 "https://www.trthaber.com/haber/ekonomi/tasinmaz-satisinda-guvenli-odeme-donemi-basliyor-968560.html": 1798699236.5149398,
 "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-donemi-basliyor-968570.html": 1798702834.8791978,
 "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-sistemi-basladi-968714.html": 1798773630.7349455,
@@ -4253,6 +4251,7 @@
 "https://www.trthaber.com/haber/gundem/egitimde-2026ya-pisa-ve-akademi-damgasi-968256.html": 1798535434.804875,
 "https://www.trthaber.com/haber/gundem/emekli-maaslarina-ek-zam-icin-kritik-takvim-belli-oldu-968697.html": 1798750232.0240896,
 "https://www.trthaber.com/haber/gundem/emine-erdogan-2027-iyiligin-ve-hakkaniyetin-cogaldigi-bir-yil-olsun-968623.html": 1798716645.8117135,
+"https://www.trthaber.com/haber/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-968804.html": 1798818628.3974261,
 "https://www.trthaber.com/haber/gundem/emine-erdogandan-erzurumdaki-trafik-kazasinda-hayatini-kaybedenler-icin-taziye-mesaji-968611.html": 1798712434.722758,
 "https://www.trthaber.com/haber/gundem/emine-erdoganin-2026da-gundemi-filistin-cocuklarin-guvenligi-ve-sifir-atik-oldu-968596.html": 1798707655.4208965,
 "https://www.trthaber.com/haber/gundem/erdogan-filistini-yok-edemeyeceksiniz-bagimsizlik-atesini-sonduremeyeceksiniz-968733.html": 1798786850.453615,
@@ -4473,7 +4472,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 124,
+"sayi": 125,
 "tarih": "2027-01-01"
 },
 "hatalar": {

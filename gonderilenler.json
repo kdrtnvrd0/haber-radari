@@ -1578,6 +1578,45 @@
 "trump"
 ],
 1798826879.9568179
+],
+[
+[
+"cekti",
+"daki",
+"gecic",
+"gerek",
+"geri",
+"guven",
+"ingil",
+"iran",
+"perso"
+],
+1798827629.9775465
+],
+[
+[
+"ait",
+"araci",
+"bati",
+"evi",
+"filis",
+"gasbe",
+"seria",
+"siyon",
+"topra",
+"yagma",
+"yakti"
+],
+1798827629.9775465
+],
+[
+[
+"den",
+"ingil",
+"iran",
+"karar"
+],
+1798827629.9775465
 ]
 ],
 "gorulen": {
@@ -1624,7 +1663,6 @@
 "https://dogruhaber.com.tr/abdnin-kuba-saldirisina-bmgkde-tepki": 1798609833.1270826,
 "https://dogruhaber.com.tr/abdnin-kuba-saldirisina-putin-ve-si-cinping-neden-sessiz": 1798556454.5687916,
 "https://dogruhaber.com.tr/abdnin-kubaya-saldirisi-protesto-ediliyor": 1798519836.0853603,
-"https://dogruhaber.com.tr/abdnin-kubaya-saldirisinin-ardindan-gozler-guantanamoya-cevrildi": 1798481437.1141257,
 "https://dogruhaber.com.tr/adalet-bakani-akin-gurlekten-1000-hakim-ve-savci-yardimcisi-alimina-iliskin-aciklama": 1798693835.9633222,
 "https://dogruhaber.com.tr/adalet-bakani-gurlek-galata-koprusundeki-filistine-destek-yuruyusune-katildi": 1798794052.110183,
 "https://dogruhaber.com.tr/afganistan-uyusturucu-bagimlisi-bireyleri-tespit-etmek-icin-ulke-capinda-bir-anket-baslatacak": 1798543236.7439222,
@@ -1647,7 +1685,6 @@
 "https://dogruhaber.com.tr/ar-ge-ve-teknoloji-amacli-ithalatta-gumruk-kolayligi-getirildi": 1798790450.2551718,
 "https://dogruhaber.com.tr/asgari-tamamlayici-kurumlar-vergisinde-tasdik-zorunlulugu-kalkti": 1798738241.758834,
 "https://dogruhaber.com.tr/atik-yaglari-bos-araziye-doken-isletmeye-ceza-yagdi": 1798629054.9181325,
-"https://dogruhaber.com.tr/avrupa-hastaliklarla-calkalaniyor": 1798481437.1141257,
 "https://dogruhaber.com.tr/avrupa-salgindan-calkalaniyor-fransada-acil-saglik-calisanlari-suresiz-greve-gidecek": 1798737030.9219208,
 "https://dogruhaber.com.tr/azerbaycan-meclisi-gurcistan-ile-ortak-sinir-kontrol-noktasina-iliskin-protokolu-onayladi": 1798636837.9423862,
 "https://dogruhaber.com.tr/bakan-bayraktar-bangladesli-mevkidasiyla-enerji-is-birligini-gorustu": 1798653656.1800866,
@@ -1808,6 +1845,7 @@
 "https://dogruhaber.com.tr/imamoglu-cikar-amacli-suc-orgutu-davasinda-aylik-tutukluluk-incelemesi": 1798629462.4564178,
 "https://dogruhaber.com.tr/ingilterede-yeni-sigara-duzenlemesi-omur-boyu-sigara-satilamayacak": 1798789230.9794364,
 "https://dogruhaber.com.tr/ingilterede-zehire-direncli-fareler-nufusu-artiriyor": 1798563037.5647023,
+"https://dogruhaber.com.tr/ingiltereden-iran-karari": 1798827629.9775465,
 "https://dogruhaber.com.tr/ingiltereden-sigaraya-omur-boyu-yasak-yeni-nesil-tutun-urunu-alamayacak": 1798744230.5849483,
 "https://dogruhaber.com.tr/insanligin-ortak-degeri-mi-uluslararasi-prestij-ve-siyaset-araci-mi": 1798621835.1354837,
 "https://dogruhaber.com.tr/iran-abd-kubaya-saldirarak-iran-karsisinda-ugradigi-stratejik-yenilgileri-ortbas-etmeye-calisiyor": 1798531254.2177587,
@@ -2741,7 +2779,6 @@
 "https://www.aa.com.tr/tr/gundem/turkiyenin-tatli-su-tuketiminin-2050de-mevcut-potansiyeli-asabilecegi-ongoruluyor/4175736": 1798630837.1613665,
 "https://www.aa.com.tr/tr/gundem/turkiyenin-yerli-ultrasonlari-yeni-yilda-hastanelerde/4174185": 1798531254.2177587,
 "https://www.aa.com.tr/tr/gundem/uc-ilde-kar-nedeniyle-egitime-bir-gun-ara-verildi/4176135": 1798663833.80772,
-"https://www.aa.com.tr/tr/gundem/ulusal-is-sagligi-ve-guvenligi-politika-belgesi-yayimlandi/4173933": 1798481437.1141257,
 "https://www.aa.com.tr/tr/gundem/uluslararasi-ogrenciler-de-filistine-destek-icin-galata-koprusundeydi-/4178053": 1798810853.7003872,
 "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151": 1798653035.1781497,
 "https://www.aa.com.tr/tr/gundem/urdun-bahreyn-ve-hamastan-erzurumdaki-otobus-kazasinda-hayatini-kaybedenler-icin-taziye-mesajlari/4177335": 1798737030.9219208,
@@ -3111,10 +3148,8 @@
 "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan": 1798666246.263542,
 "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders": 1798746035.3152852,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza": 1798496128.5432017,
-"https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition": 1798481437.1141257,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes": 1798483238.5499356,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us": 1798485040.6752074,
-"https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our": 1798481437.1141257,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf": 1798488850.2458801,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba": 1798495833.994365,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza": 1798564236.5029979,
@@ -3252,6 +3287,7 @@
 "https://www.haksozhaber.net/etiyopya-disisleri-bakani-sudan-ordusunu-savasi-ulkesine-tasimaya-calismakla-sucladi-1252759h.htm": 1798626041.9667387,
 "https://www.haksozhaber.net/filistin-ile-dayanisma-eylemleriyle-ozdeslesen-columbia-universitesi-tel-aviv-de-merkez-acti-1252779h.htm": 1798657835.074809,
 "https://www.haksozhaber.net/filistin-topraklarini-gasbeden-siyonistler-bati-seria-da-2026-da-2-bin-650-saldiri-gerceklestirdi-1252821h.htm": 1798750232.0240896,
+"https://www.haksozhaber.net/filistin-topraklarini-gasbeden-siyonistler-bati-seria-da-filistinlilere-ait-bir-evi-yagmaladi-bir-araci-yakti-1252862h.htm": 1798827629.9775465,
 "https://www.haksozhaber.net/filistinli-alimlerden-galata-koprusu-ndeki-dayanismaya-ovgu-arap-ve-islam-ulkelerine-ortak-adim-cagrisi-1252864h.htm": 1798822849.0826406,
 "https://www.haksozhaber.net/fransa-da-43-yil-sonra-irkcilik-ve-islamofobiye-karsi-tarihi-yuruyus-yeniden-duzenlendi-1252753h.htm": 1798621257.3894613,
 "https://www.haksozhaber.net/fransa-daki-siber-saldirilara-karsi-tedbir-amaciyla-vergi-kurumunun-sitesi-bakima-alindi-1252799h.htm": 1798719502.447842,
@@ -3385,7 +3421,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-host-regional-summit-egypt-saudi-arabia-among-expected-attendees": 1798759841.1860688,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-loaded-locked-trump-reportedly-mulls-new-strikes": 1798719035.277926,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-rules-out-us-talks-until-seven-conditions-strait-hormuz-met": 1798627832.8566072,
-"https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-trump-lost-touch-reality": 1798481779.7252867,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-immediate-and-unlimited-response-any-aggression": 1798749630.794971,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks": 1798748077.8937123,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz": 1798585256.2465599,
@@ -3623,6 +3658,7 @@
 "https://www.milatgazetesi.com/iki-imparatorluk-iki-sefir-bir-nehir": 1798561846.7370105,
 "https://www.milatgazetesi.com/ilkokul-ogrencileri-kaanin-ucusunu-okul-bahcesinde-sevincle-izledi": 1798810244.629215,
 "https://www.milatgazetesi.com/ingiltere-2027de-yaslaniyor": 1798580436.7098475,
+"https://www.milatgazetesi.com/ingiltere-irandaki-personellerini-geri-cekti": 1798827629.9775465,
 "https://www.milatgazetesi.com/ingilterenin-basi-farelerle-dertte": 1798565080.3788242,
 "https://www.milatgazetesi.com/irakta-yerinden-edilenler-icin-konut-projesi": 1798753234.403696,
 "https://www.milatgazetesi.com/iran-havalimanlari-yeniden-hizmete-acildi": 1798645836.062465,
@@ -3850,6 +3886,7 @@
 "https://www.trthaber.com/haber/dunya/hirvatistanda-bankalara-ve-market-zincirine-yonelik-siber-saldiri-duzenlendi-968413.html": 1798616742.777086,
 "https://www.trthaber.com/haber/dunya/hollandada-havai-fisek-yasaginin-uygulandigi-ilk-yilbasinda-1-kisi-oldu-968789.html": 1798807829.6119528,
 "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-2026-bilancosu-gemi-trafigi-savas-oncesi-seviyenin-yuzde-81-altinda-kaldi-968582.html": 1798704634.3639262,
+"https://www.trthaber.com/haber/dunya/ingiltere-guvenlik-gerekcesiyle-irandaki-personelini-gecici-olarak-geri-cekti-968808.html": 1798827629.9775465,
 "https://www.trthaber.com/haber/dunya/ingiltere-normandiya-kiyilarinda-duzensiz-gocle-mucadele-eden-fransiz-polisini-finanse-edecek-968529.html": 1798687846.7180662,
 "https://www.trthaber.com/haber/dunya/ingilterede-18-yas-alti-icin-omur-boyu-sigara-yasagi-basladi-968719.html": 1798774831.2865403,
 "https://www.trthaber.com/haber/dunya/ingilterede-2027de-65-yas-uzeri-nufusun-18-yas-alti-nufusu-gecmesi-bekleniyor-968348.html": 1798579866.6500516,
@@ -4398,7 +4435,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 145,
+"sayi": 148,
 "tarih": "2027-01-01"
 },
 "hatalar": {

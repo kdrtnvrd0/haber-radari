@@ -1825,6 +1825,18 @@
 "istan"
 ],
 1798779029.4817939
+],
+[
+[
+"basla",
+"binle",
+"buyuk",
+"filis",
+"onces",
+"topla",
+"yuruy"
+],
+1798780830.1727128
 ]
 ],
 "gorulen": {
@@ -2113,7 +2125,6 @@
 "https://dogruhaber.com.tr/kpss-sonuclari-aciklandi-2": 1798462866.2932277,
 "https://dogruhaber.com.tr/kremlin-s-400-meselesini-turkiyeyle-konustuk-fransa-gerilimi-tirmandiriyor": 1798653656.1800866,
 "https://dogruhaber.com.tr/kuba-abd-ile-diplomatik-iliskilerini-kesti": 1798472435.2906737,
-"https://dogruhaber.com.tr/kuba-devlet-baskani-diaz-canelden-olasi-abd-saldirisina-iliskin-aciklama": 1798434632.8274205,
 "https://dogruhaber.com.tr/kuba-devlet-baskanindan-abdnin-diyalog-iddialarina-iliskin-aciklama": 1798519233.9351366,
 "https://dogruhaber.com.tr/kuba-lideri-abd-ile-anlasmazliklari-diyalog-yoluyla-cozebiliriz": 1798747836.4329188,
 "https://dogruhaber.com.tr/kuba-lideri-diaz-canel-tehditler-ve-tehlikelerin-sona-ermedigi-uyarisinda-bulundu": 1798740051.6971946,
@@ -2197,6 +2208,7 @@
 "https://dogruhaber.com.tr/spkdan-yeni-kararlar-29-fon-yeniden-aciliyor-12-fonda-son-asama": 1798604433.6874247,
 "https://dogruhaber.com.tr/stklardan-islami-kuruluslara-yonelik-hukuksuz-operasyonlara-tepki": 1798692048.7765048,
 "https://dogruhaber.com.tr/sudan-ordusu-etiyopya-yonunden-gelen-ihalari-dusurdu": 1798624853.5377731,
+"https://dogruhaber.com.tr/tapu-satislarinda-guvenli-odeme-donemi-basladi-iste-havuz-sisteminin-ayrintilari": 1798780830.1727128,
 "https://dogruhaber.com.tr/tasinmaz-satislarinda-guvenli-odeme-sistemi-yarindan-itibaren-zorunlu-oluyor": 1798700453.9526527,
 "https://dogruhaber.com.tr/tasinmaz-satislarinda-yeni-donem-veriler-aylik-olarak-aktarilacak": 1798626041.9667387,
 "https://dogruhaber.com.tr/tc-bakirkoy-12-asliye-ceza-mahkemesi": 1798664455.9754128,
@@ -2931,6 +2943,7 @@
 "https://www.aa.com.tr/tr/gundem/erzurumdaki-otobus-kazasinda-hayatini-kaybedenler-icin-dunyadan-taziye-mesajlari/4177335": 1798747836.4329188,
 "https://www.aa.com.tr/tr/gundem/erzurumdaki-otobus-kazasinda-hayatini-kaybedenler-son-yolculuklarina-ugurlaniyor/4177410": 1798743654.7788694,
 "https://www.aa.com.tr/tr/gundem/esenyurtta-kentsel-donusume-giren-bina-d-100-kara-yoluna-dogru-yikildi/4173567": 1798462866.2932277,
+"https://www.aa.com.tr/tr/gundem/filistine-destek-icin-galata-koprusunde-duzenlenecek-yuruyuse-katilacak-olanlar-toplanmaya-basladi/4177625": 1798780830.1727128,
 "https://www.aa.com.tr/tr/gundem/filistine-destek-icin-galata-ve-kiz-kulesi-ile-atakuleye-filistin-kefiyesi-asildi/4176760": 1798711256.4975395,
 "https://www.aa.com.tr/tr/gundem/gazze-ile-dayanisma-icin-avrupadan-kuduse-yuruyen-baris-aktivistleri-istanbula-ulasti/4174399": 1798541506.704391,
 "https://www.aa.com.tr/tr/gundem/genelkurmay-baskani-bayraktaroglu-sehit-aileleri-ve-gazi-derneklerinin-baskanlarini-kabul-etti/4173927": 1798480245.3472383,
@@ -3407,6 +3420,7 @@
 "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence": 1798702249.0398488,
 "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig": 1798718455.8963878,
 "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul": 1798722061.8591564,
+"https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more": 1798780830.1727128,
 "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league": 1798653035.1781497,
 "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba": 1798471847.7282774,
 "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking": 1798716645.8117135,
@@ -4488,6 +4502,7 @@
 "https://www.trthaber.com/haber/gundem/bakan-tekin-mamak-anadolu-imam-hatip-lisesinin-50-yil-donumu-programinda-konustu-968341.html": 1798572035.8292003,
 "https://www.trthaber.com/haber/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi-968169.html": 1798482647.2039118,
 "https://www.trthaber.com/haber/gundem/besiktas-2026yi-umutla-kapatti-968591.html": 1798707052.4464622,
+"https://www.trthaber.com/haber/gundem/binlerce-kisi-buyuk-filistin-yuruyusu-oncesi-toplanmaya-basladi-968723.html": 1798780830.1727128,
 "https://www.trthaber.com/haber/gundem/cimere-7-milyon-525-bin-basvuru-yapildi-968494.html": 1798645238.3537521,
 "https://www.trthaber.com/haber/gundem/collesmeye-karsi-11-milyon-metrekare-hazine-arazisi-agaclandirildi-968249.html": 1798534249.1562524,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti-968314.html": 1798554669.4794393,
@@ -4732,7 +4747,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 26,
+"sayi": 27,
 "tarih": "2027-01-01"
 },
 "hatalar": {

@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"esir",
-"filis",
-"isgal",
-"kac",
-"sehit",
-"yil",
-"zinda"
-],
-1798728629.8422287
-],
-[
-[
 "abdul",
 "alind",
 "altay",
@@ -1646,6 +1634,36 @@
 "ucret"
 ],
 1798815027.8814354
+],
+[
+[
+"bergu",
+"filis",
+"gazze",
+"genel",
+"giris",
+"harek",
+"sekre",
+"soyki",
+"surdu",
+"ulusa",
+"vurgu"
+],
+1798815651.026801
+],
+[
+[
+"depre",
+"edild",
+"hafta",
+"ilces",
+"murad",
+"neden",
+"okull",
+"tatil",
+"van"
+],
+1798815651.026801
 ]
 ],
 "gorulen": {
@@ -1682,7 +1700,6 @@
 "https://dogruhaber.com.tr/9-kurum-441-kadro-icin-ilana-cikti-1": 1798530649.3736303,
 "https://dogruhaber.com.tr/ab-donem-baskanligi-litvanyaya-gecti": 1798784431.8793228,
 "https://dogruhaber.com.tr/abd-kuba-hava-sahasinin-buyuk-bolumunu-yeniden-acti": 1798626645.7364726,
-"https://dogruhaber.com.tr/abd-kubadaki-askeri-tesisleri-vurdu-iste-dakika-dakika-yasananlar": 1798469437.987033,
 "https://dogruhaber.com.tr/abd-kubaya-neden-saldirdi-iran-acikladi": 1798561517.204809,
 "https://dogruhaber.com.tr/abd-kubaya-saldirdi-brezilya-devlet-baskani-lula-da-silva-bmgkyi-acil-toplantiya-cagirdi": 1798517441.1520467,
 "https://dogruhaber.com.tr/abdde-kizamik-alarmi-vaka-sayisi-10-bine-ulastiq": 1798641057.3284912,
@@ -2246,6 +2263,7 @@
 "https://www.aa.com.tr/tr/dunya/etiyopya-sudan-ordusunu-sinir-kentinde-onlarca-sivili-oldurmekle-sucladi/4177019": 1798720833.32125,
 "https://www.aa.com.tr/tr/dunya/filistin-kadin-isleri-bakanligi-israil-ekim-2023ten-bu-yana-gazzede-12-bin-500den-fazla-kadini-oldurdu-/4176042": 1798645238.3537521,
 "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-filistinlilere-ait-bir-evi-yagmaladi-bir-araci-yakti/4177906": 1798804231.4457383,
+"https://www.aa.com.tr/tr/dunya/filistin-ulusal-girisim-hareketi-genel-sekreteri-bergusi-gazzede-soykirimin-surdugunu-vurguladi/4178139": 1798815651.026801,
 "https://www.aa.com.tr/tr/dunya/filistin-ulusal-girisimi-hareketi-genel-sekreteri-bergusi-filistinliler-israilin-tehcir-planlarini-bosa-cikardi/4176809": 1798712434.722758,
 "https://www.aa.com.tr/tr/dunya/filistinin-ankara-buyukelcisi-ebu-ceys-tum-dunya-sussa-bile-turkiye-filistinin-yaninda-olmayi-surdurecek/4177840": 1798805889.2351716,
 "https://www.aa.com.tr/tr/dunya/finlandiya-rusyanin-hava-sahasi-ihlalinin-ardindan-anti-dron-radar-sistemi-satin-aliyor/4175333": 1798615233.7357323,
@@ -2831,6 +2849,7 @@
 "https://www.aa.com.tr/tr/gundem/vakiflar-genel-mudurlugu-2026da-yardimlarini-genis-kitlelere-ulastirdi/4174221": 1798530649.3736303,
 "https://www.aa.com.tr/tr/gundem/vali-gul-istanbulumuzda-cok-onemli-bir-problem-olmadan-bu-saate-kadar-geldik/4177575": 1798762836.5057564,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-618-konteyner-ve-1497-cadir-kuruldu/4174940": 1798563037.5647023,
+"https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi/4178138": 1798815651.026801,
 "https://www.aa.com.tr/tr/gundem/yeni-yila-calisarak-girdiler/4177580": 1798762041.2201512,
 "https://www.aa.com.tr/tr/gundem/yeni-yilda-hava-parcali-bulutlu-olacak-/4174773": 1798553433.8898506,
 "https://www.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556": 1798756243.7800179,
@@ -4488,7 +4507,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 114,
+"sayi": 116,
 "tarih": "2027-01-01"
 },
 "hatalar": {

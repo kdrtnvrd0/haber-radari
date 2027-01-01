@@ -1847,6 +1847,24 @@
 "yuruy"
 ],
 1798782030.5804307
+],
+[
+[
+"abd",
+"asaca",
+"castr",
+"deger",
+"durum",
+"engel",
+"eski",
+"gelec",
+"kuba",
+"lider",
+"saldi",
+"tum",
+"ustes"
+],
+1798783251.5055237
 ]
 ],
 "gorulen": {
@@ -2122,7 +2140,6 @@
 "https://dogruhaber.com.tr/kirklarelide-duzensiz-gocmen-operasyonu": 1798479636.7301526,
 "https://dogruhaber.com.tr/kirsehirde-feci-kaza-4-kisi-hayatini-kaybetti": 1798477835.0092578,
 "https://dogruhaber.com.tr/kis-aylarinda-bitkisel-urunlere-ragbet-artiyor": 1798540258.320987,
-"https://dogruhaber.com.tr/kiyi-emniyeti-96-isci-alacak": 1798437033.1684775,
 "https://dogruhaber.com.tr/kizilaydan-gazzede-ailelere-cadir-destegi": 1798460436.740059,
 "https://dogruhaber.com.tr/kolombiyanin-yeni-lideri-ile-eski-lideri-abdnin-kuba-saldirisi-nedeniyle-tartisti": 1798518646.2593248,
 "https://dogruhaber.com.tr/kombiyi-sonuna-kadar-acsaniz-da-eviniz-isinmiyorsa-sebebi-bu-olabilir": 1798458048.4153106,
@@ -2240,7 +2257,6 @@
 "https://dogruhaber.com.tr/tuikin-resmi-istatistik-programi-resmi-gazetede": 1798735830.114548,
 "https://dogruhaber.com.tr/tum-dunya-soykirimi-izliyor-11-yasindaki-cocuk-okul-yolunda-sehit-dustu": 1798441833.3710732,
 "https://dogruhaber.com.tr/tum-hesaplar-degisiyor-cumhurbaskani-erdogandan-emeklileri-sevindirecek-zam-talimati": 1798695026.9966402,
-"https://dogruhaber.com.tr/tum-is-yerlerinde-yeni-donem-2027-2031-genelgesi-resmi-gazetede": 1798437033.1684775,
 "https://dogruhaber.com.tr/turizmin-gayrisafi-katma-deger-icindeki-payi-yuzde-5-oldu": 1798533206.3522613,
 "https://dogruhaber.com.tr/turkiye-bangladese-alti-atak-helikopteri-satacak": 1798568252.9922464,
 "https://dogruhaber.com.tr/turkiye-ekonomisinin-2027-yol-haritasi-belli-oldu": 1798625439.1446881,
@@ -2470,6 +2486,7 @@
 "https://www.aa.com.tr/tr/dunya/erzurumdaki-otobus-kazasinda-hayatini-kaybedenler-icin-dunyadan-taziye-mesajlari/4177335": 1798748077.8937123,
 "https://www.aa.com.tr/tr/dunya/eski-ingiltere-basbakani-blairin-lana-nuseybenin-bm-genel-sekreterligi-adayligi-icin-lobi-yaptigi-iddiasi/4175929": 1798639254.910634,
 "https://www.aa.com.tr/tr/dunya/eski-israil-savunma-bakani-katz-gazzenin-kalan-yuzde-30unu-da-yok-etme-tehdidinde-bulundu/4172978": 1798444234.3359578,
+"https://www.aa.com.tr/tr/dunya/eski-kuba-lideri-castro-abd-saldirisini-degerlendirdi-bu-durumun-ustesinden-gelecegiz-ve-tum-engelleri-asacagiz/4177643": 1798783251.5055237,
 "https://www.aa.com.tr/tr/dunya/etiyopya-arap-birligi-konseyinin-kendisine-yonelttigi-sudana-saldiri-suclamasini-reddetti/4175721": 1798630837.1613665,
 "https://www.aa.com.tr/tr/dunya/etiyopya-disisleri-bakani-sudan-ordusunu-savasi-ulkesine-tasimaya-calismakla-sucladi/4175472": 1798622433.888184,
 "https://www.aa.com.tr/tr/dunya/etiyopya-sudan-ordusunu-sinir-kentinde-onlarca-sivili-oldurmekle-sucladi/4177019": 1798720833.32125,
@@ -3455,7 +3472,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms": 1798471847.7282774,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it": 1798456833.791377,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina": 1798468248.5320776,
-"https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table": 1798437033.1684775,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level": 1798440048.721037,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured": 1798468248.5320776,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes": 1798449034.4543874,
@@ -3575,7 +3591,6 @@
 "https://www.haksozhaber.net/dem-parti-simdi-de-taziye-evlerini-ifsat-etmek-istiyor-1252709h.htm": 1798531254.2177587,
 "https://www.haksozhaber.net/devrik-despot-seyh-hasina-nin-sinirdaki-sovu-uzun-surmedi-1252693g.htm": 1798487438.125436,
 "https://www.haksozhaber.net/dunya-nufusunun-yeni-yila-yaklasik-8-34-milyarla-girmesi-bekleniyor-1252774h.htm": 1798652437.0118978,
-"https://www.haksozhaber.net/eger-hak-onlarin-heva-ve-heveslerine-uysaydi-1252665h.htm": 1798437033.1684775,
 "https://www.haksozhaber.net/emperyalist-abd-kuba-yi-saldiri-baslatti-1252670h.htm": 1798444806.3173325,
 "https://www.haksozhaber.net/erzurum-da-otobus-sarampole-devrildi-23-kisi-hayatini-kaybetti-26-kisi-yaralandi-1252788h.htm": 1798707052.4464622,
 "https://www.haksozhaber.net/etiyopya-disisleri-bakani-sudan-ordusunu-savasi-ulkesine-tasimaya-calismakla-sucladi-1252759h.htm": 1798626041.9667387,
@@ -4257,7 +4272,6 @@
 "https://www.trthaber.com/haber/dunya/kim-jong-un-trumpa-iyi-hisler-besliyorum-968390.html": 1798612246.9187474,
 "https://www.trthaber.com/haber/dunya/kolombiya-cumhurbaskani-de-la-espriella-abdnin-kubaya-saldirisina-destegini-yineledi-968382.html": 1798609237.9435847,
 "https://www.trthaber.com/haber/dunya/kolombiyanin-yeni-lideri-ile-eski-lideri-abdnin-kuba-saldirisi-nedeniyle-tartisti-968189.html": 1798516234.2358646,
-"https://www.trthaber.com/haber/dunya/kongo-demokratik-cumhuriyetinde-ebola-vakalari-14-bini-asti-968076.html": 1798437033.1684775,
 "https://www.trthaber.com/haber/dunya/kuba-abd-ile-diplomatik-iliskilerini-kestigini-duyurdu-968157.html": 1798468248.5320776,
 "https://www.trthaber.com/haber/dunya/kuba-devlet-baskani-diaz-canel-abdde-yasayan-kubalilara-seslendi-968198.html": 1798521634.227144,
 "https://www.trthaber.com/haber/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz-968190.html": 1798517441.1520467,
@@ -4304,7 +4318,6 @@
 "https://www.trthaber.com/haber/dunya/rusyanin-moskova-bolgesinde-iha-saldirilarinin-goruntulenmesi-ve-yayimlanmasi-yasaklandi-968476.html": 1798635655.632521,
 "https://www.trthaber.com/haber/dunya/sarimsak-kaslari-genc-tutabilir-mi-968223.html": 1798528836.210337,
 "https://www.trthaber.com/haber/dunya/sebzeler-60-yil-oncesine-gore-yari-yariya-daha-az-besleyici-uzmanlar-nedenini-buldu-968722.html": 1798775430.6448436,
-"https://www.trthaber.com/haber/dunya/singapurda-megaspeede-nvidia-cipleri-nedeniyle-cezai-suclama-yoneltildi-968078.html": 1798437033.1684775,
 "https://www.trthaber.com/haber/dunya/singapurda-piyango-sirketine-yonelik-siber-saldirida-494-bin-musterinin-verileri-ele-gecirildi-968311.html": 1798553433.8898506,
 "https://www.trthaber.com/haber/dunya/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-21e-yukseldi-968571.html": 1798703341.5638807,
 "https://www.trthaber.com/haber/dunya/sirbistanda-yuzde-33le-dusuk-katilimli-cumhurbaskani-seciminde-oylarin-tamamina-yakini-sayildi-968116.html": 1798448456.472518,
@@ -4724,7 +4737,6 @@
 "https://www.trthaber.com/haber/turkiye/karsta-otomobil-ucuruma-yuvarlandi-3-olu-3-yarali-968521.html": 1798674034.5437634,
 "https://www.trthaber.com/haber/turkiye/karsta-sarampole-yuvarlanan-aractaki-3-kisi-oldu-968534.html": 1798689032.454273,
 "https://www.trthaber.com/haber/turkiye/kirsehirde-otomobil-ile-tirin-carpismasi-sonucu-4-kisi-oldu-968165.html": 1798478631.2514796,
-"https://www.trthaber.com/haber/turkiye/kiyi-emniyeti-96-isci-alacak-968077.html": 1798437033.1684775,
 "https://www.trthaber.com/haber/turkiye/kocaelide-kaldirim-dorduncu-kez-coktu-1-kisi-mahsur-kaldi-968475.html": 1798635036.1168518,
 "https://www.trthaber.com/haber/turkiye/konyada-coken-binanin-ardindan-3-supheli-daha-gozaltinda-968312.html": 1798553433.8898506,
 "https://www.trthaber.com/haber/turkiye/mardinde-4-yasindaki-cocuk-kalp-krizi-gecirdi-968261.html": 1798535434.804875,
@@ -4757,7 +4769,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 30,
+"sayi": 31,
 "tarih": "2027-01-01"
 },
 "hatalar": {

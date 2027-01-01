@@ -283,12 +283,12 @@ def hazirla(h, ozetsiz=False):
                 ozet = cevir(ozet, h["dil"]) or ""
             else:
                 ozet = ""
-            bas = "🔴 " + buyuk_harf(baslik)
+            bas = "🔵 " + buyuk_harf(baslik)
         else:
             ozet = ""
-            bas = "🔴 " + baslik.upper()
+            bas = "🔵 " + baslik.upper()
     else:
-        bas = "🔴 " + buyuk_harf(baslik)
+        bas = "🔵 " + buyuk_harf(baslik)
     govde = (ozet + "\n" if ozet else "") + f'Kaynak: {h["kaynak"]}{not_}'
     return bas, govde, tweet_metni(bas, ozet)
 
@@ -377,7 +377,7 @@ def gemini_tweet(h):
             if len(baslik + metin) > 50 and not any(c in (baslik + metin) for c in "çğıöşüÇĞİÖŞÜ"):
                 print("Gemini", model, "Türkçe harfsiz yazdı, sıradaki model deneniyor.")
                 continue
-            bas = "🔴 " + buyuk_harf(baslik.lstrip("🔴 ").rstrip("."))
+            bas = "🔵 " + buyuk_harf(baslik.lstrip("🔵 ").rstrip("."))
             h["g_baslik"] = bas
             paragraflar = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", metin) if p.strip()]
             h["g_metin"] = " ".join(paragraflar)
@@ -463,7 +463,7 @@ def kapak_ciz(resim, baslik, kaynak):
         x = kenar
         if i == 0:
             cy = y + int(boy * 0.62)
-            d.ellipse([x, cy - nokta // 2 - 6, x + nokta + 12, cy + nokta // 2 + 6], fill=(226, 34, 42, 255))
+            d.ellipse([x, cy - nokta // 2 - 6, x + nokta + 12, cy + nokta // 2 + 6], fill=(64, 168, 255, 255))
             x += nokta + 38
         d.text((x + 2, y + 3), st, font=f, fill=(0, 0, 0, 140))
         d.text((x, y), st, font=f, fill=(255, 255, 255, 255))
@@ -487,7 +487,7 @@ def kapak_hazirla(h, bas):
         if not resim:
             print("Kapak yok (fotoğraf bulunamadı):", h["kaynak"])
             return None
-        baslik = (h.get("g_baslik") or bas).replace("🔴", "").strip()
+        baslik = (h.get("g_baslik") or bas).replace("🔵", "").strip()
         return kapak_ciz(resim, baslik, h["kaynak"])
     except Exception as hata:
         print("Kapak çizilemedi:", str(hata)[:160])
@@ -615,7 +615,7 @@ def main():
         if fazlasi and gunluk["sayi"] < GUNLUK_SINIR:
             satirlar = [f'{hazirla(h, ozetsiz=True)[0]} ({h["kaynak"]})' for h in fazlasi[:25]]
             ek = f"\n(+{len(fazlasi) - 25} başlık daha)" if len(fazlasi) > 25 else ""
-            if gonder(f"🔴 {len(fazlasi)} başlık daha", "\n".join(satirlar) + ek, oncelik=3):
+            if gonder(f"🔵 {len(fazlasi)} başlık daha", "\n".join(satirlar) + ek, oncelik=3):
                 gunluk["sayi"] += 1
         print(f"{calisan}/{len(kaynaklar)} kaynak okundu, {len(yeniler)} yeni eşleşme gönderildi.")
 

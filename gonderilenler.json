@@ -1674,6 +1674,18 @@
 "yakit"
 ],
 1798842031.0669186
+],
+[
+[
+"abd",
+"basla",
+"hava",
+"iran",
+"israi",
+"ortak",
+"saldi"
+],
+1798846239.2731044
 ]
 ],
 "gorulen": {
@@ -2273,7 +2285,6 @@
 "https://www.aa.com.tr/tr/dunya/fransadaki-siber-saldirilara-karsi-tedbir-amaciyla-vergi-kurumunun-sitesi-bakima-alindi/4176969": 1798718455.8963878,
 "https://www.aa.com.tr/tr/dunya/fransiz-siber-guvenlik-uzmani-trely-son-aylarda-siber-saldirilardaki-artis-tarihi-nitelikte/4176610": 1798709463.7983403,
 "https://www.aa.com.tr/tr/dunya/gazetecilere-afet-donemlerinde-dogru-bilgiye-oncelik-verme-cagrisi/4176895": 1798714233.7320483,
-"https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063": 1798500039.1875248,
 "https://www.aa.com.tr/tr/dunya/gazzede-2026-yilinda-580-hasta-tibbi-tahliye-beklerken-hayatini-kaybetti/4177091": 1798723237.4642599,
 "https://www.aa.com.tr/tr/dunya/gazzede-ateskese-ragmen-devam-eden-israil-saldirilarinda-bir-filistinli-hayatini-kaybetti/4175765": 1798632055.5205593,
 "https://www.aa.com.tr/tr/dunya/gazzede-israil-soykiriminda-2-bin-700den-fazla-filistinli-aile-tamamen-yok-oldu-63-bin-cocuk-yetim-kaldi/4177294": 1798734232.0110064,
@@ -2878,6 +2889,7 @@
 "https://www.aa.com.tr/tr/kultur/turkiyedeki-sinema-salonlarinda-bu-yil-toplam-izleyici-sayisi-33-milyonu-asti/4175428": 1798618235.6647587,
 "https://www.aa.com.tr/tr/kultur/yilin-ilk-haftasinda-6-film-vizyona-girecek/4176985": 1798718455.8963878,
 "https://www.aa.com.tr/tr/kultur/zorlu-psm-2026da-1300-etkinlikte-600-bine-yakin-sanatseveri-agirladi/4174966": 1798565080.3788242,
+"https://www.aa.com.tr/tr/live-blog/abd-israil-irana-ortak-hava-saldirisi-baslatti/7622": 1798846239.2731044,
 "https://www.aa.com.tr/tr/live-blog/filistine-destek-icin-galata-koprusunde-duzenlenecek-yuruyuse-katilacak-olanlar-toplanmaya-basladi/7590": 1798781440.519386,
 "https://www.aa.com.tr/tr/live-blog/filistine-destek-icin-galata-koprusunde-duzenlenen-eylem-basladi/7590": 1798783837.4354224,
 "https://www.aa.com.tr/tr/live-blog/filistine-destek-icin-on-binlerce-kisinin-galata-koprusune-yuruyusu-basladi/7590": 1798782030.5804307,
@@ -2999,7 +3011,6 @@
 "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana": 1798671663.6634543,
 "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims": 1798844452.9116356,
 "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help": 1798501836.0740821,
-"https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally": 1798500039.1875248,
 "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship": 1798576246.5303235,
 "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says": 1798570857.3848867,
 "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse": 1798515637.679285,
@@ -3132,6 +3143,7 @@
 "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance": 1798788029.0155425,
 "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war": 1798834846.588643,
 "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages": 1798768008.1274137,
+"https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities": 1798846239.2731044,
 "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz": 1798828829.8202777,
 "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force": 1798798227.711231,
 "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks": 1798792241.3556285,
@@ -4489,7 +4501,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 16,
+"sayi": 18,
 "tarih": "2027-01-02"
 },
 "hatalar": {

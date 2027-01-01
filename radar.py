@@ -326,7 +326,7 @@ Kurallar:
 - Kaynaktaki "bildirildi", "iddia edildi", "öne sürüldü", "açıkladı" gibi kayıtları koru; iddiayı kesinleşmiş bilgi gibi yazma.
 - "metin": 1-3 kısa paragraf, her paragraf 1-2 cümle, paragraflar arasında boş satır. Önce ne oldu/nerede, sonra kim açıkladı, sonra ayrıntı. Toplam en fazla 170 karakter.
 - Sade haber dili. Hashtag, link, dua, teşekkür, kaynak adı yazma.
-- Şapkalı harf (â, î, û) kullanma. "mensup" kelimesini kullanma.
+- Türkçe harfleri (ç, ğ, ı, İ, ö, ş, ü) mutlaka doğru yaz; "Turkiye", "Buyukelci" gibi Türkçe harfsiz yazım kesinlikle yasak. Yalnızca şapkalı a, i, u (â, î, û) yerine düz a, i, u yaz. "mensup" kelimesini kullanma.
 - Kelime seçimi: yalnızca İsrail ordusu/askerleri için "işgal güçleri"; devlet olarak İsrail için "işgalci İsrail" (devletin yerine "işgal güçleri" yazma); Afganistan yönetimi/Taliban için "Afganistan İslam Emirliği"; Doğu Türkistan/Uygur haberlerinde Çin için "zalim Çin yönetimi".
 - Özet yoksa veya başlıkla aynıysa "metin" alanını boş bırak, bilgi uydurma.
 
@@ -372,6 +372,9 @@ def gemini_tweet(h):
             metin = str(veri.get("metin", "")).strip().translate(SAPKA)
             if len(baslik) < 10:
                 return None
+            if len(baslik + metin) > 50 and not any(c in (baslik + metin) for c in "çğıöşüÇĞİÖŞÜ"):
+                print("Gemini", model, "Türkçe harfsiz yazdı, sıradaki model deneniyor.")
+                continue
             bas = "🔴 " + buyuk_harf(baslik.lstrip("🔴 ").rstrip("."))
             h["g_baslik"] = bas
             paragraflar = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", metin) if p.strip()]

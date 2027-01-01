@@ -2,37 +2,6 @@
 "basliklar": [
 [
 [
-"devri",
-"erzur",
-"hayat",
-"kaybe",
-"kazad",
-"otobu",
-"saram",
-"tur",
-"yaral"
-],
-1798690838.2425666
-],
-[
-[
-"acti",
-"cia",
-"deger",
-"gerek",
-"iha",
-"ilisk",
-"kapas",
-"kuba",
-"nin",
-"saldi",
-"tarti",
-"trump"
-],
-1798690838.2425666
-],
-[
-[
 "acikl",
 "bakan",
 "ciftc",
@@ -1831,6 +1800,35 @@
 "yuruy"
 ],
 1798768851.8606021
+],
+[
+[
+"artir",
+"daki",
+"emrin",
+"gunle",
+"havan",
+"kuba",
+"ordus",
+"saldi",
+"sonra",
+"trump",
+"varli"
+],
+1798777842.2069852
+],
+[
+[
+"bekle",
+"emekl",
+"haber",
+"kadem",
+"kotu",
+"tarih",
+"veril",
+"zam"
+],
+1798777842.2069852
 ]
 ],
 "gorulen": {
@@ -1976,11 +1974,11 @@
 "https://dogruhaber.com.tr/ege-denizinde-24-saatte-38-deprem-kaydedildi": 1798479049.3264031,
 "https://dogruhaber.com.tr/ege-denizinde-40-buyuklugunde-deprem-1": 1798615233.7357323,
 "https://dogruhaber.com.tr/ege-denizinde-48-buyuklugunde-deprem-1": 1798462233.8992887,
-"https://dogruhaber.com.tr/ege-denizinde-5-buyuklugunde-deprem-2": 1798431632.4843862,
 "https://dogruhaber.com.tr/eisenkottan-tartismali-atama-hastaneleri-hedef-gosteren-siyonist-sozcu-yapildi": 1798470062.489997,
 "https://dogruhaber.com.tr/ekmek-fiyatlarinda-zam-beklentisi": 1798522245.8887506,
 "https://dogruhaber.com.tr/el-ezherden-gazze-icin-acil-cagri": 1798617658.7743168,
 "https://dogruhaber.com.tr/elektrik-ve-dogalgazda-yeni-yil-tarifesi-belli-oldu-iste-odenecek-ucretler": 1798712434.722758,
+"https://dogruhaber.com.tr/emekliye-ek-zam-icin-tarih-verildi-kademeli-emeklilik-bekleyenlere-kotu-haber": 1798777842.2069852,
 "https://dogruhaber.com.tr/endonezya-aciklarinda-61-buyuklugunde-deprem": 1798699236.5149398,
 "https://dogruhaber.com.tr/engellilerin-yararlandigi-vergi-indirimleri-artirildi": 1798741850.6008053,
 "https://dogruhaber.com.tr/ensarullahtan-anlamli-turkiye-mesaji-israil-ile-savasirsa-turkiyenin-yaninda-olacagiz": 1798665416.575101,
@@ -2569,7 +2567,6 @@
 "https://www.aa.com.tr/tr/dunya/korfez-ulkeleri-iran-savasiyla-2026da-7-binden-fazla-fuze-ve-iha-saldirisina-maruz-kaldi/4173363": 1798455657.7123098,
 "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz/4174094": 1798501243.3163943,
 "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canelden-abd-saldirisina-iliskin-aciklama/4173474": 1798459279.200664,
-"https://www.aa.com.tr/tr/dunya/kuba-disisleri-bakani-rodriguez-abdyi-kirli-siyaset-yurutmekle-sucladi/4172839": 1798431632.4843862,
 "https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canel-tehditler-ve-tehlikelerin-sona-ermedigi-uyarisinda-bulundu/4177370": 1798740051.6971946,
 "https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji/4176284": 1798664455.9754128,
 "https://www.aa.com.tr/tr/dunya/kuba-rusya-ve-cinin-destegiyle-toplanan-bmgkde-abd-saldirisi-kinandi/4175201": 1798608595.846493,
@@ -4106,6 +4103,7 @@
 "https://www.trthaber.com/haber/dunya/anthropic-claude-guncellemesinin-bilgisayarlara-dair-bilgi-toplamasina-izin-verdigini-kabul-etti-968366.html": 1798602635.1763916,
 "https://www.trthaber.com/haber/dunya/anthropic-claudeda-kullanicilarin-tepkisine-yol-acan-veri-toplama-testini-kaldirdi-968231.html": 1798530649.3736303,
 "https://www.trthaber.com/haber/dunya/anthropic-yapay-zeka-guvenligine-yonelik-yatirimlarini-artiracak-968557.html": 1798698572.2419894,
+"https://www.trthaber.com/haber/dunya/anthropicin-yeni-yil-karari-bilgisayar-korsanlarini-durdurmak-icin-gerekirse-yapay-zeka-yavaslatilacak-968724.html": 1798777842.2069852,
 "https://www.trthaber.com/haber/dunya/arap-birligi-bolgedeki-catisma-alanlarinda-ramazan-boyunca-ateskes-onerdi-968407.html": 1798615853.9974616,
 "https://www.trthaber.com/haber/dunya/arap-koalisyonu-husiler-kizildenizin-guneyine-serseri-deniz-mayini-birakmaya-basladi-968667.html": 1798735230.583649,
 "https://www.trthaber.com/haber/dunya/arap-koalisyonu-husilerin-suudi-arabistana-gonderdigi-2-seyir-fuzesi-ve-2-iha-imha-edildi-968433.html": 1798622571.4085195,
@@ -4249,6 +4247,7 @@
 "https://www.trthaber.com/haber/dunya/latin-amerika-ulkelerinden-abdye-destek-kinama-ve-itidal-mesajlari-968184.html": 1798515047.829888,
 "https://www.trthaber.com/haber/dunya/latin-amerikanin-bazi-ulkelerinde-abdnin-kubaya-saldirisi-protesto-edildi-968187.html": 1798516234.2358646,
 "https://www.trthaber.com/haber/dunya/macaristanda-bir-kisi-irkci-tehdit-iddialarinin-ardindan-9-yasindaki-roman-kiz-cocugunu-oldurdu-968543.html": 1798691449.0113058,
+"https://www.trthaber.com/haber/dunya/macrondan-veda-konusmasi-10-yillik-gorev-suremi-tarih-yargilayacak-968726.html": 1798777842.2069852,
 "https://www.trthaber.com/haber/dunya/malezyadaki-seller-nedeniyle-6-binden-fazla-kisi-tahliye-edildi-968293.html": 1798547444.9744356,
 "https://www.trthaber.com/haber/dunya/meksika-abdnin-kubaya-saldirisinin-ardindan-askeri-faaliyetlerin-derhal-durdurulmasini-istedi-968145.html": 1798460436.740059,
 "https://www.trthaber.com/haber/dunya/meksika-devlet-baskani-sheinbaum-kubanin-abd-icin-bir-tehdit-olusturmadigini-savundu-968511.html": 1798658957.2634532,
@@ -4309,6 +4308,7 @@
 "https://www.trthaber.com/haber/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi-968715.html": 1798774263.0988238,
 "https://www.trthaber.com/haber/dunya/trumpin-irana-yonelik-yeni-saldirilari-degerlendirdigi-one-suruldu-968536.html": 1798689652.3758616,
 "https://www.trthaber.com/haber/dunya/trumpin-nvidia-ceosuna-iliskin-iddialari-ulusal-guvenlik-meselesi-olarak-gormedigi-iddiasi-968563.html": 1798699849.6625123,
+"https://www.trthaber.com/haber/dunya/trumpin-saldiri-emrinden-gunler-sonra-kuba-ordusu-havanadaki-varligini-artirdi-968725.html": 1798777842.2069852,
 "https://www.trthaber.com/haber/dunya/trumptan-kubaya-misilleme-mesaji-hic-gormedikleri-bir-gucle-karsilik-veririz-968160.html": 1798474834.6687815,
 "https://www.trthaber.com/haber/dunya/trumptan-macrona-kuba-tepkisi-fransiz-devrimiyle-ilgilen-968217.html": 1798527033.325199,
 "https://www.trthaber.com/haber/dunya/tunusta-gannusiye-adil-yargilanma-engeli-suruyor-968228.html": 1798530649.3736303,
@@ -4523,6 +4523,7 @@
 "https://www.trthaber.com/haber/gundem/emine-erdoganin-2026da-gundemi-filistin-cocuklarin-guvenligi-ve-sifir-atik-oldu-968596.html": 1798707655.4208965,
 "https://www.trthaber.com/haber/gundem/fenerbahce-futbolda-2026ya-tek-kupa-sigdirdi-968586.html": 1798705845.50449,
 "https://www.trthaber.com/haber/gundem/filistin-yuruyusu-oncesi-eminonunde-18-metrelik-hanzala-balonu-kuruldu-968479.html": 1798637449.0907986,
+"https://www.trthaber.com/haber/gundem/galata-koprusunde-duzenlenecek-yuruyuse-katilacak-olanlar-toplanmaya-basladi-968723.html": 1798777842.2069852,
 "https://www.trthaber.com/haber/gundem/galatasaray-icin-2026-yili-basarili-gecti-968584.html": 1798705248.3843737,
 "https://www.trthaber.com/haber/gundem/gidada-yeni-donem-basliyor-yaniltici-etiket-ve-ifadelere-son-968272.html": 1798539033.7950466,
 "https://www.trthaber.com/haber/gundem/gokbeyin-gorev-alani-saglik-hizmetleriyle-genisliyor-968172.html": 1798485999.3247502,
@@ -4735,7 +4736,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 23,
+"sayi": 25,
 "tarih": "2027-01-01"
 },
 "hatalar": {

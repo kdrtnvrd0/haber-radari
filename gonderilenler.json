@@ -1567,6 +1567,20 @@
 "toren"
 ],
 1798807829.6119528
+],
+[
+[
+"asker",
+"bomba",
+"deste",
+"gorev",
+"goste",
+"guven",
+"hizbu",
+"lubna",
+"yaral"
+],
+1798809028.1990256
 ]
 ],
 "gorulen": {
@@ -1854,7 +1868,6 @@
 "https://dogruhaber.com.tr/konyada-coken-binayla-iliskin-sicak-gelisme": 1798553433.8898506,
 "https://dogruhaber.com.tr/kopru-ve-otoyol-gecis-ucretleri-yukseldi-iste-2027-tarifesi": 1798776631.3768773,
 "https://dogruhaber.com.tr/korkutan-hareketlilik-ege-denizinde-24-saatte-onlarca-deprem": 1798479049.3264031,
-"https://dogruhaber.com.tr/kpss-sonuclari-aciklandi-2": 1798462866.2932277,
 "https://dogruhaber.com.tr/kremlin-s-400-meselesini-turkiyeyle-konustuk-fransa-gerilimi-tirmandiriyor": 1798653656.1800866,
 "https://dogruhaber.com.tr/kuba-abd-ile-diplomatik-iliskilerini-kesti": 1798472435.2906737,
 "https://dogruhaber.com.tr/kuba-devlet-baskanindan-abdnin-diyalog-iddialarina-iliskin-aciklama": 1798519233.9351366,
@@ -2300,6 +2313,7 @@
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatti/4175750": 1798632055.5205593,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyruttaki-bazi-yollari-trafige-kapatarak-protestolarini-surdurdu/4175025": 1798570237.271459,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyruttaki-merkez-bankasina-cikan-yollari-kapatti/4176401": 1798698033.1732662,
+"https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-gosterisinde-el-bombasiyla-24-asker-ve-guvenlik-gorevlisi-yaralandi/4178045": 1798809028.1990256,
 "https://www.aa.com.tr/tr/dunya/macaristanda-avroya-gecis-takviminin-2027de-hazirlanmasi-planlaniyor/4175724": 1798630837.1613665,
 "https://www.aa.com.tr/tr/dunya/malezyadaki-seller-nedeniyle-6-bin-575-kisi-tahliye-edildi/4174637": 1798546845.224538,
 "https://www.aa.com.tr/tr/dunya/malta-merkezli-bank-of-valletta-siber-saldiri-suphesiyle-3-gundur-cevrim-ici-hizmet-veremiyor/4175659": 1798627239.6088629,
@@ -2565,7 +2579,6 @@
 "https://www.aa.com.tr/tr/gundem/aile-ve-sosyal-hizmetler-bakani-goktas-yeni-dogan-bebeklerimizin-yarinlar-icin-umut-oldugu-bir-dunya-diliyoruz/4177445": 1798747275.3459086,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-kaan-gururumuz-olarak-semalarda-yerini-aldi/4175046": 1798572555.7162168,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-milli-muharip-ucagimiz-kaan-gururumuz-olarak-semalarda-yerini-aldi/4175046": 1798572035.8292003,
-"https://www.aa.com.tr/tr/gundem/ak-parti-myk-toplandi/4173570": 1798462866.2932277,
 "https://www.aa.com.tr/tr/gundem/ak-parti-myk-toplantisi-yapildi/4173570": 1798468847.0139363,
 "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celik-kubanin-egemenligine-ve-toprak-butunlugune-donuk-saldirilar-kabul-edilemez/4173806": 1798473049.556411,
 "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-mizgin-turk-icin-taziye-mesaji-/4175748": 1798630837.1613665,
@@ -2647,7 +2660,6 @@
 "https://www.aa.com.tr/tr/gundem/erzurumda-tur-otobusunun-sarampole-devrildigi-kazada-23-kisi-oldu-25-kisi-yaralandi/4176367": 1798690235.904593,
 "https://www.aa.com.tr/tr/gundem/erzurumdaki-otobus-kazasinda-hayatini-kaybedenler-icin-dunyadan-taziye-mesajlari/4177335": 1798747836.4329188,
 "https://www.aa.com.tr/tr/gundem/erzurumdaki-otobus-kazasinda-hayatini-kaybedenler-son-yolculuklarina-ugurlaniyor/4177410": 1798743654.7788694,
-"https://www.aa.com.tr/tr/gundem/esenyurtta-kentsel-donusume-giren-bina-d-100-kara-yoluna-dogru-yikildi/4173567": 1798462866.2932277,
 "https://www.aa.com.tr/tr/gundem/filistine-destek-eylemi-icin-yaklasik-670-bin-kisi-galata-koprusunde-bulustu/4177657": 1798791633.438184,
 "https://www.aa.com.tr/tr/gundem/filistine-destek-icin-galata-koprusunde-duzenlenecek-yuruyuse-katilacak-olanlar-toplanmaya-basladi/4177625": 1798780830.1727128,
 "https://www.aa.com.tr/tr/gundem/filistine-destek-icin-galata-ve-kiz-kulesi-ile-atakuleye-filistin-kefiyesi-asildi/4176760": 1798711256.4975395,
@@ -3080,6 +3092,7 @@
 "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes": 1798771840.8251579,
 "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language": 1798805431.4888506,
 "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks": 1798768008.1274137,
+"https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite": 1798809028.1990256,
 "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba": 1798771233.0855825,
 "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia": 1798801830.69656,
 "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent": 1798763445.6977298,
@@ -3215,6 +3228,7 @@
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim": 1798762836.5057564,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year": 1798771840.8251579,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut": 1798787433.142272,
+"https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza": 1798809028.1990256,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions": 1798799151.6061053,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks": 1798788029.0155425,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace": 1798784431.8793228,
@@ -3340,7 +3354,6 @@
 "https://www.haksozhaber.net/opec-stratejik-uyumunu-kaybediyor-mu-1252706h.htm": 1798527033.325199,
 "https://www.haksozhaber.net/orta-avrupa-ulkelerinden-abd-nin-kuba-ya-saldirisina-tepki-1252692h.htm": 1798480245.3472383,
 "https://www.haksozhaber.net/ozenti-kendine-yabancilasma-1252855h.htm": 1798804231.4457383,
-"https://www.haksozhaber.net/prof-dr-medaim-yanik-vefat-etti-1252684h.htm": 1798462866.2932277,
 "https://www.haksozhaber.net/putin-rus-fuzesinin-finlandiya-ya-teknik-arizayla-dustugunu-acikladi-1252713h.htm": 1798533637.3342574,
 "https://www.haksozhaber.net/ramazan-basak-tarihin-en-buyuk-dolandiriciligi-eski-yoneticilerle-ortbas-ediliyor-1252687h.htm": 1798465835.932763,
 "https://www.haksozhaber.net/resmi-ideolojiden-muhafazakar-yerlilige-turk-islami-1252685h.htm": 1798464647.1648226,
@@ -3450,7 +3463,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-describes-iran-shell-country": 1798473049.556411,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-iran-desperate-war-end-blames-democrats-obstructing-deal": 1798563654.21692,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-we-are-not-fighting-now-iran": 1798473049.556411,
-"https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-explode-near-oman-strait-hormuz-irgc": 1798462866.2932277,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central": 1798663233.2547982,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-says-it-cannot-support-us-strikes-cuba": 1798544437.4157357,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-supreme-court-rule-palestine-action-ban-6-january": 1798743654.7788694,
@@ -3475,7 +3487,6 @@
 "https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor": 1798539033.7950466,
 "https://www.middleeasteye.net/news/gazas-2026-year-death-displacement-and-deepening-despair": 1798635655.632521,
 "https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report": 1798539633.4140217,
-"https://www.middleeasteye.net/news/health-authorities-warn-comprehensive-collapse-gazas-hospitals-third-generator-fails": 1798462866.2932277,
 "https://www.middleeasteye.net/news/how-spain-right-wing-shift-exposes-contradictions-morocco-foreign-policy": 1798621835.1354837,
 "https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks": 1798746632.9517906,
 "https://www.middleeasteye.net/news/iranian-press-review-tehran-sanctions-oil-exports-gulf": 1798803041.0276093,
@@ -4427,10 +4438,11 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 89,
+"sayi": 92,
 "tarih": "2027-01-01"
 },
 "hatalar": {
+"Doğru Haber": 1,
 "Milli Gazete": 1,
 "İLKHA": 1
 },

@@ -2,20 +2,6 @@
 "basliklar": [
 [
 [
-"devri",
-"erzur",
-"kara",
-"olu",
-"otobu",
-"saram",
-"var",
-"yaral",
-"yolun"
-],
-1798685438.3550925
-],
-[
-[
 "atesk",
 "guney",
 "isgal",
@@ -3432,6 +3418,7 @@
 "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages": 1798768008.1274137,
 "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps": 1798763445.6977298,
 "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger": 1798764634.4205875,
+"https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes": 1798771840.8251579,
 "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks": 1798768008.1274137,
 "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba": 1798771233.0855825,
 "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent": 1798763445.6977298,
@@ -3503,7 +3490,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured": 1798468248.5320776,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes": 1798449034.4543874,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate": 1798450245.6731682,
-"https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs": 1798425635.6493483,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us": 1798485040.6752074,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our": 1798481437.1141257,
 "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far": 1798462233.8992887,
@@ -3574,6 +3560,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan": 1798753234.403696,
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals": 1798696857.4624612,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim": 1798762836.5057564,
+"https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year": 1798771840.8251579,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its": 1798478434.7680037,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable": 1798650651.6473606,
 "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2": 1798644053.6167881,
@@ -4788,7 +4775,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 22,
+"sayi": 23,
 "tarih": "2027-01-01"
 },
 "hatalar": {

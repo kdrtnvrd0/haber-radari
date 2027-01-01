@@ -1605,6 +1605,47 @@
 "usse"
 ],
 1798833649.3601131
+],
+[
+[
+"bolge",
+"buyuk",
+"istik",
+"kahir",
+"karar",
+"misir",
+"nin",
+"olduk",
+"soyle",
+"turki",
+"vizyo"
+],
+1798835442.0225656
+],
+[
+[
+"arac",
+"carpi",
+"hafif",
+"istan",
+"minib",
+"ticar",
+"var",
+"yaral"
+],
+1798835442.0225656
+],
+[
+[
+"alarm",
+"duzey",
+"israi",
+"karar",
+"trump",
+"ust",
+"verec"
+],
+1798835442.0225656
 ]
 ],
 "gorulen": {
@@ -1851,6 +1892,7 @@
 "https://dogruhaber.com.tr/istanbul-valiligi-acikladi-yilbasi-ve-galata-yuruyusu-icin-kapanacak-yollar-belli-oldu": 1798613437.1267874,
 "https://dogruhaber.com.tr/istanbulda-filistin-icin-buyuk-bulusma": 1798779029.4817939,
 "https://dogruhaber.com.tr/istanbulda-filistin-icin-yuruyus-vatandaslar-sabah-namazi-oncesi-camilerde-toplandi": 1798781440.519386,
+"https://dogruhaber.com.tr/istanbulda-hafif-ticari-arac-ile-minibus-carpisti-cok-sayida-yarali-var": 1798835442.0225656,
 "https://dogruhaber.com.tr/istanbulda-metro-seferlerine-duzenleme-bazi-hatlar-sabaha-kadar-calisacak": 1798694433.9009829,
 "https://dogruhaber.com.tr/istanbulda-yilbasi-tedbirleri-kapsaminda-52-bin-personel-gorev-yapacak": 1798523434.055372,
 "https://dogruhaber.com.tr/istanbulun-aralik-ayi-enflasyonu-aciklandi": 1798802428.8129427,
@@ -2366,6 +2408,7 @@
 "https://www.aa.com.tr/tr/dunya/trumpin-irana-yeniden-genis-capli-saldirilar-duzenlemeyi-degerlendirdigi-iddia-edildi/4176385": 1798696857.4624612,
 "https://www.aa.com.tr/tr/dunya/trumpin-nvidia-ceosuna-iliskin-iddialari-ulusal-guvenlik-meselesi-olarak-gormedigi-iddiasi/4176426": 1798699849.6625123,
 "https://www.aa.com.tr/tr/dunya/trumpin-ozel-temsilcisi-witkoff-rusya-ukrayna-esir-takasi-uzerinden-savasin-bitirilmesi-icin-calisacaklarini-acikladi/4177624": 1798774831.2865403,
+"https://www.aa.com.tr/tr/dunya/turkiyenin-kahire-buyukelcisi-turkiye-ile-misirin-bolgesel-istikrar-vizyonunda-kararli-olduklarini-soyledi/4178322": 1798835442.0225656,
 "https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-aralik-basindan-bu-yana-22-gemi-saldiriya-ugradi/4176862": 1798712683.3125746,
 "https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-bir-tanker-kimligi-belirsiz-bir-muhimmatla-vuruldu/4174077": 1798497050.3147871,
 "https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-bir-tankere-tanimlanamayan-bir-muhimmat-isabet-etti/4175145": 1798584634.8697715,
@@ -3454,6 +3497,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central": 1798663233.2547982,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-says-it-cannot-support-us-strikes-cuba": 1798544437.4157357,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-supreme-court-rule-palestine-action-ban-6-january": 1798743654.7788694,
+"https://www.middleeasteye.net/live-blog/live-blog-update/uk-withdraws-staff-embassy-tehran": 1798835442.0225656,
 "https://www.middleeasteye.net/live-blog/live-blog-update/un-peacekeepers-begin-withdrawing-southern-lebanon-after-nearly-50-years": 1798816229.6808133,
 "https://www.middleeasteye.net/live-blog/live-blog-update/un-says-israeli-attacks-civilians-gaza-may-constitute-war-crimes": 1798731050.6770523,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-attack-cuba-shows-desperation-end-war-iran-says-iranian-security": 1798563037.5647023,
@@ -3650,6 +3694,7 @@
 "https://www.milatgazetesi.com/israil-gazzeye-saldirdi-1-kisi-vefat-etti": 1798749065.5010667,
 "https://www.milatgazetesi.com/israil-gazzeyi-vurdu-20-sehit": 1798823432.3471932,
 "https://www.milatgazetesi.com/israil-lubnani-vurdu-7": 1798822229.9894812,
+"https://www.milatgazetesi.com/israil-ust-duzey-alarmda-son-karari-trump-verecek": 1798835442.0225656,
 "https://www.milatgazetesi.com/israil-yilin-ilk-saatlerinde-gazzeye-saldirdi-9-filistinli-katledildi": 1798785630.2151005,
 "https://www.milatgazetesi.com/issizlik-rakamlari-aciklandi-18": 1798616437.0935152,
 "https://www.milatgazetesi.com/istanbul-24-asliye-hukuk-mahkemesi-1": 1798750851.236848,
@@ -4420,7 +4465,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 161,
+"sayi": 164,
 "tarih": "2027-01-01"
 },
 "hatalar": {

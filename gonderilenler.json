@@ -2,25 +2,6 @@
 "basliklar": [
 [
 [
-"bulus",
-"galat",
-"gazze",
-"ilk",
-"sabah",
-"yilin"
-],
-1798723861.550801
-],
-[
-[
-"baska",
-"erdog",
-"rize"
-],
-1798723861.550801
-],
-[
-[
 "2026",
 "bin",
 "duzen",
@@ -1802,7 +1783,6 @@
 "https://dogruhaber.com.tr/gazzeden-turkiyeye-tesekkur": 1798717235.290537,
 "https://dogruhaber.com.tr/gencler-siddeti-bir-basari-hikayesi-olarak-goruyor": 1798535434.804875,
 "https://dogruhaber.com.tr/genel-kdv-uygulamalarinda-duzenleme-yapildi": 1798735830.114548,
-"https://dogruhaber.com.tr/george-washington-universitesinin-hamas-raporunda-ihh-ve-umut-kervani-neden-geciyor": 1798464647.1648226,
 "https://dogruhaber.com.tr/gidadan-otomotive-elektronikten-tekstile-2027-gumruk-tarifeleri-belli-oldu": 1798699236.5149398,
 "https://dogruhaber.com.tr/gocmen-olumleri-yuzde-86-artti": 1798564236.5029979,
 "https://dogruhaber.com.tr/googlea-tarihi-ceza-cocuklara-yonelik-yapay-zeka-uygulamalarinda-milyar-dolarlik-uzlasma": 1798795842.7385938,
@@ -2789,7 +2769,6 @@
 "https://www.aa.com.tr/tr/gundem/uskudarda-gazze-yararina-uskudardan-gazzeye-kardeslik-eli-kermesi-duzenlendi/4171122": 1798545035.4502373,
 "https://www.aa.com.tr/tr/gundem/vakiflar-genel-mudurlugu-2026da-yardimlarini-genis-kitlelere-ulastirdi/4174221": 1798530649.3736303,
 "https://www.aa.com.tr/tr/gundem/vali-gul-istanbulumuzda-cok-onemli-bir-problem-olmadan-bu-saate-kadar-geldik/4177575": 1798762836.5057564,
-"https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenen-1625-kisi-otel-yurt-ve-misafirhanelerde-agirlaniyor/4173604": 1798464647.1648226,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-618-konteyner-ve-1497-cadir-kuruldu/4174940": 1798563037.5647023,
 "https://www.aa.com.tr/tr/gundem/yeni-yila-calisarak-girdiler/4177580": 1798762041.2201512,
 "https://www.aa.com.tr/tr/gundem/yeni-yilda-hava-parcali-bulutlu-olacak-/4174773": 1798553433.8898506,
@@ -3366,7 +3345,6 @@
 "https://www.haksozhaber.net/ozenti-kendine-yabancilasma-1252855h.htm": 1798804231.4457383,
 "https://www.haksozhaber.net/putin-rus-fuzesinin-finlandiya-ya-teknik-arizayla-dustugunu-acikladi-1252713h.htm": 1798533637.3342574,
 "https://www.haksozhaber.net/ramazan-basak-tarihin-en-buyuk-dolandiriciligi-eski-yoneticilerle-ortbas-ediliyor-1252687h.htm": 1798465835.932763,
-"https://www.haksozhaber.net/resmi-ideolojiden-muhafazakar-yerlilige-turk-islami-1252685h.htm": 1798464647.1648226,
 "https://www.haksozhaber.net/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-1252773h.htm": 1798648834.6804032,
 "https://www.haksozhaber.net/rusya-ukrayna-yilbasi-dolayisiyla-ilan-edilen-ateskesi-420-kez-ihlal-etti-1252797h.htm": 1798719502.447842,
 "https://www.haksozhaber.net/sanders-openai-ceo-su-altman-in-kiyamet-senaryolarina-karsi-hazirliklarini-sorguladi-1252721h.htm": 1798536035.1252217,
@@ -3641,7 +3619,6 @@
 "https://www.milatgazetesi.com/fransadan-siber-saldiri-aciklamasi": 1798647870.750592,
 "https://www.milatgazetesi.com/futbolda-ara-transfer-donemi-basladi": 1798789816.0938995,
 "https://www.milatgazetesi.com/gazzede-cocuklardan-yikintilarin-ortasinda-turkiyeye-tesekkur-mesaji": 1798723861.550801,
-"https://www.milatgazetesi.com/gazzede-katledilenlerin-sayisi-75-bine-ulasti": 1798464647.1648226,
 "https://www.milatgazetesi.com/gazzeden-turkiyeye-mesaj-var": 1798488636.6209772,
 "https://www.milatgazetesi.com/gebze-darica-metro-hattinin-baharda-acilmasi-hedefleniyor": 1798806658.151462,
 "https://www.milatgazetesi.com/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor": 1798633849.484217,
@@ -3941,6 +3918,7 @@
 "https://www.trthaber.com/haber/dunya/katil-israil-keskin-nisancilari-gazzede-6-yasindaki-imadi-hedef-alarak-oldurdu-968694.html": 1798749630.794971,
 "https://www.trthaber.com/haber/dunya/katil-israil-yilin-ilk-saatlerinde-gazzeye-saldirdi-12-filistinli-hayatini-kaybetti-968729.html": 1798788029.0155425,
 "https://www.trthaber.com/haber/dunya/katil-israil-yilin-ilk-saatlerinde-gazzeye-saldirdi-15-filistinli-hayatini-kaybetti-968729.html": 1798794630.233748,
+"https://www.trthaber.com/haber/dunya/katil-israil-yilin-ilk-saatlerinde-gazzeyi-kana-buladi-17-olu-968729.html": 1798810601.9365318,
 "https://www.trthaber.com/haber/dunya/katil-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-2-filistinli-hayatini-kaybetti-968488.html": 1798641636.0980878,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-3-filistinli-hayatini-kaybetti-968254.html": 1798534852.3663793,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-5-filistinli-hayatini-kaybetti-968629.html": 1798720833.32125,
@@ -3997,7 +3975,6 @@
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-2026da-gazze-ve-bati-seriada-1563-filistinliyi-oldurdu-968704.html": 1798752644.5261433,
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-dogu-kudusteki-iki-koye-ait-1012-donum-araziye-el-koyma-kararini-2029a-kadar-uzatti-968528.html": 1798687846.7180662,
 "https://www.trthaber.com/haber/dunya/soykirimci-israil-unicef-icra-kurulunda-yer-alacak-968298.html": 1798548637.8784277,
-"https://www.trthaber.com/haber/dunya/soykirimci-israilin-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti-968152.html": 1798464647.1648226,
 "https://www.trthaber.com/haber/dunya/soykirimci-israilin-yeni-yilin-ilk-saatlerinde-gazzeye-duzenledigi-saldirida-9-filistinli-hayatini-kaybetti-968732.html": 1798785630.2151005,
 "https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-basbakanlik-konutunu-da-isgal-etti-968542.html": 1798691449.0113058,
 "https://www.trthaber.com/haber/dunya/spacex-muhendislerinin-groku-egitmek-icin-anthropic-modellerini-gizlice-kullandigi-iddia-edildi-968508.html": 1798658957.2634532,

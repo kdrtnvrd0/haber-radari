@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"atesk",
-"guney",
-"isgal",
-"israi",
-"lubna",
-"ordus",
-"ragme",
-"saldi",
-"surdu",
-"yonel"
-],
-1798687846.7180662
-],
-[
-[
 "647",
 "dolar",
 "maliy",
@@ -2920,6 +2905,7 @@
 "https://www.aa.com.tr/tr/gundem/antalyada-saganagin-ardindan-hasar-tespiti-yapiliyor/4173421": 1798458048.4153106,
 "https://www.aa.com.tr/tr/gundem/arabuluculukta-2027-ucret-tarifesi-belirlendi/4174384": 1798536035.1252217,
 "https://www.aa.com.tr/tr/gundem/ardahan-ile-karsta-kar-ve-soguk-hava-etkili-oldu/4176530": 1798704054.5169435,
+"https://www.aa.com.tr/tr/gundem/aydinda-hastane-acillerinin-nobetci-kahramanlari-yeni-yili-gorevleri-basinda-karsiladi/4177608": 1798774263.0988238,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-terorsuz-turkiye-hedefimize-dogru-ilerlerken-milletimizin-guvenliginden-hicbir-surette-taviz-vermeyecegiz/4177137": 1798727469.1482408,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vanin-muradiye-ilcesinde-kalici-konutlarin-yapimina-ilkbaharda-baslanacak/4174954": 1798564236.5029979,
 "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975": 1798486836.2659607,
@@ -2941,6 +2927,7 @@
 "https://www.aa.com.tr/tr/gundem/bazi-rayli-sistemlerle-ulasim-yeni-yilin-ilk-gunu-ucretsiz-olacak/4175226": 1798611901.498955,
 "https://www.aa.com.tr/tr/gundem/behcet-hastaliginda-erken-tani-kalici-gorme-kaybini-onluyor/4176364": 1798692048.7765048,
 "https://www.aa.com.tr/tr/gundem/bu-sene-14-sehirde-2-milyon-metrekareden-fazla-alan-fidanla-bulusturuldu/4176087": 1798648834.6804032,
+"https://www.aa.com.tr/tr/gundem/burdurda-gencler-yeni-yila-otonom-egitim-ve-ar-ge-ciftliginde-calisarak-girdi/4177606": 1798774263.0988238,
 "https://www.aa.com.tr/tr/gundem/cahit-arfin-istanbul-erkek-lisesi-arsivinden-cikan-ilkokul-dosyasi-cocukluk-yillarina-isik-tutuyor/4174258": 1798533637.3342574,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4173242": 1798453235.210214,
 "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4174440": 1798544437.4157357,
@@ -4352,6 +4339,7 @@
 "https://www.trthaber.com/haber/dunya/trump-kubadaki-silah-teknolojisinin-iran-kaynakli-olabilecegini-one-surdu-968372.html": 1798605044.577381,
 "https://www.trthaber.com/haber/dunya/trump-rusya-ile-ukrayna-arasinda-1400-esirin-takas-edilecegini-duyurdu-968324.html": 1798558836.1307511,
 "https://www.trthaber.com/haber/dunya/trump-savas-ve-olum-gibi-olaylar-uzerine-bahis-oynanmasini-yasaklayan-yasayi-imzaladi-968573.html": 1798703435.6994603,
+"https://www.trthaber.com/haber/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi-968715.html": 1798774263.0988238,
 "https://www.trthaber.com/haber/dunya/trumpin-irana-yonelik-yeni-saldirilari-degerlendirdigi-one-suruldu-968536.html": 1798689652.3758616,
 "https://www.trthaber.com/haber/dunya/trumpin-nvidia-ceosuna-iliskin-iddialari-ulusal-guvenlik-meselesi-olarak-gormedigi-iddiasi-968563.html": 1798699849.6625123,
 "https://www.trthaber.com/haber/dunya/trumptan-kubaya-misilleme-mesaji-hic-gormedikleri-bir-gucle-karsilik-veririz-968160.html": 1798474834.6687815,
@@ -4374,6 +4362,7 @@
 "https://www.trthaber.com/haber/dunya/yunanistanda-dinleme-skandali-micotakis-darbe-yapmakla-suclandi-968547.html": 1798694433.9009829,
 "https://www.trthaber.com/haber/dunya/yunanistanda-hastanelerde-maske-zorunlulugu-basladi-968178.html": 1798492241.2977855,
 "https://www.trthaber.com/haber/dunya/zayiflama-ilaclari-yaslanmayi-yavaslatabilir-968192.html": 1798519836.0853603,
+"https://www.trthaber.com/haber/dunya/zelenski-ukraynanin-2026da-bin-200-kilometrekarelik-alanda-yeniden-kontrolu-sagladigini-belirtti-968716.html": 1798774263.0988238,
 "https://www.trthaber.com/haber/egitim/afrikali-gencler-duygularini-turkce-siirlerle-ifade-ediyor-968263.html": 1798536603.7852757,
 "https://www.trthaber.com/haber/egitim/kamu-kurumlarina-yerlestirilen-adaylar-belli-oldu-968150.html": 1798463436.671729,
 "https://www.trthaber.com/haber/egitim/lisansustu-basvuru-sistemi-universitelerin-kullanimina-acildi-968512.html": 1798665416.575101,
@@ -4759,6 +4748,7 @@
 "https://www.trthaber.com/haber/turkiye/rojin-kabais-sorusturmasinda-502-kisiden-kan-ve-dna-ornegi-alindi-968642.html": 1798726234.1081574,
 "https://www.trthaber.com/haber/turkiye/rtukun-odullu-yapay-zeka-platformu-ayni-anda-800den-fazla-kanali-izleyebiliyor-968131.html": 1798453235.210214,
 "https://www.trthaber.com/haber/turkiye/saglik-operasyonunda-8-beyin-cerrahi-tutuklandi-968369.html": 1798603835.7574148,
+"https://www.trthaber.com/haber/turkiye/sicakliklar-yukseliyor-egede-yagis-bekleniyor-hafta-sonu-hava-nasil-olacak-968717.html": 1798774263.0988238,
 "https://www.trthaber.com/haber/turkiye/sivasin-zara-ilcesinde-egitime-kar-engeli-968344.html": 1798577438.128404,
 "https://www.trthaber.com/haber/turkiye/supermarkete-siber-saldirinin-maliyeti-647-milyon-dolari-968530.html": 1798689032.454273,
 "https://www.trthaber.com/haber/turkiye/tarihi-eser-kacakciligi-operasyonunda-67-obje-ile-60-sikke-ele-gecirildi-968214.html": 1798527033.325199,

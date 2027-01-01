@@ -1795,6 +1795,21 @@
 "sahip"
 ],
 1798759841.1860688
+],
+[
+[
+"basin",
+"derec",
+"eksi",
+"gorev",
+"hudut",
+"iran",
+"karsi",
+"karta",
+"sinir",
+"yili"
+],
+1798761652.5303056
 ]
 ],
 "gorulen": {
@@ -2453,7 +2468,6 @@
 "https://www.aa.com.tr/tr/dunya/hollandada-siber-saldiri-kaynakli-veri-ihlalleri-2026da-onceki-yilin-iki-katini-asti/4177132": 1798726234.1081574,
 "https://www.aa.com.tr/tr/dunya/hurmuz-bogazinda-2026-bilancosu-gemi-trafigi-savas-oncesi-seviyenin-yuzde-81-altinda-kaldi/4176562": 1798705248.3843737,
 "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-cesitli-bolgelerinde-4-farkli-noktayi-hedef-aldik/4175114": 1798578634.321603,
-"https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-1-cocuk-hayatini-kaybetti-4-kisi-yaralandi/4172821": 1798415433.928262,
 "https://www.aa.com.tr/tr/dunya/idama-mahkum-edilen-eski-banglades-basbakani-hasinadan-ulkesine-donme-karari/4173028": 1798447833.390986,
 "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticaret-operasyonlari-umman-aciklarinda-bir-tanker-vuruldu/4173930": 1798480245.3472383,
 "https://www.aa.com.tr/tr/dunya/ingilterede-2027de-65-yas-uzeri-nufusun-18-yas-alti-nufusu-gecmesi-bekleniyor/4175118": 1798579866.6500516,
@@ -2918,6 +2932,7 @@
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim/4173914": 1798479049.3264031,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-2026da-yurutulen-faaliyetlere-iliskin-paylasim/4177428": 1798746035.3152852,
 "https://www.aa.com.tr/tr/gundem/iletisim-baskanligi-2026da-yaniltici-iddialara-karsi-9-dilde-229-aciklama-yapildigini-bildirdi/4176190": 1798656635.1072383,
+"https://www.aa.com.tr/tr/gundem/iran-sinirindaki-hudut-kartallari-yeni-yili-eksi-25-derecede-gorev-basinda-karsiladi/4177533": 1798761652.5303056,
 "https://www.aa.com.tr/tr/gundem/istanbul-anadolu-cumhuriyet-bassavciligindan-pendik-anadolu-lisesi-mudurunun-olumune-iliskin-aciklama/4173467": 1798459279.200664,
 "https://www.aa.com.tr/tr/gundem/istanbul-jandarmasindan-yeni-yil-oncesi-alinan-tedbirlere-iliskin-paylasim/4175731": 1798634434.3771465,
 "https://www.aa.com.tr/tr/gundem/istanbulda-112ye-gelen-14-7-milyon-cagrinin-yuzde-57-52si-vakaya-donusmedi/4174273": 1798532433.4996693,
@@ -3165,7 +3180,6 @@
 "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world": 1798714233.7320483,
 "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter": 1798561517.204809,
 "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana": 1798671663.6634543,
-"https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return": 1798415433.928262,
 "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza": 1798477835.0092578,
 "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel": 1798419656.8065445,
 "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help": 1798501836.0740821,
@@ -3291,8 +3305,10 @@
 "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says": 1798712434.722758,
 "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request": 1798685438.3550925,
 "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25": 1798702249.0398488,
+"https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address": 1798761652.5303056,
 "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack": 1798749630.794971,
 "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says": 1798747836.4329188,
+"https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting": 1798761652.5303056,
 "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering": 1798737631.2290425,
 "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends": 1798687607.3227088,
 "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir": 1798704054.5169435,
@@ -3707,6 +3723,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-seeks-hold-syria-israel-talks-next-month-israeli-media-reports": 1798484457.7508407,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-senate-pro-israel-hawk-john-fetterman-lands-critical-foreign-policy-0": 1798671663.6634543,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-welcomes-turkeys-removal-russian-weapon-system": 1798720833.32125,
+"https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-renew-amnesty-offer-houthi-defectors": 1798761652.5303056,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-say-they-have-neutralised-863-houthi-fighters": 1798565449.5455222,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports": 1798585256.2465599,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia": 1798579251.4299695,
@@ -4087,7 +4104,6 @@
 "https://www.trthaber.com/haber/dunya/cianin-kubanin-iha-kapasitesine-iliskin-son-degerlendirmesi-trumpin-saldiri-gerekcesini-tartismaya-acti-968540.html": 1798690838.2425666,
 "https://www.trthaber.com/haber/dunya/cnn-kubanin-iha-kapasitesi-henuz-baslangic-asamasinda-ve-abd-icin-ciddi-bir-tehdit-olusturmuyor-968206.html": 1798524639.3889737,
 "https://www.trthaber.com/haber/dunya/cok-sayida-edebiyat-odulu-kazanan-avustralyali-yazar-kapsamli-yapay-zeka-kullanimiyla-suclaniyor-968368.html": 1798603835.7574148,
-"https://www.trthaber.com/haber/dunya/diaz-canel-abdnin-kubaya-yonelik-olasi-saldirisinin-hicbir-hakli-gerekcesi-olamaz-968065.html": 1798415433.928262,
 "https://www.trthaber.com/haber/dunya/doguya-yapilan-ucuslar-uyku-duzenini-iki-haftaya-kadar-bozabiliyor-968703.html": 1798752045.078969,
 "https://www.trthaber.com/haber/dunya/dunya-nufusunun-yeni-yila-yaklasik-834-milyarla-girmesi-bekleniyor-968487.html": 1798639836.4771872,
 "https://www.trthaber.com/haber/dunya/dunyada-cevre-alaninda-2026-boyle-gecti-968106.html": 1798446037.4837089,
@@ -4671,7 +4687,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 11,
+"sayi": 13,
 "tarih": "2027-01-01"
 },
 "hatalar": {

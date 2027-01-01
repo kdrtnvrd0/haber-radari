@@ -1829,6 +1829,15 @@
 "zam"
 ],
 1798777842.2069852
+],
+[
+[
+"bulus",
+"buyuk",
+"filis",
+"istan"
+],
+1798779029.4817939
 ]
 ],
 "gorulen": {
@@ -2087,6 +2096,7 @@
 "https://dogruhaber.com.tr/israil-gazzeye-yonelik-bombardimanini-yogunlastiriyor": 1798556454.5687916,
 "https://dogruhaber.com.tr/issizlik-rakamlari-aciklandi-17": 1798614637.8635054,
 "https://dogruhaber.com.tr/istanbul-valiligi-acikladi-yilbasi-ve-galata-yuruyusu-icin-kapanacak-yollar-belli-oldu": 1798613437.1267874,
+"https://dogruhaber.com.tr/istanbulda-filistin-icin-buyuk-bulusma": 1798779029.4817939,
 "https://dogruhaber.com.tr/istanbulda-metro-seferlerine-duzenleme-bazi-hatlar-sabaha-kadar-calisacak": 1798694433.9009829,
 "https://dogruhaber.com.tr/istanbulda-trafik-yogunlugu-yuzde-76ya-cikti-2": 1798440634.1241813,
 "https://dogruhaber.com.tr/istanbulda-yilbasi-tedbirleri-kapsaminda-52-bin-personel-gorev-yapacak": 1798523434.055372,
@@ -2188,6 +2198,7 @@
 "https://dogruhaber.com.tr/seyh-sabri-2026-aksa-ve-kudus-icin-en-zor-yillardan-biri-oldu": 1798749630.794971,
 "https://dogruhaber.com.tr/siber-suclara-yonelik-16-ilde-operasyon": 1798454439.4087834,
 "https://dogruhaber.com.tr/sigara-ve-akaryakitta-otv-degisikligi-yeni-vergi-oranlari-belli-oldu": 1798691449.0113058,
+"https://dogruhaber.com.tr/silah-tasima-ruhsati-240-bin-lirayi-asti-bulundurma-harci-da-yukseldi": 1798779029.4817939,
 "https://dogruhaber.com.tr/siyonist-rejimde-netanyahuya-denizalti-sorusturmasinda-10-subat-icin-son-uyari": 1798658432.2129564,
 "https://dogruhaber.com.tr/siyonist-rejimden-katar-hamlesi-kanun-teklifi-sundular": 1798566033.5805488,
 "https://dogruhaber.com.tr/somalideki-turkiye-f-16larinin-geri-cekildigi-iddialarina-yalanlama": 1798641057.3284912,
@@ -4733,7 +4744,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 25,
+"sayi": 26,
 "tarih": "2027-01-01"
 },
 "hatalar": {

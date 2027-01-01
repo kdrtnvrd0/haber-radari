@@ -2,15 +2,6 @@
 "basliklar": [
 [
 [
-"kazas",
-"motos",
-"mugla",
-"olu"
-],
-1798754449.854059
-],
-[
-[
 "2026",
 "baska",
 "boyun",
@@ -1646,6 +1637,18 @@
 "surdu"
 ],
 1798840848.7612498
+],
+[
+[
+"hazir",
+"ikinc",
+"kuba",
+"penta",
+"saldi",
+"wsj",
+"yonel"
+],
+1798841427.9877758
 ]
 ],
 "gorulen": {
@@ -1674,6 +1677,7 @@
 "https://dogruhaber.com.tr/3-il-icin-sari-kodlu-uyari-1": 1798536035.1252217,
 "https://dogruhaber.com.tr/395-internet-sitesine-erisim-engeli-getirildi": 1798527657.2269902,
 "https://dogruhaber.com.tr/4-petrol-tankeri-patladi": 1798741232.4348655,
+"https://dogruhaber.com.tr/48-saatlik-ateskes-sona-erdi": 1798841427.9877758,
 "https://dogruhaber.com.tr/50-milyon-davaya-yapay-zeka-cozumu": 1798525845.5225134,
 "https://dogruhaber.com.tr/55-ayda-hafiz-olmustu-simdi-mersin-birincisi": 1798536603.7852757,
 "https://dogruhaber.com.tr/7-ilde-organize-suc-operasyonu-81-supheli-tutuklandi": 1798633849.484217,
@@ -1701,7 +1705,6 @@
 "https://dogruhaber.com.tr/akaryakitta-otomatik-otv-artisi-durduruldu": 1798695634.7331007,
 "https://dogruhaber.com.tr/akilli-sayac-ve-modem-ihalelerinde-kota-ve-fiyat-siniri-netlesti": 1798740964.660977,
 "https://dogruhaber.com.tr/alman-e-posta-platformu-cleverreache-siber-saldiri": 1798572035.8292003,
-"https://dogruhaber.com.tr/almanyada-bina-coktu-oluler-var-enkaz-calismalari-suruyor": 1798495255.440675,
 "https://dogruhaber.com.tr/almanyada-coken-binada-can-kaybi-8e-yukseldi": 1798642855.4722176,
 "https://dogruhaber.com.tr/almanyadan-abdnin-kuba-mudahalesine-tepki-uluslararasi-hukuka-uygun-degil": 1798654236.9362836,
 "https://dogruhaber.com.tr/altin-5-haftanin-dibini-gordu": 1798610455.7447102,
@@ -1914,7 +1917,6 @@
 "https://dogruhaber.com.tr/kis-aylarinda-bitkisel-urunlere-ragbet-artiyor": 1798540258.320987,
 "https://dogruhaber.com.tr/kolombiyada-askeri-usse-bombali-saldiri": 1798833649.3601131,
 "https://dogruhaber.com.tr/kolombiyanin-yeni-lideri-ile-eski-lideri-abdnin-kuba-saldirisi-nedeniyle-tartisti": 1798518646.2593248,
-"https://dogruhaber.com.tr/komsu-ulkede-durum-daha-da-ciddilesiyor-maske-zorunlulugu-basladi": 1798495255.440675,
 "https://dogruhaber.com.tr/komsudan-sosyal-medya-karari": 1798821649.68696,
 "https://dogruhaber.com.tr/konyada-coken-binayla-iliskin-sicak-gelisme": 1798553433.8898506,
 "https://dogruhaber.com.tr/kopru-ve-otoyol-gecis-ucretleri-yukseldi-iste-2027-tarifesi": 1798776631.3768773,
@@ -2418,6 +2420,7 @@
 "https://www.aa.com.tr/tr/dunya/ukrayna-parlamentosu-baskanvekili-turkiye-ile-ekonomik-isbirliginde-buyuk-adimlar-attiklarini-soyledi/4177739": 1798797029.5885599,
 "https://www.aa.com.tr/tr/dunya/ukrayna-rusyanin-yilbasi-ateskesini-ihlal-etmesi-sonucu-6-sivil-hayatini-kaybetti/4178023": 1798807230.9006534,
 "https://www.aa.com.tr/tr/dunya/vance-israil-ulusal-guvenlik-konseyi-baskani-ile-irana-karsi-olasi-yeni-saldirilari-ele-aldi/4175377": 1798616437.0935152,
+"https://www.aa.com.tr/tr/dunya/wsj-pentagon-kubaya-yonelik-ikinci-bir-saldiriya-hazirlaniyor/4178360": 1798841427.9877758,
 "https://www.aa.com.tr/tr/dunya/yemen-disisleri-bakanindan-uluslararasi-topluma-taiz-kusatmasinin-kaldirilmasi-icin-acil-adim-atma-cagrisi/4176165": 1798654843.0853467,
 "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizde-duzenledigi-balistik-fuze-saldirisinda-1-kisi-oldu-52-kisi-yaralandi/4176229": 1798660253.5511794,
 "https://www.aa.com.tr/tr/dunya/yemen-ordusu-husilere-yonelik-1237-operasyonda-863-kisi-etkisiz-hale-getirildi/4174945": 1798563654.21692,
@@ -3251,6 +3254,7 @@
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza": 1798809028.1990256,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia": 1798824657.0549688,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions": 1798799151.6061053,
+"https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california": 1798841427.9877758,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks": 1798788029.0155425,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address": 1798810853.7003872,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace": 1798784431.8793228,
@@ -3385,7 +3389,6 @@
 "https://www.haksozhaber.net/sirtini-donen-cocuk-1252845h.htm": 1798790450.2551718,
 "https://www.haksozhaber.net/siyonist-netanyahu-eisenkot-icin-ayrilan-basbakanlik-konutunu-bosaltmiyor-1252727h.htm": 1798545035.4502373,
 "https://www.haksozhaber.net/siyonist-rejimin-ic-krizini-bolgeye-ihrac-etme-siyaseti-1252755h.htm": 1798627239.6088629,
-"https://www.haksozhaber.net/siyonistlerin-isgal-altindaki-bati-seria-nin-tubas-kentinde-actigi-ates-sonucu-2-filistinli-yaralandi-1252701h.htm": 1798495255.440675,
 "https://www.haksozhaber.net/sosyal-medya-paylasimina-gozalti-1252851h.htm": 1798800028.9413047,
 "https://www.haksozhaber.net/soykirimci-israil-2027-nin-ilk-gununde-20-gazzeliyi-katletti-1252879h.htm": 1798830074.7009761,
 "https://www.haksozhaber.net/soykirimci-israil-in-barinma-malzemesi-engeli-surerken-gazze-de-cadirlari-yine-su-basti-1252741h.htm": 1798564836.3043585,
@@ -3481,7 +3484,6 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/syria-receives-bodies-six-men-killed-israel-near-golan-heights": 1798670433.91108,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-catches-fire-after-projectile-strike-strait-hormuz": 1798551625.2574162,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-projectile-strait-hormuz-ukmto-says": 1798584634.8697715,
-"https://www.middleeasteye.net/live-blog/live-blog-update/tanker-hit-unknown-projectile-hormuz-ukmto": 1798495255.440675,
 "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-reports-explosion-unknown-projectile-oman-ukmto-says": 1798833042.6533277,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-iran-desperate-war-end-blames-democrats-obstructing-deal": 1798563654.21692,
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks": 1798824657.0549688,
@@ -4455,7 +4457,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 8,
+"sayi": 9,
 "tarih": "2027-01-02"
 },
 "hatalar": {

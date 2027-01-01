@@ -1607,6 +1607,22 @@
 "ulkey"
 ],
 1798799151.6061053
+],
+[
+[
+"guney",
+"kisis",
+"kore",
+"saldi",
+"seul",
+"siber",
+"sizdi",
+"ulusa",
+"unive",
+"veril",
+"yonel"
+],
+1798799441.4699042
 ]
 ],
 "gorulen": {
@@ -2747,6 +2763,7 @@
 "https://www.aa.com.tr/tr/gundem/kayak-merkezlerinde-en-fazla-kar-kalinligi-167-santimetreyle-palandokende-olculdu/4175543": 1798621835.1354837,
 "https://www.aa.com.tr/tr/gundem/kayseride-fabrikada-cikan-yangin-sonduruldu/4173946": 1798487438.125436,
 "https://www.aa.com.tr/tr/gundem/kayseride-fabrikada-cikan-yangina-mudahale-ediliyor/4173946": 1798482057.510608,
+"https://www.aa.com.tr/tr/gundem/kilicgaga-kuslari-igdirdaki-sulak-alanda-beslenirken-goruntulendi/4177920": 1798799441.4699042,
 "https://www.aa.com.tr/tr/gundem/kisisel-verileri-panel-sistemiyle-hukuka-aykiri-ele-gecirdikleri-iddiasiyla-19-supheli-tutuklandi/4173855": 1798475134.3963244,
 "https://www.aa.com.tr/tr/gundem/konya-antalya-guzergahini-kisaltacak-alacabel-tuneli-bugun-trafige-aciliyor/4176531": 1798704054.5169435,
 "https://www.aa.com.tr/tr/gundem/konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi/4174847": 1798555834.4341145,
@@ -3914,6 +3931,7 @@
 "https://www.trthaber.com/haber/dunya/googlea-cocuklarin-verilerini-izinsiz-topladigi-gerekcesiyle-1-milyar-dolarlik-ceza-968702.html": 1798752045.078969,
 "https://www.trthaber.com/haber/dunya/googlea-siber-saldirida-gelismis-yapay-zeka-kodlari-calindi-968361.html": 1798601459.9234102,
 "https://www.trthaber.com/haber/dunya/guney-kore-orta-dogudaki-deniz-gucunun-gorev-suresini-uzatti-968288.html": 1798544437.4157357,
+"https://www.trthaber.com/haber/dunya/guney-korede-seul-ulusal-universitesine-yonelik-siber-saldirida-kisisel-veriler-sizdirildi-968776.html": 1798799441.4699042,
 "https://www.trthaber.com/haber/dunya/guney-korenin-kuresel-ortalamanin-14-kati-hizla-isindigi-belirlendi-968439.html": 1798624235.5646508,
 "https://www.trthaber.com/haber/dunya/hakim-trumpin-truth-social-paylasimlarini-wall-streete-sizdirarak-anayasayi-ihlal-etmis-olabilecegi-sonucuna-vardi-968367.html": 1798603257.5783799,
 "https://www.trthaber.com/haber/dunya/hamas-israilin-filistinli-gazetecileri-hedef-almasi-gercegin-ortaya-cikmasini-engelleyemeyecek-968601.html": 1798709463.7983403,
@@ -4184,6 +4202,7 @@
 "https://www.trthaber.com/haber/gundem/75-ildeki-uyusturucu-operasyonlarinda-906-supheli-tutuklandi-968608.html": 1798711256.4975395,
 "https://www.trthaber.com/haber/gundem/abdli-eski-basketbolcu-childresstan-hidayet-turkogluna-ovgu-968771.html": 1798798227.711231,
 "https://www.trthaber.com/haber/gundem/abdullah-guler-engellilerimizin-yasam-konforlarini-artirmaya-devam-edecegiz-968459.html": 1798630247.1761065,
+"https://www.trthaber.com/haber/gundem/adalet-bakani-gurlek-adaletin-cografyasi-insan-onurunun-milliyeti-olmaz-968775.html": 1798799441.4699042,
 "https://www.trthaber.com/haber/gundem/adalet-bakani-gurlek-galata-koprusundeki-filistine-destek-yuruyusune-katildi-968750.html": 1798794052.110183,
 "https://www.trthaber.com/haber/gundem/adalet-ve-kultur-bakanliklari-arasinda-hukumluler-icin-is-birligi-968265.html": 1798537235.1944869,
 "https://www.trthaber.com/haber/gundem/ak-parti-sozcusu-celik-kizi-vefat-eden-ahmet-turke-bassagligi-diledi-968461.html": 1798630837.1613665,
@@ -4481,7 +4500,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 63,
+"sayi": 64,
 "tarih": "2027-01-01"
 },
 "hatalar": {

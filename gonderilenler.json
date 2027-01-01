@@ -2,31 +2,6 @@
 "basliklar": [
 [
 [
-"2026",
-"bin",
-"duzen",
-"gazze",
-"iran",
-"israi",
-"lubna",
-"ordus",
-"saldi",
-"yakla"
-],
-1798725033.2263527
-],
-[
-[
-"cumhu",
-"erdog",
-"kutla",
-"mehme",
-"yilin"
-],
-1798725033.2263527
-],
-[
-[
 "cekme",
 "geri",
 "israi",
@@ -1664,6 +1639,19 @@
 "sel"
 ],
 1798811431.0516508
+],
+[
+[
+"arala",
+"bakan",
+"disis",
+"gidiy",
+"iran",
+"turki",
+"ukeni",
+"var"
+],
+1798812051.0852084
 ]
 ],
 "gorulen": {
@@ -1793,6 +1781,7 @@
 "https://dogruhaber.com.tr/cin-abdnin-kubaya-yonelik-saldirisini-siddetle-kinadi": 1798466472.6368518,
 "https://dogruhaber.com.tr/claude-kullananlar-dikkat-bilgilerinizi-baskasina-vermis": 1798778452.1651087,
 "https://dogruhaber.com.tr/cnnden-carpici-aciklama-kuba-somurgeci-abd-icin-bir-tehdit-olusturmuyormus": 1798530034.8873608,
+"https://dogruhaber.com.tr/cok-sayida-ukenin-disisleri-bakanlari-irana-gidiyor-aralarinda-turkiye-de-var": 1798812051.0852084,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogandan-erzurumdaki-trafik-kazasi-icin-taziye-mesaji": 1798705845.50449,
 "https://dogruhaber.com.tr/cumhurbaskani-erdogandan-yapay-zeka-uyarisi": 1798546235.9408693,
 "https://dogruhaber.com.tr/d-100-kara-yoluna-bina-devrilmisti-sorusturma-baslatildi": 1798524639.3889737,
@@ -2276,6 +2265,7 @@
 "https://www.aa.com.tr/tr/dunya/fransada-hirsizlarin-odagi-kuyumculardan-daha-kolay-hedef-haline-gelen-muzelere-kaydi/4177755": 1798799151.6061053,
 "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi/4177429": 1798744971.3179593,
 "https://www.aa.com.tr/tr/dunya/fransada-ulusal-meclisin-internet-sitesi-siber-saldiriya-ugradi/4175593": 1798624853.5377731,
+"https://www.aa.com.tr/tr/dunya/fransada-yilbasi-kutlamasi-sirasinda-meydana-gelen-patlamada-36-kisi-yaralandi/4178092": 1798812051.0852084,
 "https://www.aa.com.tr/tr/dunya/fransadaki-siber-saldirilara-karsi-tedbir-amaciyla-vergi-kurumunun-sitesi-bakima-alindi/4176969": 1798718455.8963878,
 "https://www.aa.com.tr/tr/dunya/fransiz-siber-guvenlik-uzmani-trely-son-aylarda-siber-saldirilardaki-artis-tarihi-nitelikte/4176610": 1798709463.7983403,
 "https://www.aa.com.tr/tr/dunya/gazetecilere-afet-donemlerinde-dogru-bilgiye-oncelik-verme-cagrisi/4176895": 1798714233.7320483,
@@ -2921,7 +2911,6 @@
 "https://www.aa.com.tr/tr/spor/cristiano-ronaldodan-arda-gulere-ovgu/4174000": 1798488057.9229984,
 "https://www.aa.com.tr/tr/spor/dunya-hizli-ve-yildirim-satranc-sampiyonasi-turkiye-icin-tarihi-bir-basariyla-sona-erdi/4176580": 1798708239.0801964,
 "https://www.aa.com.tr/tr/spor/dunya-sampiyonu-para-okcu-busra-unun-yeni-hedefi-akademide-iz-birakmak/4176366": 1798691449.0113058,
-"https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-dubaide-basladi/4173633": 1798465835.932763,
 "https://www.aa.com.tr/tr/spor/dunya-spor-zirvesi-sona-erdi/4174883": 1798558000.1179807,
 "https://www.aa.com.tr/tr/spor/emre-belozoglu-basariya-inaniyor/4174850": 1798556454.5687916,
 "https://www.aa.com.tr/tr/spor/erzurum-dunyanin-dort-bir-yanindan-genc-eskrimcileri-agirlamaya-hazirlaniyor/4174280": 1798534249.1562524,
@@ -3426,7 +3415,6 @@
 "https://www.haksozhaber.net/orta-avrupa-ulkelerinden-abd-nin-kuba-ya-saldirisina-tepki-1252692h.htm": 1798480245.3472383,
 "https://www.haksozhaber.net/ozenti-kendine-yabancilasma-1252855h.htm": 1798804231.4457383,
 "https://www.haksozhaber.net/putin-rus-fuzesinin-finlandiya-ya-teknik-arizayla-dustugunu-acikladi-1252713h.htm": 1798533637.3342574,
-"https://www.haksozhaber.net/ramazan-basak-tarihin-en-buyuk-dolandiriciligi-eski-yoneticilerle-ortbas-ediliyor-1252687h.htm": 1798465835.932763,
 "https://www.haksozhaber.net/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-1252773h.htm": 1798648834.6804032,
 "https://www.haksozhaber.net/rusya-ukrayna-yilbasi-dolayisiyla-ilan-edilen-ateskesi-420-kez-ihlal-etti-1252797h.htm": 1798719502.447842,
 "https://www.haksozhaber.net/sanders-openai-ceo-su-altman-in-kiyamet-senaryolarina-karsi-hazirliklarini-sorguladi-1252721h.htm": 1798536035.1252217,
@@ -4445,7 +4433,6 @@
 "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html": 1798687235.1182084,
 "https://www.trthaber.com/haber/turkiye/erzurumdaki-otobus-kazasini-gorgu-tanigi-anlatti-968588.html": 1798706436.7582557,
 "https://www.trthaber.com/haber/turkiye/esenyurtta-binanin-d-100-kara-yoluna-dogru-yikilmasina-sorusturma-968161.html": 1798473049.556411,
-"https://www.trthaber.com/haber/turkiye/esenyurtta-yikimi-yapilan-bina-coktu-o-anlar-kamerada-968149.html": 1798465835.932763,
 "https://www.trthaber.com/haber/turkiye/eyupsultanda-220-litre-etil-alkol-ele-gecirildi-968652.html": 1798730601.7999847,
 "https://www.trthaber.com/haber/turkiye/hakkaride-egitime-kar-engeli-968175.html": 1798489863.867167,
 "https://www.trthaber.com/haber/turkiye/hali-saha-macinda-kalp-krizi-geciren-kisi-kurtarilamadi-o-anlar-kamerada-968363.html": 1798602635.1763916,
@@ -4510,7 +4497,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 105,
+"sayi": 106,
 "tarih": "2027-01-01"
 },
 "hatalar": {

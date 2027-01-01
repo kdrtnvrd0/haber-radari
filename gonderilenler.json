@@ -1611,6 +1611,20 @@
 "yilba"
 ],
 1798838448.558983
+],
+[
+[
+"birak",
+"filis",
+"hapis",
+"hayat",
+"ilacs",
+"israi",
+"katil",
+"kaybe",
+"mahku"
+],
+1798839043.42657
 ]
 ],
 "gorulen": {
@@ -1828,6 +1842,7 @@
 "https://dogruhaber.com.tr/huda-pardan-islami-kesimlere-yonelik-operasyonlarina-tepki": 1798639254.910634,
 "https://dogruhaber.com.tr/huda-pardan-yilbasi-bahanesiyle-islami-stklara-duzenlenen-operasyonlarina-tepki": 1798621835.1354837,
 "https://dogruhaber.com.tr/hurmuz-bogazinda-muhimmat-isabet-eden-tankerde-yangin-cikti": 1798554669.4794393,
+"https://dogruhaber.com.tr/hurmuz-bogazinda-petrol-tankeri-kaynagi-belirsiz-bir-muhimmatla-vuruldu": 1798839043.42657,
 "https://dogruhaber.com.tr/hurmuz-bogazinda-rekor-sayida-gemi-saldiriya-ugradi": 1798635655.632521,
 "https://dogruhaber.com.tr/hurmuzde-2-tanker-mayina-carparak-patladi": 1798805889.2351716,
 "https://dogruhaber.com.tr/iletisim-baskani-durandan-abye-made-in-europe-uyarisi-dislanirsak-karsilik-veririz": 1798579866.6500516,
@@ -3919,6 +3934,7 @@
 "https://www.trthaber.com/haber/dunya/katil-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-son-24-saatte-2-filistinli-hayatini-kaybetti-968488.html": 1798641636.0980878,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-3-filistinli-hayatini-kaybetti-968254.html": 1798534852.3663793,
 "https://www.trthaber.com/haber/dunya/katil-israilin-gazzeye-duzenledigi-saldirilarda-son-24-saatte-5-filistinli-hayatini-kaybetti-968629.html": 1798720833.32125,
+"https://www.trthaber.com/haber/dunya/katil-israilin-hapishanesinde-ilacsiz-birakilan-filistinli-mahkum-hayatini-kaybetti-968816.html": 1798839043.42657,
 "https://www.trthaber.com/haber/dunya/katil-israilin-yeni-yilin-ilk-gununde-gazzeye-yaptigi-saldirilarda-20-kisi-hayatini-kaybetti-968807.html": 1798824657.0549688,
 "https://www.trthaber.com/haber/dunya/kim-jong-un-trumpa-iyi-hisler-besliyorum-968390.html": 1798612246.9187474,
 "https://www.trthaber.com/haber/dunya/kolombiya-cumhurbaskani-de-la-espriella-abdnin-kubaya-saldirisina-destegini-yineledi-968382.html": 1798609237.9435847,
@@ -3990,6 +4006,7 @@
 "https://www.trthaber.com/haber/dunya/trumptan-macrona-kuba-tepkisi-fransiz-devrimiyle-ilgilen-968217.html": 1798527033.325199,
 "https://www.trthaber.com/haber/dunya/tunusta-gannusiye-adil-yargilanma-engeli-suruyor-968228.html": 1798530649.3736303,
 "https://www.trthaber.com/haber/dunya/ucakta-elektronik-sarj-cihazinin-yaktigi-kisi-hastaneye-kaldirildi-968375.html": 1798607435.5317833,
+"https://www.trthaber.com/haber/dunya/ukmto-hurmuz-bogazindan-gecen-bir-tanker-kaynagi-belirsiz-bir-muhimmatla-vuruldu-968815.html": 1798839043.42657,
 "https://www.trthaber.com/haber/dunya/ukrayna-esir-takaslarinin-surdurulmesi-cok-onemlidir-968489.html": 1798642855.4722176,
 "https://www.trthaber.com/haber/dunya/ukrayna-gercek-anlamda-gerilimin-dusurulmesine-ve-barisa-ihtiyac-var-968492.html": 1798644646.1937115,
 "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-saldirilarinda-11-kisi-hayatini-kaybetti-968317.html": 1798555834.4341145,
@@ -4412,7 +4429,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 2,
+"sayi": 3,
 "tarih": "2027-01-02"
 },
 "hatalar": {

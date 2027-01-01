@@ -2,36 +2,6 @@
 "basliklar": [
 [
 [
-"dera",
-"disis",
-"gerce",
-"guclu",
-"israi",
-"kiniy",
-"kuney",
-"nin",
-"saldi",
-"sekil",
-"suriy",
-"vilay"
-],
-1798730434.6053417
-],
-[
-[
-"den",
-"guney",
-"israi",
-"nin",
-"saldi",
-"suriy",
-"tepki",
-"turki"
-],
-1798730601.7999847
-],
-[
-[
 "deki",
 "guclu",
 "ihlal",
@@ -1806,7 +1776,6 @@
 "https://dogruhaber.com.tr/bursadaki-yilbasi-oncesi-operasyonlara-islami-stklardan-hukuk-cagrisi": 1798558000.1179807,
 "https://dogruhaber.com.tr/cenaze-donusu-kaza-3-olu-3-yarali-var": 1798692048.7765048,
 "https://dogruhaber.com.tr/ceylanpinarda-feci-kaza-3-kisi-hayatini-kaybetti": 1798750232.0240896,
-"https://dogruhaber.com.tr/cig-ve-heyelanda-4-asker-ile-2-sivil-hayatini-kaybetti": 1798471247.5829947,
 "https://dogruhaber.com.tr/claude-kullananlar-dikkat-bilgilerinizi-baskasina-vermis": 1798778452.1651087,
 "https://dogruhaber.com.tr/cnnden-carpici-aciklama-kuba-somurgeci-abd-icin-bir-tehdit-olusturmuyormus": 1798530034.8873608,
 "https://dogruhaber.com.tr/cok-sayida-ukenin-disisleri-bakanlari-irana-gidiyor-aralarinda-turkiye-de-var": 1798812051.0852084,
@@ -1917,7 +1886,6 @@
 "https://dogruhaber.com.tr/imamoglu-cikar-amacli-suc-orgutu-davasinda-aylik-tutukluluk-incelemesi": 1798629462.4564178,
 "https://dogruhaber.com.tr/ingilterede-yeni-sigara-duzenlemesi-omur-boyu-sigara-satilamayacak": 1798789230.9794364,
 "https://dogruhaber.com.tr/ingilterede-zehire-direncli-fareler-nufusu-artiriyor": 1798563037.5647023,
-"https://dogruhaber.com.tr/ingiltereden-abdnin-kuba-saldirisina-tepki-operasyonda-yer-almadik": 1798471247.5829947,
 "https://dogruhaber.com.tr/ingiltereden-sigaraya-omur-boyu-yasak-yeni-nesil-tutun-urunu-alamayacak": 1798744230.5849483,
 "https://dogruhaber.com.tr/insanligin-ortak-degeri-mi-uluslararasi-prestij-ve-siyaset-araci-mi": 1798621835.1354837,
 "https://dogruhaber.com.tr/iran-abd-kubaya-saldirarak-iran-karsisinda-ugradigi-stratejik-yenilgileri-ortbas-etmeye-calisiyor": 1798531254.2177587,
@@ -1930,6 +1898,7 @@
 "https://dogruhaber.com.tr/irandan-petrol-ihracatini-artirmaya-yonelik-hamle": 1798541506.704391,
 "https://dogruhaber.com.tr/isbak-istanbul-bilisim-ve-akilli-kent-teknolojileri-as-1": 1798750851.236848,
 "https://dogruhaber.com.tr/isgal-ordusu-bir-genc-kizi-canli-kalkan-olarak-kullandi": 1798488636.6209772,
+"https://dogruhaber.com.tr/isgal-ordusu-cokuste-bir-bir-intihar-ediyorlar": 1798817144.1157742,
 "https://dogruhaber.com.tr/isgal-rejimi-yeni-yila-bir-cocuk-ve-bir-kadini-katlederek-girdi": 1798755030.9339533,
 "https://dogruhaber.com.tr/isgal-zindanlarinda-bu-yil-kac-filistinli-esir-sehit-oldu": 1798728629.8422287,
 "https://dogruhaber.com.tr/isgalcilerden-bati-seriada-79-donum-filistin-arazisine-daha-el-koyma-karari": 1798476636.052584,
@@ -1970,7 +1939,6 @@
 "https://dogruhaber.com.tr/kuba-lideri-abd-ile-anlasmazliklari-diyalog-yoluyla-cozebiliriz": 1798747836.4329188,
 "https://dogruhaber.com.tr/kuba-lideri-diaz-canel-tehditler-ve-tehlikelerin-sona-ermedigi-uyarisinda-bulundu": 1798740051.6971946,
 "https://dogruhaber.com.tr/kuba-vuruldu-paris-gerildi-trumptan-macrona-fransiz-devrimi-gondermesi": 1798488636.6209772,
-"https://dogruhaber.com.tr/kubadan-abdye-tepki-artik-diplomatik-iliski-yok": 1798471247.5829947,
 "https://dogruhaber.com.tr/kubadan-saldiri-hamlesi-gelecek-mi-kuba-lideri-diaz-canelden-aciklama": 1798522245.8887506,
 "https://dogruhaber.com.tr/kubanin-tahran-buyukelcisi-gerekirse-abdye-askeri-saldiri-duzenleyecegiz": 1798475449.4399667,
 "https://dogruhaber.com.tr/kuran-kursu-hac-umre-nikah-diyanetten-guncelleme": 1798812629.691597,
@@ -3370,7 +3338,6 @@
 "https://www.haksozhaber.net/eisenkot-un-filistin-politikasi-1252854h.htm": 1798801830.69656,
 "https://www.haksozhaber.net/erzurum-da-otobus-sarampole-devrildi-23-kisi-hayatini-kaybetti-26-kisi-yaralandi-1252788h.htm": 1798707052.4464622,
 "https://www.haksozhaber.net/etiyopya-disisleri-bakani-sudan-ordusunu-savasi-ulkesine-tasimaya-calismakla-sucladi-1252759h.htm": 1798626041.9667387,
-"https://www.haksozhaber.net/filistin-den-yeni-israil-hukumetine-saldiri-politikalarini-surdurme-tepkisi-1252688h.htm": 1798471247.5829947,
 "https://www.haksozhaber.net/filistin-ile-dayanisma-eylemleriyle-ozdeslesen-columbia-universitesi-tel-aviv-de-merkez-acti-1252779h.htm": 1798657835.074809,
 "https://www.haksozhaber.net/filistin-topraklarini-gasbeden-siyonistler-bati-seria-da-2026-da-2-bin-650-saldiri-gerceklestirdi-1252821h.htm": 1798750232.0240896,
 "https://www.haksozhaber.net/fransa-da-43-yil-sonra-irkcilik-ve-islamofobiye-karsi-tarihi-yuruyus-yeniden-duzenlendi-1252753h.htm": 1798621257.3894613,
@@ -3830,7 +3797,6 @@
 "https://www.milatgazetesi.com/turkiyede-2026da-37-bin-834-deprem-meydana-geldi": 1798621257.3894613,
 "https://www.milatgazetesi.com/turkiyede-atik-su-aritma-tesisi-sayisi-9-kat-artti": 1798627832.8566072,
 "https://www.milatgazetesi.com/turkiyeden-israilin-suriyedeki-saldirilarina-tepki-2": 1798732850.3433912,
-"https://www.milatgazetesi.com/turkiyeden-kuba-uyarisi-tedbirli-olun": 1798471247.5829947,
 "https://www.milatgazetesi.com/turkiyeden-mozambikteki-teror-saldirilarina-tepki": 1798667434.1409433,
 "https://www.milatgazetesi.com/turkiyenin-osb-sayisi-376ya-ulasti": 1798629635.6426773,
 "https://www.milatgazetesi.com/turkiyenin-yerli-ultrasonlari-2027de-hastanelerde-olacak": 1798533046.020896,

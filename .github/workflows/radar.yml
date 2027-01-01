@@ -15,7 +15,7 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,6 +32,7 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           CEVIRI_EPOSTA: ${{ secrets.CEVIRI_EPOSTA }}
+          GEMINI_ANAHTAR: ${{ secrets.GEMINI_ANAHTAR }}
         run: python radar.py
 
       - name: Gonderilenler listesini kaydet

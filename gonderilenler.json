@@ -2,36 +2,6 @@
 "basliklar": [
 [
 [
-"endis",
-"guven",
-"new",
-"onlem",
-"saldi",
-"siki",
-"squar",
-"teror",
-"times",
-"york"
-],
-1798695026.9966402
-],
-[
-[
-"cumhu",
-"dan",
-"degis",
-"emekl",
-"erdog",
-"hesap",
-"sevin",
-"talim",
-"tum",
-"zam"
-],
-1798695026.9966402
-],
-[
-[
 "capli",
 "deger",
 "duzen",
@@ -1837,6 +1807,33 @@
 "yuruy"
 ],
 1798780830.1727128
+],
+[
+[
+"binle",
+"galat",
+"gazze",
+"kopru",
+"nin",
+"oluyo",
+"sesi",
+"turki"
+],
+1798781440.519386
+],
+[
+[
+"camil",
+"filis",
+"istan",
+"namaz",
+"onces",
+"sabah",
+"topla",
+"vatan",
+"yuruy"
+],
+1798781440.519386
 ]
 ],
 "gorulen": {
@@ -2096,6 +2093,7 @@
 "https://dogruhaber.com.tr/issizlik-rakamlari-aciklandi-17": 1798614637.8635054,
 "https://dogruhaber.com.tr/istanbul-valiligi-acikladi-yilbasi-ve-galata-yuruyusu-icin-kapanacak-yollar-belli-oldu": 1798613437.1267874,
 "https://dogruhaber.com.tr/istanbulda-filistin-icin-buyuk-bulusma": 1798779029.4817939,
+"https://dogruhaber.com.tr/istanbulda-filistin-icin-yuruyus-vatandaslar-sabah-namazi-oncesi-camilerde-toplandi": 1798781440.519386,
 "https://dogruhaber.com.tr/istanbulda-metro-seferlerine-duzenleme-bazi-hatlar-sabaha-kadar-calisacak": 1798694433.9009829,
 "https://dogruhaber.com.tr/istanbulda-trafik-yogunlugu-yuzde-76ya-cikti-2": 1798440634.1241813,
 "https://dogruhaber.com.tr/istanbulda-yilbasi-tedbirleri-kapsaminda-52-bin-personel-gorev-yapacak": 1798523434.055372,
@@ -3103,6 +3101,7 @@
 "https://www.aa.com.tr/tr/kultur/turkmen-sinemasinin-usta-yonetmeni-hocakulu-narliyev-vefat-etti/4173320": 1798453850.1692302,
 "https://www.aa.com.tr/tr/kultur/yilin-ilk-haftasinda-6-film-vizyona-girecek/4176985": 1798718455.8963878,
 "https://www.aa.com.tr/tr/kultur/zorlu-psm-2026da-1300-etkinlikte-600-bine-yakin-sanatseveri-agirladi/4174966": 1798565080.3788242,
+"https://www.aa.com.tr/tr/live-blog/filistine-destek-icin-galata-koprusunde-duzenlenecek-yuruyuse-katilacak-olanlar-toplanmaya-basladi/7590": 1798781440.519386,
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-basladi/4173556": 1798463436.671729,
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ucuncu-gun-tamamlandi/4173953": 1798491055.1014762,
 "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinin-odul-toreni-yapildi/4176300": 1798668058.5568898,
@@ -3520,6 +3519,7 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals": 1798696857.4624612,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim": 1798762836.5057564,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year": 1798771840.8251579,
+"https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds": 1798781440.519386,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its": 1798478434.7680037,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable": 1798650651.6473606,
 "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2": 1798644053.6167881,
@@ -4126,7 +4126,6 @@
 "https://www.trthaber.com/haber/dunya/avrupada-hastanelerde-maske-alarmi-968466.html": 1798633849.484217,
 "https://www.trthaber.com/haber/dunya/avrupada-siber-saldirilar-son-ceyrekte-yuzde-207-artti-968103.html": 1798446037.4837089,
 "https://www.trthaber.com/haber/dunya/bangladeste-eski-basbakan-hasinanin-donus-girisimi-nedeniyle-cikan-olaylarda-11-kisi-oldu-968174.html": 1798489863.867167,
-"https://www.trthaber.com/haber/dunya/bati-avrupalilar-ve-abdliler-sirketlerin-yapay-zekayi-sorumlu-sekilde-gelistirecegine-guvenmiyor-968073.html": 1798435238.2111297,
 "https://www.trthaber.com/haber/dunya/bati-seriada-52-filistinliyi-gozaltina-alan-isgalci-israil-ordusu-bir-genc-kizi-canli-kalkan-olarak-kullandi-968117.html": 1798449034.4543874,
 "https://www.trthaber.com/haber/dunya/bati-seriada-katil-israil-askerlerinin-actigi-ateste-yaralanan-filistinli-cocuk-hayatini-kaybetti-968210.html": 1798525235.1221018,
 "https://www.trthaber.com/haber/dunya/bazi-hava-yolu-sirketleri-kuba-ucuslarini-askiya-aldi-968186.html": 1798515637.679285,
@@ -4328,7 +4327,6 @@
 "https://www.trthaber.com/haber/dunya/ukrayna-gercek-anlamda-gerilimin-dusurulmesine-ve-barisa-ihtiyac-var-968492.html": 1798644646.1937115,
 "https://www.trthaber.com/haber/dunya/ukrayna-rusyada-havacilik-fabrikasina-saldiri-duzenledik-968167.html": 1798479049.3264031,
 "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-saldirilarinda-11-kisi-hayatini-kaybetti-968317.html": 1798555834.4341145,
-"https://www.trthaber.com/haber/dunya/uluslararasi-af-orgutunden-israilin-2-yildir-alikoydugu-doktor-ebu-safiyyenin-serbest-birakilmasi-cagrisi-968072.html": 1798435238.2111297,
 "https://www.trthaber.com/haber/dunya/vietnamda-13-kaplani-yasa-disi-yollarla-tuttugu-belirlenen-4-supheli-yakalandi-968597.html": 1798708239.0801964,
 "https://www.trthaber.com/haber/dunya/vodafonea-siber-saldiri-25-bine-kadar-musteri-etkilendi-968075.html": 1798436432.3545735,
 "https://www.trthaber.com/haber/dunya/yandex-rusyada-telegram-ve-youtubea-yonelik-reklam-hizmetlerini-durdurdu-968514.html": 1798668058.5568898,
@@ -4594,6 +4592,7 @@
 "https://www.trthaber.com/haber/gundem/turk-kizilaydan-gazzeye-cadir-destegi-968140.html": 1798456833.791377,
 "https://www.trthaber.com/haber/gundem/turkiye-2026da-diplomasinin-merkezlerinden-oldu-968418.html": 1798618835.1649065,
 "https://www.trthaber.com/haber/gundem/turkiye-ekonomisinin-2027-yol-haritasi-belli-oldu-968442.html": 1798624853.5377731,
+"https://www.trthaber.com/haber/gundem/turkiye-gazzenin-sesi-oluyor-binlerce-kisi-galata-koprusunde-968728.html": 1798781440.519386,
 "https://www.trthaber.com/haber/gundem/turkiye-kuresel-diplomasi-trafiginin-onemli-merkezlerinden-oldu-968604.html": 1798710037.0226505,
 "https://www.trthaber.com/haber/gundem/turkiyede-atik-su-aritma-tesisi-sayisi-9-kat-artti-968446.html": 1798626102.799937,
 "https://www.trthaber.com/haber/gundem/turkiyeden-israilin-suriyenin-guneyindeki-saldirilarina-tepki-968651.html": 1798730601.7999847,
@@ -4747,7 +4746,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 27,
+"sayi": 29,
 "tarih": "2027-01-01"
 },
 "hatalar": {

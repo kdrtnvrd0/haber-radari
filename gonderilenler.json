@@ -2,62 +2,6 @@
 "basliklar": [
 [
 [
-"1000",
-"dogru",
-"duzen",
-"frans",
-"saldi",
-"siber",
-"yakla",
-"yil"
-],
-1798720833.32125
-],
-[
-[
-"etiyo",
-"kenti",
-"oldur",
-"onlar",
-"ordus",
-"sinir",
-"sivil",
-"sucla",
-"sudan"
-],
-1798720833.32125
-],
-[
-[
-"147",
-"ekipl",
-"ele",
-"gecir",
-"gumru",
-"kilog",
-"litre",
-"muhaf",
-"opera",
-"uyust"
-],
-1798720833.32125
-],
-[
-[
-"duzen",
-"filis",
-"gazze",
-"hayat",
-"israi",
-"katil",
-"kaybe",
-"saatt",
-"saldi"
-],
-1798720833.32125
-],
-[
-[
 "balik",
 "donem",
 "duzen",
@@ -1621,6 +1565,46 @@
 "yanin"
 ],
 1798805889.2351716
+],
+[
+[
+"abluk",
+"camiy",
+"duzen",
+"husil",
+"isler",
+"ofisi",
+"olu",
+"onlar",
+"saldi",
+"taiz",
+"var",
+"yaral"
+],
+1798807829.6119528
+],
+[
+[
+"avust",
+"kutla",
+"yaral",
+"yilba"
+],
+1798807829.6119528
+],
+[
+[
+"gecit",
+"ilk",
+"irak",
+"katil",
+"kez",
+"nun",
+"ordus",
+"pesme",
+"toren"
+],
+1798807829.6119528
 ]
 ],
 "gorulen": {
@@ -1836,6 +1820,7 @@
 "https://dogruhaber.com.tr/hamas-israilin-unicef-icra-kuruluna-secilmesi-ahlaki-bir-celiski": 1798569632.5978184,
 "https://dogruhaber.com.tr/hamas-lideri-el-hayyeden-el-fetihe-mesaj-milli-birligi-yeniden-saglamak-tarihi-bir-sorumluluktur": 1798753835.039847,
 "https://dogruhaber.com.tr/hamas-lideri-el-hayyeden-hizbullah-ile-dayanisma-mesaji": 1798530649.3736303,
+"https://dogruhaber.com.tr/hanzala-grubu-siyonist-rejimin-gizli-askeri-merkezlerine-ait-goruntuleri-paylasti": 1798807829.6119528,
 "https://dogruhaber.com.tr/hasinanin-ulkeye-donus-girisimi-sonrasi-cok-sayida-kisi-oldu": 1798490436.8060045,
 "https://dogruhaber.com.tr/hastanelerde-yeni-donem-kurallar-degisti": 1798534249.1562524,
 "https://dogruhaber.com.tr/hatayda-kusma-sorunu-olan-bebegin-agzinin-bantlandigi-iddiasi-bakanlik-harekete-gecti": 1798605634.8570418,
@@ -1952,6 +1937,7 @@
 "https://dogruhaber.com.tr/nilufer-apartmani-davasinin-firarisi-turkiyeye-getirildi": 1798527657.2269902,
 "https://dogruhaber.com.tr/ogretmen-ve-ogrencilerden-anlamli-calisma-kubbetus-sahra-rolyefi": 1798797650.1416576,
 "https://dogruhaber.com.tr/panamanin-eski-devlet-baskani-martinelliye-10-yil-hapis-cezasi": 1798725033.2263527,
+"https://dogruhaber.com.tr/pesmerge-ilk-kez-irak-ordusunun-gecit-torenine-katilacak": 1798807829.6119528,
 "https://dogruhaber.com.tr/peygamber-sevdalilari-vakfindan-dunya-kudus-haftasi-mesaji": 1798701635.6626034,
 "https://dogruhaber.com.tr/peygamber-sevdalilarindan-halka-siyer-yarismasina-katilim-cagrisi": 1798528836.210337,
 "https://dogruhaber.com.tr/pezeskiyan-kuresel-ekonominin-nabzi-hurmuz-bogazindan-gecer": 1798618835.1649065,
@@ -2186,7 +2172,6 @@
 "https://www.aa.com.tr/tr/dunya/avustralyali-yazarin-yapay-zeka-kullandigi-iddialarinin-ardindan-hikayeleri-yayimlandigi-dergiden-kaldirildi/4175360": 1798616437.0935152,
 "https://www.aa.com.tr/tr/dunya/axios-trump-irana-yonelik-yeni-saldiri-konusunda-henuz-bir-karara-varmadi/4177426": 1798744832.4692984,
 "https://www.aa.com.tr/tr/dunya/baede-dubai-tel-aviv-seferini-yapan-ucagi-kacirmaya-tesebbusle-suclanan-pilot-terorden-yargilanacak/4175624": 1798626041.9667387,
-"https://www.aa.com.tr/tr/dunya/bati-himalayalarda-yagis-kaynakli-afetlerde-son-iki-gunde-en-az-12-kisi-hayatini-kaybetti/4173523": 1798461633.3378017,
 "https://www.aa.com.tr/tr/dunya/bati-seriada-israil-askerlerinin-actigi-ateste-yaralanan-filistinli-cocuk-hayatini-kaybetti/4174147": 1798524639.3889737,
 "https://www.aa.com.tr/tr/dunya/belcika-savunma-bakani-ulkesinin-natonun-yuzde-2lik-savunma-harcamasi-hedefine-ulastigini-duyurdu/4175782": 1798632651.696303,
 "https://www.aa.com.tr/tr/dunya/belcika-ve-hollandadaki-bankalardan-cevrim-ici-hizmetlerde-kisitlama/4175812": 1798633849.484217,
@@ -2395,6 +2380,7 @@
 "https://www.aa.com.tr/tr/dunya/suriyenin-kuzeybatisindaki-kamplarda-kis-evlerine-donemeyen-ailelerin-yasam-mucadelesini-agirlastiriyor/4174313": 1798536603.7852757,
 "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-cazan-kentinde-erken-uyari-sistemi-devreye-girdi/4175075": 1798575577.749414,
 "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-necran-ile-cazan-bolgelerinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4176095": 1798647637.0491436,
+"https://www.aa.com.tr/tr/dunya/taiz-abluka-isleri-ofisi-husilerin-camiye-duzenledigi-saldirida-onlarca-olu-ve-yarali-var/4178028": 1798807829.6119528,
 "https://www.aa.com.tr/tr/dunya/trump-abdden-somaliye-para-transferini-yasaklayan-kararnameyi-imzaladi/4176621": 1798710037.0226505,
 "https://www.aa.com.tr/tr/dunya/trump-kubadaki-amerikalilarin-tahliyesi-icin-calistiklarini-soyledi/4177529": 1798767042.1519637,
 "https://www.aa.com.tr/tr/dunya/trump-kubadaki-silah-teknolojisinin-iran-kaynakli-olabilecegini-one-surdu/4175289": 1798612838.0909936,
@@ -3864,6 +3850,7 @@
 "https://www.trthaber.com/haber/dunya/asya-pasifik-ulkelerinden-abdnin-kubaya-yonelik-saldirisina-tepki-968319.html": 1798556454.5687916,
 "https://www.trthaber.com/haber/dunya/avrupada-2026da-14-milyon-futbol-sahasi-buyuklugunde-orman-yandi-968535.html": 1798689652.3758616,
 "https://www.trthaber.com/haber/dunya/avrupada-hastanelerde-maske-alarmi-968466.html": 1798633849.484217,
+"https://www.trthaber.com/haber/dunya/avusturyada-yilbasi-kutlamalarinda-en-az-30-kisi-yaralandi-968790.html": 1798807829.6119528,
 "https://www.trthaber.com/haber/dunya/bangladeste-eski-basbakan-hasinanin-donus-girisimi-nedeniyle-cikan-olaylarda-11-kisi-oldu-968174.html": 1798489863.867167,
 "https://www.trthaber.com/haber/dunya/bati-seriada-katil-israil-askerlerinin-actigi-ateste-yaralanan-filistinli-cocuk-hayatini-kaybetti-968210.html": 1798525235.1221018,
 "https://www.trthaber.com/haber/dunya/bazi-hava-yolu-sirketleri-kuba-ucuslarini-askiya-aldi-968186.html": 1798515637.679285,
@@ -3926,6 +3913,7 @@
 "https://www.trthaber.com/haber/dunya/hindistanda-50-milyon-davaya-yapay-zeka-cozumu-968193.html": 1798520457.015145,
 "https://www.trthaber.com/haber/dunya/hindistanda-yogun-kar-yagisi-nedeniyle-28-kisi-hayatini-kaybetti-968403.html": 1798615853.9974616,
 "https://www.trthaber.com/haber/dunya/hirvatistanda-bankalara-ve-market-zincirine-yonelik-siber-saldiri-duzenlendi-968413.html": 1798616742.777086,
+"https://www.trthaber.com/haber/dunya/hollandada-havai-fisek-yasaginin-uygulandigi-ilk-yilbasinda-1-kisi-oldu-968789.html": 1798807829.6119528,
 "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-2026-bilancosu-gemi-trafigi-savas-oncesi-seviyenin-yuzde-81-altinda-kaldi-968582.html": 1798704634.3639262,
 "https://www.trthaber.com/haber/dunya/ingiltere-normandiya-kiyilarinda-duzensiz-gocle-mucadele-eden-fransiz-polisini-finanse-edecek-968529.html": 1798687846.7180662,
 "https://www.trthaber.com/haber/dunya/ingilterede-18-yas-alti-icin-omur-boyu-sigara-yasagi-basladi-968719.html": 1798774831.2865403,
@@ -4258,7 +4246,6 @@
 "https://www.trthaber.com/haber/gundem/e-ruhsat-ile-insaatta-zaman-ve-maliyet-kaybi-azalacak-968267.html": 1798537834.1679847,
 "https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-finalde-968499.html": 1798648834.6804032,
 "https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-ikinci-oldu-968499.html": 1798656635.1072383,
-"https://www.trthaber.com/haber/gundem/ege-denizinde-48-buyuklugunde-deprem-968147.html": 1798461633.3378017,
 "https://www.trthaber.com/haber/gundem/egitimde-2026ya-pisa-ve-akademi-damgasi-968256.html": 1798535434.804875,
 "https://www.trthaber.com/haber/gundem/emekli-maaslarina-ek-zam-icin-kritik-takvim-belli-oldu-968697.html": 1798750232.0240896,
 "https://www.trthaber.com/haber/gundem/emine-erdogan-2027-iyiligin-ve-hakkaniyetin-cogaldigi-bir-yil-olsun-968623.html": 1798716645.8117135,
@@ -4405,6 +4392,7 @@
 "https://www.trthaber.com/haber/turkiye/baskentte-yilbasi-gecesi-32-bin-361-personel-gorev-yapacak-968388.html": 1798612246.9187474,
 "https://www.trthaber.com/haber/turkiye/beynindeki-tumorden-kurtuldu-sag-gozu-yeniden-gordu-968280.html": 1798542053.737633,
 "https://www.trthaber.com/haber/turkiye/bireysel-sosyal-hizmet-danismanligi-ile-4-bin-878-aileye-destek-saglaniyor-968316.html": 1798555834.4341145,
+"https://www.trthaber.com/haber/turkiye/bozcaada-feribot-seferleri-firtina-nedeniyle-iptal-edildi-968787.html": 1798807829.6119528,
 "https://www.trthaber.com/haber/turkiye/ceylanpinarda-feci-kaza-3-kisi-hayatini-kaybetti-cocuklarin-da-bulundugu-6-kisi-yaralandi-968695.html": 1798749630.794971,
 "https://www.trthaber.com/haber/turkiye/corumda-park-halindeki-traktorde-yangin-cikti-4-arac-zarar-gordu-968182.html": 1798503635.403019,
 "https://www.trthaber.com/haber/turkiye/dogu-akdeniz-icin-kuvvetli-yagis-uyarisi-968234.html": 1798531254.2177587,
@@ -4448,6 +4436,7 @@
 "https://www.trthaber.com/haber/turkiye/konyada-coken-binanin-ardindan-3-supheli-daha-gozaltinda-968312.html": 1798553433.8898506,
 "https://www.trthaber.com/haber/turkiye/kusadasinda-depoda-170-litre-etil-alkol-ele-gecirildi-968757.html": 1798795842.7385938,
 "https://www.trthaber.com/haber/turkiye/mardinde-4-yasindaki-cocuk-kalp-krizi-gecirdi-968261.html": 1798535434.804875,
+"https://www.trthaber.com/haber/turkiye/marmara-denizinde-musilaj-tehlikesi-tabanda-devam-ediyor-968788.html": 1798807829.6119528,
 "https://www.trthaber.com/haber/turkiye/milli-sporculardan-2026da-7027-madalya-968672.html": 1798735830.114548,
 "https://www.trthaber.com/haber/turkiye/muradiyeye-618-konteyner-ve-1497-cadir-kuruldu-968328.html": 1798561846.7370105,
 "https://www.trthaber.com/haber/turkiye/musta-ambulans-ucak-yenidogan-bebek-icin-havalandi-968199.html": 1798522245.8887506,
@@ -4479,7 +4468,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 86,
+"sayi": 89,
 "tarih": "2027-01-01"
 },
 "hatalar": {

@@ -348,12 +348,13 @@ def gemini_tweet(h):
         "contents": [{"role": "user", "parts": [{"text": girdi}]}],
         "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json", "maxOutputTokens": 400},
     }
-    for model in ([gemini_model] if gemini_model else GEMINI_MODELLER):
+    for model in ([gemini_model] if gemini_model else []) + [m for m in GEMINI_MODELLER if m != gemini_model]:
         try:
             r = requests.post(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                 headers={"x-goog-api-key": GEMINI_ANAHTAR}, json=govde, timeout=30)
-            if r.status_code == 404:      # bu model yok, sıradakini dene
+            if r.status_code == 404 or r.status_code >= 500:   # model yok ya da geçici arıza: sıradakini dene
+                print("Gemini", model, "cevap vermedi:", r.status_code)
                 continue
             if r.status_code == 429:      # günlük/dakikalık hak doldu: bu çalışmada bir daha deneme
                 print("Gemini hakkı doldu (429), eski yönteme dönüldü.")
@@ -374,6 +375,7 @@ def gemini_tweet(h):
             bas = "🔴 " + buyuk_harf(baslik.lstrip("🔴 ").rstrip("."))
             h["g_baslik"] = bas
             paragraflar = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", metin) if p.strip()]
+            h["g_metin"] = " ".join(paragraflar)
             tweet = bas
             for p in paragraflar:          # sığdığı kadar paragraf ekle
                 if x_uzunluk(tweet) + 2 + x_uzunluk(p) > 275:
@@ -600,8 +602,13 @@ def main():
         tek_tek = yeniler[:min(TEK_TEK_GONDERIM, max(kalan_hak, 0))]
         fazlasi = yeniler[len(tek_tek):]
         for h in tek_tek:
-            bas, alt, tweet = hazirla(h)
-            tweet = gemini_tweet(h) or tweet
+            g = gemini_tweet(h)
+            if g and h.get("dil", "tr") != "tr":   # yabancı haber: çeviriyi de Gemini yapmış olur
+                bas, tweet = h["g_baslik"], g
+                alt = (h["g_metin"] + "\n" if h.get("g_metin") else "") + f'Kaynak: {h["kaynak"]} (otomatik çeviri)'
+            else:
+                bas, alt, tweet = hazirla(h)
+                tweet = g or tweet
             if gonder(bas, alt, link=h["link"], oncelik=4, tweet=tweet, kapak=kapak_hazirla(h, bas)):
                 gunluk["sayi"] += 1
         if fazlasi and gunluk["sayi"] < GUNLUK_SINIR:

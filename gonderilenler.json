@@ -1609,6 +1609,19 @@
 "turki"
 ],
 1798836633.2362142
+],
+[
+[
+"abd",
+"dan",
+"iran",
+"karsi",
+"nin",
+"saldi",
+"uyari",
+"verme"
+],
+1798837830.4882812
 ]
 ],
 "gorulen": {
@@ -1863,7 +1876,6 @@
 "https://dogruhaber.com.tr/kamu-konutlarinda-2027-kira-tarifesi-belli-oldu": 1798551050.2294054,
 "https://dogruhaber.com.tr/kars-harakani-havalimaninin-yeni-pisti-ilk-ucusla-hizmete-alindi": 1798737631.2290425,
 "https://dogruhaber.com.tr/karsta-egitime-1-gun-ara-verildi": 1798653656.1800866,
-"https://dogruhaber.com.tr/kartal-dr-lutfi-kirdar-sehir-hastanesi-1": 1798491654.4675748,
 "https://dogruhaber.com.tr/kassam-tugaylari-duyurmustu-ittihadul-ulemadan-yilin-son-gununu-ibadetle-gecirin-cagrisi": 1798648834.6804032,
 "https://dogruhaber.com.tr/kayseride-fecrin-yigitleri-sabah-namazinda-bulustu": 1798792849.8230088,
 "https://dogruhaber.com.tr/kesmirde-cig-65-kisi-hayatini-kaybetti": 1798726234.1081574,
@@ -1960,10 +1972,6 @@
 "https://dogruhaber.com.tr/tasinmaz-satislarinda-yeni-donem-veriler-aylik-olarak-aktarilacak": 1798626041.9667387,
 "https://dogruhaber.com.tr/tayvan-lideri-laiden-trumpin-cin-aciklamasina-tepki": 1798834230.2474146,
 "https://dogruhaber.com.tr/tc-bakirkoy-12-asliye-ceza-mahkemesi": 1798664455.9754128,
-"https://dogruhaber.com.tr/tc-buyukcekmece-cumhuriyet-bassavciligi": 1798491654.4675748,
-"https://dogruhaber.com.tr/tc-buyukcekmece-cumhuriyet-bassavciligi-1": 1798491654.4675748,
-"https://dogruhaber.com.tr/tc-buyukcekmece-cumhuriyet-bassavciligi-2": 1798491654.4675748,
-"https://dogruhaber.com.tr/tc-buyukcekmececumhuriyet-bassavciligi": 1798491654.4675748,
 "https://dogruhaber.com.tr/tdk-acikladi-2026-yilinin-kelimesi-belli-oldu": 1798627239.6088629,
 "https://dogruhaber.com.tr/tehlike-buyuyor-dolandiricilarin-yeni-silahi-yapay-zeka-ile-ses-ve-goruntu-taklidi": 1798715432.5466757,
 "https://dogruhaber.com.tr/teknopark-ve-ar-ge-merkezlerinde-uzaktan-calisma-tesviki-31-marta-kadar-uzatildi": 1798711256.4975395,
@@ -3103,7 +3111,6 @@
 "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project": 1798788029.0155425,
 "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony": 1798805431.4888506,
 "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump": 1798788029.0155425,
-"https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window": 1798491654.4675748,
 "https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form": 1798553433.8898506,
 "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump": 1798536035.1252217,
 "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs": 1798589342.6811335,
@@ -3647,6 +3654,7 @@
 "https://www.milatgazetesi.com/irakta-yerinden-edilenler-icin-konut-projesi": 1798753234.403696,
 "https://www.milatgazetesi.com/iran-havalimanlari-yeniden-hizmete-acildi": 1798645836.062465,
 "https://www.milatgazetesi.com/iran-hurmuzde-mayina-carpan-2-petrol-tankeri-alev-aldi": 1798794052.110183,
+"https://www.milatgazetesi.com/irandan-abdnin-saldirisina-karsilik-verme-uyarisi": 1798837830.4882812,
 "https://www.milatgazetesi.com/israil-basini-irana-karsi-yuksek-alarmdayiz": 1798668058.5568898,
 "https://www.milatgazetesi.com/israil-gazzeye-saldirdi-1-kisi-vefat-etti": 1798749065.5010667,
 "https://www.milatgazetesi.com/israil-gazzeyi-vurdu-20-sehit": 1798823432.3471932,
@@ -4417,7 +4425,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 0,
+"sayi": 1,
 "tarih": "2027-01-02"
 },
 "hatalar": {

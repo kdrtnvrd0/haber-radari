@@ -1824,6 +1824,37 @@
 "yuruy"
 ],
 1798762836.5057564
+],
+[
+[
+"200",
+"bin",
+"cikis",
+"cocug",
+"disin",
+"engel",
+"gazze",
+"israi",
+"kisit",
+"tedav",
+"yurt"
+],
+1798766430.3311858
+],
+[
+[
+"224",
+"ayda",
+"hayat",
+"husil",
+"kaybe",
+"saldi",
+"sivil",
+"taiz",
+"yemen",
+"yonel"
+],
+1798766430.3311858
 ]
 ],
 "gorulen": {
@@ -2537,6 +2568,7 @@
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirilarda-1-kadin-ve-1-cocuk-hayatini-kaybetti-9-kisi-yaralandi/4177446": 1798749630.794971,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-duzenledigi-saldirilarda-2-filistinli-hayatini-kaybetti-2-kisi-yaralandi/4173211": 1798450835.3663974,
 "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-saldirilarinda-hayatini-kaybeden-filistinlilerin-sayisi-75-bine-ulasti/4173591": 1798465237.2250626,
+"https://www.aa.com.tr/tr/dunya/israilin-kisitlamalari-gazzede-5-bin-200-cocugun-tedavi-icin-yurt-disina-cikisini-engelliyor/4177563": 1798766430.3311858,
 "https://www.aa.com.tr/tr/dunya/israilin-tedavi-icin-binlerce-kisiyi-beklettigi-gazzede-bugun-sadece-10-hasta-bolge-disina-cikabildi/4177280": 1798732237.399093,
 "https://www.aa.com.tr/tr/dunya/israilin-unicef-icra-kurulu-uyeligi-filistinli-cocuklara-yonelik-agir-ihlalleri-yeniden-gundeme-tasidi/4176971": 1798717834.0265458,
 "https://www.aa.com.tr/tr/dunya/israilli-komutandan-filistinlilerin-canli-kalkan-yapildigini-genelkurmay-baskani-dahil-herkes-biliyordu-itirafi/4176812": 1798710037.0226505,
@@ -2640,6 +2672,7 @@
 "https://www.aa.com.tr/tr/dunya/yemen-disisleri-bakanindan-uluslararasi-topluma-taiz-kusatmasinin-kaldirilmasi-icin-acil-adim-atma-cagrisi/4176165": 1798654843.0853467,
 "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizde-duzenledigi-balistik-fuze-saldirisinda-1-kisi-oldu-52-kisi-yaralandi/4176229": 1798660253.5511794,
 "https://www.aa.com.tr/tr/dunya/yemen-ordusu-husilere-yonelik-1237-operasyonda-863-kisi-etkisiz-hale-getirildi/4174945": 1798563654.21692,
+"https://www.aa.com.tr/tr/dunya/yemende-husilerin-taize-yonelik-saldirilarinda-5-ayda-224-sivil-hayatini-kaybetti/4177576": 1798766430.3311858,
 "https://www.aa.com.tr/tr/dunya/yemenin-kusatma-altindaki-taiz-kentinde-derinlesen-insani-kriz-icin-bmye-acil-mudahale-cagrisi-yapildi/4173529": 1798463436.671729,
 "https://www.aa.com.tr/tr/dunya/yeni-zelanda-ve-bazi-pasifik-ada-ulkeleri-kutlamalarla-2027ye-girdi/4176992": 1798719502.447842,
 "https://www.aa.com.tr/tr/dunya/yunanistanda-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocakta-baslayacak/4175689": 1798628479.0754747,
@@ -4705,7 +4738,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 16,
+"sayi": 18,
 "tarih": "2027-01-01"
 },
 "hatalar": {

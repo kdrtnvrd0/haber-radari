@@ -2,37 +2,6 @@
 "basliklar": [
 [
 [
-"200",
-"bin",
-"cikis",
-"cocug",
-"disin",
-"engel",
-"gazze",
-"israi",
-"kisit",
-"tedav",
-"yurt"
-],
-1798766430.3311858
-],
-[
-[
-"224",
-"ayda",
-"hayat",
-"husil",
-"kaybe",
-"saldi",
-"sivil",
-"taiz",
-"yemen",
-"yonel"
-],
-1798766430.3311858
-],
-[
-[
 "acikl",
 "geldi",
 "iskel",
@@ -1809,6 +1778,21 @@
 "urdun"
 ],
 1798852232.991201
+],
+[
+[
+"alind",
+"duzey",
+"hedef",
+"iran",
+"konut",
+"nyt",
+"saldi",
+"ust",
+"yetki",
+"yonel"
+],
+1798852847.8456802
 ]
 ],
 "gorulen": {
@@ -3622,6 +3606,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz": 1798585256.2465599,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-irgc-chief-says-us-has-no-choice-admit-defeat": 1798637819.083896,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-violating-oil-tanker-struck-naval-mine-while-transiting": 1798569049.6796808,
+"https://www.middleeasteye.net/live-blog/live-blog-update/iraq-reports-attacks-pmf-headquarters-and-three-other-sites": 1798852847.8456802,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-al-nujaba-movement-accepts-order-dismantle-brigade": 1798653656.1800866,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-chief-says-enemy-counting-irans-economic-collapse-after-military": 1798812629.691597,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-recalls-ambassador-uae-and-close-netanyahy-ally-after-reports": 1798641057.3284912,
@@ -4192,6 +4177,7 @@
 "https://www.trthaber.com/haber/dunya/nijeryada-ucak-dustu-4-kisi-hayatini-kaybetti-968203.html": 1798523434.055372,
 "https://www.trthaber.com/haber/dunya/nissan-abdde-196-bini-askin-araci-geri-cagiriyor-968331.html": 1798563037.5647023,
 "https://www.trthaber.com/haber/dunya/nsa-guvenlik-acigi-barindiran-kriptografik-algoritmalari-acikladi-968544.html": 1798691449.0113058,
+"https://www.trthaber.com/haber/dunya/nyt-irana-yonelik-saldirilarda-ust-duzey-yetkililerin-konutlari-da-hedef-alindi-968836.html": 1798852847.8456802,
 "https://www.trthaber.com/haber/dunya/nyt-israilin-iranda-cogunlukla-evleri-hedef-alan-saldirilarinda-en-az-400-sivil-hayatini-kaybetti-968517.html": 1798668647.2690732,
 "https://www.trthaber.com/haber/dunya/nyt-trump-cin-otomobillerini-2042ye-kadar-yasaklayan-yasayi-imzaladi-968619.html": 1798716036.7878785,
 "https://www.trthaber.com/haber/dunya/openai-kurucusu-sam-altman-kiyamete-hazirlanmak-icin-milyonlarca-dolar-harciyor-968365.html": 1798602635.1763916,
@@ -4656,7 +4642,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 43,
+"sayi": 45,
 "tarih": "2027-01-02"
 },
 "hatalar": {

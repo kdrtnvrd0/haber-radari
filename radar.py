@@ -35,7 +35,7 @@ KAPAK_ACIK = True           # haberin fotoğrafından şeritli kapak çizip bild
 FONT_YOLLARI = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
                 "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"]
 GEMINI_ANAHTAR = os.environ.get("GEMINI_ANAHTAR", "").strip()  # verilirse tweet metnini Gemini yazar (ücretsiz hak)
-GEMINI_MODELLER = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"]  # önce güçlü model
+GEMINI_MODELLER = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.6-flash"]  # güçlü modeller ücretsiz pakette zaman aşımına düşüyor
 GEMINI_BEKLEME = 5          # iki istek arası saniye (ücretsiz dakikalık sınırı aşmamak için)
 CEVIRI_EPOSTA = os.environ.get("CEVIRI_EPOSTA", "").strip()  # verilirse günlük çeviri hakkı 5.000'den 50.000 karaktere çıkar
 
@@ -597,6 +597,8 @@ def gonder(baslik, mesaj, link=None, oncelik=3, tweet=None, kapak=None, paylas=N
             if r.status_code == 200:
                 return True
             print("Kapaklı gönderim olmadı:", r.status_code, r.text[:150])
+            if r.status_code == 429:      # bildirim servisinin sınırı: resimsiz denemek de boşuna
+                return False
         except Exception as hata:
             print("Kapaklı gönderim hatası:", str(hata)[:150])
     try:
@@ -677,7 +679,7 @@ def main():
         kalan_hak = GUNLUK_SINIR - gunluk["sayi"]
         tek_tek = yeniler[:min(TEK_TEK_GONDERIM, max(kalan_hak, 0))]
         fazlasi = yeniler[len(tek_tek):]
-        hazir = []
+        hazir, gonderilemeyen = [], 0
         for h in tek_tek:
             g = gemini_tweet(h)
             if g:   # başlığı ve metni Gemini yeniden yazdı (yabancı haberde çeviriyi de o yaptı)
@@ -696,12 +698,18 @@ def main():
             paylas = PAYLAS_SAYFASI + "#i=" + ad + "&t=" + quote(tweet, safe="") if (yayinda and kapak) else None
             if gonder(bas, alt, link=h["link"], oncelik=4, tweet=tweet, kapak=kapak, paylas=paylas):
                 gunluk["sayi"] += 1
+            else:   # gönderilemedi (ör. bildirim servisinin sınırı): unutma, sonraki taramada yeniden dene
+                gorulen.pop(anahtar(h["link"]), None)
+                kok = sorted(kokler(h["baslik"])) if h.get("dil", "tr") == "tr" else None
+                basliklar[:] = [b for b in basliklar if b[0] != kok]
+                gonderilemeyen += 1
         if fazlasi and gunluk["sayi"] < GUNLUK_SINIR:
             satirlar = [f'{hazirla(h, ozetsiz=True)[0]} ({h["kaynak"]})' for h in fazlasi[:25]]
             ek = f"\n(+{len(fazlasi) - 25} başlık daha)" if len(fazlasi) > 25 else ""
             if gonder(f"{len(fazlasi)} başlık daha", "\n".join(satirlar) + ek, oncelik=3):
                 gunluk["sayi"] += 1
-        print(f"{calisan}/{len(kaynaklar)} kaynak okundu, {len(yeniler)} yeni eşleşme gönderildi.")
+        print(f"{calisan}/{len(kaynaklar)} kaynak okundu, {len(yeniler)} yeni eşleşme; "
+              f"{gonderilemeyen} tanesi gönderilemedi (sonraki taramada yeniden denenecek).")
 
     # eski kayıtları temizle
     esik = simdi - HATIRLAMA_GUN * 86400

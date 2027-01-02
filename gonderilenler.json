@@ -2041,6 +2041,20 @@
 "unive"
 ],
 1798864242.0961022
+],
+[
+[
+"altin",
+"atesl",
+"caliy",
+"dan",
+"fuzel",
+"iran",
+"isgal",
+"siren",
+"topra"
+],
+1798866632.1732705
 ]
 ],
 "gorulen": {
@@ -2276,6 +2290,7 @@
 "https://dogruhaber.com.tr/iran-lideri-mucteba-hamaneyden-abdnin-kuba-saldirisina-tepki": 1798568252.9922464,
 "https://dogruhaber.com.tr/iran-savaslarda-hasar-goren-tum-havalimanlarinin-yeniden-hizmete-acildigini-duyurdu": 1798647047.1944625,
 "https://dogruhaber.com.tr/irandan-abd-ve-israile-sert-karsilik-verilecegi-mesaji": 1798863029.7091718,
+"https://dogruhaber.com.tr/irandan-fuzeler-ateslendi-isgal-altindaki-topraklarda-sirenler-caliyor": 1798866632.1732705,
 "https://dogruhaber.com.tr/irandan-guney-koreye-hurmuz-bogazi-tepkisi": 1798581035.7972643,
 "https://dogruhaber.com.tr/irandan-guney-koreye-uyari-sonuclarindan-sorumlu-olursunuz": 1798607435.5317833,
 "https://dogruhaber.com.tr/irandan-isgal-ortaklarina-misilleme-saldirilari-korfez-ulkelerinde-alarm": 1798863631.0206518,
@@ -3838,6 +3853,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-mother-all-bombs-used-target-irgc-iranian-island": 1798859430.187979,
 "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll": 1798575577.749414,
 "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israels-genocide-gaza-exceeds-75000": 1798539633.4140217,
+"https://www.middleeasteye.net/live-blog/live-blog-update/debris-air-defence-interception-falls-dubai-building-one-killed": 1798866632.1732705,
 "https://www.middleeasteye.net/live-blog/live-blog-update/exclusive-blair-aggressively-lobbying-burnham-drop-uk-opposition-lana": 1798635036.1168518,
 "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower": 1798674636.7872646,
 "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-tel-aviv-eisenkot-claims-strikes-yield-long-term-gains": 1798850430.967304,
@@ -4349,7 +4365,6 @@
 "https://www.trthaber.com/haber/dunya/hamas-israilin-filistinli-gazetecileri-hedef-almasi-gercegin-ortaya-cikmasini-engelleyemeyecek-968601.html": 1798709463.7983403,
 "https://www.trthaber.com/haber/dunya/harry-potter-dizisi-dunya-genelinde-468-milyon-izleyiciye-ulasti-968362.html": 1798602036.4108799,
 "https://www.trthaber.com/haber/dunya/hasinanin-ulkesine-donme-girisimi-hindistan-ile-banglades-arasindaki-gerilimi-artirdi-968195.html": 1798521035.0410683,
-"https://www.trthaber.com/haber/dunya/hindistanda-50-milyon-davaya-yapay-zeka-cozumu-968193.html": 1798520457.015145,
 "https://www.trthaber.com/haber/dunya/hindistanda-yogun-kar-yagisi-nedeniyle-28-kisi-hayatini-kaybetti-968403.html": 1798615853.9974616,
 "https://www.trthaber.com/haber/dunya/hirvatistanda-bankalara-ve-market-zincirine-yonelik-siber-saldiri-duzenlendi-968413.html": 1798616742.777086,
 "https://www.trthaber.com/haber/dunya/hollandada-havai-fisek-yasaginin-uygulandigi-ilk-yilbasinda-1-kisi-oldu-968789.html": 1798807829.6119528,
@@ -4929,7 +4944,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 86,
+"sayi": 87,
 "tarih": "2027-01-02"
 },
 "hatalar": {

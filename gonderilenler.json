@@ -2,44 +2,6 @@
 "basliklar": [
 [
 [
-"2027",
-"cocuk",
-"filis",
-"gazze",
-"girdi",
-"ikisi",
-"saldi",
-"sehit"
-],
-1798785630.2151005
-],
-[
-[
-"balon",
-"filis",
-"hava",
-"haval",
-"kapad",
-"kefiy",
-"sicak"
-],
-1798785630.2151005
-],
-[
-[
-"filis",
-"gazze",
-"ilk",
-"israi",
-"katle",
-"saatl",
-"saldi",
-"yilin"
-],
-1798785630.2151005
-],
-[
-[
 "atesi",
 "bagim",
 "edeme",
@@ -2107,6 +2069,55 @@
 "saldi"
 ],
 1798872029.4574225
+],
+[
+[
+"abd",
+"ardin",
+"bolge",
+"catis",
+"iran",
+"israi",
+"saldi",
+"yayil"
+],
+1798872632.4768586
+],
+[
+[
+"celik",
+"deki",
+"gazze",
+"lanet",
+"masum",
+"saldi",
+"sivil",
+"yapil"
+],
+1798872632.4768586
+],
+[
+[
+"cumhu",
+"ezici",
+"iran",
+"pezes",
+"verec",
+"yanit"
+],
+1798872632.4768586
+],
+[
+[
+"abd",
+"alarm",
+"fordo",
+"israi",
+"nukle",
+"vurdu",
+"yine"
+],
+1798872632.4768586
 ]
 ],
 "gorulen": {
@@ -2142,6 +2153,7 @@
 "https://dogruhaber.com.tr/abd-kuba-hava-sahasinin-buyuk-bolumunu-yeniden-acti": 1798626645.7364726,
 "https://dogruhaber.com.tr/abd-kubaya-neden-saldirdi-iran-acikladi": 1798561517.204809,
 "https://dogruhaber.com.tr/abd-ordusu-irana-yonelik-saldirida-bir-adaya-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi": 1798863631.0206518,
+"https://dogruhaber.com.tr/abd-ve-israil-yine-fordoyu-vurdu-nukleer-alarm": 1798872632.4768586,
 "https://dogruhaber.com.tr/abdde-kizamik-alarmi-vaka-sayisi-10-bine-ulastiq": 1798641057.3284912,
 "https://dogruhaber.com.tr/abdden-irana-yeni-saldiri-2": 1798863029.7091718,
 "https://dogruhaber.com.tr/abdden-turkiye-aciklamasina-duzeltme": 1798819828.8998759,
@@ -2996,7 +3008,6 @@
 "https://www.aa.com.tr/tr/ekonomi/jeopolitik-gerilimler-ve-teknoloji-rekabeti-2026da-kuresel-ticaret-ve-yatirimlari-sekillendirdi/4174264": 1798532433.4996693,
 "https://www.aa.com.tr/tr/ekonomi/johnson-johnsonin-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-/4175139": 1798584034.9995728,
 "https://www.aa.com.tr/tr/ekonomi/kalyon-insaat-ve-kalyon-pv-turk-muhendisliginin-gucunu-uluslararasi-projelere-tasiyor/4174638": 1798546845.224538,
-"https://www.aa.com.tr/tr/ekonomi/kamu-konutlarinin-2027-aylik-kira-bedelleri-belirlendi/4174158": 1798526437.7262769,
 "https://www.aa.com.tr/tr/ekonomi/kamu-sosyal-tesislerinde-2027de-uygulanacak-hizmet-bedelleri-tespit-edildi/4177328": 1798735830.114548,
 "https://www.aa.com.tr/tr/ekonomi/kars-harakani-havalimaninin-yeni-pisti-hizmete-acildi/4177188": 1798728629.8422287,
 "https://www.aa.com.tr/tr/ekonomi/kia-gosterge-paneli-arizasi-nedeniyle-abdde-yaklasik-93-bin-aracini-geri-cagiriyor/4176085": 1798647047.1944625,
@@ -3445,7 +3456,6 @@
 "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir": 1798551050.2294054,
 "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba": 1798567836.799054,
 "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties": 1798527033.325199,
-"https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report": 1798526437.7262769,
 "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine": 1798581651.2337549,
 "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack": 1798542636.2320108,
 "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile": 1798560637.984828,
@@ -3916,6 +3926,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower": 1798674636.7872646,
 "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-tel-aviv-eisenkot-claims-strikes-yield-long-term-gains": 1798850430.967304,
 "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-tel-aviv-report-says": 1798848452.2807903,
+"https://www.middleeasteye.net/live-blog/live-blog-update/fars-province-deputy-governor-says-13-killed-us-israeli-attacks": 1798872632.4768586,
 "https://www.middleeasteye.net/live-blog/live-blog-update/former-israeli-minister-calls-israeli-students-insult-and-condemn": 1798624235.5646508,
 "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-2026-year-death-displacement-and-deepening-despair": 1798640437.2221556,
 "https://www.middleeasteye.net/live-blog/live-blog-update/guterres-urges-houthis-free-arbitrarily-detained-un-staff": 1798651848.190047,
@@ -4198,6 +4209,7 @@
 "https://www.milatgazetesi.com/ingilterenin-basi-farelerle-dertte": 1798565080.3788242,
 "https://www.milatgazetesi.com/irakin-erbil-kentinde-fuze-saldirilari-duzenlendi": 1798872029.4574225,
 "https://www.milatgazetesi.com/irakta-yerinden-edilenler-icin-konut-projesi": 1798753234.403696,
+"https://www.milatgazetesi.com/iran-fordo-nukleer-tesisi-saldiriya-ugradi": 1798872632.4768586,
 "https://www.milatgazetesi.com/iran-havalimanlari-yeniden-hizmete-acildi": 1798645836.062465,
 "https://www.milatgazetesi.com/iran-hurmuzde-mayina-carpan-2-petrol-tankeri-alev-aldi": 1798794052.110183,
 "https://www.milatgazetesi.com/irandan-abdnin-saldirisina-karsilik-verme-uyarisi": 1798837830.4882812,
@@ -4210,7 +4222,6 @@
 "https://www.milatgazetesi.com/issizlik-rakamlari-aciklandi-18": 1798616437.0935152,
 "https://www.milatgazetesi.com/istanbul-24-asliye-hukuk-mahkemesi-1": 1798750851.236848,
 "https://www.milatgazetesi.com/istanbul-gayrimenkul-satis-icra-dairesi-mudurlugu-2": 1798837253.0785348,
-"https://www.milatgazetesi.com/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-8-ilceye-arac-kisitlamasi": 1798526437.7262769,
 "https://www.milatgazetesi.com/istanbulda-gazze-yuruyusu-nedeniyle-bazi-ulasim-seferlerine-duzenleme": 1798716645.8117135,
 "https://www.milatgazetesi.com/istanbulda-gazze-yuruyusu-nedeniyle-trafik-duzenlemesi-cok-sayida-yol-kapatilacak": 1798612838.0909936,
 "https://www.milatgazetesi.com/istanbulda-metro-seferlerine-yilbasi-duzenlemesi": 1798657835.074809,
@@ -4302,7 +4313,6 @@
 "https://www.milatgazetesi.com/video/arsivden-cikti-ceza-o-gun-de-filistini-desteklemis": 1798711256.4975395,
 "https://www.milatgazetesi.com/video/en-uzun-geceyi-goksur-aydinlatti": 1798614637.8635054,
 "https://www.milatgazetesi.com/video/gazzeli-cocuklar-turkiyeye-tesekkur-icin-yurudu": 1798747836.4329188,
-"https://www.milatgazetesi.com/video/kaan-1-gok-vatanda": 1798526437.7262769,
 "https://www.milatgazetesi.com/video/okan-buruktan-gazze-mesaji-insan-olarak-utanmaliyiz": 1798542053.737633,
 "https://www.milatgazetesi.com/video/rusen-galatadaki-mitingin-tarihinden-rahatsiz-oldu": 1798797029.5885599,
 "https://www.milatgazetesi.com/video/somalili-cocuklardan-turkiyeye-tesekkur-videosu": 1798723861.550801,
@@ -4342,6 +4352,7 @@
 "https://www.trthaber.com/haber/dunya/abd-urdundeki-buyukelcilik-personeline-siginaklara-inme-talimati-verdi-968847.html": 1798857040.0798848,
 "https://www.trthaber.com/haber/dunya/abd-ve-israil-irana-yeni-saldiri-baslatti-968821.html": 1798847447.0198402,
 "https://www.trthaber.com/haber/dunya/abd-ve-israilden-irana-yeni-saldiri-968821.html": 1798851031.031608,
+"https://www.trthaber.com/haber/dunya/abd-ve-israilin-irana-saldirilarinin-ardindan-catismalar-bolgeye-yayiliyor-968875.html": 1798872632.4768586,
 "https://www.trthaber.com/haber/dunya/abd-yeni-uzay-stratejisinde-rakip-guclerin-yorungesel-tehditlerine-misilleme-hakkini-vurguladi-968432.html": 1798622571.4085195,
 "https://www.trthaber.com/haber/dunya/abdde-beyaz-sarayin-onunde-toplanan-kalabalik-kuba-saldirisini-protesto-etti-968216.html": 1798527033.325199,
 "https://www.trthaber.com/haber/dunya/abdde-bu-yil-bildirilen-kizamik-vakalarinin-sayisi-10-bine-yaklasti-968416.html": 1798619468.9956021,
@@ -4453,6 +4464,7 @@
 "https://www.trthaber.com/haber/dunya/iran-basini-siraz-universitesinde-bir-arastirma-merkezi-iki-fuzeyle-hedef-alindi-968862.html": 1798864242.0961022,
 "https://www.trthaber.com/haber/dunya/iran-basini-tahranda-bilim-insanina-duzenlenen-suikastin-arkasinda-israil-var-968478.html": 1798636240.3510096,
 "https://www.trthaber.com/haber/dunya/iran-bassavciligindan-10-maddelik-savas-uyarisi-968828.html": 1798849841.6405754,
+"https://www.trthaber.com/haber/dunya/iran-cumhurbaskani-pezeskiyan-ezici-bir-yanit-verecegiz-968873.html": 1798872632.4768586,
 "https://www.trthaber.com/haber/dunya/iran-devlet-televizyonu-israile-yeni-fuze-saldirilari-baslatildigini-duyurdu-968824.html": 1798848452.2807903,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdnin-korfezdeki-erken-uyari-ve-fuze-savunma-radarlari-imha-edildi-968866.html": 1798869030.7227762,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-amerikan-siyonist-dusman-hain-hedeflerine-ulasamadi-968842.html": 1798854630.6885161,
@@ -4765,6 +4777,7 @@
 "https://www.trthaber.com/haber/gundem/besiktas-2026yi-umutla-kapatti-968591.html": 1798707052.4464622,
 "https://www.trthaber.com/haber/gundem/bilal-erdogan-filistini-yok-edemeyeceksiniz-bagimsizlik-atesini-sonduremeyeceksiniz-968733.html": 1798791056.4926345,
 "https://www.trthaber.com/haber/gundem/binlerce-kisi-buyuk-filistin-yuruyusu-oncesi-toplanmaya-basladi-968723.html": 1798780830.1727128,
+"https://www.trthaber.com/haber/gundem/celik-gazzedeki-masum-sivillere-yapilan-saldirilari-lanetliyoruz-968874.html": 1798872632.4768586,
 "https://www.trthaber.com/haber/gundem/cimere-7-milyon-525-bin-basvuru-yapildi-968494.html": 1798645238.3537521,
 "https://www.trthaber.com/haber/gundem/collesmeye-karsi-11-milyon-metrekare-hazine-arazisi-agaclandirildi-968249.html": 1798534249.1562524,
 "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti-968314.html": 1798554669.4794393,
@@ -5002,7 +5015,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 103,
+"sayi": 108,
 "tarih": "2027-01-02"
 },
 "hatalar": {

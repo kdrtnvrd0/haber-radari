@@ -2,24 +2,6 @@
 "basliklar": [
 [
 [
-"abd",
-"asaca",
-"castr",
-"deger",
-"durum",
-"engel",
-"eski",
-"gelec",
-"kuba",
-"lider",
-"saldi",
-"tum",
-"ustes"
-],
-1798783251.5055237
-],
-[
-[
 "deste",
 "duzen",
 "eden",
@@ -2093,6 +2075,14 @@
 "nedir"
 ],
 1798869030.7227762
+],
+[
+[
+"irak",
+"savas",
+"sicra"
+],
+1798869673.1795244
 ]
 ],
 "gorulen": {
@@ -2100,7 +2090,6 @@
 "https://dogruhaber.com.tr/1-ocak-itibariyla-her-sey-degisti-iste-2027nin-yeni-zam-ve-kurallari": 1798798227.711231,
 "https://dogruhaber.com.tr/112-kisiyi-tasiyan-kamyon-devrildi-41-olu": 1798545655.443258,
 "https://dogruhaber.com.tr/114-bin-tonu-askin-insani-yardim-malzemesi-gazzeye-ulastirildi": 1798564836.3043585,
-"https://dogruhaber.com.tr/19-kisiyi-olduren-saldirgan-idam-edildi": 1798523434.055372,
 "https://dogruhaber.com.tr/20-yil-once-bulduklari-petrolu-bu-ay-cikarmaya-baslayacaklar": 1798824657.0549688,
 "https://dogruhaber.com.tr/201-koy-yolu-ulasima-kapandi": 1798705248.3843737,
 "https://dogruhaber.com.tr/2026-insanlik-adina-bir-utanc-yili-oldu-soykirim-ve-eskiyaliklarin-golgesinde-gecen-bir-yil": 1798675259.6865895,
@@ -2123,7 +2112,6 @@
 "https://dogruhaber.com.tr/50-milyon-davaya-yapay-zeka-cozumu": 1798525845.5225134,
 "https://dogruhaber.com.tr/55-ayda-hafiz-olmustu-simdi-mersin-birincisi": 1798536603.7852757,
 "https://dogruhaber.com.tr/7-ilde-organize-suc-operasyonu-81-supheli-tutuklandi": 1798633849.484217,
-"https://dogruhaber.com.tr/9-kurum-441-kadro-icin-ilana-cikti": 1798524059.5973763,
 "https://dogruhaber.com.tr/9-kurum-441-kadro-icin-ilana-cikti-1": 1798530649.3736303,
 "https://dogruhaber.com.tr/ab-donem-baskanligi-litvanyaya-gecti": 1798784431.8793228,
 "https://dogruhaber.com.tr/abd-ile-kanada-arasinda-gerginlik-artiyor": 1798822229.9894812,
@@ -2162,6 +2150,7 @@
 "https://dogruhaber.com.tr/atik-yaglari-bos-araziye-doken-isletmeye-ceza-yagdi": 1798629054.9181325,
 "https://dogruhaber.com.tr/avrupa-salgindan-calkalaniyor-fransada-acil-saglik-calisanlari-suresiz-greve-gidecek": 1798737030.9219208,
 "https://dogruhaber.com.tr/azerbaycan-meclisi-gurcistan-ile-ortak-sinir-kontrol-noktasina-iliskin-protokolu-onayladi": 1798636837.9423862,
+"https://dogruhaber.com.tr/baedeki-el-minhad-ussu-vuruldu": 1798869673.1795244,
 "https://dogruhaber.com.tr/bakan-bayraktar-bangladesli-mevkidasiyla-enerji-is-birligini-gorustu": 1798653656.1800866,
 "https://dogruhaber.com.tr/bakan-ciftci-acikladi-gazzeye-114-bin-tonu-askin-insani-yardim-ulastirildi": 1798578056.517407,
 "https://dogruhaber.com.tr/bakan-ciftci-kazada-bazi-ihmaller-zinciri-oldugunu-soylemek-lazim": 1798722061.8591564,
@@ -2352,7 +2341,6 @@
 "https://dogruhaber.com.tr/istanbulda-filistin-icin-yuruyus-vatandaslar-sabah-namazi-oncesi-camilerde-toplandi": 1798781440.519386,
 "https://dogruhaber.com.tr/istanbulda-hafif-ticari-arac-ile-minibus-carpisti-cok-sayida-yarali-var": 1798835442.0225656,
 "https://dogruhaber.com.tr/istanbulda-metro-seferlerine-duzenleme-bazi-hatlar-sabaha-kadar-calisacak": 1798694433.9009829,
-"https://dogruhaber.com.tr/istanbulda-yilbasi-tedbirleri-kapsaminda-52-bin-personel-gorev-yapacak": 1798523434.055372,
 "https://dogruhaber.com.tr/istanbuldan-dunyaya-gazze-mesaji-herkes-sussa-biz-susmayiz": 1798849841.6405754,
 "https://dogruhaber.com.tr/istanbulun-aralik-ayi-enflasyonu-aciklandi": 1798802428.8129427,
 "https://dogruhaber.com.tr/izmirde-46-duzensiz-gocmen-yakalandi-1": 1798840231.791746,
@@ -2408,7 +2396,6 @@
 "https://dogruhaber.com.tr/natodan-sonra-ingiltereden-de-uyari-uzayda-su-isinirsa-kimsenin-hayrina-olmaz": 1798651848.190047,
 "https://dogruhaber.com.tr/netanyahu-ogrenci-evine-eisenkot-otele-hapsoldu": 1798733433.5820806,
 "https://dogruhaber.com.tr/new-yorkta-bir-kamyonda-patlama": 1798840231.791746,
-"https://dogruhaber.com.tr/nijeryada-ucak-dustu-oluler-var": 1798524059.5973763,
 "https://dogruhaber.com.tr/nilufer-apartmani-davasinin-firarisi-turkiyeye-getirildi": 1798527657.2269902,
 "https://dogruhaber.com.tr/ogretmen-ve-ogrencilerden-anlamli-calisma-kubbetus-sahra-rolyefi": 1798797650.1416576,
 "https://dogruhaber.com.tr/panamanin-eski-devlet-baskani-martinelliye-10-yil-hapis-cezasi": 1798725033.2263527,
@@ -2432,6 +2419,7 @@
 "https://dogruhaber.com.tr/saglikta-yeni-donem-hasta-ve-calisan-haklari-icin-duzenleme": 1798603835.7574148,
 "https://dogruhaber.com.tr/said-celili-esi-ve-ogluyla-birlikte-sehit-oldu-trumptan-mucteba-hamaney-iddiasi": 1798863029.7091718,
 "https://dogruhaber.com.tr/salgin-alarmi-hastanelerde-maske-zorunlulugu-geri-dondugunu-duyurdular": 1798552239.4068322,
+"https://dogruhaber.com.tr/savas-iraka-sicradi": 1798869673.1795244,
 "https://dogruhaber.com.tr/savas-kizisti-abdden-katardaki-vatandaslarina-cagri": 1798866051.0397549,
 "https://dogruhaber.com.tr/serbest-muhasebecilikte-2027-tarifesi-belli-oldu": 1798615853.9974616,
 "https://dogruhaber.com.tr/seyh-sabri-2026-aksa-ve-kudus-icin-en-zor-yillardan-biri-oldu": 1798749630.794971,
@@ -3200,7 +3188,6 @@
 "https://www.aa.com.tr/tr/gundem/istanbulda-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak/4177623": 1798776049.1048586,
 "https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-dolayisiyla-26-bin-616-saglik-calisani-gorev-yapacak/4176005": 1798643435.8525176,
 "https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-tedbirleri-kapsaminda-250-motosikletli-polis-gorev-yapacak/4177296": 1798739444.9030228,
-"https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-tedbirleri-kapsaminda-52-bin-239-kolluk-kuvveti-gorev-yapacak/4174133": 1798524059.5973763,
 "https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-tedbirleri-ve-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak/4175375": 1798616437.0935152,
 "https://www.aa.com.tr/tr/gundem/istanbulda-yilin-son-mesai-gununde-trafik-yogunlugu-yuzde-80e-cikti/4177296": 1798734035.0016062,
 "https://www.aa.com.tr/tr/gundem/istanbuldaki-orman-yanginlarinin-yuzde-77si-ihmal-ve-dikkatsizlikten-kaynaklandi/4175486": 1798620636.509041,
@@ -3725,6 +3712,7 @@
 "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran": 1798863631.0206518,
 "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes": 1798855250.0804768,
 "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader": 1798855250.0804768,
+"https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now": 1798869673.1795244,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable": 1798650651.6473606,
 "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2": 1798644053.6167881,
 "https://www.haksozhaber.net/1-kitap-8-gozalti-1-tutuklama-1252808h.htm": 1798732850.3433912,
@@ -3882,7 +3870,6 @@
 "https://www.haksozhaber.net/van-in-muradiye-ilcesinde-618-konteyner-ve-1497-cadir-kuruldu-1252738h.htm": 1798564236.5029979,
 "https://www.haksozhaber.net/yeni-yilda-uygulanacak-gelir-vergisi-tarifesi-ile-vergi-ve-harc-tutarlari-aciklandi-1252820h.htm": 1798748077.8937123,
 "https://www.haksozhaber.net/yilbasi-operasyonlari-adli-geleneksel-hukuksuzluk-tiyatrosu-yeninden-sahneleniyor-1252708h.htm": 1798530034.8873608,
-"https://www.haksozhaber.net/yoksa-sen-onlardan-bir-ucret-mi-istiyorsun-1252703h.htm": 1798524059.5973763,
 "https://www.haksozhaber.net/yunanistan-da-15-yasindan-kucuk-cocuklarin-sosyal-medya-kullanimina-yasak-1-ocak-ta-baslayacak-1252764h.htm": 1798630247.1761065,
 "https://www.haksozhaber.net/yuzbinler-filistin-icin-galata-koprusu-nde-bulustu-1252842h.htm": 1798791056.4926345,
 "https://www.haksozhaber.net/yuzbinlerce-kisi-filistin-icin-galata-koprusu-nde-bulustu-1252842h.htm": 1798788640.5194569,
@@ -4442,6 +4429,7 @@
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-amerikan-siyonist-dusman-hain-hedeflerine-ulasamadi-968842.html": 1798854630.6885161,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-968380.html": 1798608595.846493,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-gun-icinde-4-petrol-tankerinde-patlama-meydana-geldi-968680.html": 1798739444.9030228,
+"https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-korfezdeki-petrol-terminallerine-tankerlerin-yanasmasini-yasakladigini-duyurdu-968868.html": 1798869673.1795244,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-ordusu-israil-savas-bakanligi-imha-edildi-968856.html": 1798861851.463513,
 "https://www.trthaber.com/haber/dunya/iran-disisleri-bakani-arakci-abdyi-haydut-devlet-olarak-nitelendirdi-968857.html": 1798861851.463513,
 "https://www.trthaber.com/haber/dunya/iran-disisleri-bakanligi-saldirilar-insanliga-karsi-islenmis-acik-bir-suctur-968845.html": 1798857629.0567534,
@@ -4523,7 +4511,6 @@
 "https://www.trthaber.com/haber/dunya/new-yorkta-bir-kamyonda-meydana-gelen-patlama-sonucu-8-kisi-yaralandi-968813.html": 1798838448.558983,
 "https://www.trthaber.com/haber/dunya/new-yorkta-teror-saldirisi-endisesiyle-times-squarede-siki-guvenlik-onlemleri-968549.html": 1798695026.9966402,
 "https://www.trthaber.com/haber/dunya/nijeryada-trafik-kazasinda-41-kisi-oldu-71-kisi-yaralandi-968294.html": 1798548637.8784277,
-"https://www.trthaber.com/haber/dunya/nijeryada-ucak-dustu-4-kisi-hayatini-kaybetti-968203.html": 1798523434.055372,
 "https://www.trthaber.com/haber/dunya/nissan-abdde-196-bini-askin-araci-geri-cagiriyor-968331.html": 1798563037.5647023,
 "https://www.trthaber.com/haber/dunya/nsa-guvenlik-acigi-barindiran-kriptografik-algoritmalari-acikladi-968544.html": 1798691449.0113058,
 "https://www.trthaber.com/haber/dunya/nyt-irana-yonelik-saldirilarda-ust-duzey-yetkililerin-konutlari-da-hedef-alindi-968836.html": 1798852847.8456802,
@@ -4532,7 +4519,6 @@
 "https://www.trthaber.com/haber/dunya/openai-kurucusu-sam-altman-kiyamete-hazirlanmak-icin-milyonlarca-dolar-harciyor-968365.html": 1798602635.1763916,
 "https://www.trthaber.com/haber/dunya/pentagon-cinin-askeri-genislemesine-dikkat-cekti-968392.html": 1798613437.1267874,
 "https://www.trthaber.com/haber/dunya/polonya-basbakani-tusk-polonyaya-dusen-ihanin-rusyaya-ait-oldugunu-dogruladik-968292.html": 1798546235.9408693,
-"https://www.trthaber.com/haber/dunya/putin-rus-fuzesinin-finlandiyaya-teknik-arizayla-dustugunu-acikladi-968202.html": 1798523434.055372,
 "https://www.trthaber.com/haber/dunya/rekor-kiran-el-nino-yikima-yol-acarken-kuresel-sicakliklar-yeniden-yukseliyor-968537.html": 1798690235.904593,
 "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-968484.html": 1798638649.0391393,
 "https://www.trthaber.com/haber/dunya/rusya-ile-ukrayna-arasinda-yeniden-esir-takasi-yapildi-968615.html": 1798712683.3125746,
@@ -4942,6 +4928,7 @@
 "https://www.trthaber.com/haber/turkiye/istanbulda-otel-yangini-968383.html": 1798609833.1270826,
 "https://www.trthaber.com/haber/turkiye/istanbulda-yilbasi-tedbirleri-araliksiz-suruyor-968706.html": 1798763445.6977298,
 "https://www.trthaber.com/haber/turkiye/istanbulun-2026-afet-karnesi-her-3-ihbardan-2si-su-baskini-968248.html": 1798534249.1562524,
+"https://www.trthaber.com/haber/turkiye/izmirde-araciyla-drift-atan-surucuye-ceza-yagdi-968867.html": 1798869673.1795244,
 "https://www.trthaber.com/haber/turkiye/izmirde-otomobilin-carptigi-cocuk-hayatini-kaybetti-968343.html": 1798578634.321603,
 "https://www.trthaber.com/haber/turkiye/kafede-kahve-makinasi-patladi-968232.html": 1798531254.2177587,
 "https://www.trthaber.com/haber/turkiye/kahramankazanda-geleneksel-koy-odasi-eglenceleri-ve-ferfene-geceleri-duzenlenecek-968320.html": 1798558250.316761,
@@ -4987,7 +4974,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 94,
+"sayi": 96,
 "tarih": "2027-01-02"
 },
 "hatalar": {

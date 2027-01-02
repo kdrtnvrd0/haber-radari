@@ -2062,6 +2062,37 @@
 "tepki"
 ],
 1798868432.0932574
+],
+[
+[
+"abd",
+"deki",
+"devri",
+"edild",
+"erken",
+"fuze",
+"imha",
+"iran",
+"korfe",
+"muhaf",
+"nin",
+"radar",
+"savun",
+"uyari"
+],
+1798869030.7227762
+],
+[
+[
+"anasi",
+"bomba",
+"gbu",
+"iran",
+"karsi",
+"kulla",
+"nedir"
+],
+1798869030.7227762
 ]
 ],
 "gorulen": {
@@ -2176,6 +2207,7 @@
 "https://dogruhaber.com.tr/biyolojik-cesitliligi-korumaya-yonelik-idari-para-cezalari-artirildi": 1798784431.8793228,
 "https://dogruhaber.com.tr/bm-gazzedeki-yapilarin-yuzde-80inden-fazlasi-yikildi-veya-hasar-gordu": 1798738241.758834,
 "https://dogruhaber.com.tr/bm-guvenlik-konseyi-kuba-gundemiyle-acil-toplandi": 1798564236.5029979,
+"https://dogruhaber.com.tr/bombalarin-anasi-irana-karsi-kullanilan-gbu-43-bombasi-nedir": 1798869030.7227762,
 "https://dogruhaber.com.tr/brent-petrol-yukseldi-3": 1798702834.8791978,
 "https://dogruhaber.com.tr/bursada-hazreti-meryem-ve-hazreti-isanin-ornek-hayatlari-anlatildi": 1798751651.262332,
 "https://dogruhaber.com.tr/bursadaki-yilbasi-oncesi-operasyonlara-islami-stklardan-hukuk-cagrisi": 1798558000.1179807,
@@ -2268,6 +2300,7 @@
 "https://dogruhaber.com.tr/hanzala-grubu-siyonist-rejimin-gizli-askeri-merkezlerine-ait-goruntuleri-paylasti": 1798807829.6119528,
 "https://dogruhaber.com.tr/hastanelerde-yeni-donem-kurallar-degisti": 1798534249.1562524,
 "https://dogruhaber.com.tr/hatayda-kusma-sorunu-olan-bebegin-agzinin-bantlandigi-iddiasi-bakanlik-harekete-gecti": 1798605634.8570418,
+"https://dogruhaber.com.tr/hava-sahalari-kapandi-ucaklar-istanbula-dondu": 1798869030.7227762,
 "https://dogruhaber.com.tr/haydut-trump-duyurdu-rusya-ile-ukrayna-arasinda-esirler-takas-edilecek": 1798558836.1307511,
 "https://dogruhaber.com.tr/her-bes-haneden-biri-tek-yasiyor-aile-yapisindaki-donusum-ne-anlama-geliyor": 1798656635.1072383,
 "https://dogruhaber.com.tr/hindistanda-yogun-kar-yagisi-28-kisi-hayatini-kaybetti": 1798615853.9974616,
@@ -2297,6 +2330,7 @@
 "https://dogruhaber.com.tr/iran-duyurdu-7-tanker-daha-mayina-carparak-alev-aldi": 1798699849.6625123,
 "https://dogruhaber.com.tr/iran-duyurdu-hurmuz-bogazinda-3-petrol-tankeri-daha-mayina-carpti": 1798530034.8873608,
 "https://dogruhaber.com.tr/iran-lideri-mucteba-hamaneyden-abdnin-kuba-saldirisina-tepki": 1798568252.9922464,
+"https://dogruhaber.com.tr/iran-misilleme-saldirilarini-surduruyor-abdnin-korfezdeki-erken-uyari-ve-fuze-savunma-radarlari-imha-edildi": 1798869030.7227762,
 "https://dogruhaber.com.tr/iran-ordusu-bolgedeki-abd-uslerine-yonelik-fecr-iha-operasyonu-baslattigini-duyurdu": 1798867219.6017337,
 "https://dogruhaber.com.tr/iran-savaslarda-hasar-goren-tum-havalimanlarinin-yeniden-hizmete-acildigini-duyurdu": 1798647047.1944625,
 "https://dogruhaber.com.tr/irandan-abd-ve-israile-sert-karsilik-verilecegi-mesaji": 1798863029.7091718,
@@ -3588,6 +3622,7 @@
 "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football": 1798784431.8793228,
 "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball": 1798789230.9794364,
 "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups": 1798858852.2054014,
+"https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain": 1798869030.7227762,
 "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league": 1798653035.1781497,
 "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking": 1798716645.8117135,
 "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027": 1798712434.722758,
@@ -3608,7 +3643,6 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba": 1798558000.1179807,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people": 1798564236.5029979,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election": 1798536035.1252217,
-"https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes": 1798522850.839662,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting": 1798570857.3848867,
 "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black": 1798578634.321603,
 "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire": 1798646460.6653795,
@@ -3895,6 +3929,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/irans-qalibaf-says-tehran-will-bury-its-enemies-avenge-blood-our": 1798867219.6017337,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-reports-attacks-pmf-headquarters-and-three-other-sites": 1798852847.8456802,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-al-nujaba-movement-accepts-order-dismantle-brigade": 1798653656.1800866,
+"https://www.middleeasteye.net/live-blog/live-blog-update/irgc-bans-oil-tankers-docking-gulf-gulf-oman-terminals": 1798869030.7227762,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-chief-says-enemy-counting-irans-economic-collapse-after-military": 1798812629.691597,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-launches-first-wave-missiles-and-drones-wont-allow-enemy-escape": 1798854630.6885161,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-israels-ministry-defence-us-bases-qatar-and-uae-targeted": 1798863631.0206518,
@@ -4403,6 +4438,7 @@
 "https://www.trthaber.com/haber/dunya/iran-basini-tahranda-bilim-insanina-duzenlenen-suikastin-arkasinda-israil-var-968478.html": 1798636240.3510096,
 "https://www.trthaber.com/haber/dunya/iran-bassavciligindan-10-maddelik-savas-uyarisi-968828.html": 1798849841.6405754,
 "https://www.trthaber.com/haber/dunya/iran-devlet-televizyonu-israile-yeni-fuze-saldirilari-baslatildigini-duyurdu-968824.html": 1798848452.2807903,
+"https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdnin-korfezdeki-erken-uyari-ve-fuze-savunma-radarlari-imha-edildi-968866.html": 1798869030.7227762,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-amerikan-siyonist-dusman-hain-hedeflerine-ulasamadi-968842.html": 1798854630.6885161,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-968380.html": 1798608595.846493,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-gun-icinde-4-petrol-tankerinde-patlama-meydana-geldi-968680.html": 1798739444.9030228,
@@ -4951,7 +4987,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 92,
+"sayi": 94,
 "tarih": "2027-01-02"
 },
 "hatalar": {

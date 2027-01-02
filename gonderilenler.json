@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"ankar",
-"arkas",
-"buyuk",
-"eltay",
-"hdk",
-"israi",
-"oldug",
-"saldi",
-"soyle",
-"sudan"
-],
-1798802428.8129427
-],
-[
-[
 "113",
 "2026",
 "acikl",
@@ -2626,6 +2611,48 @@
 "siren"
 ],
 1798888828.4169974
+],
+[
+[
+"abd",
+"bakir",
+"basin",
+"celil",
+"eski",
+"iran",
+"israi",
+"keni",
+"muzak",
+"nukle",
+"saldi"
+],
+1798889441.052072
+],
+[
+[
+"den",
+"dmm",
+"hava",
+"iddia",
+"iran",
+"kapil",
+"sahas",
+"sinir",
+"turk",
+"yalan"
+],
+1798889441.052072
+],
+[
+[
+"abdis",
+"asker",
+"devri",
+"iran",
+"muhaf",
+"saldi"
+],
+1798889441.052072
 ]
 ],
 "gorulen": {
@@ -2672,7 +2699,6 @@
 "https://dogruhaber.com.tr/abdnin-kuba-saldirisina-putin-ve-si-cinping-neden-sessiz": 1798556454.5687916,
 "https://dogruhaber.com.tr/adalet-bakani-akin-gurlekten-1000-hakim-ve-savci-yardimcisi-alimina-iliskin-aciklama": 1798693835.9633222,
 "https://dogruhaber.com.tr/adalet-bakani-gurlek-galata-koprusundeki-filistine-destek-yuruyusune-katildi": 1798794052.110183,
-"https://dogruhaber.com.tr/afganistan-uyusturucu-bagimlisi-bireyleri-tespit-etmek-icin-ulke-capinda-bir-anket-baslatacak": 1798543236.7439222,
 "https://dogruhaber.com.tr/ak-parti-sozcusu-celikten-siyonist-rejime-kinama": 1798733433.5820806,
 "https://dogruhaber.com.tr/akaryakita-indirim-bekleniyor-2": 1798609237.9435847,
 "https://dogruhaber.com.tr/akaryakitta-otomatik-otv-artisi-durduruldu": 1798695634.7331007,
@@ -2730,8 +2756,6 @@
 "https://dogruhaber.com.tr/besiktastan-amir-rrahmani-hamlesi": 1798779650.3183482,
 "https://dogruhaber.com.tr/beyaz-saray-devrim-muhafizlari-ordusu-trumpa-suikast-planliyor": 1798873829.3969336,
 "https://dogruhaber.com.tr/beyaz-saraydan-irana-gizli-mesaj": 1798878030.1146777,
-"https://dogruhaber.com.tr/beynindeki-tumorden-kurtuldu-sag-gozu-yeniden-gordu": 1798543236.7439222,
-"https://dogruhaber.com.tr/bir-arac-buz-tutan-golde-batti-7-olu": 1798543552.8505492,
 "https://dogruhaber.com.tr/bir-ilcede-egitime-kar-engeli-1": 1798577438.128404,
 "https://dogruhaber.com.tr/bir-ilcede-okullar-bir-hafta-tatil-edildi": 1798816831.0555913,
 "https://dogruhaber.com.tr/bir-imei-ucreti-luks-telefon-fiyatini-gecti-vergi-ve-harc-artislari-resmi-gazetede": 1798784431.8793228,
@@ -2871,6 +2895,7 @@
 "https://dogruhaber.com.tr/irandan-guney-koreye-uyari-sonuclarindan-sorumlu-olursunuz": 1798607435.5317833,
 "https://dogruhaber.com.tr/irandan-isgal-ortaklarina-misilleme-saldirilari-korfez-ulkelerinde-alarm": 1798863631.0206518,
 "https://dogruhaber.com.tr/irandan-misilleme-erbilde-abdye-ait-patriot-hava-savunma-sistemi-vuruldu": 1798873829.3969336,
+"https://dogruhaber.com.tr/iranin-petrokimya-tesislerini-vuruldu": 1798889441.052072,
 "https://dogruhaber.com.tr/isbak-istanbul-bilisim-ve-akilli-kent-teknolojileri-as-1": 1798750851.236848,
 "https://dogruhaber.com.tr/isgal-oratkalrindan-iran-gorusmesi": 1798828242.164467,
 "https://dogruhaber.com.tr/isgal-ordusu-cokuste-bir-bir-intihar-ediyorlar": 1798817144.1157742,
@@ -3092,7 +3117,6 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/meta-yoneticisi-wang-yapay-zekanin-is-kurma-konusunda-insanlardan-daha-basarili-olacagini-savundu/4175356": 1798615853.9974616,
 "https://www.aa.com.tr/tr/bilim-teknoloji/metanin-yapay-zeka-egitimi-icin-yaklasik-1-milyar-dolar-harcamayi-planladigi-ortaya-cikti/4175515": 1798621257.3894613,
 "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-ai-ceosu-suleyman-2027ye-iliskin-yapay-zeka-ongorulerini-paylasti/4175044": 1798571452.275867,
-"https://www.aa.com.tr/tr/bilim-teknoloji/savunmanin-temelindeki-cipler-aselsandan/4174469": 1798543552.8505492,
 "https://www.aa.com.tr/tr/bilim-teknoloji/snap-genclerin-guvenligine-yonelik-uzlasma-kapsaminda-yaklasik-350-milyon-dolar-odeme-yapacak/4176084": 1798647047.1944625,
 "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-muhendislerinin-groku-egitmek-icin-anthropic-modellerini-gizlice-kullandigi-iddia-edildi/4176157": 1798654236.9362836,
 "https://www.aa.com.tr/tr/bilim-teknoloji/stm-35inci-yilinda-milli-gemi-projeleri-ve-insansiz-sistem-ihracatiyla-one-cikti/4176770": 1798711830.489676,
@@ -3168,6 +3192,7 @@
 "https://www.aa.com.tr/tr/dunya/axios-trump-2027nin-ilk-gununde-israil-basbakani-eisenkot-ile-iran-konusunu-gorustu/4178250": 1798826879.9568179,
 "https://www.aa.com.tr/tr/dunya/axios-trump-irana-yonelik-yeni-saldiri-konusunda-henuz-bir-karara-varmadi/4177426": 1798744832.4692984,
 "https://www.aa.com.tr/tr/dunya/baede-dubai-tel-aviv-seferini-yapan-ucagi-kacirmaya-tesebbusle-suclanan-pilot-terorden-yargilanacak/4175624": 1798626041.9667387,
+"https://www.aa.com.tr/tr/dunya/bazi-hava-yolu-sirketleri-orta-dogudaki-ucuslarini-askiya-aldi/4179774": 1798889441.052072,
 "https://www.aa.com.tr/tr/dunya/belcika-savunma-bakani-ulkesinin-natonun-yuzde-2lik-savunma-harcamasi-hedefine-ulastigini-duyurdu/4175782": 1798632651.696303,
 "https://www.aa.com.tr/tr/dunya/belcika-ve-hollandadaki-bankalardan-cevrim-ici-hizmetlerde-kisitlama/4175812": 1798633849.484217,
 "https://www.aa.com.tr/tr/dunya/belcikada-artan-siber-saldirilar-nedeniyle-savciligin-kapasitesinin-artirilmasi-istendi/4176831": 1798712434.722758,
@@ -3189,7 +3214,6 @@
 "https://www.aa.com.tr/tr/dunya/demokrat-senator-schumerdan-abdnin-irana-yonelik-yeni-saldirilarina-tepki/4178689": 1798850430.967304,
 "https://www.aa.com.tr/tr/dunya/demokrat-senatorlerden-trumpa-kubaya-yonelik-yeni-askeri-mudahalelerden-kacinma-cagrisi/4175311": 1798613437.1267874,
 "https://www.aa.com.tr/tr/dunya/devrim-muhafizlari-sozcusu-muhibbi-abd-irani-5-kucuk-ulkeye-bolerek-ele-gecirmek-istiyor/4177908": 1798804231.4457383,
-"https://www.aa.com.tr/tr/dunya/dosya-avrupanin-tarihi-sembolleri-ve-sehirleri/4174489": 1798543552.8505492,
 "https://www.aa.com.tr/tr/dunya/dunya-genelinde-siyaset-sanat-ve-bilimin-onemli-isimleri-2026da-hayata-gozlerini-yumdu/4176571": 1798707052.4464622,
 "https://www.aa.com.tr/tr/dunya/dunya-gundeminin-ana-eksenini-2027de-secimler-ve-uluslararasi-zirveler-olusturacak/4177846": 1798803628.0705428,
 "https://www.aa.com.tr/tr/dunya/dunya-nufusunun-yeni-yila-yaklasik-8-34-milyarla-girmesi-bekleniyor/4175901": 1798638649.0391393,
@@ -3255,6 +3279,7 @@
 "https://www.aa.com.tr/tr/dunya/irakta-tum-sinir-kapilarinin-merkezi-hukumet-tarafindan-yonetilecegi-aciklandi/4175813": 1798633849.484217,
 "https://www.aa.com.tr/tr/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi/4178949": 1798861851.463513,
 "https://www.aa.com.tr/tr/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-cevresinde-radyoaktif-kirlilik-riski-bulunmuyor/4179229": 1798873829.3969336,
+"https://www.aa.com.tr/tr/dunya/iran-basini-abd-ve-israilin-saldirilarinda-eski-nukleer-muzakereciler-celili-ve-bakiri-keni-oldu/4179826": 1798889441.052072,
 "https://www.aa.com.tr/tr/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-celili-abd-israil-saldirilarinda-hayatini-kaybetti/4178854": 1798857629.0567534,
 "https://www.aa.com.tr/tr/dunya/iran-basini-meshed-kentinde-3-ayri-patlama-sesi-duyuldu/4178365": 1798842031.0669186,
 "https://www.aa.com.tr/tr/dunya/iran-basini-tahranda-bilim-insanina-duzenlenen-suikastin-arkasinda-israil-var/4175912": 1798638649.0391393,
@@ -4382,7 +4407,6 @@
 "https://www.haksozhaber.net/trump-turkiye-yi-dogu-akdeniz-de-yok-sayan-yasayi-onayladi-1252903h.htm": 1798878030.1146777,
 "https://www.haksozhaber.net/trump-ve-eisenkot-karsilikli-menfaatlerin-kesistigi-bir-bulusma-1252843h.htm": 1798789816.0938995,
 "https://www.haksozhaber.net/ukmto-hurmuz-bogazi-nda-aralik-basindan-bu-yana-22-gemi-saldiriya-ugradi-1252801h.htm": 1798719502.447842,
-"https://www.haksozhaber.net/ummetin-ortak-mirasi-etnik-sinirlara-hapsedilemez-1252725h.htm": 1798543552.8505492,
 "https://www.haksozhaber.net/umran-dergisinin-ocak-2027-tarihli-389-sayisi-cikti-1252812h.htm": 1798737030.9219208,
 "https://www.haksozhaber.net/urdun-bahreyn-ve-hamas-tan-erzurum-daki-otobus-kazasinda-hayatini-kaybedenler-icin-taziye-mesajlari-1252819h.htm": 1798743654.7788694,
 "https://www.haksozhaber.net/urfa-da-yargi-zulmu-18-tutuklama-1252886h.htm": 1798843829.881985,
@@ -4893,6 +4917,7 @@
 "https://www.trthaber.com/haber/dunya/dunyanin-ruhumun-ruhu-sozleriyle-tanidigi-gazzeli-rimin-babasindan-turk-halkina-tesekkur-968793.html": 1798811431.0516508,
 "https://www.trthaber.com/haber/dunya/ekvadorda-askeri-ucak-acil-inis-yaptigi-sirada-pisten-cikarak-dustu-968526.html": 1798687607.3227088,
 "https://www.trthaber.com/haber/dunya/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi-968519.html": 1798668647.2690732,
+"https://www.trthaber.com/haber/dunya/emirates-bugun-ve-yarin-icin-cok-sayida-ucusunu-iptal-etti-968971.html": 1798889441.052072,
 "https://www.trthaber.com/haber/dunya/endonezyada-6-buyuklugunde-deprem-968576.html": 1798704054.5169435,
 "https://www.trthaber.com/haber/dunya/eriyen-buzullar-gizemli-cesetlerden-binlerce-yillik-mizraklara-kadar-uzun-suredir-kayip-sirlari-ortaya-cikariyor-968538.html": 1798690838.2425666,
 "https://www.trthaber.com/haber/dunya/evlerimizi-2-binden-fazla-canli-turuyle-paylasiyoruz-968648.html": 1798728629.8422287,
@@ -4948,7 +4973,9 @@
 "https://www.trthaber.com/haber/dunya/iran-abdnin-ablukasi-nedeniyle-dusen-petrol-ihracatini-halka-aciyor-968309.html": 1798552878.1371863,
 "https://www.trthaber.com/haber/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi-968853.html": 1798860661.9499404,
 "https://www.trthaber.com/haber/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-cevresinde-radyoaktif-kirlilik-riski-bulunmuyor-968881.html": 1798873829.3969336,
+"https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israil-huzistan-eyaletindeki-bender-imam-ve-karun-petrokimya-tesislerine-saldiri-duzenledi-968975.html": 1798889441.052072,
 "https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-duzenledigi-saldirilarda-1-cocuk-hayatini-kaybetti-968833.html": 1798851651.905654,
+"https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-saldirilarinda-eski-nukleer-muzakereciler-celili-ve-bakiri-keni-oldu-968972.html": 1798889441.052072,
 "https://www.trthaber.com/haber/dunya/iran-basini-daha-once-de-saldirilara-maruz-kalan-natanz-nukleer-tesisi-yeniden-hedef-alindi-968969.html": 1798888828.4169974,
 "https://www.trthaber.com/haber/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-celili-abd-israil-saldirilarinda-hayatini-kaybetti-968844.html": 1798859886.7314165,
 "https://www.trthaber.com/haber/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-said-celili-ailesiyle-birlikte-abd-israil-saldirilarinda-hayatini-kaybetti-968844.html": 1798855828.8638372,
@@ -4960,6 +4987,7 @@
 "https://www.trthaber.com/haber/dunya/iran-bassavciligindan-10-maddelik-savas-uyarisi-968828.html": 1798849841.6405754,
 "https://www.trthaber.com/haber/dunya/iran-cumhurbaskani-pezeskiyan-ezici-bir-yanit-verecegiz-968873.html": 1798872632.4768586,
 "https://www.trthaber.com/haber/dunya/iran-devlet-televizyonu-israile-yeni-fuze-saldirilari-baslatildigini-duyurdu-968824.html": 1798848452.2807903,
+"https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abd-israilin-saldirilarinda-3-asker-oldu-968973.html": 1798889441.052072,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdnin-korfezdeki-erken-uyari-ve-fuze-savunma-radarlari-imha-edildi-968866.html": 1798869030.7227762,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-amerikan-siyonist-dusman-hain-hedeflerine-ulasamadi-968842.html": 1798854630.6885161,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-968380.html": 1798608595.846493,
@@ -5101,6 +5129,7 @@
 "https://www.trthaber.com/haber/dunya/suudi-arabistan-hava-yollari-4-korfez-ulkesine-ucuslarini-gecici-olarak-durdurdu-968887.html": 1798876229.1660311,
 "https://www.trthaber.com/haber/dunya/suudi-arabistandan-abd-ile-iran-arasinda-katar-ve-pakistanin-arabuluculuk-cabalarinin-yeniden-baslatilmasi-cagrisi-968943.html": 1798884054.0313811,
 "https://www.trthaber.com/haber/dunya/suudi-arabistanin-baskenti-riyadda-bir-kez-daha-saldiri-uyarisi-yapildi-968900.html": 1798877432.1375794,
+"https://www.trthaber.com/haber/dunya/suudi-arabistanin-baskenti-riyaddaki-abd-buyukelciligi-yeniden-hedef-alindi-968976.html": 1798889441.052072,
 "https://www.trthaber.com/haber/dunya/suudi-arabistanin-baskenti-riyaddaki-abd-buyukelciligine-2-fuze-isabet-etti-968896.html": 1798877432.1375794,
 "https://www.trthaber.com/haber/dunya/tahranda-6-cocuk-hayatini-kaybetti-968907.html": 1798878126.6916816,
 "https://www.trthaber.com/haber/dunya/trump-abdden-somaliye-para-transferini-yasaklayan-kararnameyi-imzaladi-968587.html": 1798705845.50449,
@@ -5310,6 +5339,7 @@
 "https://www.trthaber.com/haber/gundem/disisleri-bakanligindan-katil-israilin-gazzeye-yonelik-saldirilarina-tepki-968812.html": 1798833649.3601131,
 "https://www.trthaber.com/haber/gundem/diyanet-isleri-baskanliginin-stratejik-plani-guncellendi-968799.html": 1798813841.0893643,
 "https://www.trthaber.com/haber/gundem/dmmden-turk-f-16larinin-somaliden-cekildigi-iddialarina-yalanlama-968486.html": 1798639836.4771872,
+"https://www.trthaber.com/haber/gundem/dmmden-turk-hava-sahasi-ve-iran-sinir-kapilari-iddialarina-yalanlama-968974.html": 1798889441.052072,
 "https://www.trthaber.com/haber/gundem/dunyada-cocuklara-sosyal-medya-kisitlamalari-yayginlasiyor-968772.html": 1798798832.784735,
 "https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-finalde-968499.html": 1798648834.6804032,
 "https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-ikinci-oldu-968499.html": 1798656635.1072383,
@@ -5517,7 +5547,7 @@
 "https://www.trthaber.com/haber/yasam/kubbetus-sahra-okul-duvarina-tasindi-968761.html": 1798797029.5885599
 },
 "gunluk": {
-"sayi": 193,
+"sayi": 196,
 "tarih": "2027-01-02"
 },
 "hatalar": {

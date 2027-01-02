@@ -2036,6 +2036,33 @@
 "trump"
 ],
 1798863029.7091718
+],
+[
+[
+"baska",
+"diren",
+"iran",
+"kalib",
+"mecli",
+"mesaj",
+"misil",
+"tan"
+],
+1798863631.0206518
+],
+[
+[
+"alarm",
+"dan",
+"iran",
+"isgal",
+"korfe",
+"misil",
+"ortak",
+"saldi",
+"ulkel"
+],
+1798863631.0206518
 ]
 ],
 "gorulen": {
@@ -2075,7 +2102,7 @@
 "https://dogruhaber.com.tr/abd-istihbarati-kubanin-iha-kapasitesini-onemli-tehdit-olarak-kongreye-sundu": 1798834846.588643,
 "https://dogruhaber.com.tr/abd-kuba-hava-sahasinin-buyuk-bolumunu-yeniden-acti": 1798626645.7364726,
 "https://dogruhaber.com.tr/abd-kubaya-neden-saldirdi-iran-acikladi": 1798561517.204809,
-"https://dogruhaber.com.tr/abd-kubaya-saldirdi-brezilya-devlet-baskani-lula-da-silva-bmgkyi-acil-toplantiya-cagirdi": 1798517441.1520467,
+"https://dogruhaber.com.tr/abd-ordusu-irana-yonelik-saldirida-bir-adaya-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi": 1798863631.0206518,
 "https://dogruhaber.com.tr/abdde-kizamik-alarmi-vaka-sayisi-10-bine-ulastiq": 1798641057.3284912,
 "https://dogruhaber.com.tr/abdden-irana-yeni-saldiri-2": 1798863029.7091718,
 "https://dogruhaber.com.tr/abdden-turkiye-aciklamasina-duzeltme": 1798819828.8998759,
@@ -2274,6 +2301,7 @@
 "https://dogruhaber.com.tr/irandan-abd-ve-israile-sert-karsilik-verilecegi-mesaji": 1798863029.7091718,
 "https://dogruhaber.com.tr/irandan-guney-koreye-hurmuz-bogazi-tepkisi": 1798581035.7972643,
 "https://dogruhaber.com.tr/irandan-guney-koreye-uyari-sonuclarindan-sorumlu-olursunuz": 1798607435.5317833,
+"https://dogruhaber.com.tr/irandan-isgal-ortaklarina-misilleme-saldirilari-korfez-ulkelerinde-alarm": 1798863631.0206518,
 "https://dogruhaber.com.tr/irandan-petrol-ihracatini-artirmaya-yonelik-hamle": 1798541506.704391,
 "https://dogruhaber.com.tr/isbak-istanbul-bilisim-ve-akilli-kent-teknolojileri-as-1": 1798750851.236848,
 "https://dogruhaber.com.tr/isgal-oratkalrindan-iran-gorusmesi": 1798828242.164467,
@@ -3396,7 +3424,6 @@
 "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow": 1798519233.9351366,
 "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it": 1798553433.8898506,
 "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba": 1798567836.799054,
-"https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents": 1798517441.1520467,
 "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law": 1798573233.8177073,
 "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh": 1798546845.224538,
 "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba": 1798588235.3818603,
@@ -3663,6 +3690,7 @@
 "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day": 1798853445.603072,
 "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem": 1798850430.967304,
 "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters": 1798859430.187979,
+"https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran": 1798863631.0206518,
 "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes": 1798855250.0804768,
 "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader": 1798855250.0804768,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable": 1798650651.6473606,
@@ -3868,6 +3896,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-al-nujaba-movement-accepts-order-dismantle-brigade": 1798653656.1800866,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-chief-says-enemy-counting-irans-economic-collapse-after-military": 1798812629.691597,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-launches-first-wave-missiles-and-drones-wont-allow-enemy-escape": 1798854630.6885161,
+"https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-israels-ministry-defence-us-bases-qatar-and-uae-targeted": 1798863631.0206518,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irib-says-us-highway-strikes-likely-prelude-entry-terrorists-iran": 1798857040.0798848,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-recalls-ambassador-uae-and-close-netanyahy-ally-after-reports": 1798641057.3284912,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-return-palestinian-detainees-body-after-18-months": 1798738241.758834,
@@ -4380,6 +4409,7 @@
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-deniz-mayinlarina-carpan-3-petrol-tankerinde-patlama-meydana-geldi-968220.html": 1798528235.1763136,
 "https://www.trthaber.com/haber/dunya/iran-hurmuzde-7-tanker-daha-deniz-mayinlarina-carpti-968559.html": 1798698572.2419894,
 "https://www.trthaber.com/haber/dunya/iran-lideri-mucteba-hamaneyden-abdnin-kuba-saldirisina-tepki-968339.html": 1798567836.799054,
+"https://www.trthaber.com/haber/dunya/iran-meclis-baskani-kalibaftan-misilleme-ve-direnis-mesaji-968861.html": 1798863631.0206518,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-bolgedeki-abd-uslerine-yonelik-fecr-iha-operasyonu-baslattigini-duyurdu-968843.html": 1798855828.8638372,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-deniz-mayinina-carparak-alev-aldi-968336.html": 1798567836.799054,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-968644.html": 1798727469.1482408,
@@ -4434,7 +4464,6 @@
 "https://www.trthaber.com/haber/dunya/kim-jong-un-trumpa-iyi-hisler-besliyorum-968390.html": 1798612246.9187474,
 "https://www.trthaber.com/haber/dunya/kolombiya-cumhurbaskani-de-la-espriella-abdnin-kubaya-saldirisina-destegini-yineledi-968382.html": 1798609237.9435847,
 "https://www.trthaber.com/haber/dunya/kuba-devlet-baskani-diaz-canel-abdde-yasayan-kubalilara-seslendi-968198.html": 1798521634.227144,
-"https://www.trthaber.com/haber/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz-968190.html": 1798517441.1520467,
 "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-kuba-abdye-ya-da-baska-herhangi-bir-ulusa-asla-saldirmayacaktir-968196.html": 1798521035.0410683,
 "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-tehditler-ve-tehlikelerin-sona-ermedigi-uyarisinda-bulundu-968681.html": 1798739444.9030228,
 "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji-968518.html": 1798668647.2690732,
@@ -4744,7 +4773,6 @@
 "https://www.trthaber.com/haber/gundem/iletisim-baskanligi-turkiye-markasini-dunyaya-tanitti-968659.html": 1798733433.5820806,
 "https://www.trthaber.com/haber/gundem/iletisim-baskanligida-turkiye-markasini-dunyaya-tanitti-968659.html": 1798732237.399093,
 "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-36-sanigin-tutukluluguna-devam-karari-968456.html": 1798629054.9181325,
-"https://www.trthaber.com/haber/gundem/istanbul-bir-kez-daha-gazzenin-sesi-olacak-968191.html": 1798517441.1520467,
 "https://www.trthaber.com/haber/gundem/istanbulda-yilbasi-icin-havadan-ve-karadan-siki-guvenlik-takibi-968657.html": 1798737631.2290425,
 "https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html": 1798522245.8887506,
 "https://www.trthaber.com/haber/gundem/kaan-p1in-ucusuna-vatandaslardan-destek-yorumlari-968485.html": 1798639836.4771872,
@@ -4927,7 +4955,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 79,
+"sayi": 83,
 "tarih": "2027-01-02"
 },
 "hatalar": {

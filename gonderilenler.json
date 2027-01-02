@@ -2493,6 +2493,32 @@
 "vurdu"
 ],
 1798884630.391395
+],
+[
+[
+"ardin",
+"bin",
+"daki",
+"depre",
+"haney",
+"nakdi",
+"van",
+"yapil",
+"yardi"
+],
+1798885228.9277313
+],
+[
+[
+"dan",
+"derha",
+"durdu",
+"gecin",
+"harek",
+"iran",
+"saldi"
+],
+1798885228.9277313
 ]
 ],
 "gorulen": {
@@ -3648,6 +3674,7 @@
 "https://www.aa.com.tr/tr/gundem/urdun-bahreyn-ve-hamastan-erzurumdaki-otobus-kazasinda-hayatini-kaybedenler-icin-taziye-mesajlari/4177335": 1798737030.9219208,
 "https://www.aa.com.tr/tr/gundem/uskudarda-gazze-yararina-uskudardan-gazzeye-kardeslik-eli-kermesi-duzenlendi/4171122": 1798545035.4502373,
 "https://www.aa.com.tr/tr/gundem/vali-gul-istanbulumuzda-cok-onemli-bir-problem-olmadan-bu-saate-kadar-geldik/4177575": 1798762836.5057564,
+"https://www.aa.com.tr/tr/gundem/vandaki-depremlerin-ardindan-4-bin-68-haneye-nakdi-yardim-yapildi/4179673": 1798885228.9277313,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-618-konteyner-ve-1497-cadir-kuruldu/4174940": 1798563037.5647023,
 "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi/4178138": 1798815651.026801,
 "https://www.aa.com.tr/tr/gundem/yeni-yila-calisarak-girdiler/4177580": 1798762041.2201512,
@@ -3780,6 +3807,7 @@
 "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways": 1798726234.1081574,
 "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche": 1798795227.631189,
 "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war": 1798804231.4457383,
+"https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next": 1798885228.9277313,
 "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war": 1798877432.1375794,
 "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future": 1798617033.3204372,
 "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach": 1798736458.5282977,
@@ -4850,6 +4878,7 @@
 "https://www.trthaber.com/haber/dunya/iranda-ahvaz-cevresindeki-2-nokta-yeniden-hedef-alindi-968891.html": 1798876229.1660311,
 "https://www.trthaber.com/haber/dunya/irandaki-sazend-petrokimya-kompleksi-vuruldu-968911.html": 1798878643.0508401,
 "https://www.trthaber.com/haber/dunya/irandan-abd-ve-israile-sert-karsilik-verilecegi-mesaji-968852.html": 1798860661.9499404,
+"https://www.trthaber.com/haber/dunya/irandan-bmye-saldirilari-durdurmak-icin-derhal-harekete-gecin-968944.html": 1798885228.9277313,
 "https://www.trthaber.com/haber/dunya/irandan-guney-koreye-hurmuz-bogazi-tepkisi-968358.html": 1798601196.3915076,
 "https://www.trthaber.com/haber/dunya/iranin-onuncu-misillemesinin-ardindan-israilin-bircok-kentinde-sirenler-caldi-968855.html": 1798861851.463513,
 "https://www.trthaber.com/haber/dunya/iranli-bakan-yardimcisi-abd-ve-israilin-saldirilarinda-3-kentteki-akademik-merkezlerin-hedef-alindigini-acikladi-968925.html": 1798881029.6132782,
@@ -5374,7 +5403,7 @@
 "https://www.trthaber.com/haber/yasam/kubbetus-sahra-okul-duvarina-tasindi-968761.html": 1798797029.5885599
 },
 "gunluk": {
-"sayi": 168,
+"sayi": 171,
 "tarih": "2027-01-02"
 },
 "hatalar": {

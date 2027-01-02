@@ -644,9 +644,11 @@ def gonder(baslik, mesaj, link=None, oncelik=3, tweet=None, kapak=None, paylas=N
     veri = {"topic": NTFY_TOPIC, "title": baslik[:250], "message": mesaj[:3800], "priority": oncelik}
     if link:
         veri["click"] = link
-    if tweet:
-        veri["actions"] = [{"action": "view", "label": "X'te paylaş", "clear": True,
-                            "url": paylas or ("https://x.com/intent/post?text=" + quote(tweet, safe=""))}]
+    if tweet:   # fotoğraf varsa iki düğme: yazıyla doğrudan X, ya da fotoğraflı paylaşım sayfası
+        veri["actions"] = [{"action": "view", "label": "X (yazı)" if paylas else "X'te paylaş", "clear": True,
+                            "url": "https://x.com/intent/post?text=" + quote(tweet, safe="")}]
+        if paylas:
+            veri["actions"].append({"action": "view", "label": "X (fotoğraflı)", "clear": True, "url": paylas})
     if kapak:  # resimli gönderim: olmazsa aşağıda resimsiz yeniden denenir
         try:
             basliklar = {"Title": b64_baslik(veri["title"]), "Message": b64_baslik(veri["message"]),

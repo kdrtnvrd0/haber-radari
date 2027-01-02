@@ -1781,6 +1781,20 @@
 "tamam"
 ],
 1798851031.031608
+],
+[
+[
+"abd",
+"basin",
+"cocuk",
+"duzen",
+"hayat",
+"iran",
+"israi",
+"kaybe",
+"saldi"
+],
+1798851651.905654
 ]
 ],
 "gorulen": {
@@ -3623,6 +3637,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-us-citizen-detained-israel-begins-hunger-strike-family-says": 1798758052.77845,
 "https://www.middleeasteye.net/live-blog/live-blog-update/pezeshkian-says-iran-faces-full-scale-economic-war": 1798729838.5951614,
 "https://www.middleeasteye.net/live-blog/live-blog-update/qatari-emir-trump-discuss-efforts-de-escalate-tensions-statement-says": 1798751651.262332,
+"https://www.middleeasteye.net/live-blog/live-blog-update/reports-explosions-heard-baghdad-strikes-karbala-and-babil-provinces": 1798851651.905654,
 "https://www.middleeasteye.net/live-blog/live-blog-update/reuters-trump-was-briefed-israeli-intelligence-asserting-cuba-drone": 1798584634.8697715,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-issues-then-lifts-emergency-alert-jazan": 1798575577.749414,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-accuses-houthis-deploying-mines-red-sea": 1798732850.3433912,
@@ -3637,6 +3652,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-condemns-israel-attacks-gaza-amid-ceasefire": 1798842640.8549986,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central": 1798663233.2547982,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-year-old-child-killed-four-others-critically-injured-us-israel": 1798851031.031608,
+"https://www.middleeasteye.net/live-blog/live-blog-update/uk-advises-against-all-essential-travel-israel": 1798851651.905654,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-says-it-cannot-support-us-strikes-cuba": 1798544437.4157357,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-supreme-court-rule-palestine-action-ban-6-january": 1798743654.7788694,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-withdraws-staff-embassy-tehran": 1798835442.0225656,
@@ -4071,6 +4087,7 @@
 "https://www.trthaber.com/haber/dunya/internet-izleme-kurulusu-netblocks-iranda-internete-erisim-neredeyse-tamamen-kesildi-968830.html": 1798851031.031608,
 "https://www.trthaber.com/haber/dunya/irak-basini-baskent-bagdatta-patlama-sesi-duyuldu-968826.html": 1798848452.2807903,
 "https://www.trthaber.com/haber/dunya/iran-abdnin-ablukasi-nedeniyle-dusen-petrol-ihracatini-halka-aciyor-968309.html": 1798552878.1371863,
+"https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-duzenledigi-saldirilarda-1-cocuk-hayatini-kaybetti-968833.html": 1798851651.905654,
 "https://www.trthaber.com/haber/dunya/iran-basini-meshed-kentinde-3-ayri-patlama-sesi-duyuldu-968821.html": 1798843232.276302,
 "https://www.trthaber.com/haber/dunya/iran-basini-tahranda-bilim-insanina-duzenlenen-suikastin-arkasinda-israil-var-968478.html": 1798636240.3510096,
 "https://www.trthaber.com/haber/dunya/iran-bassavciligindan-10-maddelik-savas-uyarisi-968828.html": 1798849841.6405754,
@@ -4621,7 +4638,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 40,
+"sayi": 42,
 "tarih": "2027-01-02"
 },
 "hatalar": {

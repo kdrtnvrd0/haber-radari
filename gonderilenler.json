@@ -1801,6 +1801,22 @@
 "ulasa"
 ],
 1798854630.6885161
+],
+[
+[
+"alaca",
+"asker",
+"basba",
+"eisen",
+"hedef",
+"iddia",
+"iran",
+"israi",
+"kapas",
+"nukle",
+"saldi"
+],
+1798855250.0804768
 ]
 ],
 "gorulen": {
@@ -2354,7 +2370,6 @@
 "https://www.aa.com.tr/tr/dunya/bm-filistin-topraklarini-gasbeden-israilliler-bati-seriada-2026da-2-bin-650-saldiri-gerceklestirdi/4177341": 1798738241.758834,
 "https://www.aa.com.tr/tr/dunya/bmye-sunulan-rapor-isvecte-islamofobinin-devlet-politikalariyla-kurumsallastigini-ortaya-koydu/4175470": 1798622571.4085195,
 "https://www.aa.com.tr/tr/dunya/bosna-hersek-savunma-bakani-helez-6-bayraktar-ihanin-ulkeye-ulastigini-bildirdi/4177250": 1798731629.9629695,
-"https://www.aa.com.tr/tr/dunya/brezilya-devlet-baskani-lula-da-silva-abdnin-kuba-saldirisi-nedeniyle-bmgkyi-acil-toplantiya-cagirdi/4174098": 1798509038.6125708,
 "https://www.aa.com.tr/tr/dunya/brukselde-yilbasi-gecesi-icin-askerlerin-de-gorevlendirildigi-kapsamli-guvenlik-tedbirleri-alindi/4176806": 1798712434.722758,
 "https://www.aa.com.tr/tr/dunya/cin-abdnin-saldirisi-sonrasi-kubaya-elektrik-yardimini-surdurecek/4178099": 1798812629.691597,
 "https://www.aa.com.tr/tr/dunya/cin-ekonomisini-2026-da-dis-belirsizliklere-ve-zayif-ic-talebe-karsi-ihracattaki-ivme-ayakta-tuttu/4175431": 1798619468.9956021,
@@ -2445,6 +2460,7 @@
 "https://www.aa.com.tr/tr/dunya/israil-2026da-isgal-altindaki-bati-seriada-7-bin-700-filistinliyi-gozaltina-aldi/4175719": 1798630247.1761065,
 "https://www.aa.com.tr/tr/dunya/israil-askerlerinin-gazzede-actigi-ates-sonucu-yaralanan-filistinli-kiz-cocugu-hayatini-kaybetti/4174161": 1798527033.325199,
 "https://www.aa.com.tr/tr/dunya/israil-ateskese-ragmen-lubnanin-guneyindeki-muhaybib-beldesinin-cevresine-hava-saldirilari-duzenledi/4174779": 1798552878.1371863,
+"https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-saldirilarin-iranin-nukleer-ve-askeri-kapasitesini-hedef-alacagini-iddia-etti/4178805": 1798855250.0804768,
 "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-suriyeden-kismi-cekilme-iddiasini-yalanladi/4175793": 1798632651.696303,
 "https://www.aa.com.tr/tr/dunya/israil-basini-abd-orta-dogudaki-askeri-uslerinden-israile-yakit-ikmal-ucaklari-gonderdi/4178362": 1798842031.0669186,
 "https://www.aa.com.tr/tr/dunya/israil-basini-abd-orta-dogudaki-askeri-uslerinden-israile-yakit-ikmal-ucaklari-gonderdi/4178403": 1798845629.2132578,
@@ -3420,6 +3436,8 @@
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027": 1798804231.4457383,
 "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day": 1798853445.603072,
 "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem": 1798850430.967304,
+"https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes": 1798855250.0804768,
+"https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader": 1798855250.0804768,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable": 1798650651.6473606,
 "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2": 1798644053.6167881,
 "https://www.haksozhaber.net/1-kitap-8-gozalti-1-tutuklama-1252808h.htm": 1798732850.3433912,
@@ -4658,7 +4676,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 49,
+"sayi": 52,
 "tarih": "2027-01-02"
 },
 "hatalar": {

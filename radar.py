@@ -34,6 +34,8 @@ PAYLAS_SAYFASI = "https://%s.github.io/%s/" % tuple(DEPO.split("/", 1))
 KAPAK_ACIK = True           # haberin fotoğrafından şeritli kapak çizip bildirime ekler
 FONT_YOLLARI = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
                 "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"]
+CLAUDE_ANAHTAR = os.environ.get("CLAUDE_ANAHTAR", "").strip()  # verilirse haberi önce Claude yazar
+CLAUDE_MODEL = "claude-sonnet-5-6"
 GEMINI_ANAHTAR = os.environ.get("GEMINI_ANAHTAR", "").strip()  # verilirse tweet metnini Gemini yazar (ücretsiz hak)
 GEMINI_MODELLER = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.6-flash"]  # güçlü modeller ücretsiz pakette zaman aşımına düşüyor
 GEMINI_BEKLEME = 5          # iki istek arası saniye (ücretsiz dakikalık sınırı aşmamak için)
@@ -357,12 +359,86 @@ gemini_ariza = {}
 gemini_model = None
 
 
-def gemini_tweet(h):
-    """Haberi Gemini'ye yazdırır; tweet metnini döner. Olmazsa None (eski yöntem kullanılır)."""
-    global gemini_durdu, gemini_model
-    if not GEMINI_ANAHTAR or gemini_durdu:
+def metni_isle(h, veri, kucuk, kim):
+    """Modelin verdiği başlık/metni denetler, tweet metnini kurar. Türkçe harfsizse "TURKCESIZ" döner."""
+    baslik = re.sub(r"\s+", " ", str(veri.get("baslik", ""))).strip().translate(SAPKA)
+    metin = str(veri.get("metin", "")).strip().translate(SAPKA)
+    h["kadin_var"] = bool(veri.get("kadin_var", True)) if kucuk else True
+    if len(baslik) < 10:
         return None
-    ek = sayfa_bilgi(h)
+    if len(baslik + metin) > 50 and not any(c in (baslik + metin) for c in "çğıöşüÇĞİÖŞÜ"):
+        print(kim, "Türkçe harfsiz yazdı.")
+        return "TURKCESIZ"
+    bas = buyuk_harf(baslik.rstrip("."))
+    h["g_baslik"] = bas
+    paragraflar = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", metin) if p.strip()]
+    h["g_metin"] = " ".join(paragraflar)
+    tweet = ""                     # tweette başlık yok, yalnız haber metni var
+    for p in paragraflar:          # sığdığı kadar paragraf ekle
+        if x_uzunluk(tweet) + 2 + x_uzunluk(p) > 278:
+            ilk = re.split(r"(?<=[.!?])\s+", p)[0]   # paragraf sığmıyorsa ilk cümlesini dene
+            if ilk != p and len(ilk) > 30 and x_uzunluk(tweet) + 2 + x_uzunluk(ilk) <= 278:
+                tweet += "\n\n" + ilk
+            break
+        tweet += "\n\n" + p
+    tweet = tweet.strip() or bas
+    if x_uzunluk(tweet) > 280:
+        return None
+    print(kim, "yazdı -", x_uzunluk(tweet), "karakter")
+    return tweet
+
+
+CLAUDE_EK = """
+
+Ek kurallar: Sana haberin daha uzun metni verildi; içinden en önemli ayrıntıları seç. Yazdıktan sonra metnindeki her rakamı, ismi, yeri ve iddiayı kaynak metinle tek tek karşılaştır; kaynakta olmayan ya da emin olmadığın her şeyi çıkar. Cevap olarak yalnızca JSON ver, başına ya da sonuna başka hiçbir şey yazma."""
+claude_durdu = False
+claude_ariza = 0
+
+
+def claude_yaz(girdi, kucuk):
+    """Haberi Claude'a yazdırır (Max üyeliğinin API kredisiyle). JSON sözlüğü ya da None döner."""
+    global claude_durdu, claude_ariza
+    if not CLAUDE_ANAHTAR or claude_durdu:
+        return None
+    icerik = []
+    if kucuk:
+        icerik.append({"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                                    "data": base64.b64encode(kucuk).decode("ascii")}})
+    icerik.append({"type": "text", "text": girdi})
+    govde = {"model": CLAUDE_MODEL, "max_tokens": 3000, "system": GEMINI_TALIMAT + CLAUDE_EK,
+             "messages": [{"role": "user", "content": icerik}], "output_config": {"effort": "low"}}
+    for _ in range(2):
+        try:
+            r = requests.post("https://api.anthropic.com/v1/messages", json=govde, timeout=60,
+                              headers={"x-api-key": CLAUDE_ANAHTAR, "anthropic-version": "2023-06-01",
+                                       "content-type": "application/json"})
+            if r.status_code == 400 and "output_config" in govde and "output_config" in r.text:
+                govde.pop("output_config")      # bu ayar kabul edilmediyse ayarsız bir kez daha dene
+                continue
+            if r.status_code != 200:
+                print("Claude cevap vermedi:", r.status_code, r.text[:200])
+                claude_ariza += 1
+                if r.status_code in (400, 401, 403) or claude_ariza >= 3:   # anahtar/kredi sorunu ya da üst üste arıza
+                    claude_durdu = True
+                return None
+            yazi = "".join(b.get("text", "") for b in r.json().get("content", []) if b.get("type") == "text")
+            m = re.search(r"\{.*\}", yazi, re.S)
+            return json.loads(m.group(0))
+        except Exception as hata:
+            print("Claude hatası:", str(hata)[:150])
+            claude_ariza += 1
+            if claude_ariza >= 3:
+                claude_durdu = True
+            return None
+    return None
+
+
+def gemini_tweet(h):
+    """Haberi önce Claude'a, olmazsa Gemini'ye yazdırır; tweet metnini döner. Olmazsa None (eski yöntem)."""
+    global gemini_durdu, gemini_model
+    if not (CLAUDE_ANAHTAR or GEMINI_ANAHTAR):
+        return None
+    ek = sayfa_bilgi(h, 6000 if CLAUDE_ANAHTAR else 1200)
     if not h.get("ozet") and ek:      # kaynak özet vermediyse sayfadaki tanıtım cümlesi özet sayılır
         h["ozet"] = ozet_cikar(ek, h["baslik"], sinir=230)
     girdi = (f'Başlık: {h["baslik"]}\nÖzet: {h.get("ozet") or "(yok)"}\n'
@@ -376,6 +452,13 @@ def gemini_tweet(h):
     if kucuk:
         govde["contents"][0]["parts"].append(
             {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(kucuk).decode("ascii")}})
+    veri = claude_yaz(girdi, kucuk)
+    if veri:
+        tweet = metni_isle(h, veri, kucuk, "Claude")
+        if tweet and tweet != "TURKCESIZ":
+            return tweet
+    if not GEMINI_ANAHTAR or gemini_durdu:
+        return None
     for model in ([gemini_model] if gemini_model else []) + [m for m in GEMINI_MODELLER if m != gemini_model]:
         if model in gemini_bitti:
             continue
@@ -403,30 +486,9 @@ def gemini_tweet(h):
             gemini_model = model
             yazi = r.json()["candidates"][0]["content"]["parts"][0]["text"]
             veri = json.loads(re.sub(r"^```(?:json)?|```$", "", yazi.strip()).strip())
-            baslik = re.sub(r"\s+", " ", str(veri.get("baslik", ""))).strip().translate(SAPKA)
-            metin = str(veri.get("metin", "")).strip().translate(SAPKA)
-            h["kadin_var"] = bool(veri.get("kadin_var", True)) if kucuk else True
-            if len(baslik) < 10:
-                return None
-            if len(baslik + metin) > 50 and not any(c in (baslik + metin) for c in "çğıöşüÇĞİÖŞÜ"):
-                print("Gemini", model, "Türkçe harfsiz yazdı, sıradaki model deneniyor.")
+            tweet = metni_isle(h, veri, kucuk, "Gemini " + model)
+            if tweet == "TURKCESIZ":
                 continue
-            bas = "" + buyuk_harf(baslik.lstrip("").rstrip("."))
-            h["g_baslik"] = bas
-            paragraflar = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", metin) if p.strip()]
-            h["g_metin"] = " ".join(paragraflar)
-            tweet = ""                     # tweette başlık yok, yalnız haber metni var
-            for p in paragraflar:          # sığdığı kadar paragraf ekle
-                if x_uzunluk(tweet) + 2 + x_uzunluk(p) > 278:
-                    ilk = re.split(r"(?<=[.!?])\s+", p)[0]   # paragraf sığmıyorsa ilk cümlesini dene
-                    if ilk != p and len(ilk) > 30 and x_uzunluk(tweet) + 2 + x_uzunluk(ilk) <= 278:
-                        tweet += "\n\n" + ilk
-                    break
-                tweet += "\n\n" + p
-            tweet = tweet.strip() or bas
-            if x_uzunluk(tweet) > 280:
-                return None
-            print("Gemini yazdı:", model, "-", x_uzunluk(tweet), "karakter")
             return tweet
         except Exception as hata:      # zaman aşımı vb.: model iki kez takılırsa bu çalışmada bırakılır
             print("Gemini hatası:", model, str(hata)[:120])

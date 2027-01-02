@@ -1754,6 +1754,33 @@
 "sussa"
 ],
 1798849841.6405754
+],
+[
+[
+"atesl",
+"dogru",
+"fuzel",
+"irand",
+"israi",
+"kez",
+"ordus",
+"ucunc"
+],
+1798851031.031608
+],
+[
+[
+"erisi",
+"inter",
+"iran",
+"izlem",
+"kesil",
+"kurul",
+"nered",
+"netbl",
+"tamam"
+],
+1798851031.031608
 ]
 ],
 "gorulen": {
@@ -2457,6 +2484,7 @@
 "https://www.aa.com.tr/tr/dunya/libyada-2026ya-birlik-cabalari-turkiye-ile-deniz-yetki-anlasmasinin-onayi-ve-bingazi-saldirisi-damga-vurdu/4177845": 1798801830.69656,
 "https://www.aa.com.tr/tr/dunya/litvanya-ab-konseyi-donem-baskanliginda-ukraynayi-gundemin-merkezinde-tutmayi-hedefliyor/4177022": 1798720833.32125,
 "https://www.aa.com.tr/tr/dunya/litvanya-guvenlik-tehditlerinin-golgesinde-ab-donem-baskanligini-devraliyor/4176570": 1798706436.7582557,
+"https://www.aa.com.tr/tr/dunya/lubnan-basbakani-selamdan-ulkesinin-yeniden-savasa-suruklenmemesi-icin-birlik-cagrisi/4178645": 1798851031.031608,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-baskent-beyrutta-bircok-noktada-yollari-yeniden-trafige-kapatti/4177369": 1798746035.3152852,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatti/4175750": 1798632055.5205593,
 "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyruttaki-bazi-yollari-trafige-kapatarak-protestolarini-surdurdu/4175025": 1798570237.271459,
@@ -3608,6 +3636,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-struck-iran-missile-aerial-and-drone-attack": 1798847447.0198402,
 "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-condemns-israel-attacks-gaza-amid-ceasefire": 1798842640.8549986,
 "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central": 1798663233.2547982,
+"https://www.middleeasteye.net/live-blog/live-blog-update/two-year-old-child-killed-four-others-critically-injured-us-israel": 1798851031.031608,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-says-it-cannot-support-us-strikes-cuba": 1798544437.4157357,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-supreme-court-rule-palestine-action-ban-6-january": 1798743654.7788694,
 "https://www.middleeasteye.net/live-blog/live-blog-update/uk-withdraws-staff-embassy-tehran": 1798835442.0225656,
@@ -3941,6 +3970,7 @@
 "https://www.trthaber.com/haber/dunya/abd-saldiri-duzenledigi-kubaya-seyahat-uyarisini-3uncu-seviyeye-yukseltti-968207.html": 1798525235.1221018,
 "https://www.trthaber.com/haber/dunya/abd-savunma-bakani-hegsethin-baskan-adayligina-hazirlandigi-iddiasi-968565.html": 1798701038.8660722,
 "https://www.trthaber.com/haber/dunya/abd-ve-israil-irana-yeni-saldiri-baslatti-968821.html": 1798847447.0198402,
+"https://www.trthaber.com/haber/dunya/abd-ve-israilden-irana-yeni-saldiri-968821.html": 1798851031.031608,
 "https://www.trthaber.com/haber/dunya/abd-yeni-uzay-stratejisinde-rakip-guclerin-yorungesel-tehditlerine-misilleme-hakkini-vurguladi-968432.html": 1798622571.4085195,
 "https://www.trthaber.com/haber/dunya/abdde-beyaz-sarayin-onunde-toplanan-kalabalik-kuba-saldirisini-protesto-etti-968216.html": 1798527033.325199,
 "https://www.trthaber.com/haber/dunya/abdde-bu-yil-bildirilen-kizamik-vakalarinin-sayisi-10-bine-yaklasti-968416.html": 1798619468.9956021,
@@ -4038,6 +4068,7 @@
 "https://www.trthaber.com/haber/dunya/ingilterede-2027de-65-yas-uzeri-nufusun-18-yas-alti-nufusu-gecmesi-bekleniyor-968348.html": 1798579866.6500516,
 "https://www.trthaber.com/haber/dunya/ingilterede-farelerin-zehirli-maddelere-karsi-direnc-gelistirmesi-nedeniyle-kemirgen-nufusu-artiyor-968330.html": 1798563037.5647023,
 "https://www.trthaber.com/haber/dunya/ingilterede-gecen-yil-cocuklarin-ebeveynlerine-karsi-isledigi-suclar-18-bini-asti-968357.html": 1798601196.3915076,
+"https://www.trthaber.com/haber/dunya/internet-izleme-kurulusu-netblocks-iranda-internete-erisim-neredeyse-tamamen-kesildi-968830.html": 1798851031.031608,
 "https://www.trthaber.com/haber/dunya/irak-basini-baskent-bagdatta-patlama-sesi-duyuldu-968826.html": 1798848452.2807903,
 "https://www.trthaber.com/haber/dunya/iran-abdnin-ablukasi-nedeniyle-dusen-petrol-ihracatini-halka-aciyor-968309.html": 1798552878.1371863,
 "https://www.trthaber.com/haber/dunya/iran-basini-meshed-kentinde-3-ayri-patlama-sesi-duyuldu-968821.html": 1798843232.276302,
@@ -4067,6 +4098,7 @@
 "https://www.trthaber.com/haber/dunya/isgalci-israilin-kisitlamalari-gazzede-binlerce-cocugun-tedavi-icin-yurt-disina-cikisini-engelliyor-968709.html": 1798769434.4139493,
 "https://www.trthaber.com/haber/dunya/israil-ateskese-ragmen-lubnana-hava-saldirilari-duzenledi-968310.html": 1798552878.1371863,
 "https://www.trthaber.com/haber/dunya/israil-basbakani-eisenkot-suriyeden-kismi-cekilme-iddiasini-yalanladi-968470.html": 1798633849.484217,
+"https://www.trthaber.com/haber/dunya/israil-ordusu-irandan-israile-dogru-ucuncu-kez-fuzeler-ateslendi-968831.html": 1798851031.031608,
 "https://www.trthaber.com/haber/dunya/israil-savunma-bakani-netanyahu-ulkede-ic-savas-cikarmak-istiyor-968616.html": 1798716073.5751514,
 "https://www.trthaber.com/haber/dunya/israil-yilin-ilk-saatlerinde-gazzeye-saldirdi-6-filistinli-hayatini-kaybetti-968729.html": 1798782628.7853563,
 "https://www.trthaber.com/haber/dunya/israil-yilin-ilk-saatlerinde-gazzeye-saldirdi-9-filistinli-hayatini-kaybetti-968729.html": 1798786229.8407242,
@@ -4589,7 +4621,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 37,
+"sayi": 40,
 "tarih": "2027-01-02"
 },
 "hatalar": {

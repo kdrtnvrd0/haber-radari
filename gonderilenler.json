@@ -2063,6 +2063,22 @@
 "ulkel"
 ],
 1798863631.0206518
+],
+[
+[
+"alind",
+"arast",
+"basin",
+"fuzey",
+"hedef",
+"iki",
+"iran",
+"merke",
+"nde",
+"siraz",
+"unive"
+],
+1798864242.0961022
 ]
 ],
 "gorulen": {
@@ -2255,6 +2271,7 @@
 "https://dogruhaber.com.tr/gazzeden-turkiyeye-tesekkur": 1798717235.290537,
 "https://dogruhaber.com.tr/gencler-siddeti-bir-basari-hikayesi-olarak-goruyor": 1798535434.804875,
 "https://dogruhaber.com.tr/genel-kdv-uygulamalarinda-duzenleme-yapildi": 1798735830.114548,
+"https://dogruhaber.com.tr/gerilim-tirmaniyor-kalibaftan-misilleme-ve-direnis-mesaji": 1798864242.0961022,
 "https://dogruhaber.com.tr/gidadan-otomotive-elektronikten-tekstile-2027-gumruk-tarifeleri-belli-oldu": 1798699236.5149398,
 "https://dogruhaber.com.tr/gocmen-olumleri-yuzde-86-artti": 1798564236.5029979,
 "https://dogruhaber.com.tr/googlea-tarihi-ceza-cocuklara-yonelik-yapay-zeka-uygulamalarinda-milyar-dolarlik-uzlasma": 1798795842.7385938,
@@ -4395,6 +4412,7 @@
 "https://www.trthaber.com/haber/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-celili-abd-israil-saldirilarinda-hayatini-kaybetti-968844.html": 1798859886.7314165,
 "https://www.trthaber.com/haber/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-said-celili-ailesiyle-birlikte-abd-israil-saldirilarinda-hayatini-kaybetti-968844.html": 1798855828.8638372,
 "https://www.trthaber.com/haber/dunya/iran-basini-meshed-kentinde-3-ayri-patlama-sesi-duyuldu-968821.html": 1798843232.276302,
+"https://www.trthaber.com/haber/dunya/iran-basini-siraz-universitesinde-bir-arastirma-merkezi-iki-fuzeyle-hedef-alindi-968862.html": 1798864242.0961022,
 "https://www.trthaber.com/haber/dunya/iran-basini-tahranda-bilim-insanina-duzenlenen-suikastin-arkasinda-israil-var-968478.html": 1798636240.3510096,
 "https://www.trthaber.com/haber/dunya/iran-bassavciligindan-10-maddelik-savas-uyarisi-968828.html": 1798849841.6405754,
 "https://www.trthaber.com/haber/dunya/iran-devlet-televizyonu-israile-yeni-fuze-saldirilari-baslatildigini-duyurdu-968824.html": 1798848452.2807903,
@@ -4953,7 +4971,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 83,
+"sayi": 84,
 "tarih": "2027-01-02"
 },
 "hatalar": {

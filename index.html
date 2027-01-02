@@ -17,7 +17,7 @@
   #paylas{background:#2f8cff;color:#fff;font-size:19px}
   #paylas:disabled{background:#28405c;color:#8fa3b8}
   .ikinci{background:#1c2a3b;color:#dbe5ef}
-  #durum{font-size:14px;color:#b9c7d6;min-height:20px;margin:8px 2px}
+  #durum{font-size:15px;color:#ffd27a;min-height:20px;margin:8px 2px}
 </style>
 </head>
 <body>
@@ -27,9 +27,9 @@
   <textarea id="metin" spellcheck="false"></textarea>
   <div id="say"></div>
   <button id="paylas" disabled>Fotoğraf yükleniyor…</button>
+  <div id="durum"></div>
   <button id="kopyala" class="ikinci">Metni kopyala</button>
   <a id="yalniz" class="dugme ikinci" href="#">Fotoğrafsız, sadece metinle X'te aç</a>
-  <div id="durum"></div>
 </main>
 <script>
 (function () {
@@ -51,11 +51,22 @@
   }
   metin.value = yazi; metin.addEventListener("input", guncelle); guncelle();
 
+  // Eşzamanlı kopyalama: paylaşım menüsünün açılmasını engellemez.
   function kopya() {
-    try { navigator.clipboard.writeText(metin.value); return true; } catch (e) {}
-    try { metin.select(); return document.execCommand("copy"); } catch (e) { return false; }
+    try {
+      metin.focus(); metin.select(); metin.setSelectionRange(0, 99999);
+      var ok = document.execCommand("copy");
+      window.getSelection().removeAllRanges(); metin.blur();
+      return ok;
+    } catch (e) { return false; }
   }
-  kopyala.onclick = function () { durum.textContent = kopya() ? "Metin kopyalandı." : "Kopyalanamadı, metni elle seçip kopyala."; };
+  kopyala.onclick = function () {
+    if (kopya()) { durum.textContent = "Metin kopyalandı."; return; }
+    try { navigator.clipboard.writeText(metin.value).then(function () { durum.textContent = "Metin kopyalandı."; },
+          function () { durum.textContent = "Kopyalanamadı, metni elle seçip kopyala."; }); }
+    catch (e) { durum.textContent = "Kopyalanamadı, metni elle seçip kopyala."; }
+  };
+  var yalnizFoto = false;
 
   // Dosya adı yalnızca radarın ürettiği biçimde olabilir; başka adres açılmaz.
   if (!/^[0-9]{6,}-[0-9a-f]{6,}\.jpg$/.test(ad)) {
@@ -81,10 +92,19 @@
 
   paylas.onclick = function () {
     if (!dosya) return;
-    kopya();  // X metni almazsa yapıştırmak için panoda hazır dursun
-    navigator.share({ files: [dosya], text: metin.value })
-      .then(function () { durum.textContent = "Paylaşım menüsü kapandı. Metin gelmediyse tweete yapıştır (panoya kopyalandı)."; })
-      .catch(function (e) { if (e && e.name !== "AbortError") durum.textContent = "Paylaşılamadı: " + e.message; });
+    var kopyalandi = kopya();  // X metni almazsa yapıştırmak için panoda hazır dursun
+    var veri = yalnizFoto ? { files: [dosya] } : { files: [dosya], text: metin.value };
+    var p;
+    try { p = navigator.share(veri); } catch (e) { p = Promise.reject(e); }
+    p.then(function () {
+      durum.textContent = "Paylaşım menüsü kapandı." + (kopyalandi ? " Metin gelmediyse tweete yapıştır (kopyalandı)." : "");
+    }).catch(function (e) {
+      if (e && e.name === "AbortError") { durum.textContent = "Paylaşım menüsü kapatıldı."; return; }
+      yalnizFoto = true;
+      paylas.textContent = "Tekrar dene (yalnız fotoğraf)";
+      durum.textContent = "Paylaşım menüsü açılmadı (" + ((e && e.name) || "hata") + "). Düğmeye bir kez daha bas." +
+        (kopyalandi ? " Metin kopyalandı, X'te yapıştır." : " Önce 'Metni kopyala'ya bas.");
+    });
   };
 })();
 </script>

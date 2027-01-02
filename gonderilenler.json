@@ -2,22 +2,6 @@
 "basliklar": [
 [
 [
-"bakan",
-"birak",
-"cocuk",
-"deki",
-"egiti",
-"gazze",
-"hakla",
-"israi",
-"mahru",
-"surdu",
-"yasam"
-],
-1798800628.5558789
-],
-[
-[
 "erdog",
 "memle",
 "rize"
@@ -2560,6 +2544,34 @@
 "zam"
 ],
 1798886430.84693
+],
+[
+[
+"bildi",
+"bilgi",
+"eisen",
+"iran",
+"netan",
+"nun",
+"once",
+"saatl",
+"saldi",
+"talim"
+],
+1798887050.9061093
+],
+[
+[
+"catis",
+"cikan",
+"irak",
+"iran",
+"kaldi",
+"ortas",
+"savas",
+"siras"
+],
+1798887050.9061093
 ]
 ],
 "gorulen": {
@@ -2646,7 +2658,6 @@
 "https://dogruhaber.com.tr/bakan-uraloglu-2026-bilancosunu-acikladi-5g-milli-hizli-tren-ve-turksat-7ada-son-durum": 1798747275.3459086,
 "https://dogruhaber.com.tr/bakanlik-duyurdu-bircok-urunun-ithalatinda-gozetim-duzenlemesine-gidildi": 1798730434.6053417,
 "https://dogruhaber.com.tr/bakanlik-ile-rtuk-arasinda-engelsiz-erisim-is-birligi-protokolu-imzalar-atildi": 1798704054.5169435,
-"https://dogruhaber.com.tr/bakanliktan-2-gunluk-kuvvetli-yagis-ve-kar-uyarisi": 1798540837.885781,
 "https://dogruhaber.com.tr/bakanliktan-81-ile-uc-aylar-ve-ramazan-talimati-tum-illere-yazi-gonderildi": 1798645836.062465,
 "https://dogruhaber.com.tr/bakanliktan-aciklama-beyaz-et-arzinda-kesinti-beklenmiyor": 1798816229.6808133,
 "https://dogruhaber.com.tr/bakanliktan-bebegin-agzina-emzik-bantlandigi-iddiasina-sorusturma": 1798559436.6940064,
@@ -2871,6 +2882,7 @@
 "https://dogruhaber.com.tr/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi": 1798794630.233748,
 "https://dogruhaber.com.tr/msb-s400-hava-savunma-sistemi-ulkemizden-ayrildi": 1798617658.7743168,
 "https://dogruhaber.com.tr/mtvde-ilk-taksit-odemeleri-basladi-son-gun-1-subat": 1798885842.4338393,
+"https://dogruhaber.com.tr/mucteba-hamaney-yasiyor-mu-yanit-geldi": 1798887050.9061093,
 "https://dogruhaber.com.tr/muminin-durumu-ne-ilginctir-1": 1798848051.3455067,
 "https://dogruhaber.com.tr/muradiyeye-618-konteyner-ve-1497-cadir-kuruldu": 1798562435.984017,
 "https://dogruhaber.com.tr/musk-ukraynadaki-uydu-hizmetine-kisitlama-getirdi": 1798627832.8566072,
@@ -3023,10 +3035,8 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/havacilik-motorlarinin-uretiminde-2026da-esikler-asildi/4176919": 1798718455.8963878,
 "https://www.aa.com.tr/tr/bilim-teknoloji/havelsanin-yazilimi-natoda-operasyonel-kullanima-sunuldu/4175481": 1798621257.3894613,
 "https://www.aa.com.tr/tr/bilim-teknoloji/italyada-siber-saldiri-endisesiyle-bazi-bankalarin-cevrim-ici-hizmetleri-yilbasi-tatilinde-durduruldu/4177390": 1798741850.6008053,
-"https://www.aa.com.tr/tr/bilim-teknoloji/japon-hukumetinin-dosya-paylasim-sistemine-siber-saldirida-yaklasik-61-bin-veri-sizdirilmis-olabilir/4174474": 1798540837.885781,
 "https://www.aa.com.tr/tr/bilim-teknoloji/japonya-fransa-ve-polonya-siber-saldirilarin-hedefi-oldu/4174474": 1798544437.4157357,
 "https://www.aa.com.tr/tr/bilim-teknoloji/kaan-ilk-kez-inis-takimlari-kapali-uctu/4177506": 1798750851.236848,
-"https://www.aa.com.tr/tr/bilim-teknoloji/kaanin-p1-prototipinin-ilk-ucusunda-kritik-alt-sistemlerde-taac-imzasi/4174435": 1798540837.885781,
 "https://www.aa.com.tr/tr/bilim-teknoloji/meta-yoneticisi-wang-yapay-zekanin-is-kurma-konusunda-insanlardan-daha-basarili-olacagini-savundu/4175356": 1798615853.9974616,
 "https://www.aa.com.tr/tr/bilim-teknoloji/metanin-yapay-zeka-egitimi-icin-yaklasik-1-milyar-dolar-harcamayi-planladigi-ortaya-cikti/4175515": 1798621257.3894613,
 "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-ai-ceosu-suleyman-2027ye-iliskin-yapay-zeka-ongorulerini-paylasti/4175044": 1798571452.275867,
@@ -3136,6 +3146,7 @@
 "https://www.aa.com.tr/tr/dunya/dunya-nufusunun-yeni-yila-yaklasik-8-34-milyarla-girmesi-bekleniyor/4175901": 1798638649.0391393,
 "https://www.aa.com.tr/tr/dunya/dunyada-2026da-yasanan-tuhaf-olaylar-basinin-mansetlerini-susledi/4175446": 1798623045.9193735,
 "https://www.aa.com.tr/tr/dunya/dunyadan-yeni-yil-kutlamalari/4177592": 1798773034.1137083,
+"https://www.aa.com.tr/tr/dunya/eisenkot-un-talimati-uzerine-netanyahu-nun-iran-a-saldirilardan-saatler-once-bilgilendirildigi-bildirildi/4179741": 1798887050.9061093,
 "https://www.aa.com.tr/tr/dunya/endonezyada-6-buyuklugunde-deprem/4176534": 1798704054.5169435,
 "https://www.aa.com.tr/tr/dunya/endonezyada-meydana-gelen-sellerde-4-kisi-oldu-13-kisi-kayboldu/4177823": 1798794052.110183,
 "https://www.aa.com.tr/tr/dunya/erzurumdaki-otobus-kazasinda-hayatini-kaybedenler-icin-dunyadan-taziye-mesajlari/4177335": 1798748077.8937123,
@@ -3539,6 +3550,7 @@
 "https://www.aa.com.tr/tr/gundem/aile-ve-sosyal-hizmetler-bakani-goktas-yeni-dogan-bebeklerimizin-yarinlar-icin-umut-oldugu-bir-dunya-diliyoruz/4177445": 1798747275.3459086,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-kaan-gururumuz-olarak-semalarda-yerini-aldi/4175046": 1798572555.7162168,
 "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-milli-muharip-ucagimiz-kaan-gururumuz-olarak-semalarda-yerini-aldi/4175046": 1798572035.8292003,
+"https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-yunanistan-basbakani-micotakise-tepki/4179744": 1798887050.9061093,
 "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-israilin-gazzeye-yonelik-saldirilarina-tepki/4179249": 1798874431.5493262,
 "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-mizgin-turk-icin-taziye-mesaji-/4175748": 1798630837.1613665,
 "https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492": 1798750232.0240896,
@@ -3818,6 +3830,7 @@
 "https://www.aa.com.tr/tr/spor/nbade-rockets-alperen-sengunun-21-sayi-attigi-macta-maverickse-yenildi-/4179291": 1798875242.3395402,
 "https://www.aa.com.tr/tr/spor/nbade-spurstan-ust-uste-7-galibiyet-/4177692": 1798788640.5194569,
 "https://www.aa.com.tr/tr/spor/osimhen-ve-salahin-orgu-oyuncaklari-kadinlarin-gelir-kapisi-oldu/4175468": 1798623045.9193735,
+"https://www.aa.com.tr/tr/spor/real-madridde-sakatlanan-endrick-sezonu-kapatti/4179727": 1798887050.9061093,
 "https://www.aa.com.tr/tr/spor/real-madridde-thibaut-courtois-sakatligi-nedeniyle-birkac-hafta-sahalardan-uzak-kalacak/4177263": 1798731629.9629695,
 "https://www.aa.com.tr/tr/spor/spor-camiasi-filistin-icin-galata-koprusunde-bulustu/4177844": 1798795575.3590353,
 "https://www.aa.com.tr/tr/spor/super-kupada-basin-toplantilari-ortak-duzenlenecek/4178316": 1798834230.2474146,
@@ -4876,6 +4889,7 @@
 "https://www.trthaber.com/haber/dunya/internet-izleme-kurulusu-netblocks-iranda-internete-erisim-neredeyse-tamamen-kesildi-968830.html": 1798851031.031608,
 "https://www.trthaber.com/haber/dunya/irak-bagdatin-kadimiye-sehrine-duzenlenen-saldirida-cok-sayida-kisi-hayatini-kaybetti-968936.html": 1798882828.9799583,
 "https://www.trthaber.com/haber/dunya/irak-basini-baskent-bagdatta-patlama-sesi-duyuldu-968826.html": 1798848452.2807903,
+"https://www.trthaber.com/haber/dunya/irak-iran-savasi-sirasinda-cikan-catismalarin-ortasinda-kaldi-968954.html": 1798887050.9061093,
 "https://www.trthaber.com/haber/dunya/irak-resmi-haber-ajansi-erbil-havaalanina-4-saldiri-duzenlendi-968909.html": 1798878643.0508401,
 "https://www.trthaber.com/haber/dunya/irak-savunma-bakanligi-karargaha-duzenlenen-hava-saldirisinda-3-asker-hayatini-kaybetti-968882.html": 1798874431.5493262,
 "https://www.trthaber.com/haber/dunya/irak-savunma-bakanligi-karargaha-duzenlenen-hava-saldirisinda-4-asker-hayatini-kaybetti-968882.html": 1798876229.1660311,
@@ -4917,6 +4931,7 @@
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-deniz-mayinina-carparak-alev-aldi-968336.html": 1798567836.799054,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-968644.html": 1798727469.1482408,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-968745.html": 1798792849.8230088,
+"https://www.trthaber.com/haber/dunya/iran-saldirilari-nedeniyle-baede-hava-savunma-sistemleri-bir-kez-daha-devreye-girdi-968955.html": 1798887050.9061093,
 "https://www.trthaber.com/haber/dunya/iran-savasa-her-zamankinden-daha-hazir-oldugunu-soyledi-968595.html": 1798708239.0801964,
 "https://www.trthaber.com/haber/dunya/iran-savaslarda-hasar-goren-tum-havalimanlarinin-yeniden-hizmete-acildigini-duyurdu-968495.html": 1798645238.3537521,
 "https://www.trthaber.com/haber/dunya/iran-umman-denizinde-kacak-yakit-tasiyan-2-yabanci-tekneye-el-koyduk-968277.html": 1798541506.704391,

@@ -2,18 +2,6 @@
 "basliklar": [
 [
 [
-"iddia",
-"iha",
-"iran",
-"kuba",
-"sevki",
-"silah",
-"yalan"
-],
-1798767633.9353077
-],
-[
-[
 "deste",
 "filis",
 "giden",
@@ -1800,6 +1788,19 @@
 "saldi"
 ],
 1798853445.603072
+],
+[
+[
+"ameri",
+"devri",
+"dusma",
+"hain",
+"hedef",
+"iran",
+"muhaf",
+"ulasa"
+],
+1798854630.6885161
 ]
 ],
 "gorulen": {
@@ -3617,6 +3618,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-reports-attacks-pmf-headquarters-and-three-other-sites": 1798852847.8456802,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-al-nujaba-movement-accepts-order-dismantle-brigade": 1798653656.1800866,
 "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-chief-says-enemy-counting-irans-economic-collapse-after-military": 1798812629.691597,
+"https://www.middleeasteye.net/live-blog/live-blog-update/irgc-launches-first-wave-missiles-and-drones-wont-allow-enemy-escape": 1798854630.6885161,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-recalls-ambassador-uae-and-close-netanyahy-ally-after-reports": 1798641057.3284912,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israel-return-palestinian-detainees-body-after-18-months": 1798738241.758834,
 "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-arrests-palestinian-after-settler-attack": 1798821649.68696,
@@ -3984,6 +3986,7 @@
 "https://www.trthaber.com/haber/dunya/2026da-uluslararasi-iliskilerde-diplomatik-krizler-derinlesti-968251.html": 1798534249.1562524,
 "https://www.trthaber.com/haber/dunya/ab-donem-baskanligi-litvanyaya-gecti-968730.html": 1798785043.4324892,
 "https://www.trthaber.com/haber/dunya/abd-2026da-iranla-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu-968678.html": 1798736458.5282977,
+"https://www.trthaber.com/haber/dunya/abd-bae-icin-seyahat-uyarisini-en-yuksek-seviyeye-yukseltti-968841.html": 1798854630.6885161,
 "https://www.trthaber.com/haber/dunya/abd-basini-trump-kabine-uyeleriyle-iran-konusunu-gorusuyor-968520.html": 1798669856.0643425,
 "https://www.trthaber.com/haber/dunya/abd-baskani-trump-bu-aksam-abd-irana-karsi-esine-az-rastlanir-bir-fuze-hava-ve-insansiz-hava-araci-iha-saldirisi-duzenledi-968823.html": 1798847447.0198402,
 "https://www.trthaber.com/haber/dunya/abd-baskani-trump-bu-aksam-abd-irana-karsi-esine-az-rastlanir-bir-fuze-ve-iha-saldirisi-duzenledi-968823.html": 1798849237.494924,
@@ -4105,6 +4108,7 @@
 "https://www.trthaber.com/haber/dunya/iran-basini-tahranda-bilim-insanina-duzenlenen-suikastin-arkasinda-israil-var-968478.html": 1798636240.3510096,
 "https://www.trthaber.com/haber/dunya/iran-bassavciligindan-10-maddelik-savas-uyarisi-968828.html": 1798849841.6405754,
 "https://www.trthaber.com/haber/dunya/iran-devlet-televizyonu-israile-yeni-fuze-saldirilari-baslatildigini-duyurdu-968824.html": 1798848452.2807903,
+"https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-amerikan-siyonist-dusman-hain-hedeflerine-ulasamadi-968842.html": 1798854630.6885161,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-968380.html": 1798608595.846493,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-gun-icinde-4-petrol-tankerinde-patlama-meydana-geldi-968680.html": 1798739444.9030228,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-deniz-mayinlarina-carpan-3-petrol-tankerinde-patlama-meydana-geldi-968220.html": 1798528235.1763136,
@@ -4654,7 +4658,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 48,
+"sayi": 49,
 "tarih": "2027-01-02"
 },
 "hatalar": {

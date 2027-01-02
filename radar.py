@@ -291,12 +291,12 @@ def hazirla(h, ozetsiz=False):
                 ozet = cevir(ozet, h["dil"]) or ""
             else:
                 ozet = ""
-            bas = "🔵 " + buyuk_harf(baslik)
+            bas = "" + buyuk_harf(baslik)
         else:
             ozet = ""
-            bas = "🔵 " + baslik.upper()
+            bas = "" + baslik.upper()
     else:
-        bas = "🔵 " + buyuk_harf(baslik)
+        bas = "" + buyuk_harf(baslik)
     govde = (ozet + "\n" if ozet else "") + f'Kaynak: {h["kaynak"]}{not_}'
     return bas, govde, tweet_metni(bas, ozet)
 
@@ -308,6 +308,12 @@ def x_uzunluk(metin):
 
 def tweet_metni(bas, ozet, sinir=275):
     """Bildirimdeki 'X'te paylaş' düğmesi için hazır tweet: başlık + boş satır + kısa özet, linksiz."""
+    if ozet:                           # tweette yalnız haber metni olur, başlık konmaz
+        if x_uzunluk(ozet) <= 280:
+            return ozet
+        parca = ozet[:277]
+        nokta = parca.rfind(". ")
+        return parca[:nokta + 1] if nokta > 60 else parca.rsplit(" ", 1)[0] + "..."
     if x_uzunluk(bas) > sinir:
         bas = bas[:sinir - 3].rsplit(" ", 1)[0] + "..."
     if not ozet:
@@ -334,17 +340,20 @@ Kurallar:
 - Kaynak yabancı dildeyse Türkçeye çevirerek yaz.
 - "baslik": tek satır, çoğu zaman "OLAY: AYRINTI" yapısında, en fazla 80 karakter. Emoji koyma. Normal yazımla ve Türkçe harflerle (ç ğ ı İ ö ş ü) yaz; tamamını büyük harfle yazma. Başlıkta olmayan bir iddia ekleme.
 - Kaynaktaki "bildirildi", "iddia edildi", "öne sürüldü", "açıkladı" gibi kayıtları koru; iddiayı kesinleşmiş bilgi gibi yazma.
-- "metin": HER ZAMAN yaz, boş bırakma. 2-3 kısa paragraf, her paragraf 1-2 cümle, paragraflar arasında boş satır. Önce ne oldu/nerede, sonra kim açıkladı, sonra ayrıntı. Metnin toplamı 150 ile 185 karakter arasında olsun (tweet 280 karaktere yakın dolsun ama taşmasın). Ayrıntıyı "Haberin metninden bölüm" kısmından al.
+- "metin": HER ZAMAN yaz, boş bırakma. 2-3 kısa paragraf, her paragraf 1-2 cümle, paragraflar arasında boş satır. Önce ne oldu/nerede, sonra kim açıkladı, sonra ayrıntı. Tweette yalnızca bu metin yer alacak, başlık konmayacak; bu yüzden metin tek başına anlaşılır olsun, ilk cümle haberin özünü (ne oldu, nerede) versin ve başlıktaki cümleyi tekrarlamasın. Metnin toplamı (paragraf aralarındaki boş satırlar dahil) 240 ile 275 karakter arasında olsun; 280 karakteri kesinlikle geçmesin. Ayrıntıyı "Haberin metninden bölüm" kısmından al.
 - Sade haber dili. Hashtag, link, dua, teşekkür, kaynak adı yazma.
 - Türkçe harfleri (ç, ğ, ı, İ, ö, ş, ü) mutlaka doğru yaz; "Turkiye", "Buyukelci" gibi Türkçe harfsiz yazım kesinlikle yasak. Yalnızca şapkalı a, i, u (â, î, û) yerine düz a, i, u yaz. "mensup" kelimesini kullanma.
 - Kelime seçimi: yalnızca İsrail ordusu/askerleri için "işgal güçleri"; devlet olarak İsrail için "işgalci İsrail" (devletin yerine "işgal güçleri" yazma); Afganistan yönetimi/Taliban için "Afganistan İslam Emirliği"; Doğu Türkistan/Uygur haberlerinde Çin için "zalim Çin yönetimi".
 - Özet ve metin bölümü hiç verilmemişse, yalnızca başlıktaki bilgiyi bir iki cümleyle açarak yaz; bilgi uydurma.
 
-Yalnızca şu JSON'u döndür: {"baslik": "...", "metin": "..."}"""
+- "kadin_var": Ekte fotoğraf varsa dikkatle bak. Fotoğrafta kadın ya da kız çocuğu görünüyorsa (yüzü, saçı, eli ya da bedeni; uzakta, kalabalıkta, arka planda, afişte ya da ekranda olsa bile) true yaz. Kesinlikle hiç kadın yoksa false yaz. Emin değilsen true yaz. Fotoğraf eklenmemişse true yaz.
+
+Yalnızca şu JSON'u döndür: {"baslik": "...", "metin": "...", "kadin_var": true}"""
 
 SAPKA = str.maketrans("âîûÂÎÛ", "aiuAİU")
 gemini_durdu = False
 gemini_bitti = set()
+gemini_ariza = {}
 gemini_model = None
 
 
@@ -363,15 +372,22 @@ def gemini_tweet(h):
         "contents": [{"role": "user", "parts": [{"text": girdi}]}],
         "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json", "maxOutputTokens": 600},
     }
+    kucuk = foto_kucult(h)     # fotoğrafı da gönder: içinde kadın var mı diye baktırılır
+    if kucuk:
+        govde["contents"][0]["parts"].append(
+            {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(kucuk).decode("ascii")}})
     for model in ([gemini_model] if gemini_model else []) + [m for m in GEMINI_MODELLER if m != gemini_model]:
         if model in gemini_bitti:
             continue
         try:
             r = requests.post(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                headers={"x-goog-api-key": GEMINI_ANAHTAR}, json=govde, timeout=30)
+                headers={"x-goog-api-key": GEMINI_ANAHTAR}, json=govde, timeout=25)
             if r.status_code == 404 or r.status_code >= 500:   # model yok ya da geçici arıza: sıradakini dene
                 print("Gemini", model, "cevap vermedi:", r.status_code)
+                gemini_ariza[model] = gemini_ariza.get(model, 0) + 1
+                if gemini_ariza[model] >= 2:
+                    gemini_bitti.add(model)
                 continue
             if r.status_code == 429:      # bu modelin hakkı doldu: bu çalışmada onu atla, sıradakine geç
                 print("Gemini", model, "hakkı doldu (429), sıradaki model deneniyor.")
@@ -389,16 +405,17 @@ def gemini_tweet(h):
             veri = json.loads(re.sub(r"^```(?:json)?|```$", "", yazi.strip()).strip())
             baslik = re.sub(r"\s+", " ", str(veri.get("baslik", ""))).strip().translate(SAPKA)
             metin = str(veri.get("metin", "")).strip().translate(SAPKA)
+            h["kadin_var"] = bool(veri.get("kadin_var", True)) if kucuk else True
             if len(baslik) < 10:
                 return None
             if len(baslik + metin) > 50 and not any(c in (baslik + metin) for c in "çğıöşüÇĞİÖŞÜ"):
                 print("Gemini", model, "Türkçe harfsiz yazdı, sıradaki model deneniyor.")
                 continue
-            bas = "🔵 " + buyuk_harf(baslik.lstrip("🔵 ").rstrip("."))
+            bas = "" + buyuk_harf(baslik.lstrip("").rstrip("."))
             h["g_baslik"] = bas
             paragraflar = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", metin) if p.strip()]
             h["g_metin"] = " ".join(paragraflar)
-            tweet = bas
+            tweet = ""                     # tweette başlık yok, yalnız haber metni var
             for p in paragraflar:          # sığdığı kadar paragraf ekle
                 if x_uzunluk(tweet) + 2 + x_uzunluk(p) > 278:
                     ilk = re.split(r"(?<=[.!?])\s+", p)[0]   # paragraf sığmıyorsa ilk cümlesini dene
@@ -406,17 +423,21 @@ def gemini_tweet(h):
                         tweet += "\n\n" + ilk
                     break
                 tweet += "\n\n" + p
+            tweet = tweet.strip() or bas
             if x_uzunluk(tweet) > 280:
                 return None
             print("Gemini yazdı:", model, "-", x_uzunluk(tweet), "karakter")
             return tweet
-        except Exception as hata:
-            print("Gemini hatası:", str(hata)[:200])
-            return None
+        except Exception as hata:      # zaman aşımı vb.: model iki kez takılırsa bu çalışmada bırakılır
+            print("Gemini hatası:", model, str(hata)[:120])
+            gemini_ariza[model] = gemini_ariza.get(model, 0) + 1
+            if gemini_ariza[model] >= 2:
+                gemini_bitti.add(model)
+            continue
         finally:
             time.sleep(GEMINI_BEKLEME)
-    gemini_durdu = True
-    print("Kullanılabilir Gemini modeli bulunamadı.")
+    gemini_durdu = all(m in gemini_bitti for m in GEMINI_MODELLER)
+    print("Bu haber için Gemini cevap vermedi.")
     return None
 
 
@@ -516,16 +537,36 @@ def kapak_yayinla(dosyalar):
 
 def kapak_hazirla(h, bas):
     """Haber için kapak resmi üretir; olmazsa None (bildirim resimsiz gider)."""
+    if not KAPAK_ACIK or not h.get("_foto"):
+        return None
+    if h.get("kadin_var", True):   # Gemini "kadın yok" demedikçe fotoğraf gönderilmez
+        print("Fotoğraf gönderilmedi (kadın görünüyor ya da kontrol edilemedi):", h["kaynak"])
+        return None
+    try:
+        return kapak_ciz(h["_foto"])
+    except Exception as hata:
+        print("Kapak çizilemedi:", str(hata)[:160])
+        return None
+
+
+def foto_kucult(h):
+    """Haberin fotoğrafını indirir (h["_foto"]) ve Gemini'ye baktırmak için küçük bir kopyasını döner."""
     if not KAPAK_ACIK:
         return None
     try:
-        resim = resim_indir(h)
-        if not resim:
-            print("Kapak yok (fotoğraf bulunamadı):", h["kaynak"])
+        h["_foto"] = resim_indir(h)
+        if not h["_foto"]:
+            print("Fotoğraf bulunamadı:", h["kaynak"])
             return None
-        return kapak_ciz(resim)
+        from PIL import Image, ImageOps
+        f = ImageOps.exif_transpose(Image.open(io.BytesIO(h["_foto"]))).convert("RGB")
+        f.thumbnail((1024, 1024))
+        cikti = io.BytesIO()
+        f.save(cikti, "JPEG", quality=80)
+        return cikti.getvalue()
     except Exception as hata:
-        print("Kapak çizilemedi:", str(hata)[:160])
+        print("Fotoğraf okunamadı:", str(hata)[:160])
+        h["_foto"] = None
         return None
 
 
@@ -658,7 +699,7 @@ def main():
         if fazlasi and gunluk["sayi"] < GUNLUK_SINIR:
             satirlar = [f'{hazirla(h, ozetsiz=True)[0]} ({h["kaynak"]})' for h in fazlasi[:25]]
             ek = f"\n(+{len(fazlasi) - 25} başlık daha)" if len(fazlasi) > 25 else ""
-            if gonder(f"🔵 {len(fazlasi)} başlık daha", "\n".join(satirlar) + ek, oncelik=3):
+            if gonder(f"{len(fazlasi)} başlık daha", "\n".join(satirlar) + ek, oncelik=3):
                 gunluk["sayi"] += 1
         print(f"{calisan}/{len(kaynaklar)} kaynak okundu, {len(yeniler)} yeni eşleşme gönderildi.")
 

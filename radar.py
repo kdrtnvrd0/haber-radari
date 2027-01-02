@@ -12,6 +12,9 @@ from email.utils import parsedate_to_datetime
 
 import feedparser
 import requests
+import hashlib
+import subprocess
+import tempfile
 import base64
 import io
 from urllib.parse import quote
@@ -23,11 +26,16 @@ KELIME_DOSYASI = os.path.join(KLASOR, "kelimeler.txt")
 
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 NTFY_URL = "https://ntfy.sh/"
+DEPO = os.environ.get("GITHUB_REPOSITORY", "kdrtnvrd0/haber-radari")
+KAPAK_DALI = "kapaklar"     # fotoğrafların tutulduğu dal (paylaşım sayfası buradan okur)
+KAPAK_SAKLA = 100           # bu daldaki en yeni kaç fotoğraf saklansın
+KAPAK_ADRESI = f"https://raw.githubusercontent.com/{DEPO}/{KAPAK_DALI}/"
+PAYLAS_SAYFASI = "https://%s.github.io/%s/" % tuple(DEPO.split("/", 1))
 KAPAK_ACIK = True           # haberin fotoğrafından şeritli kapak çizip bildirime ekler
 FONT_YOLLARI = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
                 "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"]
 GEMINI_ANAHTAR = os.environ.get("GEMINI_ANAHTAR", "").strip()  # verilirse tweet metnini Gemini yazar (ücretsiz hak)
-GEMINI_MODELLER = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-2.5-flash"]
+GEMINI_MODELLER = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"]  # önce güçlü model
 GEMINI_BEKLEME = 5          # iki istek arası saniye (ücretsiz dakikalık sınırı aşmamak için)
 CEVIRI_EPOSTA = os.environ.get("CEVIRI_EPOSTA", "").strip()  # verilirse günlük çeviri hakkı 5.000'den 50.000 karaktere çıkar
 
@@ -324,18 +332,19 @@ Kurallar:
 - Yazım ve imla kurallarına tam uy: özel adlar büyük harfle başlar, ekler kesme işaretiyle ayrılır, noktalama doğru olur.
 - SADECE verilen bilgiyi kullan. Verilmeyen hiçbir bilgi, rakam, isim, yer, tarih veya yorum ekleme. Emin olmadığın şeyi yazma.
 - Kaynak yabancı dildeyse Türkçeye çevirerek yaz.
-- "baslik": tek satır, çoğu zaman "OLAY: AYRINTI" yapısında, en fazla 90 karakter. Emoji koyma. Normal yazımla ve Türkçe harflerle (ç ğ ı İ ö ş ü) yaz; tamamını büyük harfle yazma. Başlıkta olmayan bir iddia ekleme.
+- "baslik": tek satır, çoğu zaman "OLAY: AYRINTI" yapısında, en fazla 80 karakter. Emoji koyma. Normal yazımla ve Türkçe harflerle (ç ğ ı İ ö ş ü) yaz; tamamını büyük harfle yazma. Başlıkta olmayan bir iddia ekleme.
 - Kaynaktaki "bildirildi", "iddia edildi", "öne sürüldü", "açıkladı" gibi kayıtları koru; iddiayı kesinleşmiş bilgi gibi yazma.
-- "metin": 1-3 kısa paragraf, her paragraf 1-2 cümle, paragraflar arasında boş satır. Önce ne oldu/nerede, sonra kim açıkladı, sonra ayrıntı. Toplam en fazla 170 karakter.
+- "metin": HER ZAMAN yaz, boş bırakma. 2-3 kısa paragraf, her paragraf 1-2 cümle, paragraflar arasında boş satır. Önce ne oldu/nerede, sonra kim açıkladı, sonra ayrıntı. Metnin toplamı 150 ile 185 karakter arasında olsun (tweet 280 karaktere yakın dolsun ama taşmasın). Ayrıntıyı "Haberin metninden bölüm" kısmından al.
 - Sade haber dili. Hashtag, link, dua, teşekkür, kaynak adı yazma.
 - Türkçe harfleri (ç, ğ, ı, İ, ö, ş, ü) mutlaka doğru yaz; "Turkiye", "Buyukelci" gibi Türkçe harfsiz yazım kesinlikle yasak. Yalnızca şapkalı a, i, u (â, î, û) yerine düz a, i, u yaz. "mensup" kelimesini kullanma.
 - Kelime seçimi: yalnızca İsrail ordusu/askerleri için "işgal güçleri"; devlet olarak İsrail için "işgalci İsrail" (devletin yerine "işgal güçleri" yazma); Afganistan yönetimi/Taliban için "Afganistan İslam Emirliği"; Doğu Türkistan/Uygur haberlerinde Çin için "zalim Çin yönetimi".
-- Özet yoksa veya başlıkla aynıysa "metin" alanını boş bırak, bilgi uydurma.
+- Özet ve metin bölümü hiç verilmemişse, yalnızca başlıktaki bilgiyi bir iki cümleyle açarak yaz; bilgi uydurma.
 
 Yalnızca şu JSON'u döndür: {"baslik": "...", "metin": "..."}"""
 
 SAPKA = str.maketrans("âîûÂÎÛ", "aiuAİU")
 gemini_durdu = False
+gemini_bitti = set()
 gemini_model = None
 
 
@@ -344,13 +353,19 @@ def gemini_tweet(h):
     global gemini_durdu, gemini_model
     if not GEMINI_ANAHTAR or gemini_durdu:
         return None
-    girdi = f'Başlık: {h["baslik"]}\nÖzet: {h.get("ozet") or "(yok)"}\nHaber dili: {h.get("dil", "tr")}'
+    ek = sayfa_bilgi(h)
+    if not h.get("ozet") and ek:      # kaynak özet vermediyse sayfadaki tanıtım cümlesi özet sayılır
+        h["ozet"] = ozet_cikar(ek, h["baslik"], sinir=230)
+    girdi = (f'Başlık: {h["baslik"]}\nÖzet: {h.get("ozet") or "(yok)"}\n'
+             f'Haberin metninden bölüm: {ek or "(yok)"}\nHaber dili: {h.get("dil", "tr")}')
     govde = {
         "systemInstruction": {"parts": [{"text": GEMINI_TALIMAT}]},
         "contents": [{"role": "user", "parts": [{"text": girdi}]}],
-        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json", "maxOutputTokens": 400},
+        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json", "maxOutputTokens": 600},
     }
     for model in ([gemini_model] if gemini_model else []) + [m for m in GEMINI_MODELLER if m != gemini_model]:
+        if model in gemini_bitti:
+            continue
         try:
             r = requests.post(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
@@ -358,10 +373,12 @@ def gemini_tweet(h):
             if r.status_code == 404 or r.status_code >= 500:   # model yok ya da geçici arıza: sıradakini dene
                 print("Gemini", model, "cevap vermedi:", r.status_code)
                 continue
-            if r.status_code == 429:      # günlük/dakikalık hak doldu: bu çalışmada bir daha deneme
-                print("Gemini hakkı doldu (429), eski yönteme dönüldü.")
-                gemini_durdu = True
-                return None
+            if r.status_code == 429:      # bu modelin hakkı doldu: bu çalışmada onu atla, sıradakine geç
+                print("Gemini", model, "hakkı doldu (429), sıradaki model deneniyor.")
+                gemini_bitti.add(model)
+                if gemini_model == model:
+                    gemini_model = None
+                continue
             if r.status_code in (400, 401, 403):
                 print("Gemini isteği kabul edilmedi:", r.status_code, r.text[:200])
                 gemini_durdu = True
@@ -383,12 +400,15 @@ def gemini_tweet(h):
             h["g_metin"] = " ".join(paragraflar)
             tweet = bas
             for p in paragraflar:          # sığdığı kadar paragraf ekle
-                if x_uzunluk(tweet) + 2 + x_uzunluk(p) > 275:
+                if x_uzunluk(tweet) + 2 + x_uzunluk(p) > 278:
+                    ilk = re.split(r"(?<=[.!?])\s+", p)[0]   # paragraf sığmıyorsa ilk cümlesini dene
+                    if ilk != p and len(ilk) > 30 and x_uzunluk(tweet) + 2 + x_uzunluk(ilk) <= 278:
+                        tweet += "\n\n" + ilk
                     break
                 tweet += "\n\n" + p
-            if x_uzunluk(tweet) > 275:
+            if x_uzunluk(tweet) > 280:
                 return None
-            print("Gemini yazdı:", model)
+            print("Gemini yazdı:", model, "-", x_uzunluk(tweet), "karakter")
             return tweet
         except Exception as hata:
             print("Gemini hatası:", str(hata)[:200])
@@ -400,12 +420,42 @@ def gemini_tweet(h):
     return None
 
 
+def sayfa_al(h):
+    """Haberin kendi sayfasını bir kez indirir (kapak resmi ve ek bilgi için); olmazsa boş metin."""
+    if "_sayfa" not in h:
+        try:
+            h["_sayfa"] = getir(h["link"]).decode("utf-8", "replace")[:400000]
+        except Exception as hata:
+            print("Haber sayfası okunamadı:", str(hata)[:120])
+            h["_sayfa"] = ""
+    return h["_sayfa"]
+
+
+def sayfa_bilgi(h, sinir=1200):
+    """Haber sayfasından tanıtım cümlesini ve ilk paragrafları çıkarır (Gemini'ye malzeme)."""
+    sayfa = sayfa_al(h)
+    if not sayfa:
+        return ""
+    parcalar = []
+    m = (re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:description|description)["\'][^>]+content=["\']([^"\']{30,})', sayfa)
+         or re.search(r'<meta[^>]+content=["\']([^"\']{30,})["\'][^>]+(?:property|name)=["\'](?:og:description|description)["\']', sayfa))
+    if m:
+        parcalar.append(html.unescape(m.group(1)).strip())
+    govde = re.sub(r"(?is)<(script|style|nav|header|footer|aside|form|figure)[^>]*>.*?</\1>", " ", sayfa)
+    for p in re.findall(r"(?is)<p[^>]*>(.*?)</p>", govde):
+        t = html.unescape(re.sub(r"<[^>]+>", " ", p))
+        t = re.sub(r"\s+", " ", t).strip()
+        if len(t) >= 80 and t not in parcalar and sum(len(x) for x in parcalar) < sinir:
+            parcalar.append(t)
+    return " ".join(parcalar)[:sinir]
+
+
 def resim_indir(h):
     """Haberin fotoğrafını indirir: önce RSS'teki adres, yoksa haber sayfasındaki kapak resmi (og:image)."""
     adres = h.get("resim")
     if not adres:
         try:
-            sayfa = getir(h["link"]).decode("utf-8", "replace")[:200000]
+            sayfa = sayfa_al(h)
             m = (re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', sayfa)
                  or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']', sayfa))
             adres = html.unescape(m.group(1)) if m else None
@@ -419,63 +469,49 @@ def resim_indir(h):
     return veri if 5000 < len(veri) < 8_000_000 else None
 
 
-def kapak_ciz(resim, baslik, kaynak):
-    """Fotoğrafın altına mavi şerit ve büyük harfli başlık basar; JPEG baytlarını döner."""
-    from PIL import Image, ImageDraw, ImageFont, ImageOps
-    font_yolu = next((f for f in FONT_YOLLARI if os.path.exists(f)), None)
-    if not font_yolu:
-        raise RuntimeError("yazı tipi yok")
-    W, H = 1600, 900
-    foto = Image.open(io.BytesIO(resim)).convert("RGB")
+def kapak_ciz(resim):
+    """Haberin fotoğrafını olduğu gibi (yazısız, şeritsiz) uygun boyutta JPEG yapar."""
+    from PIL import Image, ImageOps
+    foto = ImageOps.exif_transpose(Image.open(io.BytesIO(resim))).convert("RGB")
     if foto.width < 400 or foto.height < 220:
         raise ValueError("fotoğraf çok küçük")
-    im = ImageOps.fit(foto, (W, H), Image.LANCZOS, centering=(0.5, 0.3))
-    d = ImageDraw.Draw(im, "RGBA")
-    # başlığı en fazla 3 satıra sığdır
-    kenar, nokta = 80, 34
-    for boy in range(84, 43, -4):
-        f = ImageFont.truetype(font_yolu, boy)
-        satirlar, s = [], ""
-        for k in baslik.split():
-            dene = (s + " " + k).strip()
-            genislik = W - 2 * kenar - (nokta * 2 + 26 if not satirlar else 0)
-            if d.textlength(dene, font=f) <= genislik:
-                s = dene
-            else:
-                satirlar.append(s)
-                s = k
-        satirlar.append(s)
-        if len(satirlar) <= (2 if boy > 60 else 3):
-            break
-    satirlar = satirlar[:3]
-    ara = int(boy * 1.24)
-    serit = len(satirlar) * ara + 70
-    ust = H - serit
-    # fotoğraftan şeride yumuşak geçiş + mavi şerit
-    for i in range(90):
-        d.line([(0, ust - 90 + i), (W, ust - 90 + i)], fill=(8, 24, 70, int(150 * i / 90)))
-    for y in range(ust, H):
-        t = (y - ust) / max(serit, 1)
-        d.line([(0, y), (W, y)], fill=(int(16 - 8 * t), int(58 - 26 * t), int(140 - 50 * t), 242))
-    d.rectangle([0, ust, W, ust + 5], fill=(214, 32, 40, 255))
-    y = ust + 38
-    for i, st in enumerate(satirlar):
-        x = kenar
-        if i == 0:
-            cy = y + int(boy * 0.62)
-            d.ellipse([x, cy - nokta // 2 - 6, x + nokta + 12, cy + nokta // 2 + 6], fill=(64, 168, 255, 255))
-            x += nokta + 38
-        d.text((x + 2, y + 3), st, font=f, fill=(0, 0, 0, 140))
-        d.text((x, y), st, font=f, fill=(255, 255, 255, 255))
-        y += ara
-    # sol üstte sayfa adı, sağ üstte fotoğrafın kaynağı
-    fk = ImageFont.truetype(font_yolu, 30)
-    ad = "TEBEYYÜN HABER"
-    d.rectangle([0, 34, d.textlength(ad, font=fk) + 70, 92], fill=(10, 36, 100, 225))
-    d.text((34, 44), ad, font=fk, fill=(255, 255, 255, 255))
+    foto.thumbnail((1600, 1600), Image.LANCZOS)
     cikti = io.BytesIO()
-    im.save(cikti, "JPEG", quality=86)
+    foto.save(cikti, "JPEG", quality=84)
     return cikti.getvalue()
+
+
+def kapak_yayinla(dosyalar):
+    """Fotoğrafları deponun 'kapaklar' dalına koyar ki paylaşım sayfası onları açabilsin. Olmazsa False."""
+    if not dosyalar or not os.environ.get("GITHUB_ACTIONS"):
+        return False
+
+    def git(*a, cwd=None, kontrol=True):
+        return subprocess.run(["git", "-c", "user.name=haber-radari",
+                               "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", *a],
+                              cwd=cwd, check=kontrol, capture_output=True, text=True, timeout=150)
+    try:
+        yer = tempfile.mkdtemp(prefix="kapak-")
+        git("worktree", "add", "--detach", "-f", yer)
+        git("checkout", "--orphan", "kapak-%d" % int(time.time() * 1000), cwd=yer)
+        git("rm", "-rf", "-q", "--ignore-unmatch", ".", cwd=yer)
+        if git("fetch", "--depth=1", "origin", KAPAK_DALI, cwd=yer, kontrol=False).returncode == 0:
+            git("checkout", "FETCH_HEAD", "--", ".", cwd=yer, kontrol=False)
+        for ad, veri in dosyalar.items():
+            with open(os.path.join(yer, ad), "wb") as f:
+                f.write(veri)
+        hepsi = sorted(f for f in os.listdir(yer) if f.endswith(".jpg"))
+        for f in hepsi[:-KAPAK_SAKLA]:
+            os.remove(os.path.join(yer, f))
+        git("add", "-A", cwd=yer)
+        git("commit", "-q", "-m", "kapaklar", cwd=yer)
+        git("push", "-f", "-q", "origin", "HEAD:refs/heads/" + KAPAK_DALI, cwd=yer)
+        return True
+    except subprocess.CalledProcessError as hata:
+        print("Fotoğraflar yayınlanamadı:", (hata.stderr or str(hata))[-300:])
+    except Exception as hata:
+        print("Fotoğraflar yayınlanamadı:", str(hata)[:200])
+    return False
 
 
 def kapak_hazirla(h, bas):
@@ -487,8 +523,7 @@ def kapak_hazirla(h, bas):
         if not resim:
             print("Kapak yok (fotoğraf bulunamadı):", h["kaynak"])
             return None
-        baslik = (h.get("g_baslik") or bas).replace("🔵", "").strip()
-        return kapak_ciz(resim, baslik, h["kaynak"])
+        return kapak_ciz(resim)
     except Exception as hata:
         print("Kapak çizilemedi:", str(hata)[:160])
         return None
@@ -499,7 +534,7 @@ def b64_baslik(metin):
     return "=?UTF-8?B?" + base64.b64encode(metin.encode("utf-8")).decode("ascii") + "?="
 
 
-def gonder(baslik, mesaj, link=None, oncelik=3, tweet=None, kapak=None):
+def gonder(baslik, mesaj, link=None, oncelik=3, tweet=None, kapak=None, paylas=None):
     if not NTFY_TOPIC:
         print("[NTFY_TOPIC yok, gönderilmedi]", baslik, "|", mesaj)
         return True
@@ -508,7 +543,7 @@ def gonder(baslik, mesaj, link=None, oncelik=3, tweet=None, kapak=None):
         veri["click"] = link
     if tweet:
         veri["actions"] = [{"action": "view", "label": "X'te paylaş", "clear": True,
-                            "url": "https://x.com/intent/post?text=" + quote(tweet, safe="")}]
+                            "url": paylas or ("https://x.com/intent/post?text=" + quote(tweet, safe=""))}]
     if kapak:  # resimli gönderim: olmazsa aşağıda resimsiz yeniden denenir
         try:
             basliklar = {"Title": b64_baslik(veri["title"]), "Message": b64_baslik(veri["message"]),
@@ -601,6 +636,7 @@ def main():
         kalan_hak = GUNLUK_SINIR - gunluk["sayi"]
         tek_tek = yeniler[:min(TEK_TEK_GONDERIM, max(kalan_hak, 0))]
         fazlasi = yeniler[len(tek_tek):]
+        hazir = []
         for h in tek_tek:
             g = gemini_tweet(h)
             if g:   # başlığı ve metni Gemini yeniden yazdı (yabancı haberde çeviriyi de o yaptı)
@@ -610,7 +646,14 @@ def main():
             else:
                 bas, alt, tweet = hazirla(h)
                 tweet = g or tweet
-            if gonder(bas, alt, link=h["link"], oncelik=4, tweet=tweet, kapak=kapak_hazirla(h, bas)):
+            kapak = kapak_hazirla(h, bas)
+            ad = f'{int(simdi)}-{hashlib.md5(h["link"].encode()).hexdigest()[:10]}.jpg' if kapak else None
+            hazir.append((h, bas, alt, tweet, kapak, ad))
+        yayinda = kapak_yayinla({ad: kapak for (_, _, _, _, kapak, ad) in hazir if kapak})
+        for h, bas, alt, tweet, kapak, ad in hazir:
+            # resim yayındaysa düğme resimli paylaşım sayfasını açar; değilse doğrudan X'i (yalnız metin)
+            paylas = PAYLAS_SAYFASI + "#i=" + ad + "&t=" + quote(tweet, safe="") if (yayinda and kapak) else None
+            if gonder(bas, alt, link=h["link"], oncelik=4, tweet=tweet, kapak=kapak, paylas=paylas):
                 gunluk["sayi"] += 1
         if fazlasi and gunluk["sayi"] < GUNLUK_SINIR:
             satirlar = [f'{hazirla(h, ozetsiz=True)[0]} ({h["kaynak"]})' for h in fazlasi[:25]]

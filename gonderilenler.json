@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"basin",
-"derec",
-"eksi",
-"gorev",
-"hudut",
-"iran",
-"karsi",
-"karta",
-"sinir",
-"yili"
-],
-1798761652.5303056
-],
-[
-[
 "dan",
 "deste",
 "filis",
@@ -1691,6 +1676,46 @@
 "trump"
 ],
 1798847447.0198402
+],
+[
+[
+"bagda",
+"basin",
+"baske",
+"duyul",
+"irak",
+"patla",
+"sesi"
+],
+1798848452.2807903
+],
+[
+[
+"birco",
+"bolge",
+"calar",
+"devre",
+"girdi",
+"hava",
+"israi",
+"savun",
+"siren",
+"siste"
+],
+1798848452.2807903
+],
+[
+[
+"basla",
+"devle",
+"duyur",
+"fuze",
+"iran",
+"israi",
+"saldi",
+"telev"
+],
+1798848452.2807903
 ]
 ],
 "gorulen": {
@@ -2163,7 +2188,6 @@
 "https://www.aa.com.tr/tr/bilim-teknoloji/tuba-ve-tubitak-bilim-odulleri-toreni-yapildi/4174667": 1798548050.191474,
 "https://www.aa.com.tr/tr/bilim-teknoloji/tubitak-bigg-yatirim-programinda-103-girisimci-mukemmeliyet-muhru-aldi/4176058": 1798651848.190047,
 "https://www.aa.com.tr/tr/bilim-teknoloji/tubitaktan-guvenlik-gucleri-icin-gorunmezlik-pelerini-cagrisi/4175473": 1798618835.1649065,
-"https://www.aa.com.tr/tr/bilim-teknoloji/turkiye-nin-genc-teknoloji-gelistiricileri-projelerini-81-ilde-sergiledi/4174083": 1798502460.6490805,
 "https://www.aa.com.tr/tr/bilim-teknoloji/yandex-rusyada-telegram-ve-youtubea-yonelik-reklam-hizmetlerini-durdurdu/4176231": 1798660853.6358376,
 "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-yarisi-kuresel-enerji-ve-altyapi-rekabetine-donusuyor/4176573": 1798708239.0801964,
 "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zekayla-siber-saldirilarin-hizlanmasinin-kurumlarin-guvenlik-harcamalarini-artirmasi-bekleniyor/4174269": 1798533046.020896,
@@ -2718,7 +2742,6 @@
 "https://www.aa.com.tr/tr/gundem/dilucu-sinir-kapisinda-20-kilometrelik-tir-kuyrugu-olustu/4177021": 1798720833.32125,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-2026da-84-ulkeden-244-mevkidasiyla-bir-araya-geldi/4176855": 1798711830.489676,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-arap-birligi-genel-sekreteri-fehmi-ile-telefonda-gorustu/4176021": 1798644053.6167881,
-"https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-suudi-arabistan-disisleri-bakani-bin-ferhan-ile-telefonda-konustu/4174086": 1798502460.6490805,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidandan-istanbulda-duzenlenen-filistine-destek-eylemine-iliskin-paylasim/4177809": 1798793427.3791728,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-israilin-gazzedeki-saldirilarini-en-guclu-sekilde-kinadi/4178301": 1798833649.3601131,
 "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-mozambikte-gerceklestirilen-teror-saldirilarini-siddetle-kinadi/4176310": 1798666854.8843722,
@@ -3306,6 +3329,7 @@
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york": 1798841477.74935,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds": 1798781440.519386,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea": 1798834846.588643,
+"https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran": 1798848452.2807903,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia": 1798784431.8793228,
 "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027": 1798804231.4457383,
 "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable": 1798650651.6473606,
@@ -3476,6 +3500,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israels-genocide-gaza-exceeds-75000": 1798539633.4140217,
 "https://www.middleeasteye.net/live-blog/live-blog-update/exclusive-blair-aggressively-lobbying-burnham-drop-uk-opposition-lana": 1798635036.1168518,
 "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower": 1798674636.7872646,
+"https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-tel-aviv-report-says": 1798848452.2807903,
 "https://www.middleeasteye.net/live-blog/live-blog-update/former-israeli-minister-calls-israeli-students-insult-and-condemn": 1798624235.5646508,
 "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-2026-year-death-displacement-and-deepening-despair": 1798640437.2221556,
 "https://www.middleeasteye.net/live-blog/live-blog-update/guterres-urges-houthis-free-arbitrarily-detained-un-staff": 1798651848.190047,
@@ -3966,9 +3991,11 @@
 "https://www.trthaber.com/haber/dunya/ingilterede-2027de-65-yas-uzeri-nufusun-18-yas-alti-nufusu-gecmesi-bekleniyor-968348.html": 1798579866.6500516,
 "https://www.trthaber.com/haber/dunya/ingilterede-farelerin-zehirli-maddelere-karsi-direnc-gelistirmesi-nedeniyle-kemirgen-nufusu-artiyor-968330.html": 1798563037.5647023,
 "https://www.trthaber.com/haber/dunya/ingilterede-gecen-yil-cocuklarin-ebeveynlerine-karsi-isledigi-suclar-18-bini-asti-968357.html": 1798601196.3915076,
+"https://www.trthaber.com/haber/dunya/irak-basini-baskent-bagdatta-patlama-sesi-duyuldu-968826.html": 1798848452.2807903,
 "https://www.trthaber.com/haber/dunya/iran-abdnin-ablukasi-nedeniyle-dusen-petrol-ihracatini-halka-aciyor-968309.html": 1798552878.1371863,
 "https://www.trthaber.com/haber/dunya/iran-basini-meshed-kentinde-3-ayri-patlama-sesi-duyuldu-968821.html": 1798843232.276302,
 "https://www.trthaber.com/haber/dunya/iran-basini-tahranda-bilim-insanina-duzenlenen-suikastin-arkasinda-israil-var-968478.html": 1798636240.3510096,
+"https://www.trthaber.com/haber/dunya/iran-devlet-televizyonu-israile-yeni-fuze-saldirilari-baslatildigini-duyurdu-968824.html": 1798848452.2807903,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-968380.html": 1798608595.846493,
 "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-gun-icinde-4-petrol-tankerinde-patlama-meydana-geldi-968680.html": 1798739444.9030228,
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-deniz-mayinlarina-carpan-3-petrol-tankerinde-patlama-meydana-geldi-968220.html": 1798528235.1763136,
@@ -3997,6 +4024,7 @@
 "https://www.trthaber.com/haber/dunya/israil-yilin-ilk-saatlerinde-gazzeye-saldirdi-9-filistinli-hayatini-kaybetti-968729.html": 1798786229.8407242,
 "https://www.trthaber.com/haber/dunya/israilde-iran-adina-casusluk-yaptigi-one-surulen-kisiye-55-yil-hapis-cezasi-verildi-968303.html": 1798551625.2574162,
 "https://www.trthaber.com/haber/dunya/israilde-katil-netanyahuya-ifade-vermesi-icin-son-uyari-968510.html": 1798658957.2634532,
+"https://www.trthaber.com/haber/dunya/israilin-bircok-bolgesinde-sirenler-calarken-hava-savunma-sistemleri-devreye-girdi-968825.html": 1798848452.2807903,
 "https://www.trthaber.com/haber/dunya/israilin-irana-muhtemel-yeni-saldirilara-iliskin-en-ust-duzey-alarm-durumuna-gectigi-bildirildi-968814.html": 1798838448.558983,
 "https://www.trthaber.com/haber/dunya/israilli-hak-orgutu-btselem-israil-2026da-ortalama-her-34-saatte-bir-filistinli-cocuk-oldurdu-968307.html": 1798552239.4068322,
 "https://www.trthaber.com/haber/dunya/isvicre-talep-halinde-abd-ile-kuba-arasinda-diplomatik-girisimlerde-bulunmaya-hazir-968480.html": 1798637449.0907986,
@@ -4512,7 +4540,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 24,
+"sayi": 28,
 "tarih": "2027-01-02"
 },
 "hatalar": {

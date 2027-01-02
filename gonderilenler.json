@@ -2,21 +2,6 @@
 "basliklar": [
 [
 [
-"deste",
-"filis",
-"giden",
-"ispar",
-"istan",
-"katil",
-"tan",
-"ugurl",
-"usak",
-"yuruy"
-],
-1798768851.8606021
-],
-[
-[
 "artir",
 "daki",
 "emrin",
@@ -1817,6 +1802,43 @@
 "saldi"
 ],
 1798855250.0804768
+],
+[
+[
+"abdis",
+"ailes",
+"basin",
+"birli",
+"celil",
+"eski",
+"genel",
+"guven",
+"hayat",
+"iran",
+"kaybe",
+"konse",
+"saldi",
+"sekre",
+"ulusa",
+"yukse"
+],
+1798855828.8638372
+],
+[
+[
+"abd",
+"basla",
+"bolge",
+"duyur",
+"fecr",
+"iha",
+"iran",
+"opera",
+"ordus",
+"usler",
+"yonel"
+],
+1798855828.8638372
 ]
 ],
 "gorulen": {
@@ -3619,6 +3641,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish": 1798560637.984828,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-denies-arms-bus-hit-israel": 1798657835.074809,
 "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-block-beirut-roads-fresh-disarmament-protest": 1798740964.660977,
+"https://www.middleeasteye.net/live-blog/live-blog-update/highway-linking-two-iranian-cities-cut-after-us-israel-strikes-destroy": 1798855828.8638372,
 "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-four-sites-across-saudi-arabia": 1798650651.6473606,
 "https://www.middleeasteye.net/live-blog/live-blog-update/how-spains-right-wing-shift-exposes-contradictions-moroccos-foreign": 1798624853.5377731,
 "https://www.middleeasteye.net/live-blog/live-blog-update/iran-accuses-israel-assassinating-scientist-near-tehran": 1798638649.0391393,
@@ -3668,6 +3691,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/reports-explosions-heard-baghdad-strikes-karbala-and-babil-provinces": 1798851651.905654,
 "https://www.middleeasteye.net/live-blog/live-blog-update/reuters-trump-was-briefed-israeli-intelligence-asserting-cuba-drone": 1798584634.8697715,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-issues-then-lifts-emergency-alert-jazan": 1798575577.749414,
+"https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-five-missiles-launched-iran-intercepted": 1798855828.8638372,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-accuses-houthis-deploying-mines-red-sea": 1798732850.3433912,
 "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones": 1798754449.854059,
 "https://www.middleeasteye.net/live-blog/live-blog-update/syria-receives-bodies-six-men-killed-israel-near-golan-heights": 1798670433.91108,
@@ -4122,6 +4146,7 @@
 "https://www.trthaber.com/haber/dunya/irakta-4-bolgeye-saldiri-duzenlendi-968837.html": 1798853445.603072,
 "https://www.trthaber.com/haber/dunya/iran-abdnin-ablukasi-nedeniyle-dusen-petrol-ihracatini-halka-aciyor-968309.html": 1798552878.1371863,
 "https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-duzenledigi-saldirilarda-1-cocuk-hayatini-kaybetti-968833.html": 1798851651.905654,
+"https://www.trthaber.com/haber/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-said-celili-ailesiyle-birlikte-abd-israil-saldirilarinda-hayatini-kaybetti-968844.html": 1798855828.8638372,
 "https://www.trthaber.com/haber/dunya/iran-basini-meshed-kentinde-3-ayri-patlama-sesi-duyuldu-968821.html": 1798843232.276302,
 "https://www.trthaber.com/haber/dunya/iran-basini-tahranda-bilim-insanina-duzenlenen-suikastin-arkasinda-israil-var-968478.html": 1798636240.3510096,
 "https://www.trthaber.com/haber/dunya/iran-bassavciligindan-10-maddelik-savas-uyarisi-968828.html": 1798849841.6405754,
@@ -4132,6 +4157,7 @@
 "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-deniz-mayinlarina-carpan-3-petrol-tankerinde-patlama-meydana-geldi-968220.html": 1798528235.1763136,
 "https://www.trthaber.com/haber/dunya/iran-hurmuzde-7-tanker-daha-deniz-mayinlarina-carpti-968559.html": 1798698572.2419894,
 "https://www.trthaber.com/haber/dunya/iran-lideri-mucteba-hamaneyden-abdnin-kuba-saldirisina-tepki-968339.html": 1798567836.799054,
+"https://www.trthaber.com/haber/dunya/iran-ordusu-bolgedeki-abd-uslerine-yonelik-fecr-iha-operasyonu-baslattigini-duyurdu-968843.html": 1798855828.8638372,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-deniz-mayinina-carparak-alev-aldi-968336.html": 1798567836.799054,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-968644.html": 1798727469.1482408,
 "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-968745.html": 1798792849.8230088,
@@ -4676,7 +4702,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 52,
+"sayi": 56,
 "tarih": "2027-01-02"
 },
 "hatalar": {

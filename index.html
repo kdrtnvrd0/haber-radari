@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tebeyyün Haber – Paylaş</title>
+<style>
+  body{margin:0;background:#0d1520;color:#eef2f6;font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  main{max-width:640px;margin:0 auto;padding:14px 14px 40px}
+  h1{font-size:15px;font-weight:600;letter-spacing:.06em;color:#8fa3b8;margin:4px 0 12px}
+  img{display:block;width:100%;border-radius:12px;background:#1a2635;min-height:120px}
+  textarea{box-sizing:border-box;width:100%;min-height:210px;margin:12px 0 4px;padding:12px;border-radius:12px;border:1px solid #2b3b4f;background:#131e2c;color:inherit;font:inherit;resize:vertical}
+  #say{font-size:13px;color:#8fa3b8;text-align:right;margin-bottom:10px}
+  #say.fazla{color:#ff7a7a}
+  button,a.dugme{display:block;box-sizing:border-box;width:100%;padding:15px;margin:10px 0;border:0;border-radius:12px;font:inherit;font-weight:600;text-align:center;text-decoration:none;cursor:pointer}
+  #paylas{background:#2f8cff;color:#fff;font-size:19px}
+  #paylas:disabled{background:#28405c;color:#8fa3b8}
+  .ikinci{background:#1c2a3b;color:#dbe5ef}
+  #durum{font-size:14px;color:#b9c7d6;min-height:20px;margin:8px 2px}
+</style>
+</head>
+<body>
+<main>
+  <h1>TEBEYYÜN HABER · PAYLAŞ</h1>
+  <img id="resim" alt="Haber fotoğrafı">
+  <textarea id="metin" spellcheck="false"></textarea>
+  <div id="say"></div>
+  <button id="paylas" disabled>Fotoğraf yükleniyor…</button>
+  <button id="kopyala" class="ikinci">Metni kopyala</button>
+  <a id="yalniz" class="dugme ikinci" href="#">Fotoğrafsız, sadece metinle X'te aç</a>
+  <div id="durum"></div>
+</main>
+<script>
+(function () {
+  var KOK = "https://raw.githubusercontent.com/kdrtnvrd0/haber-radari/kapaklar/";
+  var p = new URLSearchParams(location.hash.slice(1));
+  var ad = p.get("i") || "", yazi = p.get("t") || "";
+  var resim = document.getElementById("resim"), metin = document.getElementById("metin"),
+      paylas = document.getElementById("paylas"), kopyala = document.getElementById("kopyala"),
+      yalniz = document.getElementById("yalniz"), durum = document.getElementById("durum"),
+      say = document.getElementById("say");
+  var dosya = null;
+
+  function uzunluk(t) { var n = 0; for (var c of t) n += c.codePointAt(0) > 0x2FFF ? 2 : 1; return n; }
+  function guncelle() {
+    var n = uzunluk(metin.value);
+    say.textContent = n + " / 280";
+    say.className = n > 280 ? "fazla" : "";
+    yalniz.href = "https://x.com/intent/post?text=" + encodeURIComponent(metin.value);
+  }
+  metin.value = yazi; metin.addEventListener("input", guncelle); guncelle();
+
+  function kopya() {
+    try { navigator.clipboard.writeText(metin.value); return true; } catch (e) {}
+    try { metin.select(); return document.execCommand("copy"); } catch (e) { return false; }
+  }
+  kopyala.onclick = function () { durum.textContent = kopya() ? "Metin kopyalandı." : "Kopyalanamadı, metni elle seçip kopyala."; };
+
+  // Dosya adı yalnızca radarın ürettiği biçimde olabilir; başka adres açılmaz.
+  if (!/^[0-9]{6,}-[0-9a-f]{6,}\.jpg$/.test(ad)) {
+    resim.style.display = "none"; paylas.textContent = "Fotoğraf yok";
+    durum.textContent = "Bu haberin fotoğrafı bulunamadı. Metni alttaki düğmeyle paylaşabilirsin.";
+    return;
+  }
+  resim.src = KOK + ad;
+  fetch(KOK + ad).then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob(); })
+    .then(function (b) {
+      dosya = new File([b], "haber.jpg", { type: "image/jpeg" });
+      if (navigator.canShare && navigator.canShare({ files: [dosya] })) {
+        paylas.disabled = false; paylas.textContent = "Fotoğrafla paylaş";
+      } else {
+        paylas.textContent = "Bu tarayıcı fotoğraflı paylaşımı desteklemiyor";
+        durum.textContent = "Fotoğrafa basılı tutup kaydet, sonra metni alttaki düğmeyle paylaş.";
+      }
+    })
+    .catch(function () {
+      paylas.textContent = "Fotoğraf yüklenemedi";
+      durum.textContent = "Fotoğraf artık yayında değil olabilir (eski haber). Metni alttaki düğmeyle paylaşabilirsin.";
+    });
+
+  paylas.onclick = function () {
+    if (!dosya) return;
+    kopya();  // X metni almazsa yapıştırmak için panoda hazır dursun
+    navigator.share({ files: [dosya], text: metin.value })
+      .then(function () { durum.textContent = "Paylaşım menüsü kapandı. Metin gelmediyse tweete yapıştır (panoya kopyalandı)."; })
+      .catch(function (e) { if (e && e.name !== "AbortError") durum.textContent = "Paylaşılamadı: " + e.message; });
+  };
+})();
+</script>
+</body>
+</html>

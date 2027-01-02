@@ -1795,6 +1795,20 @@
 "saldi"
 ],
 1798851651.905654
+],
+[
+[
+"devre",
+"fuze",
+"girdi",
+"hava",
+"neden",
+"saldi",
+"savun",
+"siste",
+"urdun"
+],
+1798852232.991201
 ]
 ],
 "gorulen": {
@@ -3278,6 +3292,7 @@
 "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent": 1798763445.6977298,
 "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections": 1798832443.266065,
 "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack": 1798800628.5558789,
+"https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land": 1798852232.991201,
 "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz": 1798524639.3889737,
 "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages": 1798589437.0467803,
 "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders": 1798609833.1270826,
@@ -3666,6 +3681,7 @@
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-mission-saudi-issues-security-alert-americans-middle-east": 1798587634.8761003,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-senate-pro-israel-hawk-john-fetterman-lands-critical-foreign-policy-0": 1798671663.6634543,
 "https://www.middleeasteye.net/live-blog/live-blog-update/us-welcomes-turkeys-removal-russian-weapon-system": 1798720833.32125,
+"https://www.middleeasteye.net/live-blog/live-blog-update/white-house-says-declassified-intelligence-shows-why-trump-had-act": 1798852232.991201,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-renew-amnesty-offer-houthi-defectors": 1798761652.5303056,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-say-they-have-neutralised-863-houthi-fighters": 1798565449.5455222,
 "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-call-evacuation-all-saudi-red-sea-ports": 1798585256.2465599,
@@ -4020,6 +4036,7 @@
 "https://www.trthaber.com/haber/dunya/belcika-ve-hollandadaki-bankalardan-cevrim-ici-hizmetlerde-kisitlama-968473.html": 1798633849.484217,
 "https://www.trthaber.com/haber/dunya/belcikada-hukumet-artan-siber-saldirilara-karsi-onlem-almaya-calisiyor-968509.html": 1798658957.2634532,
 "https://www.trthaber.com/haber/dunya/bilim-insanlari-kedilerin-nasil-mirladigina-dair-matematiksel-bir-model-gelistirdi-968378.html": 1798608595.846493,
+"https://www.trthaber.com/haber/dunya/birlesik-arap-emirlikleri-hava-savunma-sistemleri-ulkemize-yonelik-bir-fuze-tehdidi-tespit-etti-968832.html": 1798852232.991201,
 "https://www.trthaber.com/haber/dunya/bisiklet-surmeyi-asla-unutmayacaginizi-mi-dusunuyorsunuz-5-dakikalik-deney-ezber-bozdu-968377.html": 1798608048.1516097,
 "https://www.trthaber.com/haber/dunya/bitcoin-yilin-son-gunu-51-bin-dolarin-uzerine-cikti-968562.html": 1798699236.5149398,
 "https://www.trthaber.com/haber/dunya/bm-2026da-deniz-guzergahlarinda-4-bin-400-multeci-ve-gocmen-oldu-veya-kayboldu-968610.html": 1798711830.489676,
@@ -4223,6 +4240,7 @@
 "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-saldirilarinda-11-kisi-hayatini-kaybetti-968317.html": 1798555834.4341145,
 "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-yilbasi-ateskesini-ihlal-etmesi-sonucu-6-sivil-hayatini-kaybetti-968785.html": 1798806658.151462,
 "https://www.trthaber.com/haber/dunya/unifil-lubnandan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz-968797.html": 1798812629.691597,
+"https://www.trthaber.com/haber/dunya/urdun-fuze-saldirisi-nedeniyle-hava-savunma-sistemleri-devreye-girdi-968835.html": 1798852232.991201,
 "https://www.trthaber.com/haber/dunya/vietnamda-13-kaplani-yasa-disi-yollarla-tuttugu-belirlenen-4-supheli-yakalandi-968597.html": 1798708239.0801964,
 "https://www.trthaber.com/haber/dunya/yandex-rusyada-telegram-ve-youtubea-yonelik-reklam-hizmetlerini-durdurdu-968514.html": 1798668058.5568898,
 "https://www.trthaber.com/haber/dunya/yapay-zeka-kalp-krizini-yillar-oncesinden-tespit-edebilecek-968349.html": 1798579866.6500516,
@@ -4638,7 +4656,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 42,
+"sayi": 43,
 "tarih": "2027-01-02"
 },
 "hatalar": {

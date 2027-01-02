@@ -1912,6 +1912,36 @@
 "yitir"
 ],
 1798858230.4058425
+],
+[
+[
+"abd",
+"adaya",
+"anasi",
+"atild",
+"bomba",
+"iran",
+"ordus",
+"saldi",
+"tonlu",
+"tum",
+"yakla",
+"yonel"
+],
+1798859886.7314165
+],
+[
+[
+"belki",
+"dini",
+"haman",
+"iran",
+"lider",
+"mucte",
+"trump",
+"yuzde"
+],
+1798859886.7314165
 ]
 ],
 "gorulen": {
@@ -2411,6 +2441,7 @@
 "https://www.aa.com.tr/tr/dunya/abd-istihbaratina-gore-kuba-insansiz-hava-araclari-konusunda-hizla-ilerliyor/4178282": 1798833649.3601131,
 "https://www.aa.com.tr/tr/dunya/abd-li-demokratlardan-israil-in-alikoydugu-filistin-asilli-abd-vatandasinin-serbest-birakilmasi-cagrisi/4175605": 1798625439.1446881,
 "https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-karsi-abluka-dahil-gorevlerde-20den-fazla-gemisinin-oldugunu-acikladi/4178152": 1798816831.0555913,
+"https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-yonelik-saldirida-bir-adaya-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi/4178917": 1798859886.7314165,
 "https://www.aa.com.tr/tr/dunya/abd-ulkedeki-ukraynalilar-icin-gecici-koruma-statusunu-nisana-kadar-uzatti/4177443": 1798746632.9517906,
 "https://www.aa.com.tr/tr/dunya/abd-yeni-uzay-stratejisinde-rakip-guclerin-yorungesel-tehditlerine-misilleme-hakkini-vurguladi/4175596": 1798626645.7364726,
 "https://www.aa.com.tr/tr/dunya/abd-yonetimi-turkiye-nin-s-400lere-iliskin-adimini-memnuniyetle-karsiladiklarini-acikladi/4176252": 1798661952.06479,
@@ -4230,6 +4261,7 @@
 "https://www.trthaber.com/haber/dunya/iran-abdisrailin-duzenledigi-saldirilarda-bender-abbas-ve-tebriz-kentinde-7-kisi-yasamini-yitirdi-968848.html": 1798858230.4058425,
 "https://www.trthaber.com/haber/dunya/iran-abdnin-ablukasi-nedeniyle-dusen-petrol-ihracatini-halka-aciyor-968309.html": 1798552878.1371863,
 "https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-duzenledigi-saldirilarda-1-cocuk-hayatini-kaybetti-968833.html": 1798851651.905654,
+"https://www.trthaber.com/haber/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-celili-abd-israil-saldirilarinda-hayatini-kaybetti-968844.html": 1798859886.7314165,
 "https://www.trthaber.com/haber/dunya/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-said-celili-ailesiyle-birlikte-abd-israil-saldirilarinda-hayatini-kaybetti-968844.html": 1798855828.8638372,
 "https://www.trthaber.com/haber/dunya/iran-basini-meshed-kentinde-3-ayri-patlama-sesi-duyuldu-968821.html": 1798843232.276302,
 "https://www.trthaber.com/haber/dunya/iran-basini-tahranda-bilim-insanina-duzenlenen-suikastin-arkasinda-israil-var-968478.html": 1798636240.3510096,
@@ -4355,6 +4387,7 @@
 "https://www.trthaber.com/haber/dunya/trump-abdden-somaliye-para-transferini-yasaklayan-kararnameyi-imzaladi-968587.html": 1798705845.50449,
 "https://www.trthaber.com/haber/dunya/trump-guney-afrika-ve-ruandayi-gumruksuz-ticaret-programindan-cikardi-968669.html": 1798735230.583649,
 "https://www.trthaber.com/haber/dunya/trump-irani-savasarak-yenmenin-anlasmaktan-daha-kolay-oldugunu-soyledi-968850.html": 1798858230.4058425,
+"https://www.trthaber.com/haber/dunya/trump-iranin-dini-lideri-mucteba-hamaney-yuzde-50-belki-de-yuzde-70-oldu-968851.html": 1798859886.7314165,
 "https://www.trthaber.com/haber/dunya/trump-kubadaki-silah-teknolojisinin-iran-kaynakli-olabilecegini-one-surdu-968372.html": 1798605044.577381,
 "https://www.trthaber.com/haber/dunya/trump-rusya-ile-ukrayna-arasinda-1400-esirin-takas-edilecegini-duyurdu-968324.html": 1798558836.1307511,
 "https://www.trthaber.com/haber/dunya/trump-savas-ve-olum-gibi-olaylar-uzerine-bahis-oynanmasini-yasaklayan-yasayi-imzaladi-968573.html": 1798703435.6994603,
@@ -4788,7 +4821,7 @@
 "https://www.trthaber.com/haber/yasam/yuzlerce-yillik-gelenek-devam-ediyor-yaban-hayvanlari-unutulmadi-968204.html": 1798534249.1562524
 },
 "gunluk": {
-"sayi": 65,
+"sayi": 67,
 "tarih": "2027-01-02"
 },
 "hatalar": {
